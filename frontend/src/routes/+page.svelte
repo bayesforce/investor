@@ -1,3 +1,10 @@
+<script lang="ts">
+  import '@bayesforce/ui/styles.css';
+  import { Button } from '@bayesforce/ui';
+
+  let greeting = $state('');
+</script>
+
 <svelte:head>
   <title>Investor | Bayesforce</title>
   <meta name="description" content="Welcome to Investor, a Bayesforce product." />
@@ -6,6 +13,12 @@
 <main>
   <p>Bayesforce</p>
   <h1>Welcome to Investor.</h1>
+  <div class="button-row">
+    <Button onclick={() => (greeting = 'Hello from Investor.')}>Say hello</Button>
+  </div>
+  {#if greeting}
+    <p role="status">{greeting}</p>
+  {/if}
 </main>
 
 <style>
@@ -17,6 +30,10 @@
     max-width: 76rem;
     margin-inline: auto;
     padding: clamp(1.5rem, 6vw, 5rem);
+  }
+
+  .button-row {
+    justify-self: start;
   }
 
   p {
