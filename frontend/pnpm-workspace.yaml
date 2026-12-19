@@ -1,2 +1,2 @@
 minimumReleaseAgeExclude:
-  - '@bayesforce/ui@0.1.0'
+  - '@bayesforce/ui@1.0.0'

@@ -1,3 +1,52 @@
 # System Design
 
-Investor system design decisions will be recorded here.
+## Research workspaces
+
+The workspace layout owns one shared tab collection and one active tab across Markets, Economic Atlas, Portfolios, and Quant Studio. Selecting any tab navigates to its route and updates the header and sidebar to its section. Header navigation remembers the last open view in each section without hiding tabs from the other sections. State belongs to the layout instance through Svelte context, never an SSR singleton.
+
+Primary navigation is ordered Markets, Economic Atlas, Portfolios, and Quant Studio. Markets has one main sidebar list, ending with Screens and Alerts. Screens retains its existing `/markets/my-screens` route.
+
+### Tab lifecycle
+
+- Opening a sidebar route creates an italic preview. Each section has at most one replaceable preview; previews from other sections remain in the shared strip. Opening an existing route reuses its stable tab identity.
+- Clicking a preview tab, double-clicking its sidebar item, renaming, reordering, or editing its document keeps it open for this workspace session. Double-clicking a tab or pressing F2 opens an inline name editor. Enter accepts, Escape cancels, and blur accepts a nonempty name. Names do not change routes or document identity.
+- Pinning keeps the tab open and stores its route, optional custom name, and order in this browser. Pins occupy the leading partition and retain their labels. Unpinning leaves a normal kept tab. A pin does not save a document or its unsaved edits.
+- When displayed names collide, a small divider and section label disambiguate them. Same-section collisions also include the original view name. Accessible names, menus, and close controls use the same context.
+- Closing selects the most recently used remaining tab across sections. Pinned tabs must first be unpinned. Bulk close, close others, and close right all exclude pins. Closing the final tab leaves an empty workspace with an Open Overview action.
+- A bounded, session-only list allows reopening closed kept tabs, including their custom names. Reopening does not restore discarded document content.
+
+`tabs/tabDefinitions.ts` maps supported routes to identities. `tabs/workspaceTabs.svelte.ts` owns lifecycle state, dirty document contracts, and pinned-layout persistence. `tabs/pinnedTabs.ts` validates storage against currently supported routes and serializes navigation metadata only. Pins are browser-local, including across reloads and returning from login; they are not account-synced. Account identity must namespace the storage when authentication is integrated. Research data, credentials, document contents, and drafts are not stored here. Storage failures produce a shared alert and retry action; unread saved pins are not silently overwritten.
+
+`WorkspacePanel.svelte` is the composition point for purpose-specific views. Panels remain keyed and mounted while inactive, preserving their local controls and scroll positions. Closing or replacing a clean preview disposes that panel. Route pages provide document metadata rather than duplicate content.
+
+### Document changes and closing
+
+Editable views call `markDirty(tabId)` when a saveable document changes and register their actual save/discard handlers with `registerDocument(tabId, { save, discard })`, disposing the registration when the view unmounts. Ordinary browsing or filter changes should not imply an unsaved document. Editing automatically keeps a preview and shows an accessible unsaved-change indicator.
+
+Closing dirty tabs opens the shared confirmation modal with keep-open, discard, and, when all affected views provide real handlers, save-and-close actions. Save failures and edits made during an in-flight save leave the tab dirty and open. Leaving the workspace through client navigation also checks dirty documents; browser reload/close uses the browser's unload guard. Current purpose-specific editors are not built yet; no successful document saves are simulated.
+
+The 32 px strip supports cross-section selection, pin controls, middle-click closing, context menus, an end-of-strip action menu, horizontal overflow, and drag reordering. Keyboard users can switch with Left/Right, jump with Home/End, close with Delete, rename with F2, and reorder with Alt+Shift+Left/Right. Reordering stays within pinned or unpinned partitions. Browser tab shortcuts remain available to the browser.
+
+### Section navigation
+
+Economic Atlas navigation is defined in `frontend/src/lib/workspace/economic-atlas/atlasNavigation.ts`, with the approved order and scope for its 13 views. Overview uses `/economic-atlas`; other topics have statically generated `/economic-atlas/[topic]` routes.
+
+Portfolios navigation is defined in `frontend/src/lib/workspace/portfolios/portfolioNavigation.ts`, with the approved order and scope for its 13 views. Overview uses `/portfolios`; other views have statically generated `/portfolios/[view]` routes.
+
+Quant Studio navigation is defined in `frontend/src/lib/workspace/quant-studio/quantNavigation.ts`, with the approved order and scope for its 12 views. Overview uses `/quant-studio`; other views have statically generated `/quant-studio/[view]` routes. Sidebars and tabs share the corresponding view icons.
+
+Lifecycle regression tests run from the repository root with `node --import ./frontend/src/lib/workspace/tabs/tests/register-svelte-loader.mjs --test ./frontend/src/lib/workspace/tabs/tests/workspaceTabs.test.ts`. The loader uses the installed Svelte compiler to test the actual state class; browser checks cover rendering and interactions on the existing Docker frontend.
+
+## Alfred assistant
+
+The workspace layout owns an `Alfred` state instance. Its right-hand panel stays mounted when closed, preserving conversations, drafts, selected thinking effort, and transcript scroll positions while navigating between workspaces. History is held in memory for this layout session; messages are not written to browser storage. On narrow screens the panel fills the work area, with the underlying workspace inert and the global header available to close it.
+
+The toolbar exposes history, preferences, and new chat. Renaming becomes available after the first message creates a conversation. Thinking effort is selected in the composer. There are no model, access-level, or voice controls. The panel animates its dock width on desktop and slides over the work area on narrow screens; reduced-motion preferences remove these transitions. Inactive panels are inert immediately, including during the closing transition.
+
+The assistant surface is inset within its dock on desktop and mobile. A new conversation renders a brief introduction and suggested starting points. Choosing a starting point updates the draft, focuses the composer, and places the caret at the end without submitting. The introduction is associated with the new-chat textarea as its accessible description. It disappears when the first message creates a conversation and returns for a fresh chat.
+
+Settings expands the dock into a control panel with personalization, conversation preferences, session usage, MCP servers, skills, and plugins. Personalization has explicit save/reset behavior. Saved instructions and enabled custom skills are included in the chat service request. Configured MCP and plugin endpoints remain explicitly disconnected until a backend connection exists. Configuration forms validate names and URLs locally without making network requests. Settings and unfinished form edits remain mounted when switching views.
+
+Session usage counts are derived from retained conversations and messages. Account token totals and limits remain unavailable until reporting is connected. History supports search, individual deletion, and clearing all conversations through shared confirmation dialogs. Deleting the active conversation selects the most recently updated remaining chat; clearing history returns to a fresh conversation.
+
+`frontend/src/lib/assistant/alfredService.ts` is the boundary for the future authenticated chat API. Until that API exists, submitting a message retains it locally with an explicit unsent state and a shared error alert. Retrying reuses that message. No assistant replies or successful deliveries are fabricated. The conversation renderer can display real assistant messages once the service is connected.
