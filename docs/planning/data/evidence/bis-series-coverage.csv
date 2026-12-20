@@ -1,0 +1,436 @@
+iso3,bis_area_code,bis_area_label,flow,series_dimensions,definition,frequency,first_period,last_period,numeric_periods,source_url
+ARG,AR,Argentina,WS_CBPOL,D.AR,Policy rate,D: Daily,1993-04-01,2025-07-10,11786,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ARG,AR,Argentina,WS_CBPOL,M.AR,Policy rate,M: Monthly,1993-04,2025-06,387,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+AUT,AT,Austria,WS_CBPOL,D.AT,Policy rate,D: Daily,1945-04-01,1998-12-31,19633,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+AUT,AT,Austria,WS_CBPOL,M.AT,Policy rate,M: Monthly,1945-04,1998-12,645,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+AUS,AU,Australia,WS_CBPOL,D.AU,Policy rate,D: Daily,1976-04-07,2026-12-10,12942,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+AUS,AU,Australia,WS_CBPOL,M.AU,Policy rate,M: Monthly,1976-04,2026-11,608,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+BEL,BE,Belgium,WS_CBPOL,D.BE,Policy rate,D: Daily,1945-01-01,1998-12-31,18897,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+BEL,BE,Belgium,WS_CBPOL,M.BE,Policy rate,M: Monthly,1945-01,1998-12,648,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+BRA,BR,Brazil,WS_CBPOL,D.BR,Policy rate,D: Daily,1986-06-04,2026-12-15,13658,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+BRA,BR,Brazil,WS_CBPOL,M.BR,Policy rate,M: Monthly,1986-06,2026-11,486,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CAN,CA,Canada,WS_CBPOL,D.CA,Policy rate,D: Daily,1960-07-27,2026-12-11,23206,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CAN,CA,Canada,WS_CBPOL,M.CA,Policy rate,M: Monthly,1960-07,2026-11,797,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CHE,CH,Switzerland,WS_CBPOL,D.CH,Policy rate,D: Daily,1946-01-01,2026-12-15,21121,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CHE,CH,Switzerland,WS_CBPOL,M.CH,Policy rate,M: Monthly,1946-01,2026-11,971,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CHL,CL,Chile,WS_CBPOL,D.CL,Policy rate,D: Daily,1997-02-07,2026-12-15,10904,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CHL,CL,Chile,WS_CBPOL,M.CL,Policy rate,M: Monthly,1997-02,2026-11,358,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CHN,CN,China,WS_CBPOL,D.CN,Policy rate,D: Daily,1996-01-01,2026-12-15,11036,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CHN,CN,China,WS_CBPOL,M.CN,Policy rate,M: Monthly,1996-01,2026-11,371,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+COL,CO,Colombia,WS_CBPOL,D.CO,Policy rate,D: Daily,1995-04-06,2026-12-14,11574,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+COL,CO,Colombia,WS_CBPOL,M.CO,Policy rate,M: Monthly,1995-04,2026-11,380,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CZE,CZ,Czechia,WS_CBPOL,D.CZ,Policy rate,D: Daily,1995-12-08,2026-12-14,8088,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+CZE,CZ,Czechia,WS_CBPOL,M.CZ,Policy rate,M: Monthly,1995-12,2026-11,372,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+DEU,DE,Germany,WS_CBPOL,D.DE,Policy rate,D: Daily,1948-07-01,1998-12-31,18446,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+DEU,DE,Germany,WS_CBPOL,M.DE,Policy rate,M: Monthly,1948-07,1998-12,606,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+DNK,DK,Denmark,WS_CBPOL,D.DK,Policy rate,D: Daily,1946-01-01,2026-12-14,24544,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+DNK,DK,Denmark,WS_CBPOL,M.DK,Policy rate,M: Monthly,1946-01,2026-11,971,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ESP,ES,Spain,WS_CBPOL,D.ES,Policy rate,D: Daily,1945-01-01,1998-12-31,19723,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ESP,ES,Spain,WS_CBPOL,M.ES,Policy rate,M: Monthly,1945-01,1998-12,648,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+FRA,FR,France,WS_CBPOL,D.FR,Policy rate,D: Daily,1945-01-20,1998-12-31,19704,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+FRA,FR,France,WS_CBPOL,M.FR,Policy rate,M: Monthly,1945-01,1998-12,648,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+GBR,GB,United Kingdom,WS_CBPOL,D.GB,Policy rate,D: Daily,1946-01-01,2026-12-14,23925,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+GBR,GB,United Kingdom,WS_CBPOL,M.GB,Policy rate,M: Monthly,1946-01,2026-11,971,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+GRC,GR,Greece,WS_CBPOL,D.GR,Policy rate,D: Daily,1956-05-01,2000-12-31,16316,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+GRC,GR,Greece,WS_CBPOL,M.GR,Policy rate,M: Monthly,1956-05,2000-12,536,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+HKG,HK,Hong Kong SAR,WS_CBPOL,D.HK,Policy rate,D: Daily,1998-09-07,2026-12-11,10322,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+HKG,HK,Hong Kong SAR,WS_CBPOL,M.HK,Policy rate,M: Monthly,1998-09,2026-11,339,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+HRV,HR,Croatia,WS_CBPOL,D.HR,Policy rate,D: Daily,1993-01-01,2022-12-31,10957,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+HRV,HR,Croatia,WS_CBPOL,M.HR,Policy rate,M: Monthly,1993-01,2022-12,360,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+HUN,HU,Hungary,WS_CBPOL,D.HU,Policy rate,D: Daily,1987-01-01,2026-12-09,14562,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+HUN,HU,Hungary,WS_CBPOL,M.HU,Policy rate,M: Monthly,1987-01,2026-11,479,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+IDN,ID,Indonesia,WS_CBPOL,D.ID,Policy rate,D: Daily,2005-07-05,2026-12-15,7799,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+IDN,ID,Indonesia,WS_CBPOL,M.ID,Policy rate,M: Monthly,2005-07,2026-11,257,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ISR,IL,Israel,WS_CBPOL,D.IL,Policy rate,D: Daily,1993-07-01,2026-11-30,12206,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ISR,IL,Israel,WS_CBPOL,M.IL,Policy rate,M: Monthly,1993-07,2026-11,401,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+IND,IN,India,WS_CBPOL,D.IN,Policy rate,D: Daily,1946-01-01,2026-10-19,23700,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+IND,IN,India,WS_CBPOL,M.IN,Policy rate,M: Monthly,1946-01,2026-09,969,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ISL,IS,Iceland,WS_CBPOL,D.IS,Policy rate,D: Daily,1998-03-02,2026-12-15,10011,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ISL,IS,Iceland,WS_CBPOL,M.IS,Policy rate,M: Monthly,1998-03,2026-11,345,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ITA,IT,Italy,WS_CBPOL,D.IT,Policy rate,D: Daily,1945-01-01,1998-12-31,19723,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ITA,IT,Italy,WS_CBPOL,M.IT,Policy rate,M: Monthly,1945-01,1998-12,648,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+JPN,JP,Japan,WS_CBPOL,D.JP,Policy rate,D: Daily,1946-01-01,2026-12-15,24949,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+JPN,JP,Japan,WS_CBPOL,M.JP,Policy rate,M: Monthly,1946-01,2026-11,855,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+KOR,KR,Korea,WS_CBPOL,D.KR,Policy rate,D: Daily,1999-05-06,2026-12-07,6882,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+KOR,KR,Korea,WS_CBPOL,M.KR,Policy rate,M: Monthly,1999-05,2026-11,331,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+KWT,KW,Kuwait,WS_CBPOL,D.KW,Policy rate,D: Daily,2002-06-03,2026-12-15,8962,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+KWT,KW,Kuwait,WS_CBPOL,M.KW,Policy rate,M: Monthly,2002-06,2026-11,294,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+MAR,MA,Morocco,WS_CBPOL,D.MA,Policy rate,D: Daily,2001-01-01,2026-08-31,9371,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+MAR,MA,Morocco,WS_CBPOL,M.MA,Policy rate,M: Monthly,2001-01,2026-08,308,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+MKD,MK,North Macedonia,WS_CBPOL,D.MK,Policy rate,D: Daily,2000-01-01,2026-12-10,9840,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+MKD,MK,North Macedonia,WS_CBPOL,M.MK,Policy rate,M: Monthly,2000-01,2026-11,323,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+MEX,MX,Mexico,WS_CBPOL,D.MX,Policy rate,D: Daily,1998-11-03,2026-12-15,10258,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+MEX,MX,Mexico,WS_CBPOL,M.MX,Policy rate,M: Monthly,1998-11,2026-11,337,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+MYS,MY,Malaysia,WS_CBPOL,D.MY,Policy rate,D: Daily,1995-11-03,2026-12-14,11132,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+MYS,MY,Malaysia,WS_CBPOL,M.MY,Policy rate,M: Monthly,1995-11,2026-11,373,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+NLD,NL,Netherlands,WS_CBPOL,D.NL,Policy rate,D: Daily,1945-01-01,1998-12-31,19723,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+NLD,NL,Netherlands,WS_CBPOL,M.NL,Policy rate,M: Monthly,1945-01,1998-12,648,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+NOR,NO,Norway,WS_CBPOL,D.NO,Policy rate,D: Daily,1986-03-03,2026-12-14,14861,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+NOR,NO,Norway,WS_CBPOL,M.NO,Policy rate,M: Monthly,1986-03,2026-11,489,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+NZL,NZ,New Zealand,WS_CBPOL,D.NZ,Policy rate,D: Daily,1985-01-04,2026-12-11,15295,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+NZL,NZ,New Zealand,WS_CBPOL,M.NZ,Policy rate,M: Monthly,1985-01,2026-11,503,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+PER,PE,Peru,WS_CBPOL,D.PE,Policy rate,D: Daily,2003-09-05,2026-12-15,5950,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+PER,PE,Peru,WS_CBPOL,M.PE,Policy rate,M: Monthly,2003-09,2026-11,279,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+PHL,PH,Philippines,WS_CBPOL,D.PH,Policy rate,D: Daily,1986-01-02,2026-12-13,13623,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+PHL,PH,Philippines,WS_CBPOL,M.PH,Policy rate,M: Monthly,1986-01,2026-11,481,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+POL,PL,Poland,WS_CBPOL,D.PL,Policy rate,D: Daily,1993-01-16,2026-12-15,12387,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+POL,PL,Poland,WS_CBPOL,M.PL,Policy rate,M: Monthly,1993-01,2026-11,407,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+PRT,PT,Portugal,WS_CBPOL,D.PT,Policy rate,D: Daily,1945-01-01,1998-12-31,19723,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+PRT,PT,Portugal,WS_CBPOL,M.PT,Policy rate,M: Monthly,1945-01,1998-12,648,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ROU,RO,Romania,WS_CBPOL,D.RO,Policy rate,D: Daily,2003-01-01,2026-12-15,8748,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ROU,RO,Romania,WS_CBPOL,M.RO,Policy rate,M: Monthly,2003-01,2026-11,287,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+SRB,RS,Serbia,WS_CBPOL,D.RS,Policy rate,D: Daily,1997-01-01,2026-12-11,10919,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+SRB,RS,Serbia,WS_CBPOL,M.RS,Policy rate,M: Monthly,1997-01,2026-11,359,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+RUS,RU,Russia,WS_CBPOL,D.RU,Policy rate,D: Daily,1992-01-01,2026-12-15,12768,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+RUS,RU,Russia,WS_CBPOL,M.RU,Policy rate,M: Monthly,1992-01,2026-11,419,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+SAU,SA,Saudi Arabia,WS_CBPOL,D.SA,Policy rate,D: Daily,2000-01-31,2026-12-13,7030,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+SAU,SA,Saudi Arabia,WS_CBPOL,M.SA,Policy rate,M: Monthly,2000-01,2026-11,323,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+SWE,SE,Sweden,WS_CBPOL,D.SE,Policy rate,D: Daily,1946-01-02,2026-12-15,22888,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+SWE,SE,Sweden,WS_CBPOL,M.SE,Policy rate,M: Monthly,1946-01,2026-11,971,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+THA,TH,Thailand,WS_CBPOL,D.TH,Policy rate,D: Daily,2000-05-23,2026-12-09,8297,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+THA,TH,Thailand,WS_CBPOL,M.TH,Policy rate,M: Monthly,2000-05,2026-11,319,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+TUR,TR,Türkiye,WS_CBPOL,D.TR,Policy rate,D: Daily,2002-02-20,2026-12-04,9054,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+TUR,TR,Türkiye,WS_CBPOL,M.TR,Policy rate,M: Monthly,2002-02,2026-11,298,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+USA,US,United States,WS_CBPOL,D.US,Policy rate,D: Daily,1954-07-01,2026-12-15,26466,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+USA,US,United States,WS_CBPOL,M.US,Policy rate,M: Monthly,1954-07,2026-11,869,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+,XM,Euro area,WS_CBPOL,D.XM,Policy rate,D: Daily,1999-01-01,2026-12-15,10211,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+,XM,Euro area,WS_CBPOL,M.XM,Policy rate,M: Monthly,1999-01,2026-11,335,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ZAF,ZA,South Africa,WS_CBPOL,D.ZA,Policy rate,D: Daily,1980-12-12,2026-12-11,16800,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+ZAF,ZA,South Africa,WS_CBPOL,M.ZA,Policy rate,M: Monthly,1980-12,2026-11,552,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip
+AUS,AU,Australia,WS_DSR,Q.AU.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+AUS,AU,Australia,WS_DSR,Q.AU.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+AUS,AU,Australia,WS_DSR,Q.AU.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+BEL,BE,Belgium,WS_DSR,Q.BE.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+BEL,BE,Belgium,WS_DSR,Q.BE.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+BEL,BE,Belgium,WS_DSR,Q.BE.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+BRA,BR,Brazil,WS_DSR,Q.BR.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+CAN,CA,Canada,WS_DSR,Q.CA.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+CAN,CA,Canada,WS_DSR,Q.CA.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+CAN,CA,Canada,WS_DSR,Q.CA.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+CHE,CH,Switzerland,WS_DSR,Q.CH.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+CHN,CN,China,WS_DSR,Q.CN.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+CZE,CZ,Czechia,WS_DSR,Q.CZ.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+DEU,DE,Germany,WS_DSR,Q.DE.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+DEU,DE,Germany,WS_DSR,Q.DE.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+DEU,DE,Germany,WS_DSR,Q.DE.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+DNK,DK,Denmark,WS_DSR,Q.DK.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+DNK,DK,Denmark,WS_DSR,Q.DK.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+DNK,DK,Denmark,WS_DSR,Q.DK.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+ESP,ES,Spain,WS_DSR,Q.ES.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+ESP,ES,Spain,WS_DSR,Q.ES.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+ESP,ES,Spain,WS_DSR,Q.ES.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+FIN,FI,Finland,WS_DSR,Q.FI.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+FIN,FI,Finland,WS_DSR,Q.FI.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+FIN,FI,Finland,WS_DSR,Q.FI.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+FRA,FR,France,WS_DSR,Q.FR.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+FRA,FR,France,WS_DSR,Q.FR.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+FRA,FR,France,WS_DSR,Q.FR.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+GBR,GB,United Kingdom,WS_DSR,Q.GB.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+GBR,GB,United Kingdom,WS_DSR,Q.GB.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+GBR,GB,United Kingdom,WS_DSR,Q.GB.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+HKG,HK,Hong Kong SAR,WS_DSR,Q.HK.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+HUN,HU,Hungary,WS_DSR,Q.HU.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+IDN,ID,Indonesia,WS_DSR,Q.ID.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+IND,IN,India,WS_DSR,Q.IN.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+ITA,IT,Italy,WS_DSR,Q.IT.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+ITA,IT,Italy,WS_DSR,Q.IT.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+ITA,IT,Italy,WS_DSR,Q.IT.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+JPN,JP,Japan,WS_DSR,Q.JP.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+JPN,JP,Japan,WS_DSR,Q.JP.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+JPN,JP,Japan,WS_DSR,Q.JP.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+KOR,KR,Korea,WS_DSR,Q.KR.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+KOR,KR,Korea,WS_DSR,Q.KR.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+KOR,KR,Korea,WS_DSR,Q.KR.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+MEX,MX,Mexico,WS_DSR,Q.MX.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+MYS,MY,Malaysia,WS_DSR,Q.MY.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+NLD,NL,Netherlands,WS_DSR,Q.NL.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+NLD,NL,Netherlands,WS_DSR,Q.NL.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+NLD,NL,Netherlands,WS_DSR,Q.NL.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+NOR,NO,Norway,WS_DSR,Q.NO.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+NOR,NO,Norway,WS_DSR,Q.NO.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+NOR,NO,Norway,WS_DSR,Q.NO.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+POL,PL,Poland,WS_DSR,Q.PL.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+PRT,PT,Portugal,WS_DSR,Q.PT.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+PRT,PT,Portugal,WS_DSR,Q.PT.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+PRT,PT,Portugal,WS_DSR,Q.PT.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+RUS,RU,Russia,WS_DSR,Q.RU.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+SWE,SE,Sweden,WS_DSR,Q.SE.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+SWE,SE,Sweden,WS_DSR,Q.SE.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+SWE,SE,Sweden,WS_DSR,Q.SE.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+THA,TH,Thailand,WS_DSR,Q.TH.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+TUR,TR,Türkiye,WS_DSR,Q.TR.P,Debt service ratio — Private non-financial sector,Q: Quarterly,2002-Q1,2026-Q2,98,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+USA,US,United States,WS_DSR,Q.US.H,Debt service ratio — Households & NPISHs,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+USA,US,United States,WS_DSR,Q.US.N,Debt service ratio — Non-financial corporations,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+USA,US,United States,WS_DSR,Q.US.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+ZAF,ZA,South Africa,WS_DSR,Q.ZA.P,Debt service ratio — Private non-financial sector,Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip
+,4T,Emerging market economies (aggregate),WS_TC,Q.4T.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,4T,Emerging market economies (aggregate),WS_TC,Q.4T.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,4T,Emerging market economies (aggregate),WS_TC,Q.4T.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,4T,Emerging market economies (aggregate),WS_TC,Q.4T.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,4T,Emerging market economies (aggregate),WS_TC,Q.4T.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1996-Q4,2026-Q2,119,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5A,All reporting economies,WS_TC,Q.5A.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5A,All reporting economies,WS_TC,Q.5A.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5A,All reporting economies,WS_TC,Q.5A.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5A,All reporting economies,WS_TC,Q.5A.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5A,All reporting economies,WS_TC,Q.5A.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5A,All reporting economies,WS_TC,Q.5A.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5R,Advanced economies,WS_TC,Q.5R.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5R,Advanced economies,WS_TC,Q.5R.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5R,Advanced economies,WS_TC,Q.5R.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5R,Advanced economies,WS_TC,Q.5R.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5R,Advanced economies,WS_TC,Q.5R.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,5R,Advanced economies,WS_TC,Q.5R.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ARG,AR,Argentina,WS_TC,Q.AR.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1992-Q4,2026-Q2,135,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ARG,AR,Argentina,WS_TC,Q.AR.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1994-Q1,2026-Q2,130,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ARG,AR,Argentina,WS_TC,Q.AR.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1992-Q4,2026-Q2,135,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ARG,AR,Argentina,WS_TC,Q.AR.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1994-Q1,2026-Q2,130,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ARG,AR,Argentina,WS_TC,Q.AR.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1984-Q4,2026-Q2,167,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUT,AT,Austria,WS_TC,Q.AT.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUT,AT,Austria,WS_TC,Q.AT.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUT,AT,Austria,WS_TC,Q.AT.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUT,AT,Austria,WS_TC,Q.AT.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUT,AT,Austria,WS_TC,Q.AT.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUT,AT,Austria,WS_TC,Q.AT.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUS,AU,Australia,WS_TC,Q.AU.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1988-Q2,2026-Q2,153,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUS,AU,Australia,WS_TC,Q.AU.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1988-Q2,2026-Q2,153,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUS,AU,Australia,WS_TC,Q.AU.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1977-Q4,2026-Q2,195,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUS,AU,Australia,WS_TC,Q.AU.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1988-Q2,2026-Q2,153,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUS,AU,Australia,WS_TC,Q.AU.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1977-Q4,2026-Q2,195,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+AUS,AU,Australia,WS_TC,Q.AU.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1960-Q2,2026-Q2,265,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BEL,BE,Belgium,WS_TC,Q.BE.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BEL,BE,Belgium,WS_TC,Q.BE.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BEL,BE,Belgium,WS_TC,Q.BE.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1980-Q4,2026-Q2,183,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BEL,BE,Belgium,WS_TC,Q.BE.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BEL,BE,Belgium,WS_TC,Q.BE.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1980-Q4,2026-Q2,183,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BEL,BE,Belgium,WS_TC,Q.BE.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BRA,BR,Brazil,WS_TC,Q.BR.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BRA,BR,Brazil,WS_TC,Q.BR.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1996-Q1,2026-Q2,122,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BRA,BR,Brazil,WS_TC,Q.BR.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BRA,BR,Brazil,WS_TC,Q.BR.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1996-Q1,2026-Q2,122,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+BRA,BR,Brazil,WS_TC,Q.BR.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1996-Q1,2026-Q2,122,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CAN,CA,Canada,WS_TC,Q.CA.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1990-Q1,2026-Q2,146,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CAN,CA,Canada,WS_TC,Q.CA.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1990-Q1,2026-Q2,146,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CAN,CA,Canada,WS_TC,Q.CA.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1969-Q1,2026-Q2,230,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CAN,CA,Canada,WS_TC,Q.CA.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1990-Q1,2026-Q2,146,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CAN,CA,Canada,WS_TC,Q.CA.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1969-Q1,2026-Q2,230,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CAN,CA,Canada,WS_TC,Q.CA.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1955-Q4,2026-Q2,283,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHE,CH,Switzerland,WS_TC,Q.CH.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHE,CH,Switzerland,WS_TC,Q.CH.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHE,CH,Switzerland,WS_TC,Q.CH.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHE,CH,Switzerland,WS_TC,Q.CH.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHE,CH,Switzerland,WS_TC,Q.CH.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHE,CH,Switzerland,WS_TC,Q.CH.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHL,CL,Chile,WS_TC,Q.CL.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHL,CL,Chile,WS_TC,Q.CL.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHL,CL,Chile,WS_TC,Q.CL.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2002-Q4,2026-Q2,95,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHL,CL,Chile,WS_TC,Q.CL.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHL,CL,Chile,WS_TC,Q.CL.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2002-Q4,2026-Q2,95,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHL,CL,Chile,WS_TC,Q.CL.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1983-Q1,2026-Q2,174,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHN,CN,China,WS_TC,Q.CN.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHN,CN,China,WS_TC,Q.CN.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2006-Q1,2026-Q2,82,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHN,CN,China,WS_TC,Q.CN.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHN,CN,China,WS_TC,Q.CN.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2006-Q1,2026-Q2,82,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CHN,CN,China,WS_TC,Q.CN.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1985-Q4,2026-Q2,163,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+COL,CO,Colombia,WS_TC,Q.CO.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1996-Q4,2026-Q2,119,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+COL,CO,Colombia,WS_TC,Q.CO.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1996-Q4,2026-Q2,119,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+COL,CO,Colombia,WS_TC,Q.CO.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1996-Q4,2026-Q2,119,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+COL,CO,Colombia,WS_TC,Q.CO.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1996-Q4,2026-Q2,119,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+COL,CO,Colombia,WS_TC,Q.CO.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1996-Q4,2026-Q2,119,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CZE,CZ,Czechia,WS_TC,Q.CZ.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CZE,CZ,Czechia,WS_TC,Q.CZ.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CZE,CZ,Czechia,WS_TC,Q.CZ.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CZE,CZ,Czechia,WS_TC,Q.CZ.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CZE,CZ,Czechia,WS_TC,Q.CZ.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+CZE,CZ,Czechia,WS_TC,Q.CZ.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1993-Q1,2026-Q2,134,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DEU,DE,Germany,WS_TC,Q.DE.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DEU,DE,Germany,WS_TC,Q.DE.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DEU,DE,Germany,WS_TC,Q.DE.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DEU,DE,Germany,WS_TC,Q.DE.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DEU,DE,Germany,WS_TC,Q.DE.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DEU,DE,Germany,WS_TC,Q.DE.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DNK,DK,Denmark,WS_TC,Q.DK.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DNK,DK,Denmark,WS_TC,Q.DK.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DNK,DK,Denmark,WS_TC,Q.DK.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1994-Q4,2026-Q2,127,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DNK,DK,Denmark,WS_TC,Q.DK.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DNK,DK,Denmark,WS_TC,Q.DK.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1994-Q4,2026-Q2,127,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+DNK,DK,Denmark,WS_TC,Q.DK.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1966-Q4,2026-Q2,239,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ESP,ES,Spain,WS_TC,Q.ES.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ESP,ES,Spain,WS_TC,Q.ES.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ESP,ES,Spain,WS_TC,Q.ES.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1980-Q4,2026-Q2,183,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ESP,ES,Spain,WS_TC,Q.ES.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ESP,ES,Spain,WS_TC,Q.ES.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1980-Q4,2026-Q2,183,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ESP,ES,Spain,WS_TC,Q.ES.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1970-Q1,2026-Q2,226,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FIN,FI,Finland,WS_TC,Q.FI.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FIN,FI,Finland,WS_TC,Q.FI.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FIN,FI,Finland,WS_TC,Q.FI.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FIN,FI,Finland,WS_TC,Q.FI.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FIN,FI,Finland,WS_TC,Q.FI.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FIN,FI,Finland,WS_TC,Q.FI.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FRA,FR,France,WS_TC,Q.FR.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FRA,FR,France,WS_TC,Q.FR.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FRA,FR,France,WS_TC,Q.FR.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1977-Q4,2026-Q2,195,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FRA,FR,France,WS_TC,Q.FR.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FRA,FR,France,WS_TC,Q.FR.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1977-Q4,2026-Q2,195,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+FRA,FR,France,WS_TC,Q.FR.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1969-Q4,2026-Q2,227,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,G2,G20 economies,WS_TC,Q.G2.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,G2,G20 economies,WS_TC,Q.G2.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,G2,G20 economies,WS_TC,Q.G2.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,G2,G20 economies,WS_TC,Q.G2.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,G2,G20 economies,WS_TC,Q.G2.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,G2,G20 economies,WS_TC,Q.G2.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GBR,GB,United Kingdom,WS_TC,Q.GB.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1966-Q1,2026-Q2,242,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GBR,GB,United Kingdom,WS_TC,Q.GB.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1966-Q1,2026-Q2,242,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GBR,GB,United Kingdom,WS_TC,Q.GB.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1966-Q4,2026-Q2,239,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GBR,GB,United Kingdom,WS_TC,Q.GB.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1966-Q1,2026-Q2,242,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GBR,GB,United Kingdom,WS_TC,Q.GB.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1976-Q1,2026-Q2,202,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GBR,GB,United Kingdom,WS_TC,Q.GB.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1963-Q1,2026-Q2,254,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GRC,GR,Greece,WS_TC,Q.GR.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1997-Q4,2026-Q2,115,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GRC,GR,Greece,WS_TC,Q.GR.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GRC,GR,Greece,WS_TC,Q.GR.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1994-Q4,2026-Q2,127,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GRC,GR,Greece,WS_TC,Q.GR.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1997-Q4,2026-Q2,115,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GRC,GR,Greece,WS_TC,Q.GR.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1994-Q4,2026-Q2,127,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+GRC,GR,Greece,WS_TC,Q.GR.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HKG,HK,Hong Kong SAR,WS_TC,Q.HK.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HKG,HK,Hong Kong SAR,WS_TC,Q.HK.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HKG,HK,Hong Kong SAR,WS_TC,Q.HK.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HKG,HK,Hong Kong SAR,WS_TC,Q.HK.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HKG,HK,Hong Kong SAR,WS_TC,Q.HK.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1978-Q4,2026-Q2,191,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HUN,HU,Hungary,WS_TC,Q.HU.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HUN,HU,Hungary,WS_TC,Q.HU.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HUN,HU,Hungary,WS_TC,Q.HU.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HUN,HU,Hungary,WS_TC,Q.HU.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HUN,HU,Hungary,WS_TC,Q.HU.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+HUN,HU,Hungary,WS_TC,Q.HU.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IDN,ID,Indonesia,WS_TC,Q.ID.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IDN,ID,Indonesia,WS_TC,Q.ID.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IDN,ID,Indonesia,WS_TC,Q.ID.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IDN,ID,Indonesia,WS_TC,Q.ID.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2001-Q4,2026-Q2,99,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IDN,ID,Indonesia,WS_TC,Q.ID.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1976-Q1,2026-Q2,202,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IRL,IE,Ireland,WS_TC,Q.IE.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IRL,IE,Ireland,WS_TC,Q.IE.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IRL,IE,Ireland,WS_TC,Q.IE.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2002-Q1,2026-Q2,98,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IRL,IE,Ireland,WS_TC,Q.IE.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IRL,IE,Ireland,WS_TC,Q.IE.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2002-Q1,2026-Q2,98,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IRL,IE,Ireland,WS_TC,Q.IE.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1971-Q2,2026-Q2,221,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ISR,IL,Israel,WS_TC,Q.IL.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ISR,IL,Israel,WS_TC,Q.IL.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1992-Q3,2026-Q2,136,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ISR,IL,Israel,WS_TC,Q.IL.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1992-Q3,2026-Q2,136,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ISR,IL,Israel,WS_TC,Q.IL.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ISR,IL,Israel,WS_TC,Q.IL.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1992-Q3,2026-Q2,136,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ISR,IL,Israel,WS_TC,Q.IL.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IND,IN,India,WS_TC,Q.IN.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1981-Q1,2026-Q2,182,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IND,IN,India,WS_TC,Q.IN.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2007-Q2,2026-Q2,77,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IND,IN,India,WS_TC,Q.IN.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1981-Q1,2026-Q2,182,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IND,IN,India,WS_TC,Q.IN.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2007-Q2,2026-Q2,77,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+IND,IN,India,WS_TC,Q.IN.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1951-Q2,2026-Q2,301,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ITA,IT,Italy,WS_TC,Q.IT.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ITA,IT,Italy,WS_TC,Q.IT.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ITA,IT,Italy,WS_TC,Q.IT.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ITA,IT,Italy,WS_TC,Q.IT.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ITA,IT,Italy,WS_TC,Q.IT.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ITA,IT,Italy,WS_TC,Q.IT.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+JPN,JP,Japan,WS_TC,Q.JP.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1997-Q4,2026-Q2,115,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+JPN,JP,Japan,WS_TC,Q.JP.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1997-Q4,2026-Q2,115,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+JPN,JP,Japan,WS_TC,Q.JP.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1964-Q4,2026-Q2,247,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+JPN,JP,Japan,WS_TC,Q.JP.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1997-Q4,2026-Q2,115,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+JPN,JP,Japan,WS_TC,Q.JP.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1964-Q4,2026-Q2,247,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+JPN,JP,Japan,WS_TC,Q.JP.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1964-Q4,2026-Q2,247,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+KOR,KR,Korea,WS_TC,Q.KR.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+KOR,KR,Korea,WS_TC,Q.KR.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1962-Q4,2026-Q2,255,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+KOR,KR,Korea,WS_TC,Q.KR.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+KOR,KR,Korea,WS_TC,Q.KR.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1962-Q4,2026-Q2,255,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+KOR,KR,Korea,WS_TC,Q.KR.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1962-Q4,2026-Q2,255,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+LUX,LU,Luxembourg,WS_TC,Q.LU.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+LUX,LU,Luxembourg,WS_TC,Q.LU.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+LUX,LU,Luxembourg,WS_TC,Q.LU.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+LUX,LU,Luxembourg,WS_TC,Q.LU.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+LUX,LU,Luxembourg,WS_TC,Q.LU.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+LUX,LU,Luxembourg,WS_TC,Q.LU.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MEX,MX,Mexico,WS_TC,Q.MX.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MEX,MX,Mexico,WS_TC,Q.MX.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1994-Q4,2026-Q2,127,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MEX,MX,Mexico,WS_TC,Q.MX.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MEX,MX,Mexico,WS_TC,Q.MX.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1994-Q4,2026-Q2,127,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MEX,MX,Mexico,WS_TC,Q.MX.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1980-Q4,2026-Q2,183,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MYS,MY,Malaysia,WS_TC,Q.MY.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1967-Q1,2026-Q2,238,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MYS,MY,Malaysia,WS_TC,Q.MY.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2006-Q1,2026-Q2,82,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MYS,MY,Malaysia,WS_TC,Q.MY.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1967-Q1,2026-Q2,238,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MYS,MY,Malaysia,WS_TC,Q.MY.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2006-Q1,2026-Q2,82,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+MYS,MY,Malaysia,WS_TC,Q.MY.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1964-Q2,2026-Q2,249,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NLD,NL,Netherlands,WS_TC,Q.NL.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NLD,NL,Netherlands,WS_TC,Q.NL.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NLD,NL,Netherlands,WS_TC,Q.NL.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NLD,NL,Netherlands,WS_TC,Q.NL.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NLD,NL,Netherlands,WS_TC,Q.NL.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NLD,NL,Netherlands,WS_TC,Q.NL.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1961-Q1,2026-Q2,262,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NOR,NO,Norway,WS_TC,Q.NO.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NOR,NO,Norway,WS_TC,Q.NO.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NOR,NO,Norway,WS_TC,Q.NO.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1975-Q1,2026-Q2,206,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NOR,NO,Norway,WS_TC,Q.NO.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NOR,NO,Norway,WS_TC,Q.NO.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1975-Q1,2026-Q2,206,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NOR,NO,Norway,WS_TC,Q.NO.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NZL,NZ,New Zealand,WS_TC,Q.NZ.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1989-Q4,2026-Q2,147,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NZL,NZ,New Zealand,WS_TC,Q.NZ.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1990-Q4,2026-Q2,143,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NZL,NZ,New Zealand,WS_TC,Q.NZ.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1989-Q4,2026-Q2,147,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NZL,NZ,New Zealand,WS_TC,Q.NZ.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1998-Q2,2026-Q2,113,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+NZL,NZ,New Zealand,WS_TC,Q.NZ.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+POL,PL,Poland,WS_TC,Q.PL.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+POL,PL,Poland,WS_TC,Q.PL.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+POL,PL,Poland,WS_TC,Q.PL.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+POL,PL,Poland,WS_TC,Q.PL.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1998-Q4,2026-Q2,111,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+POL,PL,Poland,WS_TC,Q.PL.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1995-Q4,2026-Q2,123,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+POL,PL,Poland,WS_TC,Q.PL.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1992-Q1,2026-Q2,138,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+PRT,PT,Portugal,WS_TC,Q.PT.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+PRT,PT,Portugal,WS_TC,Q.PT.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+PRT,PT,Portugal,WS_TC,Q.PT.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1979-Q4,2026-Q2,187,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+PRT,PT,Portugal,WS_TC,Q.PT.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1995-Q1,2026-Q2,126,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+PRT,PT,Portugal,WS_TC,Q.PT.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1979-Q4,2026-Q2,187,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+PRT,PT,Portugal,WS_TC,Q.PT.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+RUS,RU,Russia,WS_TC,Q.RU.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1997-Q4,2026-Q2,115,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+RUS,RU,Russia,WS_TC,Q.RU.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+RUS,RU,Russia,WS_TC,Q.RU.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1997-Q4,2026-Q2,115,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+RUS,RU,Russia,WS_TC,Q.RU.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+RUS,RU,Russia,WS_TC,Q.RU.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1995-Q2,2026-Q2,125,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SAU,SA,Saudi Arabia,WS_TC,Q.SA.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SAU,SA,Saudi Arabia,WS_TC,Q.SA.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SAU,SA,Saudi Arabia,WS_TC,Q.SA.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1999-Q4,2026-Q2,107,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SAU,SA,Saudi Arabia,WS_TC,Q.SA.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1998-Q1,2026-Q2,114,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SAU,SA,Saudi Arabia,WS_TC,Q.SA.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1993-Q1,2026-Q2,134,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SWE,SE,Sweden,WS_TC,Q.SE.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1996-Q1,2026-Q2,122,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SWE,SE,Sweden,WS_TC,Q.SE.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1996-Q1,2026-Q2,122,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SWE,SE,Sweden,WS_TC,Q.SE.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1980-Q4,2026-Q2,183,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SWE,SE,Sweden,WS_TC,Q.SE.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1996-Q1,2026-Q2,122,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SWE,SE,Sweden,WS_TC,Q.SE.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1980-Q4,2026-Q2,183,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SWE,SE,Sweden,WS_TC,Q.SE.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1961-Q1,2026-Q2,262,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SGP,SG,Singapore,WS_TC,Q.SG.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1990-Q1,2026-Q2,146,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SGP,SG,Singapore,WS_TC,Q.SG.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1991-Q1,2026-Q2,142,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SGP,SG,Singapore,WS_TC,Q.SG.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1990-Q1,2026-Q2,146,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SGP,SG,Singapore,WS_TC,Q.SG.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1991-Q1,2026-Q2,142,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+SGP,SG,Singapore,WS_TC,Q.SG.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+THA,TH,Thailand,WS_TC,Q.TH.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1997-Q1,2026-Q2,118,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+THA,TH,Thailand,WS_TC,Q.TH.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1991-Q4,2026-Q2,139,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+THA,TH,Thailand,WS_TC,Q.TH.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1997-Q1,2026-Q2,118,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+THA,TH,Thailand,WS_TC,Q.TH.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1991-Q4,2026-Q2,139,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+THA,TH,Thailand,WS_TC,Q.TH.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1970-Q4,2026-Q2,223,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+TUR,TR,Türkiye,WS_TC,Q.TR.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,2001-Q1,2026-Q2,102,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+TUR,TR,Türkiye,WS_TC,Q.TR.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2001-Q1,2026-Q2,102,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+TUR,TR,Türkiye,WS_TC,Q.TR.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1986-Q1,2026-Q2,162,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+TUR,TR,Türkiye,WS_TC,Q.TR.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,2001-Q1,2026-Q2,102,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+TUR,TR,Türkiye,WS_TC,Q.TR.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1986-Q1,2026-Q2,162,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+TUR,TR,Türkiye,WS_TC,Q.TR.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1986-Q1,2026-Q2,162,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+USA,US,United States,WS_TC,Q.US.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1947-Q4,2026-Q2,315,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+USA,US,United States,WS_TC,Q.US.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1947-Q4,2026-Q2,315,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+USA,US,United States,WS_TC,Q.US.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1947-Q4,2026-Q2,315,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+USA,US,United States,WS_TC,Q.US.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1947-Q4,2026-Q2,315,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+USA,US,United States,WS_TC,Q.US.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1947-Q4,2026-Q2,315,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+USA,US,United States,WS_TC,Q.US.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1947-Q4,2026-Q2,315,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,XM,Euro area,WS_TC,Q.XM.G.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,XM,Euro area,WS_TC,Q.XM.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,2000-Q1,2026-Q2,106,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,XM,Euro area,WS_TC,Q.XM.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,XM,Euro area,WS_TC,Q.XM.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,XM,Euro area,WS_TC,Q.XM.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,1997-Q4,2026-Q2,115,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+,XM,Euro area,WS_TC,Q.XM.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1999-Q1,2026-Q2,110,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ZAF,ZA,South Africa,WS_TC,Q.ZA.G.A.N.770.A,"Credit (% GDP), all lenders, adjusted for breaks — General government, nominal value",Q: Quarterly,1960-Q4,2026-Q2,263,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ZAF,ZA,South Africa,WS_TC,Q.ZA.H.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Households & NPISHs, market value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ZAF,ZA,South Africa,WS_TC,Q.ZA.C.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non financial sector, market value",Q: Quarterly,1965-Q1,2026-Q2,246,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ZAF,ZA,South Africa,WS_TC,Q.ZA.N.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Non-financial corporations, market value",Q: Quarterly,2008-Q1,2026-Q2,74,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip
+ZAF,ZA,South Africa,WS_TC,Q.ZA.P.A.M.770.A,"Credit (% GDP), all lenders, adjusted for breaks — Private non-financial sector, market value",Q: Quarterly,1965-Q1,2026-Q2,246,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip

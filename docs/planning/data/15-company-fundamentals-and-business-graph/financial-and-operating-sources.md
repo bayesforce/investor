@@ -1,0 +1,46 @@
+# Statements, segments and operating data: source plan
+
+## Free-first route by market
+
+These are official **source routes**, not completed issuer-by-issuer inventories. File discovery, original documents and standardized fact extraction are separate tasks. The [entity source catalogue](../14-entity-and-corporate-finance/source-catalogue.md) contains the full 27-market links and filing caveats.
+
+| Market(s) | Structured financial route | Notes, segments and operating route | Gap to test |
+| --- | --- | --- | --- |
+| US | [SEC companyfacts and XBRL APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces), nightly bulk companyfacts ZIP. | 10-K/10-Q notes, segment tags/extensions, 8-K exhibits, issuer decks and calls. | Companyfacts is extracted tags, not a complete narrative/segment/contract database. SEC fair-access max [10 requests/sec](https://www.sec.gov/about/developer-resources). |
+| India | [NSE/BSE via SEBI filing directory](https://www.sebi.gov.in/curation/corporate_filings.html), XBRL/financial-result filings. | Annual reports, segment notes, investor presentations, production/order updates. | Consolidated versus standalone, revised filings, INR scale and company-specific KPIs. |
+| Mainland China | [SSE announcements](https://english.sse.com.cn/markets/equities/announcements/) and [CNINFO](https://www.cninfo.com.cn/) Shenzhen disclosure search. | Chinese annual/interim report tables, business sections and investor events. | Bulk/API rights, local taxonomy, language and A/H cross-listing. |
+| UK | [FCA NSM](https://www.fca.org.uk/markets/primary-markets/regulatory-disclosures/national-storage-mechanism), [Companies House](https://developer.company-information.service.gov.uk/get-started). | ESEF annual reports, RNS/PIP disclosure, issuer IR. | Statutory company accounts and listed group accounts may differ. |
+| Japan | [FSA EDINET API v2](https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/download/ESE140206.pdf), [JPX TDnet](https://www.jpx.co.jp/english/equities/listing/disclosure/tdnet/), [J-Quants Pro corporate datasets](https://www.jpx.co.jp/english/corporate/news/news-releases/6020/20261117-01.html). | Statutory XBRL/CSV, TDnet earnings summaries, investor decks and segment notes; Pro includes statement, action and ownership datasets with published start dates. | Japanese labels/taxonomy; EDINET and TDnet are not interchangeable. Pro is corporate/quoted, with 1-minute price history past three years. |
+| Brazil | [CVM open DFP/ITR and other datasets](https://dados.cvm.gov.br/pages/novidades). | Reference forms, notes, production releases and issuer IR. | BRL scale, consolidated/individual statements and amended reports. |
+| Canada | [SEDAR+ filings](https://www.sedarplus.ca/csa-party/relay.html?target=csa-party&url=https%3A%2F%2Fwww.sedarplus.ca%2Fcsa-party%2Fservice%2Fcreate.html%3FtargetAppCode%3Dcsa-party%26service%3DsearchDocuments). | Annual/interim statements, MD&A, technical reports and IR. | Public search does not prove bulk interface or complete structured facts. |
+| France, Germany, Netherlands, Spain, Italy, Sweden | [ESEF filing index](https://filings.xbrl.org/docs/api) plus each national official storage and exchange notice route. | ESEF/XHTML annual filing, issuer IR, national interim/ad hoc reports. | ESEF index is federated and may be incomplete; financial taxonomy and reporting requirements vary. |
+| Hong Kong | [HKEXnews](https://www3.hkexnews.hk/search/eps/EPSSearch.html). | Annual/interim report PDFs, operating-statistics notices and IR. | Cancelled/reissued filings, English/Chinese and bulk delivery. |
+| Taiwan | [TWSE MOPS route](https://wwwc.twse.com.tw/en/about/company/service.html). | Financials, monthly revenue, material notices, product/segment data. | TWSE versus TPEx, language and exact API rights. |
+| South Korea | [OpenDART financial API](https://opendart.fss.or.kr/guide/main.do?apiGrpCd=DE003), including major accounts and bulk financial data. | Original XML report, segment/business descriptions and corporate updates. | API key, taxonomy changes, report versions and quotas by endpoint. |
+| Australia | [ASX announcement PDFs](https://www.asx.com.au/markets/trade-our-cash-market/announcements), licensed [ComNews](https://www.asx.com.au/connectivity-and-data/information-services/company-news). | Annual/half-year reports, quarterly cash-flow/activity reports where required, decks. | PDFs may be irregular; machine-readable metadata feed is licensed. |
+| Singapore | [SGX announcements](https://www.sgx.com/securities/company-announcements?value=Z74), [historical service](https://www.sgx.com/data-connectivity/historical-data). | Results, annual reports, segment notes and actions. | Issuers may report half-yearly rather than quarterly; bulk data is ordered. |
+| Switzerland | [SIX official notices](https://www.six-group.com/en/market-data/news-tools/official-notices.html) and issuer annual/interim reports. | Segment/KPI and sustainability reports on issuer IR sites. | No verified universal free XBRL financial-fact API. |
+| Saudi Arabia, UAE | [Saudi Exchange market route](https://www.saudiexchange.sa/wps/portal/saudiexchange/trading/market-services/market-information-services/market-data?locale=en); [ADX MCP](https://www.adx.ae/market-data-services/model-context-protocol/adx-mcp-plans); DFM separately. | Issuer reports, announcements, XBRL where present. | Venue-specific API/schema and bilingual completeness. |
+| South Africa | [JSE SENS financial results](https://marketdataconnect.jse.co.za/pages/Company-Financials-Live). | Public result PDFs and licensed mapped financial metrics. | SENS structured feed is subscribed; debt-only issuers may be absent. |
+| Indonesia | [IDX XBRL](https://www.idx.co.id/en/listed-companies/xbrl). | Filed statements, company reports and industry KPIs. | Confirm historical download, revisions and translation. |
+| Türkiye | [KAP](https://www.borsaistanbul.com/en/companies/public-disclosure-platform). | Signed financial tables, material notices and IR. | API/export terms and inflation-accounting comparability. |
+| Mexico | [BMV data products](https://www.bmv.com.mx/en/information-products/databases). | Issuer financials, relevant events and annual reports. | Regulator/BIVA coverage, price of bulk historical interface. |
+| Thailand | [SET company news](https://www.set.or.th/en/market/news-and-alert/news). | Financial-result releases and operating reports. | Bulk interface and statement taxonomy. |
+| Malaysia | [Bursa announcements and ISLA guidance](https://www.bursamalaysia.com/sites/5d809dcf39fba22790cad230/assets/6440f97839fba259236ba5ba/ISLA_Guidelines_V1.1_01_Apr_2023.pdf). | Annual/interim filings, segment notes, corporate disclosures. | All-company feed and redistribution require agreement. |
+
+## Financial statements are a floor, not the whole business
+
+Collect P&L/income statement, balance sheet and cash flow with notes, fiscal periods and filing vintages. For each issuer, index reportable segments and geographies; extract product lines, customer concentration, backlog, volumes, capacity, utilization, realized selling price and unit cost **only where defined**. Airlines may report passengers/load factor; banks loan book, deposits and NPLs; miners ore grade and recoveries; retailers stores and same-store sales. An empty KPI field means *not reported or not yet extracted*, never zero.
+
+Cross-check as-reported net income, total assets, operating cash flow and share count against independently displayed totals. Build revenue and margin reconciliation from segment tables, accounting for intersegment eliminations. Restatement/amendment detection should trigger reprocessing of all affected periods, without erasing what the market originally saw.
+
+## Paid normalization comparison
+
+| Route | Published value | Published price / rights conclusion |
+| --- | --- | --- |
+| [Twelve Data Grow](https://twelvedata.com/pricing) | Fundamentals endpoints included; income statement example costs **100 credits per symbol**, versus 1 for time-series. | $29/month entry personal/internal, but 55 credits/min at entry means a 100-credit endpoint may need higher tier or different accounting; test endpoint and symbol entitlement. Business plans separate. |
+| [EODHD Fundamentals](https://eodhd.com/pricing/) | Global fundamentals product alongside EOD plans. | $59.99/month personal headline; fundamental requests consume 10 units under published table. Verify target venue, statement depth and Investor commercial rights. |
+| [LSEG company data](https://www.lseg.com/en/data-catalogue/company-data) | As-reported and standardized statements, point-in-time and industry KPIs. | Institutional quote, licensing and coverage trial required. |
+| [FactSet Global Filings](https://developer.factset.com/api-catalog/global-filings-api) | Cross-market filings normalization and document delivery. | Institutional quote; do not treat vendor fields as the only evidence. |
+
+A paid standardized feed can reduce taxonomy and document-processing work. It cannot invent an unpublished backlog or make all companies report comparable unit costs. Retain original filings and normalized vendor fields as different layers.

@@ -1,0 +1,11 @@
+metal_series,workbook_column,workbook_unit,non_null_months,first_month,last_month,workbook_updated,source_url
+Aluminum,BK,($/mt),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Copper,BM,($/mt),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Zinc,BQ,($/mt),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+"Iron ore, cfr spot",BL,($/dmtu),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Gold,BR,($/troy oz),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Silver,BT,($/troy oz),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Lead,BN,($/mt),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Nickel,BP,($/mt),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Tin,BO,($/mt),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Platinum,BS,($/troy oz),803,1960M01,2026M11,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx

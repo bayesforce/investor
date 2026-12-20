@@ -1,0 +1,107 @@
+pair_id,country_a_iso3,country_a,country_b_iso3,country_b,research_bucket,screening_theme,assessment_status,snapshot_date
+ARE-IND,ARE,United Arab Emirates,IND,India,P0,Energy; logistics; remittances; investment,editorial_seed_not_measured,2026-12-19
+AUS-CHN,AUS,Australia,CHN,China,P0,Minerals; energy; agriculture; trade measures,editorial_seed_not_measured,2026-12-19
+CAN-USA,CAN,Canada,USA,United States,P0,Integrated North American production and energy,editorial_seed_not_measured,2026-12-19
+CHN-DEU,CHN,China,DEU,Germany,P0,Autos; machinery; investment,editorial_seed_not_measured,2026-12-19
+CHN-IND,CHN,China,IND,India,P0,Border; manufacturing inputs; critical supply chains,editorial_seed_not_measured,2026-12-19
+CHN-JPN,CHN,China,JPN,Japan,P0,Manufacturing; technology; maritime exposure,editorial_seed_not_measured,2026-12-19
+CHN-KOR,CHN,China,KOR,South Korea,P0,Semiconductors; manufacturing; security,editorial_seed_not_measured,2026-12-19
+CHN-PHL,CHN,China,PHL,Philippines,P0,Maritime access; manufacturing; regional security,editorial_seed_not_measured,2026-12-19
+CHN-RUS,CHN,China,RUS,Russia,P0,Energy; technology; sanctions transmission,editorial_seed_not_measured,2026-12-19
+CHN-SAU,CHN,China,SAU,Saudi Arabia,P0,Oil; refining; investment,editorial_seed_not_measured,2026-12-19
+CHN-TWN,CHN,China,TWN,Taiwan,P0,Semiconductors; shipping; cross-strait security,editorial_seed_not_measured,2026-12-19
+CHN-USA,CHN,China,USA,United States,P0,Technology; manufacturing; tariffs; capital markets,editorial_seed_not_measured,2026-12-19
+CHN-VNM,CHN,China,VNM,Vietnam,P0,Manufacturing supply chains; border trade,editorial_seed_not_measured,2026-12-19
+DEU-RUS,DEU,Germany,RUS,Russia,P0,Energy history; sanctions; industrial exposure,editorial_seed_not_measured,2026-12-19
+EGY-ETH,EGY,Egypt,ETH,Ethiopia,P0,Nile water; infrastructure; regional security,editorial_seed_not_measured,2026-12-19
+IND-PAK,IND,India,PAK,Pakistan,P0,Border security; trade and transit restrictions,editorial_seed_not_measured,2026-12-19
+IND-RUS,IND,India,RUS,Russia,P0,Oil; defence; payments; fertilizers,editorial_seed_not_measured,2026-12-19
+IND-USA,IND,India,USA,United States,P0,Services; technology; investment; trade rules,editorial_seed_not_measured,2026-12-19
+IRN-ISR,IRN,Iran,ISR,Israel,P0,Regional security and energy route exposure,editorial_seed_not_measured,2026-12-19
+IRN-SAU,IRN,Iran,SAU,Saudi Arabia,P0,Gulf energy routes and regional security,editorial_seed_not_measured,2026-12-19
+IRN-USA,IRN,Iran,USA,United States,P0,Sanctions; energy markets; regional security,editorial_seed_not_measured,2026-12-19
+ISR-PSE,ISR,Israel,PSE,Palestine,P0,Conflict; borders; labour; aid and trade,editorial_seed_not_measured,2026-12-19
+JPN-USA,JPN,Japan,USA,United States,P0,Technology; finance; security; autos,editorial_seed_not_measured,2026-12-19
+KOR-PRK,KOR,South Korea,PRK,North Korea,P0,Peninsula security and production disruption,editorial_seed_not_measured,2026-12-19
+MEX-USA,MEX,Mexico,USA,United States,P0,Integrated North American production and migration,editorial_seed_not_measured,2026-12-19
+RUS-UKR,RUS,Russia,UKR,Ukraine,P0,War; transit; energy; food exports,editorial_seed_not_measured,2026-12-19
+RUS-USA,RUS,Russia,USA,United States,P0,Sanctions; security; energy spillovers,editorial_seed_not_measured,2026-12-19
+SAU-USA,SAU,Saudi Arabia,USA,United States,P0,Energy; investment; regional security,editorial_seed_not_measured,2026-12-19
+AFG-PAK,AFG,Afghanistan,PAK,Pakistan,P1,Border trade; transit; refugees,editorial_seed_not_measured,2026-12-19
+ARE-CHN,ARE,United Arab Emirates,CHN,China,P1,Logistics; investment; energy,editorial_seed_not_measured,2026-12-19
+ARE-IRN,ARE,United Arab Emirates,IRN,Iran,P1,Gulf shipping; trade; sanctions exposure,editorial_seed_not_measured,2026-12-19
+ARE-ISR,ARE,United Arab Emirates,ISR,Israel,P1,Technology; trade; regional security,editorial_seed_not_measured,2026-12-19
+ARE-OMN,ARE,United Arab Emirates,OMN,Oman,P1,Ports; border; logistics,editorial_seed_not_measured,2026-12-19
+ARE-QAT,ARE,United Arab Emirates,QAT,Qatar,P1,Gas; aviation; Gulf trade,editorial_seed_not_measured,2026-12-19
+ARE-SAU,ARE,United Arab Emirates,SAU,Saudi Arabia,P1,Gulf logistics; finance; energy coordination,editorial_seed_not_measured,2026-12-19
+ARE-USA,ARE,United Arab Emirates,USA,United States,P1,Energy; logistics; investment,editorial_seed_not_measured,2026-12-19
+ARG-BRA,ARG,Argentina,BRA,Brazil,P1,Mercosur; autos; energy,editorial_seed_not_measured,2026-12-19
+AUS-IDN,AUS,Australia,IDN,Indonesia,P1,Maritime trade; energy; security,editorial_seed_not_measured,2026-12-19
+AUS-IND,AUS,Australia,IND,India,P1,Minerals; education; trade,editorial_seed_not_measured,2026-12-19
+AUS-JPN,AUS,Australia,JPN,Japan,P1,LNG; coal; minerals; investment,editorial_seed_not_measured,2026-12-19
+AUS-USA,AUS,Australia,USA,United States,P1,Minerals; security; technology,editorial_seed_not_measured,2026-12-19
+BGD-IND,BGD,Bangladesh,IND,India,P1,Border trade; textiles; power; water,editorial_seed_not_measured,2026-12-19
+BLR-RUS,BLR,Belarus,RUS,Russia,P1,Manufacturing; transit; sanctions,editorial_seed_not_measured,2026-12-19
+BRA-CHL,BRA,Brazil,CHL,Chile,P1,South American trade and logistics,editorial_seed_not_measured,2026-12-19
+BRA-CHN,BRA,Brazil,CHN,China,P1,Soy; iron ore; investment,editorial_seed_not_measured,2026-12-19
+BRA-IND,BRA,Brazil,IND,India,P1,Agriculture; energy; industrial cooperation,editorial_seed_not_measured,2026-12-19
+BRA-USA,BRA,Brazil,USA,United States,P1,Agriculture; energy; industrial trade,editorial_seed_not_measured,2026-12-19
+CAN-MEX,CAN,Canada,MEX,Mexico,P1,North American industrial supply chains,editorial_seed_not_measured,2026-12-19
+CHN-IDN,CHN,China,IDN,Indonesia,P1,Nickel; coal; manufacturing,editorial_seed_not_measured,2026-12-19
+CHN-IRN,CHN,China,IRN,Iran,P1,Energy; finance; sanctions exposure,editorial_seed_not_measured,2026-12-19
+CHN-MYS,CHN,China,MYS,Malaysia,P1,Electronics; shipping; investment,editorial_seed_not_measured,2026-12-19
+CHN-NGA,CHN,China,NGA,Nigeria,P1,Energy; infrastructure; trade,editorial_seed_not_measured,2026-12-19
+CHN-PAK,CHN,China,PAK,Pakistan,P1,Infrastructure; financing; security,editorial_seed_not_measured,2026-12-19
+CHN-ZAF,CHN,China,ZAF,South Africa,P1,Minerals; investment; trade,editorial_seed_not_measured,2026-12-19
+COL-VEN,COL,Colombia,VEN,Venezuela,P1,Border trade; migration; energy,editorial_seed_not_measured,2026-12-19
+CUB-USA,CUB,Cuba,USA,United States,P1,Trade restrictions and migration,editorial_seed_not_measured,2026-12-19
+DEU-FRA,DEU,Germany,FRA,France,P1,European industry; energy; finance,editorial_seed_not_measured,2026-12-19
+DEU-GBR,DEU,Germany,GBR,United Kingdom,P1,European manufacturing and services,editorial_seed_not_measured,2026-12-19
+DEU-USA,DEU,Germany,USA,United States,P1,Industrial trade and investment,editorial_seed_not_measured,2026-12-19
+DZA-FRA,DZA,Algeria,FRA,France,P1,Gas; migration; historical policy ties,editorial_seed_not_measured,2026-12-19
+EGY-ISR,EGY,Egypt,ISR,Israel,P1,Gas; border; regional security,editorial_seed_not_measured,2026-12-19
+EGY-SAU,EGY,Egypt,SAU,Saudi Arabia,P1,Red Sea routes; finance; labour,editorial_seed_not_measured,2026-12-19
+FRA-GBR,FRA,France,GBR,United Kingdom,P1,Channel trade; finance; security,editorial_seed_not_measured,2026-12-19
+FRA-IND,FRA,France,IND,India,P1,Defence; technology; nuclear energy,editorial_seed_not_measured,2026-12-19
+FRA-MAR,FRA,France,MAR,Morocco,P1,Trade; tourism; migration,editorial_seed_not_measured,2026-12-19
+FRA-USA,FRA,France,USA,United States,P1,Aerospace; finance; defence,editorial_seed_not_measured,2026-12-19
+GBR-IND,GBR,United Kingdom,IND,India,P1,Services; investment; migration,editorial_seed_not_measured,2026-12-19
+GBR-IRL,GBR,United Kingdom,IRL,Ireland,P1,Border; energy; finance; migration,editorial_seed_not_measured,2026-12-19
+GBR-USA,GBR,United Kingdom,USA,United States,P1,Finance; defence; services; technology,editorial_seed_not_measured,2026-12-19
+GRC-TUR,GRC,Greece,TUR,Türkiye,P1,Aegean maritime access; trade,editorial_seed_not_measured,2026-12-19
+IDN-IND,IDN,Indonesia,IND,India,P1,Coal; palm oil; shipping,editorial_seed_not_measured,2026-12-19
+IND-IRN,IND,India,IRN,Iran,P1,Energy; ports; corridor access,editorial_seed_not_measured,2026-12-19
+IND-JPN,IND,India,JPN,Japan,P1,Investment; infrastructure; technology,editorial_seed_not_measured,2026-12-19
+IND-LKA,IND,India,LKA,Sri Lanka,P1,Shipping; finance; energy; tourism,editorial_seed_not_measured,2026-12-19
+IND-NPL,IND,India,NPL,Nepal,P1,Power; transit; migration; border trade,editorial_seed_not_measured,2026-12-19
+IND-SAU,IND,India,SAU,Saudi Arabia,P1,Energy; labour; remittances,editorial_seed_not_measured,2026-12-19
+IRN-IRQ,IRN,Iran,IRQ,Iraq,P1,Energy; border trade; security,editorial_seed_not_measured,2026-12-19
+IRQ-TUR,IRQ,Iraq,TUR,Türkiye,P1,Oil; water; border trade,editorial_seed_not_measured,2026-12-19
+ISR-USA,ISR,Israel,USA,United States,P1,Technology; defence; regional security,editorial_seed_not_measured,2026-12-19
+JPN-KOR,JPN,Japan,KOR,South Korea,P1,Semiconductors; autos; maritime trade,editorial_seed_not_measured,2026-12-19
+JPN-TWN,JPN,Japan,TWN,Taiwan,P1,Semiconductors; investment; maritime trade,editorial_seed_not_measured,2026-12-19
+KAZ-RUS,KAZ,Kazakhstan,RUS,Russia,P1,Transit; energy; Eurasian trade,editorial_seed_not_measured,2026-12-19
+KOR-USA,KOR,South Korea,USA,United States,P1,Semiconductors; defence; autos,editorial_seed_not_measured,2026-12-19
+NER-NGA,NER,Niger,NGA,Nigeria,P1,Power; border trade; security,editorial_seed_not_measured,2026-12-19
+RUS-TUR,RUS,Russia,TUR,Türkiye,P1,Gas; tourism; grain route,editorial_seed_not_measured,2026-12-19
+SAU-YEM,SAU,Saudi Arabia,YEM,Yemen,P1,Border; security; energy infrastructure,editorial_seed_not_measured,2026-12-19
+SYR-TUR,SYR,Syria,TUR,Türkiye,P1,Border; refugees; reconstruction,editorial_seed_not_measured,2026-12-19
+TUR-UKR,TUR,Türkiye,UKR,Ukraine,P1,Black Sea trade; defence; grain,editorial_seed_not_measured,2026-12-19
+TWN-USA,TWN,Taiwan,USA,United States,P1,Semiconductors; investment; maritime security,editorial_seed_not_measured,2026-12-19
+USA-VEN,USA,United States,VEN,Venezuela,P1,Energy; migration; restrictions,editorial_seed_not_measured,2026-12-19
+USA-VNM,USA,United States,VNM,Vietnam,P1,Manufacturing and tariff exposure,editorial_seed_not_measured,2026-12-19
+BRA-ZAF,BRA,Brazil,ZAF,South Africa,P2,South-South trade and mining cooperation,editorial_seed_not_measured,2026-12-19
+BTN-NPL,BTN,Bhutan,NPL,Nepal,P2,Hydropower; Himalayan access; regional links,editorial_seed_not_measured,2026-12-19
+CHN-COD,CHN,China,COD,Congo (Democratic Republic),P2,Copper; cobalt; mining ownership and processing,editorial_seed_not_measured,2026-12-19
+COD-USA,COD,Congo (Democratic Republic),USA,United States,P2,Critical minerals and supply-chain exposure,editorial_seed_not_measured,2026-12-19
+EGY-SDN,EGY,Egypt,SDN,Sudan,P2,Nile; border; displacement,editorial_seed_not_measured,2026-12-19
+FJI-TUV,FJI,Fiji,TUV,Tuvalu,P2,Pacific connectivity; migration; climate cooperation,editorial_seed_not_measured,2026-12-19
+IND-MNG,IND,India,MNG,Mongolia,P2,Strategic partnership versus modest direct goods trade,editorial_seed_not_measured,2026-12-19
+KIR-TUV,KIR,Kiribati,TUV,Tuvalu,P2,Pacific transport and climate exposure,editorial_seed_not_measured,2026-12-19
+NGA-ZAF,NGA,Nigeria,ZAF,South Africa,P2,African investment and trade links,editorial_seed_not_measured,2026-12-19
+PNG-TUV,PNG,Papua New Guinea,TUV,Tuvalu,P2,Pacific regional ties; direct economic link to verify,editorial_seed_not_measured,2026-12-19
+AND-FJI,AND,Andorra,FJI,Fiji,P3_candidate,Possible low direct bilateral exposure; verify across dimensions,editorial_seed_not_measured,2026-12-19
+BRA-TUV,BRA,Brazil,TUV,Tuvalu,P3_candidate,Possible low direct bilateral exposure; verify across dimensions,editorial_seed_not_measured,2026-12-19
+BWA-TUV,BWA,Botswana,TUV,Tuvalu,P3_candidate,Possible low direct bilateral exposure; verify across dimensions,editorial_seed_not_measured,2026-12-19
+LIE-TUV,LIE,Liechtenstein,TUV,Tuvalu,P3_candidate,Possible low direct bilateral exposure; verify across dimensions,editorial_seed_not_measured,2026-12-19
+MCO-NRU,MCO,Monaco,NRU,Nauru,P3_candidate,Possible low direct bilateral exposure; verify across dimensions,editorial_seed_not_measured,2026-12-19

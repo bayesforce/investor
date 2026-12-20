@@ -1,0 +1,235 @@
+Commodity,Country,Statistics_detail,Unit,Year,Value,Notes
+Silver,Argentina,Mine production,metric tons,2024,774,
+Silver,Argentina,Mine production,metric tons,2025,800,Estimated.
+Aluminum,Australia,Smelter production,thousand metric tons,2024,"1,570",
+Aluminum,Australia,Smelter production,thousand metric tons,2025,"1,500",Estimated.
+Copper,Australia,Mine production,thousand metric tons,2024,765,
+Copper,Australia,Mine production,thousand metric tons,2025,730,Estimated.
+Copper,Australia,Refinery production,thousand metric tons,2024,434,
+Copper,Australia,Refinery production,thousand metric tons,2025,460,Estimated.
+Gold,Australia,Mine production,metric tons,2024,284,
+Gold,Australia,Mine production,metric tons,2025,280,Estimated.
+Iron Ore,Australia,Mine production: Iron content,thousand metric tons,2024,"607,000",
+Iron Ore,Australia,Mine production: Iron content,thousand metric tons,2025,"600,000",Estimated.
+Iron Ore,Australia,Mine production: Usable ore,thousand metric tons,2024,"982,000",
+Iron Ore,Australia,Mine production: Usable ore,thousand metric tons,2025,"980,000",Estimated.
+Silver,Australia,Mine production,metric tons,2024,"1,050",
+Silver,Australia,Mine production,metric tons,2025,"1,000",Estimated.
+Zinc,Australia,Mine production,thousand metric tons,2024,"1,100",Zinc content of concentrates and direct shipping ores.
+Zinc,Australia,Mine production,thousand metric tons,2025,"1,100",Estimated. -- Zinc content of concentrates and direct shipping ores.
+Aluminum,Bahrain,Smelter production,thousand metric tons,2024,"1,620",
+Aluminum,Bahrain,Smelter production,thousand metric tons,2025,"1,600",Estimated.
+Silver,Bolivia,Mine production,metric tons,2024,"1,490",
+Silver,Bolivia,Mine production,metric tons,2025,"1,500",Estimated.
+Zinc,Bolivia,Mine production,thousand metric tons,2024,512,Zinc content of concentrates and direct shipping ores.
+Zinc,Bolivia,Mine production,thousand metric tons,2025,500,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Aluminum,Brazil,Smelter production,thousand metric tons,2024,"1,100",Estimated.
+Aluminum,Brazil,Smelter production,thousand metric tons,2025,"1,200",Estimated.
+Gold,Brazil,Mine production,metric tons,2024,82,Estimated.
+Gold,Brazil,Mine production,metric tons,2025,80,Estimated.
+Iron Ore,Brazil,Mine production: Iron content,thousand metric tons,2024,"268,000",
+Iron Ore,Brazil,Mine production: Iron content,thousand metric tons,2025,"260,000",Estimated.
+Iron Ore,Brazil,Mine production: Usable ore,thousand metric tons,2024,"428,000",
+Iron Ore,Brazil,Mine production: Usable ore,thousand metric tons,2025,"420,000",Estimated.
+Aluminum,Canada,Smelter production,thousand metric tons,2024,"3,320",
+Aluminum,Canada,Smelter production,thousand metric tons,2025,"3,300",Estimated.
+Copper,Canada,Mine production,thousand metric tons,2024,515,
+Copper,Canada,Mine production,thousand metric tons,2025,500,Estimated.
+Copper,Canada,Refinery production,thousand metric tons,2024,324,
+Copper,Canada,Refinery production,thousand metric tons,2025,320,Estimated.
+Gold,Canada,Mine production,metric tons,2024,200,Estimated.
+Gold,Canada,Mine production,metric tons,2025,200,Estimated.
+Iron Ore,Canada,Mine production: Iron content,thousand metric tons,2024,"42,000",
+Iron Ore,Canada,Mine production: Iron content,thousand metric tons,2025,"41,000",Estimated.
+Iron Ore,Canada,Mine production: Usable ore,thousand metric tons,2024,"70,000",
+Iron Ore,Canada,Mine production: Usable ore,thousand metric tons,2025,"69,000",Estimated.
+Silver,Canada,Mine production,metric tons,2024,366,Estimated.
+Silver,Canada,Mine production,metric tons,2025,400,Estimated.
+Copper,Chile,Mine production,thousand metric tons,2024,"5,510",
+Copper,Chile,Mine production,thousand metric tons,2025,"5,300",Estimated.
+Copper,Chile,Refinery production,thousand metric tons,2024,"1,940",
+Copper,Chile,Refinery production,thousand metric tons,2025,"1,700",Estimated.
+Iron Ore,Chile,Mine production: Iron content,thousand metric tons,2024,"11,000",Estimated.
+Iron Ore,Chile,Mine production: Iron content,thousand metric tons,2025,"12,000",Estimated.
+Iron Ore,Chile,Mine production: Usable ore,thousand metric tons,2024,"18,000",Estimated.
+Iron Ore,Chile,Mine production: Usable ore,thousand metric tons,2025,"19,000",Estimated.
+Silver,Chile,Mine production,metric tons,2024,"1,200",Estimated.
+Silver,Chile,Mine production,metric tons,2025,"1,400",Estimated.
+Aluminum,China,Smelter production,thousand metric tons,2024,"44,000",
+Aluminum,China,Smelter production,thousand metric tons,2025,"45,000",Estimated.
+Copper,China,Mine production,thousand metric tons,2024,"1,840",
+Copper,China,Mine production,thousand metric tons,2025,"1,800",Estimated.
+Copper,China,Refinery production,thousand metric tons,2024,"12,400",
+Copper,China,Refinery production,thousand metric tons,2025,"14,000",Estimated.
+Gold,China,Mine production,metric tons,2024,377,
+Gold,China,Mine production,metric tons,2025,380,Estimated.
+Iron Ore,China,Mine production: Iron content,thousand metric tons,2024,"183,000",
+Iron Ore,China,Mine production: Iron content,thousand metric tons,2025,"180,000",Estimated.
+Iron Ore,China,Mine production: Usable ore,thousand metric tons,2024,"293,000",
+Iron Ore,China,Mine production: Usable ore,thousand metric tons,2025,"290,000",Estimated.
+Silver,China,Mine production,metric tons,2024,"3,430",
+Silver,China,Mine production,metric tons,2025,"3,400",Estimated.
+Zinc,China,Mine production,thousand metric tons,2024,"4,000",Zinc content of concentrates and direct shipping ores.
+Zinc,China,Mine production,thousand metric tons,2025,"4,100",Estimated. -- Zinc content of concentrates and direct shipping ores.
+Copper,Congo (Kinshasa),Mine production,thousand metric tons,2024,"2,990",
+Copper,Congo (Kinshasa),Mine production,thousand metric tons,2025,"3,200",Estimated.
+Copper,Congo (Kinshasa),Refinery production,thousand metric tons,2024,"2,560",
+Copper,Congo (Kinshasa),Refinery production,thousand metric tons,2025,"2,800",Estimated.
+Copper,Germany,Mine production,thousand metric tons,2024,—,
+Copper,Germany,Mine production,thousand metric tons,2025,—,
+Copper,Germany,Refinery production,thousand metric tons,2024,597,
+Copper,Germany,Refinery production,thousand metric tons,2025,610,Estimated.
+Gold,Ghana,Mine production,metric tons,2024,149,
+Gold,Ghana,Mine production,metric tons,2025,150,Estimated.
+Aluminum,Iceland,Smelter production,thousand metric tons,2024,742,
+Aluminum,Iceland,Smelter production,thousand metric tons,2025,750,Estimated.
+Aluminum,India,Smelter production,thousand metric tons,2024,"4,200",Estimated.
+Aluminum,India,Smelter production,thousand metric tons,2025,"4,200",Estimated.
+Copper,India,Mine production,thousand metric tons,2024,27,
+Copper,India,Mine production,thousand metric tons,2025,23,Estimated.
+Copper,India,Refinery production,thousand metric tons,2024,545,
+Copper,India,Refinery production,thousand metric tons,2025,620,Estimated.
+Iron Ore,India,Mine production: Iron content,thousand metric tons,2024,"175,000",
+Iron Ore,India,Mine production: Iron content,thousand metric tons,2025,"190,000",Estimated.
+Iron Ore,India,Mine production: Usable ore,thousand metric tons,2024,"282,000",
+Iron Ore,India,Mine production: Usable ore,thousand metric tons,2025,"310,000",Estimated.
+Silver,India,Mine production,metric tons,2024,700,
+Silver,India,Mine production,metric tons,2025,800,Estimated.
+Zinc,India,Mine production,thousand metric tons,2024,866,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Zinc,India,Mine production,thousand metric tons,2025,870,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Copper,Indonesia,Mine production,thousand metric tons,2024,"1,010",
+Copper,Indonesia,Mine production,thousand metric tons,2025,710,Estimated.
+Copper,Indonesia,Refinery production,thousand metric tons,2024,349,
+Copper,Indonesia,Refinery production,thousand metric tons,2025,400,Estimated.
+Gold,Indonesia,Mine production,metric tons,2024,94,Estimated.
+Gold,Indonesia,Mine production,metric tons,2025,90,Estimated.
+Iron Ore,Iran,Mine production: Iron content,thousand metric tons,2024,"59,000",Estimated.
+Iron Ore,Iran,Mine production: Iron content,thousand metric tons,2025,"61,000",Estimated.
+Iron Ore,Iran,Mine production: Usable ore,thousand metric tons,2024,"90,000",Estimated.
+Iron Ore,Iran,Mine production: Usable ore,thousand metric tons,2025,"93,000",Estimated.
+Copper,Japan,Mine production,thousand metric tons,2024,—,
+Copper,Japan,Mine production,thousand metric tons,2025,—,
+Copper,Japan,Refinery production,thousand metric tons,2024,"1,570",
+Copper,Japan,Refinery production,thousand metric tons,2025,"1,400",Estimated.
+Copper,Kazakhstan,Mine production,thousand metric tons,2024,724,
+Copper,Kazakhstan,Mine production,thousand metric tons,2025,710,Estimated.
+Copper,Kazakhstan,Refinery production,thousand metric tons,2024,498,
+Copper,Kazakhstan,Refinery production,thousand metric tons,2025,500,Estimated.
+Gold,Kazakhstan,Mine production,metric tons,2024,130,Estimated.
+Gold,Kazakhstan,Mine production,metric tons,2025,130,Estimated.
+Iron Ore,Kazakhstan,Mine production: Iron content,thousand metric tons,2024,"11,100",
+Iron Ore,Kazakhstan,Mine production: Iron content,thousand metric tons,2025,"11,000",Estimated.
+Iron Ore,Kazakhstan,Mine production: Usable ore,thousand metric tons,2024,"37,000",
+Iron Ore,Kazakhstan,Mine production: Usable ore,thousand metric tons,2025,"35,000",Estimated.
+Silver,Kazakhstan,Mine production,metric tons,2024,850,Estimated.
+Silver,Kazakhstan,Mine production,metric tons,2025,630,Estimated.
+Zinc,Kazakhstan,Mine production,thousand metric tons,2024,375,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Zinc,Kazakhstan,Mine production,thousand metric tons,2025,360,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Copper,"Korea, Republic of",Mine production,thousand metric tons,2024,—,
+Copper,"Korea, Republic of",Mine production,thousand metric tons,2025,—,
+Copper,"Korea, Republic of",Refinery production,thousand metric tons,2024,604,
+Copper,"Korea, Republic of",Refinery production,thousand metric tons,2025,610,Estimated.
+Aluminum,Malaysia,Smelter production,thousand metric tons,2024,"1,050",Estimated.
+Aluminum,Malaysia,Smelter production,thousand metric tons,2025,"1,100",Estimated.
+Iron Ore,Mauritania,Mine production: Iron content,thousand metric tons,2024,"8,940",
+Iron Ore,Mauritania,Mine production: Iron content,thousand metric tons,2025,"9,300",Estimated.
+Iron Ore,Mauritania,Mine production: Usable ore,thousand metric tons,2024,"14,300",
+Iron Ore,Mauritania,Mine production: Usable ore,thousand metric tons,2025,"15,000",Estimated.
+Copper,Mexico,Mine production,thousand metric tons,2024,717,
+Copper,Mexico,Mine production,thousand metric tons,2025,690,Estimated.
+Copper,Mexico,Refinery production,thousand metric tons,2024,489,
+Copper,Mexico,Refinery production,thousand metric tons,2025,480,Estimated.
+Gold,Mexico,Mine production,metric tons,2024,140,
+Gold,Mexico,Mine production,metric tons,2025,140,Estimated.
+Iron Ore,Mexico,Mine production: Iron content,thousand metric tons,2024,"4,900",
+Iron Ore,Mexico,Mine production: Iron content,thousand metric tons,2025,"4,800",Estimated.
+Iron Ore,Mexico,Mine production: Usable ore,thousand metric tons,2024,"7,800",
+Iron Ore,Mexico,Mine production: Usable ore,thousand metric tons,2025,"7,700",Estimated.
+Silver,Mexico,Mine production,metric tons,2024,"5,780",
+Silver,Mexico,Mine production,metric tons,2025,"6,300",Estimated.
+Zinc,Mexico,Mine production,thousand metric tons,2024,773,Zinc content of concentrates and direct shipping ores.
+Zinc,Mexico,Mine production,thousand metric tons,2025,780,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Aluminum,Norway,Smelter production,thousand metric tons,2024,"1,300",Estimated.
+Aluminum,Norway,Smelter production,thousand metric tons,2025,"1,300",Estimated.
+Copper,Peru,Mine production,thousand metric tons,2024,"2,740",
+Copper,Peru,Mine production,thousand metric tons,2025,"2,700",Estimated.
+Copper,Peru,Refinery production,thousand metric tons,2024,385,
+Copper,Peru,Refinery production,thousand metric tons,2025,340,Estimated.
+Gold,Peru,Mine production,metric tons,2024,108,
+Gold,Peru,Mine production,metric tons,2025,110,Estimated.
+Iron Ore,Peru,Mine production: Iron content,thousand metric tons,2024,"13,300",
+Iron Ore,Peru,Mine production: Iron content,thousand metric tons,2025,"14,000",Estimated.
+Iron Ore,Peru,Mine production: Usable ore,thousand metric tons,2024,"19,800",
+Iron Ore,Peru,Mine production: Usable ore,thousand metric tons,2025,"21,000",Estimated.
+Silver,Peru,Mine production,metric tons,2024,"3,510",
+Silver,Peru,Mine production,metric tons,2025,"3,600",Estimated.
+Zinc,Peru,Mine production,thousand metric tons,2024,"1,270",Zinc content of concentrates and direct shipping ores.
+Zinc,Peru,Mine production,thousand metric tons,2025,"1,500",Estimated. -- Zinc content of concentrates and direct shipping ores.
+Copper,Poland,Mine production,thousand metric tons,2024,400,
+Copper,Poland,Mine production,thousand metric tons,2025,410,Estimated.
+Copper,Poland,Refinery production,thousand metric tons,2024,589,
+Copper,Poland,Refinery production,thousand metric tons,2025,560,Estimated.
+Silver,Poland,Mine production,metric tons,2024,"1,320",
+Silver,Poland,Mine production,metric tons,2025,"1,300",Estimated.
+Aluminum,Russia,Smelter production,thousand metric tons,2024,"3,880",
+Aluminum,Russia,Smelter production,thousand metric tons,2025,"3,900",Estimated.
+Copper,Russia,Mine production,thousand metric tons,2024,"1,020",
+Copper,Russia,Mine production,thousand metric tons,2025,"1,300",Estimated.
+Copper,Russia,Refinery production,thousand metric tons,2024,896,
+Copper,Russia,Refinery production,thousand metric tons,2025,950,Estimated.
+Gold,Russia,Mine production,metric tons,2024,310,Estimated.
+Gold,Russia,Mine production,metric tons,2025,310,Estimated.
+Iron Ore,Russia,Mine production: Iron content,thousand metric tons,2024,"53,000",Estimated.
+Iron Ore,Russia,Mine production: Iron content,thousand metric tons,2025,"50,000",Estimated.
+Iron Ore,Russia,Mine production: Usable ore,thousand metric tons,2024,"91,000",Estimated.
+Iron Ore,Russia,Mine production: Usable ore,thousand metric tons,2025,"86,000",Estimated.
+Silver,Russia,Mine production,metric tons,2024,"1,280",
+Silver,Russia,Mine production,metric tons,2025,"1,200",Estimated.
+Zinc,Russia,Mine production,thousand metric tons,2024,310,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Zinc,Russia,Mine production,thousand metric tons,2025,430,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Gold,South Africa,Mine production,metric tons,2024,90,
+Gold,South Africa,Mine production,metric tons,2025,90,Estimated.
+Iron Ore,South Africa,Mine production: Iron content,thousand metric tons,2024,"41,000",Estimated.
+Iron Ore,South Africa,Mine production: Iron content,thousand metric tons,2025,"42,000",Estimated.
+Iron Ore,South Africa,Mine production: Usable ore,thousand metric tons,2024,"64,000",Estimated.
+Iron Ore,South Africa,Mine production: Usable ore,thousand metric tons,2025,"66,000",Estimated.
+Iron Ore,Sweden,Mine production: Iron content,thousand metric tons,2024,"18,000",Estimated.
+Iron Ore,Sweden,Mine production: Iron content,thousand metric tons,2025,"18,000",Estimated.
+Iron Ore,Sweden,Mine production: Usable ore,thousand metric tons,2024,"25,000",Estimated.
+Iron Ore,Sweden,Mine production: Usable ore,thousand metric tons,2025,"26,000",Estimated.
+Silver,Sweden,Mine production,metric tons,2024,432,
+Silver,Sweden,Mine production,metric tons,2025,400,Estimated.
+Zinc,Sweden,Mine production,thousand metric tons,2024,239,Zinc content of concentrates and direct shipping ores.
+Zinc,Sweden,Mine production,thousand metric tons,2025,230,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Iron Ore,Turkey,Mine production: Iron content,thousand metric tons,2024,"11,000",Estimated.
+Iron Ore,Turkey,Mine production: Iron content,thousand metric tons,2025,"11,000",Estimated.
+Iron Ore,Turkey,Mine production: Usable ore,thousand metric tons,2024,"17,000",Estimated.
+Iron Ore,Turkey,Mine production: Usable ore,thousand metric tons,2025,"18,000",Estimated.
+Iron Ore,Ukraine,Mine production: Iron content,thousand metric tons,2024,"34,000",
+Iron Ore,Ukraine,Mine production: Iron content,thousand metric tons,2025,"32,000",Estimated.
+Iron Ore,Ukraine,Mine production: Usable ore,thousand metric tons,2024,"54,700",
+Iron Ore,Ukraine,Mine production: Usable ore,thousand metric tons,2025,"52,000",Estimated.
+Aluminum,United Arab Emirates,Smelter production,thousand metric tons,2024,"2,690",
+Aluminum,United Arab Emirates,Smelter production,thousand metric tons,2025,"2,700",Estimated.
+Aluminum,United States,Smelter production,thousand metric tons,2024,676,
+Aluminum,United States,Smelter production,thousand metric tons,2025,660,Estimated.
+Copper,United States,Mine production,thousand metric tons,2024,"1,050",
+Copper,United States,Mine production,thousand metric tons,2025,"1,000",Estimated.
+Copper,United States,Refinery production,thousand metric tons,2024,921,
+Copper,United States,Refinery production,thousand metric tons,2025,850,Estimated.
+Gold,United States,Mine production,metric tons,2024,163,
+Gold,United States,Mine production,metric tons,2025,160,Estimated.
+Iron Ore,United States,Mine production: Iron content,thousand metric tons,2024,"28,600",
+Iron Ore,United States,Mine production: Iron content,thousand metric tons,2025,"24,000",Estimated.
+Iron Ore,United States,Mine production: Usable ore,thousand metric tons,2024,"45,100",
+Iron Ore,United States,Mine production: Usable ore,thousand metric tons,2025,"38,000",Estimated.
+Silver,United States,Mine production,metric tons,2024,"1,050",
+Silver,United States,Mine production,metric tons,2025,"1,100",Estimated.
+Zinc,United States,Mine production,thousand metric tons,2024,759,Zinc content of concentrates and direct shipping ores.
+Zinc,United States,Mine production,thousand metric tons,2025,670,Estimated. -- Zinc content of concentrates and direct shipping ores.
+Gold,Uzbekistan,Mine production,metric tons,2024,129,
+Gold,Uzbekistan,Mine production,metric tons,2025,130,Estimated.
+Copper,Zambia,Mine production,thousand metric tons,2024,823,
+Copper,Zambia,Mine production,thousand metric tons,2025,940,Estimated.
+Copper,Zambia,Refinery production,thousand metric tons,2024,189,
+Copper,Zambia,Refinery production,thousand metric tons,2025,270,Estimated.

@@ -1,0 +1,664 @@
+iso3,country,source,unit,first_month,latest_month,latest_value,non_null_months,source_url
+ARG,Argentina,Total generation,TWh,2012-01,2026-10,11.201,178,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARG,Argentina,Demand,TWh,2012-01,2026-10,11.475,178,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARG,Argentina,Coal,TWh,2015-01,2026-10,0.298,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARG,Argentina,Gas,TWh,2015-01,2026-10,3.619,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARG,Argentina,Solar,TWh,2012-01,2026-10,0.614,178,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARG,Argentina,Wind,TWh,2012-01,2026-10,1.483,178,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARG,Argentina,Hydro,TWh,2012-01,2026-10,4.43,178,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARG,Argentina,Nuclear,TWh,2012-01,2026-10,0.539,178,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARG,Argentina,Net imports,TWh,2013-01,2026-10,0.275,166,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Total generation,TWh,2019-01,2026-06,0.724,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Demand,TWh,2019-01,2026-06,0.602,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Coal,TWh,2019-01,2026-06,0.0,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Gas,TWh,2019-01,2026-06,0.262,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Solar,TWh,2019-01,2026-06,0.126,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Wind,TWh,2019-01,2026-06,0.0,84,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Hydro,TWh,2019-01,2026-06,0.335,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Nuclear,TWh,2019-01,2026-06,0.001,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ARM,Armenia,Net imports,TWh,2019-01,2026-06,-0.122,87,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUS,Australia,Total generation,TWh,1998-12,2026-11,19.961,336,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUS,Australia,Demand,TWh,1998-12,2026-11,19.961,336,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUS,Australia,Coal,TWh,1998-12,2026-11,9.007,336,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUS,Australia,Gas,TWh,1998-12,2026-11,0.843,336,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUS,Australia,Solar,TWh,1999-01,2026-11,6.051,335,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUS,Australia,Wind,TWh,2006-09,2026-11,2.994,243,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUS,Australia,Hydro,TWh,1998-12,2026-11,0.993,336,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUT,Austria,Total generation,TWh,2015-01,2026-11,4.397,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUT,Austria,Demand,TWh,2015-01,2026-11,5.464,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUT,Austria,Coal,TWh,2015-01,2026-11,0.0,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUT,Austria,Gas,TWh,2015-01,2026-11,1.29,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUT,Austria,Solar,TWh,2015-01,2026-11,0.328,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUT,Austria,Wind,TWh,2015-01,2026-11,0.883,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUT,Austria,Hydro,TWh,2015-01,2026-11,1.639,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AUT,Austria,Net imports,TWh,2015-01,2026-11,1.066,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Total generation,TWh,2019-01,2026-06,1.999,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Demand,TWh,2019-01,2026-06,2.006,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Coal,TWh,2019-01,2026-06,0.0,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Gas,TWh,2019-01,2026-06,1.363,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Solar,TWh,2019-01,2026-06,0.066,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Wind,TWh,2019-01,2026-06,0.075,84,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Hydro,TWh,2019-01,2026-06,0.469,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Nuclear,TWh,2019-01,2026-06,0.0,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+AZE,Azerbaijan,Net imports,TWh,2019-01,2026-06,0.007,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGD,Bangladesh,Total generation,TWh,2019-01,2026-08,9.276,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGD,Bangladesh,Demand,TWh,2019-01,2026-08,10.895,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGD,Bangladesh,Coal,TWh,2019-01,2026-08,3.854,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGD,Bangladesh,Gas,TWh,2019-01,2026-08,3.461,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGD,Bangladesh,Solar,TWh,2019-01,2026-08,0.249,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGD,Bangladesh,Wind,TWh,2023-08,2026-08,0.014,37,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGD,Bangladesh,Hydro,TWh,2019-01,2026-08,0.159,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGD,Bangladesh,Net imports,TWh,2019-01,2026-08,1.619,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Total generation,TWh,2019-01,2026-06,3.297,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Demand,TWh,2019-01,2026-06,3.299,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Coal,TWh,2019-01,2026-06,0.001,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Gas,TWh,2019-01,2026-06,1.399,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Solar,TWh,2019-01,2026-06,0.045,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Wind,TWh,2019-01,2026-06,0.012,84,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Hydro,TWh,2019-01,2026-06,0.033,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Nuclear,TWh,2019-01,2026-06,1.488,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BLR,Belarus,Net imports,TWh,2019-01,2026-06,0.002,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Total generation,TWh,2015-01,2026-11,6.221,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Demand,TWh,2015-01,2026-11,7.29,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Coal,TWh,2015-01,2019-09,0.0,57,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Gas,TWh,2015-01,2026-11,2.646,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Solar,TWh,2015-01,2026-11,0.406,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Wind,TWh,2015-01,2026-11,1.147,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Hydro,TWh,2015-01,2026-11,0.006,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Nuclear,TWh,2015-01,2026-11,1.456,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BEL,Belgium,Net imports,TWh,2015-01,2026-11,1.069,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BOL,Bolivia,Total generation,TWh,2009-01,2026-10,1.052,214,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BOL,Bolivia,Demand,TWh,2009-01,2026-10,1.052,214,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BOL,Bolivia,Gas,TWh,2009-01,2026-10,0.71,214,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BOL,Bolivia,Solar,TWh,2017-10,2026-10,0.034,109,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BOL,Bolivia,Wind,TWh,2013-01,2026-10,0.036,166,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BOL,Bolivia,Hydro,TWh,2009-01,2026-10,0.257,214,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BIH,Bosnia and Herzegovina,Total generation,TWh,2019-01,2026-11,1.01,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BIH,Bosnia and Herzegovina,Demand,TWh,2019-01,2026-11,0.799,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BIH,Bosnia and Herzegovina,Coal,TWh,2019-01,2026-11,0.601,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BIH,Bosnia and Herzegovina,Solar,TWh,2019-01,2026-11,0.007,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BIH,Bosnia and Herzegovina,Wind,TWh,2019-01,2026-11,0.017,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BIH,Bosnia and Herzegovina,Hydro,TWh,2019-01,2026-11,0.385,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BIH,Bosnia and Herzegovina,Net imports,TWh,2019-01,2026-11,-0.211,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BRA,Brazil,Total generation,TWh,2018-01,2026-10,67.811,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BRA,Brazil,Demand,TWh,2018-01,2026-10,67.811,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BRA,Brazil,Coal,TWh,2018-01,2026-10,0.669,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BRA,Brazil,Gas,TWh,2018-01,2026-10,5.436,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BRA,Brazil,Solar,TWh,2018-01,2026-10,11.02,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BRA,Brazil,Wind,TWh,2018-01,2026-10,10.028,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BRA,Brazil,Hydro,TWh,2018-01,2026-10,34.021,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BRA,Brazil,Nuclear,TWh,2018-01,2026-10,1.009,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Total generation,TWh,2015-01,2026-11,3.352,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Demand,TWh,2015-01,2026-11,3.285,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Coal,TWh,2015-01,2026-11,1.244,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Gas,TWh,2016-12,2026-11,0.203,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Solar,TWh,2015-01,2026-11,0.452,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Wind,TWh,2015-01,2026-11,0.193,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Hydro,TWh,2015-01,2026-11,0.253,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Nuclear,TWh,2015-01,2026-11,0.996,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+BGR,Bulgaria,Net imports,TWh,2015-01,2026-11,-0.068,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Total generation,TWh,2010-01,2026-09,48.118,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Demand,TWh,2010-01,2026-09,44.344,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Coal,TWh,2010-01,2026-09,1.222,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Gas,TWh,2010-01,2026-09,9.335,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Solar,TWh,2010-01,2026-09,0.763,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Wind,TWh,2010-01,2026-09,3.532,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Hydro,TWh,2010-01,2026-09,25.6,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Nuclear,TWh,2010-01,2026-09,6.34,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CAN,Canada,Net imports,TWh,2019-01,2026-09,-3.775,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHL,Chile,Total generation,TWh,2016-01,2026-04,6.94,124,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHL,Chile,Demand,TWh,2016-01,2026-04,6.94,124,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHL,Chile,Coal,TWh,2016-01,2026-04,1.28,124,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHL,Chile,Gas,TWh,2016-01,2026-04,1.23,124,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHL,Chile,Solar,TWh,2016-01,2026-04,1.81,124,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHL,Chile,Wind,TWh,2016-01,2026-04,1.09,124,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHL,Chile,Hydro,TWh,2016-01,2026-04,1.21,124,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Total generation,TWh,2016-01,2026-10,860.346,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Demand,TWh,2016-01,2026-10,858.524,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Coal,TWh,2016-01,2026-10,433.652,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Gas,TWh,2016-01,2026-10,25.981,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Solar,TWh,2016-01,2026-10,112.077,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Wind,TWh,2016-01,2026-10,113.977,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Hydro,TWh,2016-01,2026-10,109.589,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Nuclear,TWh,2016-01,2026-10,45.396,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHN,China,Net imports,TWh,2016-01,2026-10,-1.822,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+COL,Colombia,Total generation,TWh,2016-01,2026-09,7.611,129,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+COL,Colombia,Demand,TWh,2016-01,2026-09,7.57,129,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+COL,Colombia,Coal,TWh,2016-01,2026-09,0.786,129,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+COL,Colombia,Gas,TWh,2016-01,2026-09,1.423,129,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+COL,Colombia,Solar,TWh,2016-01,2026-09,0.656,129,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+COL,Colombia,Wind,TWh,2016-01,2026-09,0.015,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+COL,Colombia,Hydro,TWh,2016-01,2026-09,4.427,129,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+COL,Colombia,Net imports,TWh,2016-01,2026-09,-0.041,129,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CRI,Costa Rica,Total generation,TWh,2019-01,2026-11,1.158,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CRI,Costa Rica,Demand,TWh,2019-01,2026-11,1.173,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CRI,Costa Rica,Solar,TWh,2019-01,2026-11,0.02,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CRI,Costa Rica,Wind,TWh,2019-01,2026-11,0.126,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CRI,Costa Rica,Hydro,TWh,2019-01,2026-11,0.823,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CRI,Costa Rica,Net imports,TWh,2019-01,2026-11,0.014,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HRV,Croatia,Total generation,TWh,2018-12,2026-11,1.283,96,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HRV,Croatia,Demand,TWh,2018-12,2026-11,1.533,96,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HRV,Croatia,Coal,TWh,2018-12,2026-11,0.096,96,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HRV,Croatia,Gas,TWh,2018-12,2026-11,0.263,96,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HRV,Croatia,Solar,TWh,2018-12,2026-11,0.068,96,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HRV,Croatia,Wind,TWh,2018-12,2026-11,0.391,96,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HRV,Croatia,Hydro,TWh,2018-12,2026-11,0.387,96,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HRV,Croatia,Net imports,TWh,2018-12,2026-11,0.25,96,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CYP,Cyprus,Total generation,TWh,2010-01,2026-10,0.437,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CYP,Cyprus,Demand,TWh,2010-01,2026-10,0.437,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CYP,Cyprus,Solar,TWh,2016-10,2026-10,0.085,121,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CYP,Cyprus,Wind,TWh,2011-09,2026-10,0.013,182,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Total generation,TWh,2015-01,2026-11,6.822,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Demand,TWh,2015-01,2026-11,5.767,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Coal,TWh,2015-01,2026-11,3.225,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Gas,TWh,2015-01,2026-11,0.729,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Solar,TWh,2015-01,2026-11,0.161,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Wind,TWh,2015-01,2026-11,0.077,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Hydro,TWh,2015-01,2026-11,0.082,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Nuclear,TWh,2015-01,2026-11,2.058,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CZE,Czechia,Net imports,TWh,2015-01,2026-11,-1.055,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DNK,Denmark,Total generation,TWh,2015-01,2026-11,2.977,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DNK,Denmark,Demand,TWh,2015-01,2026-11,3.729,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DNK,Denmark,Coal,TWh,2015-01,2026-11,0.138,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DNK,Denmark,Gas,TWh,2015-01,2026-11,0.127,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DNK,Denmark,Solar,TWh,2015-01,2026-11,0.182,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DNK,Denmark,Wind,TWh,2015-01,2026-11,1.538,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DNK,Denmark,Hydro,TWh,2015-01,2026-11,0.0,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DNK,Denmark,Net imports,TWh,2015-01,2026-11,0.752,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DOM,Dominican Republic,Total generation,TWh,2009-01,2026-09,2.661,213,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DOM,Dominican Republic,Demand,TWh,2009-01,2026-09,2.661,213,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DOM,Dominican Republic,Coal,TWh,2009-01,2026-09,0.553,213,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DOM,Dominican Republic,Gas,TWh,2009-01,2026-09,0.972,213,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DOM,Dominican Republic,Solar,TWh,2009-01,2026-09,0.543,213,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DOM,Dominican Republic,Wind,TWh,2009-01,2026-09,0.102,213,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DOM,Dominican Republic,Hydro,TWh,2009-01,2026-09,0.1,213,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ECU,Ecuador,Total generation,TWh,2019-01,2026-09,3.627,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ECU,Ecuador,Demand,TWh,2019-01,2026-09,3.78,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ECU,Ecuador,Gas,TWh,2019-01,2026-09,0.121,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ECU,Ecuador,Solar,TWh,2019-01,2026-09,0.038,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ECU,Ecuador,Wind,TWh,2019-01,2026-09,0.021,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ECU,Ecuador,Hydro,TWh,2019-01,2026-09,2.484,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ECU,Ecuador,Net imports,TWh,2019-01,2026-09,0.153,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EGY,Egypt,Total generation,TWh,2016-01,2026-06,23.113,126,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EGY,Egypt,Demand,TWh,2016-01,2026-06,23.113,126,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EGY,Egypt,Gas,TWh,2016-01,2026-06,17.288,126,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EGY,Egypt,Solar,TWh,2016-01,2026-06,1.016,126,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EGY,Egypt,Wind,TWh,2016-01,2026-06,1.057,126,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EGY,Egypt,Hydro,TWh,2016-01,2026-06,1.512,126,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SLV,El Salvador,Total generation,TWh,2022-01,2025-12,0.754,48,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SLV,El Salvador,Demand,TWh,2022-01,2025-12,0.732,48,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SLV,El Salvador,Gas,TWh,2022-01,2025-12,0.172,48,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SLV,El Salvador,Solar,TWh,2022-01,2025-12,0.164,48,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SLV,El Salvador,Wind,TWh,2022-01,2025-12,0.025,48,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SLV,El Salvador,Hydro,TWh,2022-01,2025-12,0.131,48,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SLV,El Salvador,Net imports,TWh,2022-01,2025-12,-0.022,48,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EST,Estonia,Total generation,TWh,2015-01,2026-11,0.577,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EST,Estonia,Demand,TWh,2015-01,2026-11,0.737,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EST,Estonia,Gas,TWh,2015-01,2026-11,0.004,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EST,Estonia,Solar,TWh,2015-01,2026-11,0.025,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EST,Estonia,Wind,TWh,2015-01,2026-11,0.159,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EST,Estonia,Hydro,TWh,2015-01,2026-11,0.001,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+EST,Estonia,Net imports,TWh,2015-01,2026-11,0.16,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Total generation,TWh,2015-01,2026-11,7.789,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Demand,TWh,2015-01,2026-11,8.06,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Coal,TWh,2015-01,2026-11,0.022,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Gas,TWh,2015-01,2026-11,0.135,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Solar,TWh,2019-01,2026-11,0.013,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Wind,TWh,2015-01,2026-11,3.056,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Hydro,TWh,2015-01,2026-11,1.327,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Nuclear,TWh,2015-01,2026-11,2.14,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FIN,Finland,Net imports,TWh,2015-01,2026-11,0.271,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Total generation,TWh,2015-01,2026-11,45.692,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Demand,TWh,2015-01,2026-11,40.771,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Coal,TWh,2015-01,2026-11,0.312,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Gas,TWh,2015-01,2026-11,3.253,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Solar,TWh,2015-01,2026-11,1.56,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Wind,TWh,2015-01,2026-11,5.256,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Hydro,TWh,2015-01,2026-11,3.684,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Nuclear,TWh,2015-01,2026-11,31.086,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+FRA,France,Net imports,TWh,2015-01,2026-11,-4.921,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GEO,Georgia,Total generation,TWh,2010-01,2026-10,1.197,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GEO,Georgia,Demand,TWh,2010-01,2026-10,1.243,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GEO,Georgia,Gas,TWh,2010-01,2026-10,0.136,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GEO,Georgia,Solar,TWh,2015-01,2026-10,0.089,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GEO,Georgia,Wind,TWh,2016-01,2026-10,0.044,130,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GEO,Georgia,Hydro,TWh,2010-01,2026-10,0.929,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GEO,Georgia,Net imports,TWh,2010-01,2026-10,0.046,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Total generation,TWh,2015-01,2026-11,48.153,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Demand,TWh,2015-01,2026-11,47.851,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Coal,TWh,2015-01,2026-11,10.706,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Gas,TWh,2015-01,2026-11,14.454,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Solar,TWh,2015-01,2026-11,2.911,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Wind,TWh,2015-01,2026-11,13.305,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Hydro,TWh,2015-01,2026-11,0.996,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Nuclear,TWh,2015-01,2026-11,0.0,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+DEU,Germany,Net imports,TWh,2015-01,2026-11,-0.302,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GRC,Greece,Total generation,TWh,2015-01,2026-11,4.533,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GRC,Greece,Demand,TWh,2015-01,2026-11,3.781,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GRC,Greece,Coal,TWh,2015-01,2026-11,0.229,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GRC,Greece,Gas,TWh,2015-01,2026-11,1.979,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GRC,Greece,Solar,TWh,2015-01,2026-11,0.682,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GRC,Greece,Wind,TWh,2015-01,2026-11,1.444,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GRC,Greece,Hydro,TWh,2015-01,2026-11,0.2,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GRC,Greece,Net imports,TWh,2015-01,2026-11,-0.753,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Total generation,TWh,2015-01,2026-11,2.87,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Demand,TWh,2015-01,2026-11,4.249,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Coal,TWh,2015-01,2026-11,0.172,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Gas,TWh,2015-01,2026-11,0.976,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Solar,TWh,2019-01,2026-11,0.411,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Wind,TWh,2015-01,2026-11,0.044,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Hydro,TWh,2015-01,2026-11,0.013,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Nuclear,TWh,2015-01,2026-11,1.041,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+HUN,Hungary,Net imports,TWh,2015-01,2026-11,1.379,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ISL,Iceland,Total generation,TWh,2000-01,2026-10,1.688,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ISL,Iceland,Demand,TWh,2000-01,2026-10,1.688,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ISL,Iceland,Solar,TWh,2015-01,2026-10,0.0,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ISL,Iceland,Wind,TWh,2011-01,2026-10,0.01,190,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ISL,Iceland,Hydro,TWh,2000-01,2026-10,1.154,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Total generation,TWh,2019-01,2026-09,177.142,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Demand,TWh,2019-01,2026-09,177.71,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Coal,TWh,2019-01,2026-09,114.025,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Gas,TWh,2019-01,2026-09,3.937,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Solar,TWh,2019-01,2026-09,23.123,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Wind,TWh,2019-01,2026-09,9.922,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Hydro,TWh,2019-01,2026-09,19.921,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Nuclear,TWh,2019-01,2026-09,5.521,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IND,India,Net imports,TWh,2019-01,2026-09,0.568,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRN,Iran,Total generation,TWh,2019-01,2026-05,35.03,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRN,Iran,Demand,TWh,2019-01,2026-05,34.909,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRN,Iran,Gas,TWh,2019-01,2026-05,27.988,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRN,Iran,Solar,TWh,2019-01,2026-05,0.387,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRN,Iran,Wind,TWh,2019-01,2026-05,0.081,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRN,Iran,Hydro,TWh,2019-01,2026-05,2.951,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRN,Iran,Nuclear,TWh,2019-01,2026-05,0.757,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRN,Iran,Net imports,TWh,2019-01,2026-05,-0.121,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRL,Ireland,Total generation,TWh,2010-01,2026-10,2.679,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRL,Ireland,Demand,TWh,2010-01,2026-10,3.063,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRL,Ireland,Coal,TWh,2010-01,2025-06,0.029,186,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRL,Ireland,Gas,TWh,2010-01,2026-10,1.184,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRL,Ireland,Solar,TWh,2010-01,2026-10,0.121,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRL,Ireland,Wind,TWh,2010-01,2026-10,1.24,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRL,Ireland,Hydro,TWh,2010-01,2026-10,0.034,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+IRL,Ireland,Net imports,TWh,2010-01,2026-10,0.384,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ITA,Italy,Total generation,TWh,2016-01,2026-11,22.154,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ITA,Italy,Demand,TWh,2016-01,2026-11,24.456,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ITA,Italy,Coal,TWh,2016-01,2026-11,0.207,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ITA,Italy,Gas,TWh,2016-01,2026-11,13.494,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ITA,Italy,Solar,TWh,2016-01,2026-11,1.898,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ITA,Italy,Wind,TWh,2016-01,2026-11,2.981,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ITA,Italy,Hydro,TWh,2016-01,2026-11,1.744,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ITA,Italy,Net imports,TWh,2016-01,2026-11,2.302,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+JPN,Japan,Total generation,TWh,2018-04,2026-10,70.13,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+JPN,Japan,Demand,TWh,2018-04,2026-10,70.13,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+JPN,Japan,Coal,TWh,2018-04,2026-10,20.138,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+JPN,Japan,Gas,TWh,2018-04,2026-10,19.506,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+JPN,Japan,Solar,TWh,2018-04,2026-10,7.765,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+JPN,Japan,Wind,TWh,2018-04,2026-10,1.22,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+JPN,Japan,Hydro,TWh,2018-04,2026-10,4.826,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+JPN,Japan,Nuclear,TWh,2018-04,2026-10,7.86,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KAZ,Kazakhstan,Total generation,TWh,2018-01,2026-06,9.821,102,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KAZ,Kazakhstan,Demand,TWh,2018-01,2026-06,9.821,102,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KAZ,Kazakhstan,Coal,TWh,2018-01,2026-06,5.458,102,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KAZ,Kazakhstan,Gas,TWh,2018-01,2026-06,2.535,102,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KAZ,Kazakhstan,Solar,TWh,2018-01,2026-06,0.282,102,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KAZ,Kazakhstan,Wind,TWh,2018-01,2026-06,0.517,102,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KAZ,Kazakhstan,Hydro,TWh,2018-01,2026-06,0.989,102,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KEN,Kenya,Total generation,TWh,2019-01,2026-09,1.426,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KEN,Kenya,Demand,TWh,2019-01,2026-09,1.544,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KEN,Kenya,Solar,TWh,2019-01,2026-09,0.229,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KEN,Kenya,Wind,TWh,2019-01,2026-09,0.224,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KEN,Kenya,Hydro,TWh,2019-01,2026-09,0.306,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KEN,Kenya,Net imports,TWh,2019-01,2026-09,0.118,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+XKX,Kosovo,Total generation,TWh,2022-01,2026-09,0.447,57,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+XKX,Kosovo,Demand,TWh,2022-01,2026-09,0.492,57,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+XKX,Kosovo,Coal,TWh,2022-01,2026-09,0.39,57,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+XKX,Kosovo,Solar,TWh,2022-01,2026-09,0.013,57,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+XKX,Kosovo,Wind,TWh,2022-01,2026-09,0.038,57,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+XKX,Kosovo,Hydro,TWh,2022-01,2026-09,0.005,57,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+XKX,Kosovo,Net imports,TWh,2022-01,2026-09,0.045,57,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KWT,Kuwait,Total generation,TWh,2018-01,2025-11,5.21,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KWT,Kuwait,Demand,TWh,2018-01,2025-11,5.21,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KWT,Kuwait,Gas,TWh,2018-01,2025-11,3.024,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KWT,Kuwait,Solar,TWh,2020-01,2025-11,0.018,71,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Total generation,TWh,2019-01,2026-03,1.005,87,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Demand,TWh,2019-01,2026-03,1.471,87,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Coal,TWh,2019-01,2026-03,0.17,87,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Gas,TWh,2019-01,2026-03,0.03,87,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Solar,TWh,2019-01,2026-03,0.015,87,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Wind,TWh,2019-01,2026-03,0.0,72,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Hydro,TWh,2019-01,2026-03,0.77,87,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Nuclear,TWh,2019-01,2026-03,0.0,87,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KGZ,Kyrgyzstan,Net imports,TWh,2019-01,2026-03,0.466,66,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LVA,Latvia,Total generation,TWh,2015-01,2026-11,0.67,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LVA,Latvia,Demand,TWh,2015-01,2026-11,0.641,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LVA,Latvia,Gas,TWh,2015-01,2026-11,0.321,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LVA,Latvia,Solar,TWh,2022-01,2026-11,0.035,59,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LVA,Latvia,Wind,TWh,2015-01,2026-11,0.088,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LVA,Latvia,Hydro,TWh,2015-01,2026-11,0.182,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LVA,Latvia,Net imports,TWh,2015-01,2026-11,-0.029,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LTU,Lithuania,Total generation,TWh,2015-01,2026-11,0.838,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LTU,Lithuania,Demand,TWh,2015-01,2026-11,1.263,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LTU,Lithuania,Gas,TWh,2015-01,2026-11,0.052,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LTU,Lithuania,Solar,TWh,2015-01,2026-11,0.055,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LTU,Lithuania,Wind,TWh,2015-01,2026-11,0.539,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LTU,Lithuania,Hydro,TWh,2015-01,2026-11,0.023,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LTU,Lithuania,Net imports,TWh,2015-01,2026-11,0.424,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LUX,Luxembourg,Total generation,TWh,2018-01,2026-11,0.121,107,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LUX,Luxembourg,Demand,TWh,2018-01,2026-11,0.464,107,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LUX,Luxembourg,Gas,TWh,2018-01,2026-11,0.005,107,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LUX,Luxembourg,Solar,TWh,2018-01,2026-11,0.027,107,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LUX,Luxembourg,Wind,TWh,2018-01,2026-11,0.058,107,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LUX,Luxembourg,Hydro,TWh,2018-01,2026-11,0.004,107,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LUX,Luxembourg,Net imports,TWh,2018-01,2026-11,0.343,107,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MYS,Malaysia,Total generation,TWh,2018-01,2026-10,18.089,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MYS,Malaysia,Demand,TWh,2018-01,2026-10,18.1,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MYS,Malaysia,Coal,TWh,2018-01,2026-10,7.953,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MYS,Malaysia,Gas,TWh,2018-01,2026-10,6.153,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MYS,Malaysia,Solar,TWh,2018-01,2026-10,1.016,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MYS,Malaysia,Hydro,TWh,2018-01,2026-10,2.589,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MYS,Malaysia,Net imports,TWh,2018-01,2026-10,0.011,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Total generation,TWh,2017-01,2026-09,0.222,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Demand,TWh,2017-01,2026-09,0.338,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Coal,TWh,2017-01,2026-09,0.0,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Gas,TWh,2017-01,2026-09,0.182,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Solar,TWh,2017-01,2026-09,0.03,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Wind,TWh,2017-01,2026-09,0.0,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Hydro,TWh,2017-01,2026-09,0.0,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Nuclear,TWh,2017-01,2026-09,0.0,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MLT,Malta,Net imports,TWh,2017-01,2026-09,0.116,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MEX,Mexico,Total generation,TWh,2019-01,2026-10,31.661,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MEX,Mexico,Demand,TWh,2019-01,2026-10,31.661,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MEX,Mexico,Coal,TWh,2019-01,2026-10,2.114,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MEX,Mexico,Gas,TWh,2019-01,2026-10,20.281,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MEX,Mexico,Solar,TWh,2019-01,2026-10,2.009,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MEX,Mexico,Wind,TWh,2019-01,2026-10,1.8,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MEX,Mexico,Hydro,TWh,2019-01,2026-10,2.088,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MEX,Mexico,Nuclear,TWh,2019-01,2026-10,0.604,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MDA,Moldova,Total generation,TWh,2020-01,2026-11,0.223,83,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MDA,Moldova,Demand,TWh,2020-01,2026-11,0.511,83,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MDA,Moldova,Coal,TWh,2020-01,2026-11,0.0,83,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MDA,Moldova,Gas,TWh,2020-01,2026-11,0.162,83,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MDA,Moldova,Solar,TWh,2020-01,2026-11,0.037,83,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MDA,Moldova,Wind,TWh,2020-01,2026-11,0.016,83,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MDA,Moldova,Hydro,TWh,2020-01,2026-11,0.008,83,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MDA,Moldova,Net imports,TWh,2020-01,2026-11,0.287,83,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNG,Mongolia,Total generation,TWh,2000-01,2026-10,0.907,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNG,Mongolia,Demand,TWh,2000-01,2026-10,0.907,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNG,Mongolia,Coal,TWh,2000-01,2026-10,0.808,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNG,Mongolia,Solar,TWh,2020-01,2026-10,0.038,82,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNG,Mongolia,Wind,TWh,2000-01,2026-10,0.061,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNE,Montenegro,Total generation,TWh,2015-01,2026-11,0.303,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNE,Montenegro,Demand,TWh,2015-01,2026-11,0.325,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNE,Montenegro,Coal,TWh,2015-01,2026-11,0.078,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNE,Montenegro,Solar,TWh,2017-01,2026-11,0.008,119,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNE,Montenegro,Wind,TWh,2017-12,2026-11,0.057,103,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNE,Montenegro,Hydro,TWh,2015-01,2026-11,0.16,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MNE,Montenegro,Net imports,TWh,2015-01,2026-11,0.022,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MAR,Morocco,Total generation,TWh,2016-07,2026-06,4.22,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MAR,Morocco,Demand,TWh,2016-07,2026-06,4.658,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MAR,Morocco,Coal,TWh,2016-07,2026-06,2.128,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MAR,Morocco,Gas,TWh,2016-07,2026-06,0.326,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MAR,Morocco,Solar,TWh,2016-07,2026-06,0.642,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MAR,Morocco,Wind,TWh,2016-07,2026-06,0.946,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MAR,Morocco,Hydro,TWh,2016-07,2026-06,0.119,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MAR,Morocco,Net imports,TWh,2016-07,2026-06,0.438,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Total generation,TWh,2015-01,2026-11,12.459,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Demand,TWh,2015-01,2026-11,10.763,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Coal,TWh,2015-01,2026-11,1.728,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Gas,TWh,2015-01,2026-11,5.618,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Solar,TWh,2015-01,2026-11,0.888,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Wind,TWh,2015-01,2026-11,2.598,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Hydro,TWh,2015-01,2020-12,0.007,72,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Nuclear,TWh,2015-01,2026-11,0.347,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NLD,Netherlands,Net imports,TWh,2015-01,2026-11,-1.696,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NZL,New Zealand,Total generation,TWh,2010-01,2026-10,3.456,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NZL,New Zealand,Demand,TWh,2010-01,2026-10,3.456,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NZL,New Zealand,Coal,TWh,2010-01,2026-10,0.005,201,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NZL,New Zealand,Gas,TWh,2010-01,2026-10,0.043,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NZL,New Zealand,Solar,TWh,2015-01,2026-10,0.134,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NZL,New Zealand,Wind,TWh,2010-01,2026-10,0.394,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NZL,New Zealand,Hydro,TWh,2010-01,2026-10,2.067,202,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NGA,Nigeria,Total generation,TWh,2019-01,2026-08,3.312,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NGA,Nigeria,Demand,TWh,2019-01,2026-08,3.312,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NGA,Nigeria,Gas,TWh,2019-01,2026-08,1.779,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NGA,Nigeria,Solar,TWh,2019-01,2026-08,0.405,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NGA,Nigeria,Hydro,TWh,2019-01,2026-08,1.129,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Total generation,TWh,2017-01,2026-08,0.526,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Demand,TWh,2017-01,2026-08,0.537,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Coal,TWh,2017-01,2026-08,0.098,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Gas,TWh,2017-01,2026-08,0.072,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Solar,TWh,2017-01,2026-08,0.2,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Wind,TWh,2017-01,2026-08,0.016,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Hydro,TWh,2017-01,2026-08,0.136,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Nuclear,TWh,2017-01,2026-08,0.0,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+MKD,North Macedonia,Net imports,TWh,2017-01,2026-08,0.011,116,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NOR,Norway,Total generation,TWh,2015-01,2026-11,13.882,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NOR,Norway,Demand,TWh,2015-01,2026-11,13.231,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NOR,Norway,Gas,TWh,2015-01,2026-11,0.111,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NOR,Norway,Solar,TWh,2015-01,2026-11,0.013,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NOR,Norway,Wind,TWh,2015-01,2026-11,1.189,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NOR,Norway,Hydro,TWh,2015-01,2026-11,12.497,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+NOR,Norway,Net imports,TWh,2015-01,2026-11,-0.651,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+OMN,Oman,Total generation,TWh,2014-01,2026-09,5.962,153,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+OMN,Oman,Demand,TWh,2014-01,2026-09,5.962,153,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+OMN,Oman,Gas,TWh,2014-01,2026-09,5.253,153,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+OMN,Oman,Solar,TWh,2019-01,2026-09,0.709,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Total generation,TWh,2018-11,2026-03,13.089,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Demand,TWh,2018-11,2026-03,13.128,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Coal,TWh,2018-11,2026-03,2.732,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Gas,TWh,2018-11,2026-03,1.518,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Solar,TWh,2018-11,2026-03,4.295,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Wind,TWh,2018-11,2026-03,0.309,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Hydro,TWh,2018-11,2026-03,2.105,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Nuclear,TWh,2018-11,2026-03,1.962,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PAK,Pakistan,Net imports,TWh,2018-11,2026-03,0.039,89,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PER,Peru,Total generation,TWh,2019-01,2026-10,5.676,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PER,Peru,Demand,TWh,2019-01,2026-10,5.676,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PER,Peru,Coal,TWh,2019-01,2025-01,0.0,73,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PER,Peru,Gas,TWh,2019-01,2026-10,2.712,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PER,Peru,Solar,TWh,2019-01,2026-10,0.405,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PER,Peru,Wind,TWh,2019-01,2026-10,0.31,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PER,Peru,Hydro,TWh,2019-01,2026-10,2.142,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PER,Peru,Net imports,TWh,2019-01,2026-10,0.0,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PHL,Philippines,Total generation,TWh,2017-01,2026-09,10.139,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PHL,Philippines,Demand,TWh,2017-01,2026-09,10.139,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PHL,Philippines,Coal,TWh,2017-01,2026-09,4.832,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PHL,Philippines,Gas,TWh,2017-01,2026-09,1.57,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PHL,Philippines,Solar,TWh,2017-01,2026-09,1.508,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PHL,Philippines,Wind,TWh,2017-01,2026-09,0.059,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PHL,Philippines,Hydro,TWh,2017-01,2026-09,1.206,117,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+POL,Poland,Total generation,TWh,2015-01,2026-11,14.678,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+POL,Poland,Demand,TWh,2015-01,2026-11,14.766,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+POL,Poland,Coal,TWh,2015-01,2026-11,8.671,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+POL,Poland,Gas,TWh,2015-01,2026-11,1.749,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+POL,Poland,Solar,TWh,2015-01,2026-11,0.771,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+POL,Poland,Wind,TWh,2015-01,2026-11,2.51,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+POL,Poland,Hydro,TWh,2015-01,2026-11,0.08,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+POL,Poland,Net imports,TWh,2015-01,2026-11,0.088,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PRT,Portugal,Total generation,TWh,2015-01,2026-11,3.57,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PRT,Portugal,Demand,TWh,2015-01,2026-11,4.633,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PRT,Portugal,Coal,TWh,2015-01,2026-11,0.0,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PRT,Portugal,Gas,TWh,2015-01,2026-11,0.546,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PRT,Portugal,Solar,TWh,2015-01,2026-11,0.426,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PRT,Portugal,Wind,TWh,2015-01,2026-11,1.566,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PRT,Portugal,Hydro,TWh,2015-01,2026-11,0.809,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+PRT,Portugal,Net imports,TWh,2015-01,2026-11,1.063,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+QAT,Qatar,Total generation,TWh,2018-01,2024-12,3.511,84,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+QAT,Qatar,Demand,TWh,2018-01,2024-12,3.511,84,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+QAT,Qatar,Gas,TWh,2018-01,2024-12,3.374,84,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+QAT,Qatar,Solar,TWh,2018-01,2024-12,0.137,84,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Total generation,TWh,2015-01,2026-11,4.386,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Demand,TWh,2015-01,2026-11,4.628,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Coal,TWh,2015-01,2026-11,0.404,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Gas,TWh,2015-01,2026-11,1.103,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Solar,TWh,2015-01,2026-11,0.356,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Wind,TWh,2015-01,2026-11,1.083,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Hydro,TWh,2015-01,2026-11,0.844,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Nuclear,TWh,2015-01,2026-11,0.548,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ROU,Romania,Net imports,TWh,2015-01,2026-11,0.243,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Total generation,TWh,2019-01,2026-08,86.161,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Demand,TWh,2019-01,2026-08,86.153,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Coal,TWh,2019-01,2026-08,12.474,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Gas,TWh,2019-01,2026-08,32.347,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Solar,TWh,2019-01,2026-08,0.424,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Wind,TWh,2019-01,2026-08,0.275,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Hydro,TWh,2019-01,2026-08,20.608,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Nuclear,TWh,2019-01,2026-08,19.276,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+RUS,Russia,Net imports,TWh,2019-01,2026-08,-0.008,92,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SRB,Serbia,Total generation,TWh,2016-12,2026-11,2.84,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SRB,Serbia,Demand,TWh,2016-12,2026-11,3.262,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SRB,Serbia,Coal,TWh,2016-12,2026-11,1.835,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SRB,Serbia,Gas,TWh,2016-12,2026-11,0.106,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SRB,Serbia,Solar,TWh,2016-12,2026-11,0.029,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SRB,Serbia,Wind,TWh,2017-01,2026-11,0.196,119,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SRB,Serbia,Hydro,TWh,2016-12,2026-11,0.618,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SRB,Serbia,Net imports,TWh,2016-12,2026-11,0.422,120,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SGP,Singapore,Total generation,TWh,2009-01,2026-08,5.478,212,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SGP,Singapore,Demand,TWh,2009-01,2026-08,5.526,212,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SGP,Singapore,Gas,TWh,2009-01,2026-08,5.043,212,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SGP,Singapore,Solar,TWh,2009-01,2026-08,0.301,212,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SGP,Singapore,Net imports,TWh,2022-06,2026-08,0.048,51,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Total generation,TWh,2015-01,2026-11,2.425,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Demand,TWh,2015-01,2026-11,2.418,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Coal,TWh,2015-01,2026-11,0.008,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Gas,TWh,2015-01,2026-11,0.331,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Solar,TWh,2015-01,2026-11,0.025,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Wind,TWh,2015-01,2026-11,0.0,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Hydro,TWh,2015-01,2026-11,0.15,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Nuclear,TWh,2015-01,2026-11,1.67,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVK,Slovakia,Net imports,TWh,2015-01,2026-11,-0.007,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Total generation,TWh,2016-01,2026-11,1.206,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Demand,TWh,2016-01,2026-11,1.219,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Coal,TWh,2016-01,2026-11,0.289,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Gas,TWh,2016-01,2026-11,0.116,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Solar,TWh,2016-01,2026-11,0.046,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Wind,TWh,2016-01,2026-11,0.001,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Hydro,TWh,2016-01,2026-11,0.243,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Nuclear,TWh,2016-01,2026-11,0.49,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SVN,Slovenia,Net imports,TWh,2016-01,2026-11,0.013,131,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Total generation,TWh,2018-01,2026-08,18.816,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Demand,TWh,2018-01,2026-08,19.115,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Coal,TWh,2018-01,2026-08,15.958,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Gas,TWh,2018-01,2026-08,0.0,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Solar,TWh,2018-01,2026-08,1.369,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Wind,TWh,2018-01,2026-08,0.892,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Hydro,TWh,2018-01,2026-08,0.066,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Nuclear,TWh,2018-01,2026-08,0.389,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ZAF,South Africa,Net imports,TWh,2018-01,2026-08,0.299,104,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KOR,South Korea,Total generation,TWh,2019-01,2026-09,47.529,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KOR,South Korea,Demand,TWh,2019-01,2026-09,47.529,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KOR,South Korea,Coal,TWh,2019-01,2026-09,16.334,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KOR,South Korea,Gas,TWh,2019-01,2026-09,10.034,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KOR,South Korea,Solar,TWh,2019-01,2026-09,4.072,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KOR,South Korea,Wind,TWh,2019-01,2026-09,0.214,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KOR,South Korea,Hydro,TWh,2019-01,2026-09,0.211,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+KOR,South Korea,Nuclear,TWh,2019-01,2026-09,15.086,93,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Total generation,TWh,2015-01,2026-11,21.394,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Demand,TWh,2015-01,2026-11,19.924,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Coal,TWh,2015-01,2026-11,0.057,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Gas,TWh,2015-01,2026-11,4.94,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Solar,TWh,2015-01,2026-11,3.226,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Wind,TWh,2015-01,2026-11,6.575,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Hydro,TWh,2015-01,2026-11,1.735,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Nuclear,TWh,2015-01,2026-11,4.321,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+ESP,Spain,Net imports,TWh,2015-01,2026-11,-1.47,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LKA,Sri Lanka,Total generation,TWh,2015-01,2025-12,1.442,132,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LKA,Sri Lanka,Demand,TWh,2015-01,2025-12,1.442,132,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LKA,Sri Lanka,Coal,TWh,2015-01,2025-12,0.208,132,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LKA,Sri Lanka,Solar,TWh,2015-01,2025-12,0.22,132,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LKA,Sri Lanka,Wind,TWh,2015-01,2025-12,0.086,132,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+LKA,Sri Lanka,Hydro,TWh,2015-01,2025-12,0.686,132,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SWE,Sweden,Total generation,TWh,2015-01,2026-11,14.028,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SWE,Sweden,Demand,TWh,2015-01,2026-11,11.871,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SWE,Sweden,Gas,TWh,2021-12,2026-11,0.002,60,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SWE,Sweden,Solar,TWh,2015-01,2026-11,0.05,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SWE,Sweden,Wind,TWh,2015-01,2026-11,4.654,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SWE,Sweden,Hydro,TWh,2015-01,2026-11,5.622,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SWE,Sweden,Nuclear,TWh,2015-01,2026-11,2.633,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+SWE,Sweden,Net imports,TWh,2015-01,2026-11,-2.157,143,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHE,Switzerland,Total generation,TWh,2015-01,2026-05,5.702,137,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHE,Switzerland,Demand,TWh,2015-01,2026-05,5.383,137,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHE,Switzerland,Solar,TWh,2015-01,2026-05,1.341,137,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHE,Switzerland,Wind,TWh,2015-01,2026-05,0.01,137,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHE,Switzerland,Hydro,TWh,2015-01,2026-05,2.966,137,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHE,Switzerland,Nuclear,TWh,2015-01,2026-05,1.144,137,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+CHE,Switzerland,Net imports,TWh,2015-01,2026-05,-0.319,137,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TWN,Taiwan,Total generation,TWh,2000-01,2026-10,24.966,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TWN,Taiwan,Demand,TWh,2000-01,2026-10,24.966,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TWN,Taiwan,Coal,TWh,2000-01,2026-10,8.632,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TWN,Taiwan,Gas,TWh,2000-01,2026-10,12.37,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TWN,Taiwan,Solar,TWh,2000-01,2026-10,1.621,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TWN,Taiwan,Wind,TWh,2000-01,2026-10,1.383,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TWN,Taiwan,Hydro,TWh,2000-01,2026-10,0.382,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TWN,Taiwan,Nuclear,TWh,2000-01,2026-10,0.0,322,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Total generation,TWh,2019-01,2026-06,2.381,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Demand,TWh,2019-01,2026-06,2.034,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Coal,TWh,2019-01,2026-06,0.097,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Gas,TWh,2019-01,2026-06,0.019,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Solar,TWh,2019-01,2026-06,0.008,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Wind,TWh,2019-01,2026-06,0.0,84,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Hydro,TWh,2019-01,2026-06,2.257,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Nuclear,TWh,2019-01,2026-06,0.0,90,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TJK,Tajikistan,Net imports,TWh,2019-01,2026-06,-0.347,81,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+THA,Thailand,Total generation,TWh,2019-01,2026-07,16.744,91,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+THA,Thailand,Demand,TWh,2019-01,2026-07,20.61,91,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+THA,Thailand,Coal,TWh,2019-01,2026-07,2.134,91,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+THA,Thailand,Gas,TWh,2019-01,2026-07,11.793,91,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+THA,Thailand,Solar,TWh,2019-01,2026-07,0.908,91,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+THA,Thailand,Wind,TWh,2019-01,2026-07,0.435,91,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+THA,Thailand,Hydro,TWh,2019-01,2026-07,0.599,91,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+THA,Thailand,Net imports,TWh,2019-01,2026-07,3.866,91,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUN,Tunisia,Total generation,TWh,2020-01,2026-06,1.967,78,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUN,Tunisia,Demand,TWh,2020-01,2026-06,1.967,78,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUN,Tunisia,Gas,TWh,2020-01,2026-06,1.797,78,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUN,Tunisia,Solar,TWh,2020-01,2026-06,0.16,78,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUN,Tunisia,Wind,TWh,2020-01,2026-06,0.008,78,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUN,Tunisia,Hydro,TWh,2020-01,2026-06,0.002,78,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUR,Türkiye,Total generation,TWh,2018-01,2026-10,28.516,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUR,Türkiye,Demand,TWh,2018-01,2026-10,28.181,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUR,Türkiye,Coal,TWh,2018-01,2026-10,9.592,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUR,Türkiye,Gas,TWh,2018-01,2026-10,3.364,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUR,Türkiye,Solar,TWh,2018-01,2026-10,3.085,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUR,Türkiye,Wind,TWh,2018-01,2026-10,3.136,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUR,Türkiye,Hydro,TWh,2018-01,2026-10,7.568,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+TUR,Türkiye,Net imports,TWh,2018-01,2026-10,-0.334,106,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+UKR,Ukraine,Total generation,TWh,2014-01,2022-09,7.611,105,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+UKR,Ukraine,Demand,TWh,2014-01,2022-09,7.354,105,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+UKR,Ukraine,Coal,TWh,2014-01,2022-09,2.049,105,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+UKR,Ukraine,Gas,TWh,2014-01,2022-09,0.259,105,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+UKR,Ukraine,Wind,TWh,2014-01,2022-09,0.479,105,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+UKR,Ukraine,Hydro,TWh,2014-01,2022-09,0.474,105,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+UKR,Ukraine,Nuclear,TWh,2014-01,2022-09,4.349,105,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+UKR,Ukraine,Net imports,TWh,2014-01,2022-09,-0.257,105,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Total generation,TWh,2015-01,2026-10,24.641,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Demand,TWh,2015-01,2026-10,25.896,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Coal,TWh,2015-01,2026-10,0.0,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Gas,TWh,2015-01,2026-10,6.363,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Solar,TWh,2015-01,2026-10,1.326,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Wind,TWh,2015-01,2026-10,8.603,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Hydro,TWh,2015-01,2026-10,0.647,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Nuclear,TWh,2015-01,2026-10,3.38,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+GBR,United Kingdom,Net imports,TWh,2015-01,2026-10,1.255,142,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Total generation,TWh,2001-01,2026-10,354.358,310,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Demand,TWh,2001-01,2026-10,355.175,310,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Coal,TWh,2001-01,2026-10,51.251,310,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Gas,TWh,2001-01,2026-10,148.781,310,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Solar,TWh,2003-01,2026-10,36.285,286,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Wind,TWh,2001-01,2026-10,36.825,310,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Hydro,TWh,2001-01,2026-10,14.293,310,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Nuclear,TWh,2001-01,2026-10,60.04,310,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+USA,United States,Net imports,TWh,2001-01,2026-10,0.817,310,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+URY,Uruguay,Total generation,TWh,2019-01,2026-11,1.129,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+URY,Uruguay,Demand,TWh,2019-01,2026-11,0.993,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+URY,Uruguay,Solar,TWh,2019-01,2026-11,0.058,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+URY,Uruguay,Wind,TWh,2019-01,2026-11,0.303,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+URY,Uruguay,Hydro,TWh,2019-01,2026-11,0.597,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+URY,Uruguay,Net imports,TWh,2019-01,2026-11,-0.136,95,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+VNM,Vietnam,Total generation,TWh,2019-01,2026-10,30.453,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+VNM,Vietnam,Demand,TWh,2019-01,2026-10,32.015,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+VNM,Vietnam,Coal,TWh,2019-01,2026-10,15.199,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+VNM,Vietnam,Gas,TWh,2019-01,2026-10,2.799,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+VNM,Vietnam,Solar,TWh,2019-01,2026-10,2.933,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+VNM,Vietnam,Wind,TWh,2019-01,2026-10,1.234,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+VNM,Vietnam,Hydro,TWh,2019-01,2026-10,8.162,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv
+VNM,Vietnam,Net imports,TWh,2019-01,2026-10,1.562,94,https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_monthly_global.csv

@@ -1,0 +1,572 @@
+iso2,iso3,country,flow,label,unit,first_month,latest_month,latest_value,assessment_code,non_null_months,source_url
+AL,ALB,Albania,INDPROD,Natural gas production,million cubic metres,2015-01,2026-07,0.150,3,139,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AL,ALB,Albania,TOTIMPSB,Natural gas imports,million cubic metres,2026-01,2026-07,840.181,3,7,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AL,ALB,Albania,TOTEXPSB,Natural gas exports,million cubic metres,2026-01,2026-07,836.152,3,7,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AL,ALB,Albania,IMPLNG,LNG imports,million cubic metres,2026-01,2026-07,0.000,3,7,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AL,ALB,Albania,EXPLNG,LNG exports,million cubic metres,2026-01,2026-07,0.000,3,7,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AL,ALB,Albania,TOTDEMO,Observed gross inland deliveries,million cubic metres,2015-01,2026-07,4.179,3,139,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DZ,DZA,Algeria,INDPROD,Natural gas production,million cubic metres,2014-01,2026-09,7115.283,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DZ,DZA,Algeria,TOTIMPSB,Natural gas imports,million cubic metres,2014-01,2026-09,0.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DZ,DZA,Algeria,TOTEXPSB,Natural gas exports,million cubic metres,2014-01,2026-09,3080.427,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DZ,DZA,Algeria,IMPLNG,LNG imports,million cubic metres,2014-01,2026-09,0.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DZ,DZA,Algeria,EXPLNG,LNG exports,million cubic metres,2014-01,2026-09,880.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DZ,DZA,Algeria,TOTDEMO,Observed gross inland deliveries,million cubic metres,2014-01,2026-09,3771.892,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AO,AGO,Angola,EXPLNG,LNG exports,million cubic metres,2017-04,2017-04,136.000,3,1,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AR,ARG,Argentina,INDPROD,Natural gas production,million cubic metres,2009-01,2026-07,4901.682,2,124,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AR,ARG,Argentina,TOTIMPSB,Natural gas imports,million cubic metres,2009-01,2017-09,1138.000,1,105,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AR,ARG,Argentina,TOTEXPSB,Natural gas exports,million cubic metres,2009-01,2026-05,547.328,2,121,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AR,ARG,Argentina,IMPLNG,LNG imports,million cubic metres,2009-01,2017-09,0.000,1,98,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AR,ARG,Argentina,EXPLNG,LNG exports,million cubic metres,2009-01,2016-06,0.000,2,90,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AR,ARG,Argentina,TOTDEMO,Observed gross inland deliveries,million cubic metres,2009-01,2017-09,2741.000,1,99,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AR,ARG,Argentina,CLOSTLV,Closing gas stocks,million cubic metres,2013-01,2016-07,0.000,2,43,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AM,ARM,Armenia,TOTIMPSB,Natural gas imports,million cubic metres,2014-10,2026-09,135.000,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AM,ARM,Armenia,TOTEXPSB,Natural gas exports,million cubic metres,2014-10,2026-09,0.000,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AM,ARM,Armenia,IMPLNG,LNG imports,million cubic metres,2014-10,2026-09,0.000,1,143,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AM,ARM,Armenia,EXPLNG,LNG exports,million cubic metres,2014-10,2026-09,0.000,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AU,AUS,Australia,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,12882.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AU,AUS,Australia,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AU,AUS,Australia,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,9462.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AU,AUS,Australia,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AU,AUS,Australia,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,9462.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AU,AUS,Australia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,3420.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AT,AUT,Austria,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,51.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AT,AUT,Austria,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,934.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AT,AUT,Austria,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,487.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AT,AUT,Austria,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AT,AUT,Austria,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AT,AUT,Austria,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,366.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AT,AUT,Austria,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,6280.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AZ,AZE,Azerbaijan,INDPROD,Natural gas production,million cubic metres,2010-12,2026-08,2832.600,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AZ,AZE,Azerbaijan,TOTIMPSB,Natural gas imports,million cubic metres,2010-12,2026-08,21.800,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AZ,AZE,Azerbaijan,TOTEXPSB,Natural gas exports,million cubic metres,2010-12,2026-08,1944.600,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AZ,AZE,Azerbaijan,IMPLNG,LNG imports,million cubic metres,2010-12,2026-08,0.000,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AZ,AZE,Azerbaijan,EXPLNG,LNG exports,million cubic metres,2010-12,2026-08,0.000,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AZ,AZE,Azerbaijan,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-12,2026-08,605.600,1,172,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AZ,AZE,Azerbaijan,CLOSTLV,Closing gas stocks,million cubic metres,2010-12,2026-08,2471.700,1,174,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BH,BHR,Bahrain,INDPROD,Natural gas production,million cubic metres,2016-09,2026-08,1998.543,1,120,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BH,BHR,Bahrain,TOTIMPSB,Natural gas imports,million cubic metres,2016-09,2026-08,0.000,1,120,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BH,BHR,Bahrain,TOTEXPSB,Natural gas exports,million cubic metres,2016-09,2026-08,0.000,1,120,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BH,BHR,Bahrain,IMPLNG,LNG imports,million cubic metres,2016-09,2026-08,0.000,1,120,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BH,BHR,Bahrain,EXPLNG,LNG exports,million cubic metres,2016-09,2026-08,0.000,1,120,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BH,BHR,Bahrain,TOTDEMO,Observed gross inland deliveries,million cubic metres,2016-09,2026-08,1998.543,1,120,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BH,BHR,Bahrain,CLOSTLV,Closing gas stocks,million cubic metres,2016-09,2026-08,0.000,1,118,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BD,BGD,Bangladesh,INDPROD,Natural gas production,million cubic metres,2011-01,2014-03,2017.000,1,39,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BD,BGD,Bangladesh,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2014-03,0.000,1,39,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BD,BGD,Bangladesh,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2014-03,0.000,1,39,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BD,BGD,Bangladesh,IMPLNG,LNG imports,million cubic metres,2011-01,2014-03,0.000,1,39,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BD,BGD,Bangladesh,EXPLNG,LNG exports,million cubic metres,2011-01,2014-03,0.000,1,39,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BD,BGD,Bangladesh,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2014-03,2017.000,1,39,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BD,BGD,Bangladesh,CLOSTLV,Closing gas stocks,million cubic metres,2011-01,2014-03,0.000,1,39,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BB,BRB,Barbados,INDPROD,Natural gas production,million cubic metres,2011-01,2026-06,0.421,1,66,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BB,BRB,Barbados,IMPLNG,LNG imports,million cubic metres,2025-01,2026-06,0.000,2,18,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BB,BRB,Barbados,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2012-12,1.000,1,24,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BB,BRB,Barbados,CLOSTLV,Closing gas stocks,million cubic metres,2015-01,2016-06,0.000,1,12,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BY,BLR,Belarus,INDPROD,Natural gas production,million cubic metres,2012-01,2022-03,15.000,1,123,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BY,BLR,Belarus,TOTIMPSB,Natural gas imports,million cubic metres,2012-01,2022-03,1774.000,1,123,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BY,BLR,Belarus,TOTEXPSB,Natural gas exports,million cubic metres,2012-01,2022-03,0.000,1,123,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BY,BLR,Belarus,IMPLNG,LNG imports,million cubic metres,2012-01,2022-03,0.000,1,123,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BY,BLR,Belarus,EXPLNG,LNG exports,million cubic metres,2012-01,2022-03,0.000,1,123,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BY,BLR,Belarus,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-01,2022-03,1832.000,1,123,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BE,BEL,Belgium,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,1.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BE,BEL,Belgium,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,2630.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BE,BEL,Belgium,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,1877.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BE,BEL,Belgium,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,439.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BE,BEL,Belgium,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,33.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BE,BEL,Belgium,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,779.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BE,BEL,Belgium,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,516.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BZ,BLZ,Belize,INDPROD,Natural gas production,million cubic metres,2011-01,2014-12,0.000,1,30,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BZ,BLZ,Belize,TOTEXPSB,Natural gas exports,million cubic metres,2014-12,2014-12,0.000,1,1,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BO,BOL,Bolivia,INDPROD,Natural gas production,million cubic metres,2011-01,2026-08,792.756,1,188,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BO,BOL,Bolivia,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2026-08,0.000,1,188,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BO,BOL,Bolivia,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2026-08,342.850,1,188,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BO,BOL,Bolivia,IMPLNG,LNG imports,million cubic metres,2011-01,2026-08,0.000,1,188,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BO,BOL,Bolivia,EXPLNG,LNG exports,million cubic metres,2011-01,2026-08,0.000,1,188,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BO,BOL,Bolivia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2026-08,460.357,1,188,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BR,BRA,Brazil,INDPROD,Natural gas production,million cubic metres,2011-02,2026-07,6663.999,2,51,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BR,BRA,Brazil,TOTIMPSB,Natural gas imports,million cubic metres,2011-02,2026-07,583.071,1,50,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BR,BRA,Brazil,IMPLNG,LNG imports,million cubic metres,2011-02,2011-03,0.000,1,2,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BR,BRA,Brazil,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-02,2015-12,2171.000,1,9,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BN,BRN,Brunei,INDPROD,Natural gas production,million cubic metres,2009-01,2026-09,827.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BN,BRN,Brunei,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,0.000,3,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BN,BRN,Brunei,TOTEXPSB,Natural gas exports,million cubic metres,2009-01,2026-09,451.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BN,BRN,Brunei,IMPLNG,LNG imports,million cubic metres,2009-01,2026-08,0.000,3,212,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BN,BRN,Brunei,EXPLNG,LNG exports,million cubic metres,2009-01,2026-08,559.000,3,212,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BN,BRN,Brunei,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-01,2026-09,279.000,3,177,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BN,BRN,Brunei,CLOSTLV,Closing gas stocks,million cubic metres,2012-01,2026-09,74.000,3,177,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BG,BGR,Bulgaria,INDPROD,Natural gas production,million cubic metres,2014-01,2026-09,0.536,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BG,BGR,Bulgaria,TOTIMPSB,Natural gas imports,million cubic metres,2014-01,2026-09,1559.897,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BG,BGR,Bulgaria,TOTEXPSB,Natural gas exports,million cubic metres,2014-01,2026-09,1289.674,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BG,BGR,Bulgaria,IMPLNG,LNG imports,million cubic metres,2020-01,2026-09,0.000,1,81,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BG,BGR,Bulgaria,EXPLNG,LNG exports,million cubic metres,2020-01,2026-09,0.000,1,81,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BG,BGR,Bulgaria,TOTDEMO,Observed gross inland deliveries,million cubic metres,2014-01,2026-09,164.099,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+BG,BGR,Bulgaria,CLOSTLV,Closing gas stocks,million cubic metres,2014-01,2026-09,500.243,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CA,CAN,Canada,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,18983.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CA,CAN,Canada,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,2287.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CA,CAN,Canada,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,8492.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CA,CAN,Canada,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,15.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CA,CAN,Canada,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,1210.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CA,CAN,Canada,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,12779.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CA,CAN,Canada,CLOSTLV,Closing gas stocks,million cubic metres,2016-01,2026-09,28081.000,2,129,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CL,CHL,Chile,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,114.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CL,CHL,Chile,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,282.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CL,CHL,Chile,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CL,CHL,Chile,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,95.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CL,CHL,Chile,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CL,CHL,Chile,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,351.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CL,CHL,Chile,CLOSTLV,Closing gas stocks,million cubic metres,2013-01,2026-09,104.000,1,165,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CN,CHN,China,INDPROD,Natural gas production,million cubic metres,2009-01,2026-08,24120.000,3,212,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CN,CHN,China,TOTIMPSB,Natural gas imports,million cubic metres,2009-12,2026-08,14458.000,3,191,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CN,CHN,China,TOTEXPSB,Natural gas exports,million cubic metres,2009-12,2026-08,709.000,3,131,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CN,CHN,China,IMPLNG,LNG imports,million cubic metres,2009-12,2026-08,7224.000,3,161,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CN,CHN,China,EXPLNG,LNG exports,million cubic metres,2009-12,2026-08,267.000,3,149,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CO,COL,Colombia,INDPROD,Natural gas production,million cubic metres,2012-01,2026-07,962.093,2,91,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CO,COL,Colombia,TOTIMPSB,Natural gas imports,million cubic metres,2014-01,2015-07,0.000,1,17,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CO,COL,Colombia,TOTEXPSB,Natural gas exports,million cubic metres,2012-01,2015-07,0.000,2,41,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CO,COL,Colombia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-01,2017-04,455.000,1,59,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CO,COL,Colombia,CLOSTLV,Closing gas stocks,million cubic metres,2014-01,2015-08,0.000,1,6,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HR,HRV,Croatia,INDPROD,Natural gas production,million cubic metres,2014-01,2026-09,41.800,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HR,HRV,Croatia,TOTIMPSB,Natural gas imports,million cubic metres,2014-01,2026-09,186.900,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HR,HRV,Croatia,TOTEXPSB,Natural gas exports,million cubic metres,2014-01,2026-09,107.820,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HR,HRV,Croatia,IMPLNG,LNG imports,million cubic metres,2020-01,2026-09,186.900,1,81,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HR,HRV,Croatia,EXPLNG,LNG exports,million cubic metres,2020-01,2026-09,0.320,1,81,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HR,HRV,Croatia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2014-01,2026-09,116.180,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HR,HRV,Croatia,CLOSTLV,Closing gas stocks,million cubic metres,2014-01,2026-09,385.300,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CZ,CZE,Czechia,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,15.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CZ,CZE,Czechia,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,612.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CZ,CZE,Czechia,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,19.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CZ,CZE,Czechia,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CZ,CZE,Czechia,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CZ,CZE,Czechia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,348.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CZ,CZE,Czechia,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,2452.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DK,DNK,Denmark,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,293.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DK,DNK,Denmark,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,372.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DK,DNK,Denmark,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,593.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DK,DNK,Denmark,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DK,DNK,Denmark,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DK,DNK,Denmark,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,135.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DK,DNK,Denmark,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,608.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DO,DOM,Dominican Republic,INDPROD,Natural gas production,million cubic metres,2013-01,2016-08,0.000,2,44,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DO,DOM,Dominican Republic,TOTIMPSB,Natural gas imports,million cubic metres,2013-01,2016-08,0.000,2,44,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DO,DOM,Dominican Republic,TOTEXPSB,Natural gas exports,million cubic metres,2013-01,2016-08,0.000,2,44,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DO,DOM,Dominican Republic,IMPLNG,LNG imports,million cubic metres,2009-01,2026-03,0.000,2,188,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DO,DOM,Dominican Republic,EXPLNG,LNG exports,million cubic metres,2016-02,2020-05,0.000,1,36,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DO,DOM,Dominican Republic,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-08,2016-08,0.000,2,61,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DO,DOM,Dominican Republic,CLOSTLV,Closing gas stocks,million cubic metres,2010-08,2016-08,0.000,2,61,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EC,ECU,Ecuador,INDPROD,Natural gas production,million cubic metres,2012-05,2019-12,24.000,3,85,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EC,ECU,Ecuador,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-05,2019-12,24.000,3,85,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EG,EGY,Egypt,INDPROD,Natural gas production,million cubic metres,2011-01,2026-09,3085.200,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EG,EGY,Egypt,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2026-09,2756.000,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EG,EGY,Egypt,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2026-09,29.700,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EG,EGY,Egypt,IMPLNG,LNG imports,million cubic metres,2011-01,2026-09,1673.000,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EG,EGY,Egypt,EXPLNG,LNG exports,million cubic metres,2011-01,2026-09,0.000,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EG,EGY,Egypt,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2026-09,5797.750,1,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GQ,GNQ,Equatorial Guinea,INDPROD,Natural gas production,million cubic metres,2011-01,2023-12,648.540,1,156,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GQ,GNQ,Equatorial Guinea,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2023-12,0.000,1,156,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GQ,GNQ,Equatorial Guinea,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2023-12,533.520,1,156,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GQ,GNQ,Equatorial Guinea,IMPLNG,LNG imports,million cubic metres,2011-01,2023-12,0.000,1,156,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GQ,GNQ,Equatorial Guinea,EXPLNG,LNG exports,million cubic metres,2011-01,2023-12,534.000,1,156,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GQ,GNQ,Equatorial Guinea,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2023-12,146.170,1,156,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EE,EST,Estonia,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EE,EST,Estonia,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,50.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EE,EST,Estonia,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,38.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EE,EST,Estonia,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EE,EST,Estonia,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EE,EST,Estonia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,12.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+EE,EST,Estonia,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FI,FIN,Finland,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FI,FIN,Finland,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,62.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FI,FIN,Finland,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,10.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FI,FIN,Finland,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,24.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FI,FIN,Finland,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,10.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FI,FIN,Finland,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,79.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FI,FIN,Finland,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,46.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FR,FRA,France,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,1.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FR,FRA,France,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,3589.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FR,FRA,France,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,980.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FR,FRA,France,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,2185.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FR,FRA,France,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FR,FRA,France,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,1282.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+FR,FRA,France,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,9342.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GA,GAB,Gabon,INDPROD,Natural gas production,million cubic metres,2016-01,2023-12,36.000,3,77,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GE,GEO,Georgia,INDPROD,Natural gas production,million cubic metres,2012-01,2026-08,0.980,1,176,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GE,GEO,Georgia,TOTIMPSB,Natural gas imports,million cubic metres,2012-01,2026-08,182.030,1,170,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GE,GEO,Georgia,TOTEXPSB,Natural gas exports,million cubic metres,2015-01,2026-08,0.000,1,140,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GE,GEO,Georgia,IMPLNG,LNG imports,million cubic metres,2013-01,2026-08,0.000,1,164,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GE,GEO,Georgia,EXPLNG,LNG exports,million cubic metres,2015-01,2026-08,0.000,1,140,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GE,GEO,Georgia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2015-01,2026-08,183.010,1,140,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GE,GEO,Georgia,CLOSTLV,Closing gas stocks,million cubic metres,2015-01,2020-03,0.000,1,63,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DE,DEU,Germany,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,204.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DE,DEU,Germany,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,6582.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DE,DEU,Germany,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,1873.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DE,DEU,Germany,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,737.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DE,DEU,Germany,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DE,DEU,Germany,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,3799.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+DE,DEU,Germany,CLOSTLV,Closing gas stocks,million cubic metres,2013-01,2026-09,12902.000,1,165,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GR,GRC,Greece,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GR,GRC,Greece,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,1246.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GR,GRC,Greece,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,942.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GR,GRC,Greece,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,100.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GR,GRC,Greece,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GR,GRC,Greece,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,395.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GR,GRC,Greece,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,98.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GT,GTM,Guatemala,INDPROD,Natural gas production,million cubic metres,2023-01,2025-06,4.194,2,26,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GT,GTM,Guatemala,TOTEXPSB,Natural gas exports,million cubic metres,2024-09,2024-09,3.923,2,1,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HK,HKG,Hong Kong SAR,INDPROD,Natural gas production,million cubic metres,2009-01,2026-09,0.000,3,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HK,HKG,Hong Kong SAR,TOTIMPSB,Natural gas imports,million cubic metres,2009-01,2026-09,440.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HK,HKG,Hong Kong SAR,TOTEXPSB,Natural gas exports,million cubic metres,2009-01,2026-09,0.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HK,HKG,Hong Kong SAR,IMPLNG,LNG imports,million cubic metres,2009-01,2026-08,182.000,3,123,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HK,HKG,Hong Kong SAR,EXPLNG,LNG exports,million cubic metres,2009-01,2026-08,0.000,3,123,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HK,HKG,Hong Kong SAR,TOTDEMO,Observed gross inland deliveries,million cubic metres,2019-02,2026-09,469.000,3,92,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HK,HKG,Hong Kong SAR,CLOSTLV,Closing gas stocks,million cubic metres,2009-01,2026-09,22.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HU,HUN,Hungary,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,125.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HU,HUN,Hungary,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,891.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HU,HUN,Hungary,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,251.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HU,HUN,Hungary,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HU,HUN,Hungary,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HU,HUN,Hungary,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,352.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+HU,HUN,Hungary,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,4703.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IN,IND,India,INDPROD,Natural gas production,million cubic metres,2013-01,2026-03,2893.190,1,159,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IN,IND,India,TOTIMPSB,Natural gas imports,million cubic metres,2013-01,2026-03,2888.260,1,159,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IN,IND,India,TOTEXPSB,Natural gas exports,million cubic metres,2013-01,2026-03,0.000,1,159,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IN,IND,India,IMPLNG,LNG imports,million cubic metres,2013-01,2026-03,2888.260,1,159,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IN,IND,India,EXPLNG,LNG exports,million cubic metres,2013-01,2026-03,0.000,1,159,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IN,IND,India,TOTDEMO,Observed gross inland deliveries,million cubic metres,2013-01,2026-03,4810.100,1,159,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IN,IND,India,CLOSTLV,Closing gas stocks,million cubic metres,2024-09,2024-09,278.540,1,1,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ID,IDN,Indonesia,INDPROD,Natural gas production,million cubic metres,2009-01,2026-09,4905.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ID,IDN,Indonesia,TOTIMPSB,Natural gas imports,million cubic metres,2012-01,2026-09,0.000,3,177,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ID,IDN,Indonesia,TOTEXPSB,Natural gas exports,million cubic metres,2009-01,2026-09,1259.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ID,IDN,Indonesia,IMPLNG,LNG imports,million cubic metres,2021-07,2023-05,0.000,3,6,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ID,IDN,Indonesia,EXPLNG,LNG exports,million cubic metres,2021-07,2026-08,2.000,3,59,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ID,IDN,Indonesia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2009-01,2026-09,3645.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ID,IDN,Indonesia,CLOSTLV,Closing gas stocks,million cubic metres,2013-01,2026-09,0.000,3,165,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IR,IRN,Iran,INDPROD,Natural gas production,million cubic metres,2011-01,2018-07,0.000,2,91,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IR,IRN,Iran,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2018-07,496.000,2,91,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IR,IRN,Iran,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2018-07,1193.500,2,91,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IR,IRN,Iran,IMPLNG,LNG imports,million cubic metres,2011-01,2018-07,0.000,2,91,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IR,IRN,Iran,EXPLNG,LNG exports,million cubic metres,2011-01,2018-07,0.000,2,91,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IR,IRN,Iran,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2018-07,16016.770,2,91,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IQ,IRQ,Iraq,INDPROD,Natural gas production,million cubic metres,2012-05,2026-06,1736.000,3,160,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IE,IRL,Ireland,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,8.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IE,IRL,Ireland,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,324.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IE,IRL,Ireland,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IE,IRL,Ireland,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IE,IRL,Ireland,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IE,IRL,Ireland,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,332.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IE,IRL,Ireland,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IT,ITA,Italy,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,268.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IT,ITA,Italy,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,4720.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IT,ITA,Italy,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,21.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IT,ITA,Italy,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,1714.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IT,ITA,Italy,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IT,ITA,Italy,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,4167.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+IT,ITA,Italy,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,16905.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+JP,JPN,Japan,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,125.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+JP,JPN,Japan,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,6411.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+JP,JPN,Japan,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+JP,JPN,Japan,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,6411.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+JP,JPN,Japan,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+JP,JPN,Japan,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,6129.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+JP,JPN,Japan,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,7092.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KZ,KAZ,Kazakhstan,INDPROD,Natural gas production,million cubic metres,2016-01,2026-08,4050.200,3,128,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KZ,KAZ,Kazakhstan,TOTIMPSB,Natural gas imports,million cubic metres,2016-01,2026-08,814.644,3,126,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KZ,KAZ,Kazakhstan,TOTEXPSB,Natural gas exports,million cubic metres,2016-01,2026-08,221.403,3,128,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KZ,KAZ,Kazakhstan,IMPLNG,LNG imports,million cubic metres,2019-01,2026-08,0.000,3,80,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KZ,KAZ,Kazakhstan,EXPLNG,LNG exports,million cubic metres,2019-01,2026-08,0.000,3,82,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KW,KWT,Kuwait,INDPROD,Natural gas production,million cubic metres,2012-07,2026-09,1189.000,3,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KW,KWT,Kuwait,IMPLNG,LNG imports,million cubic metres,2012-07,2026-09,1084.000,3,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KW,KWT,Kuwait,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-07,2026-09,911.000,3,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LV,LVA,Latvia,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LV,LVA,Latvia,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,157.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LV,LVA,Latvia,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,50.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LV,LVA,Latvia,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LV,LVA,Latvia,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LV,LVA,Latvia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,21.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LV,LVA,Latvia,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,948.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LY,LBY,Libya,INDPROD,Natural gas production,million cubic metres,2012-01,2023-12,1079.811,1,142,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LY,LBY,Libya,TOTIMPSB,Natural gas imports,million cubic metres,2012-01,2023-12,0.000,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LY,LBY,Libya,TOTEXPSB,Natural gas exports,million cubic metres,2012-01,2023-12,159.725,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LY,LBY,Libya,IMPLNG,LNG imports,million cubic metres,2012-01,2023-12,0.000,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LY,LBY,Libya,EXPLNG,LNG exports,million cubic metres,2012-01,2023-12,0.000,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LY,LBY,Libya,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-01,2023-12,920.086,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LT,LTU,Lithuania,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LT,LTU,Lithuania,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,413.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LT,LTU,Lithuania,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,294.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LT,LTU,Lithuania,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,278.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LT,LTU,Lithuania,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LT,LTU,Lithuania,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,52.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LT,LTU,Lithuania,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,149.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LU,LUX,Luxembourg,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LU,LUX,Luxembourg,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,28.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LU,LUX,Luxembourg,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LU,LUX,Luxembourg,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LU,LUX,Luxembourg,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LU,LUX,Luxembourg,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,28.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+LU,LUX,Luxembourg,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MY,MYS,Malaysia,INDPROD,Natural gas production,million cubic metres,2009-01,2026-09,6022.000,3,205,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MY,MYS,Malaysia,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2026-09,0.000,3,160,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MY,MYS,Malaysia,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2026-09,0.000,3,161,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MY,MYS,Malaysia,IMPLNG,LNG imports,million cubic metres,2021-07,2026-06,334.000,3,56,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MY,MYS,Malaysia,EXPLNG,LNG exports,million cubic metres,2021-07,2026-06,3783.000,3,56,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MY,MYS,Malaysia,CLOSTLV,Closing gas stocks,million cubic metres,2009-01,2012-12,0.000,3,22,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MT,MLT,Malta,INDPROD,Natural gas production,million cubic metres,2014-01,2026-09,0.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MT,MLT,Malta,TOTIMPSB,Natural gas imports,million cubic metres,2014-01,2026-09,10.471,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MT,MLT,Malta,TOTEXPSB,Natural gas exports,million cubic metres,2014-01,2026-09,0.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MT,MLT,Malta,IMPLNG,LNG imports,million cubic metres,2020-01,2026-09,10.471,1,81,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MT,MLT,Malta,EXPLNG,LNG exports,million cubic metres,2020-01,2026-09,0.000,1,81,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MT,MLT,Malta,TOTDEMO,Observed gross inland deliveries,million cubic metres,2014-01,2026-09,35.993,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MT,MLT,Malta,CLOSTLV,Closing gas stocks,million cubic metres,2014-01,2026-09,23.238,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MX,MEX,Mexico,INDPROD,Natural gas production,million cubic metres,2010-01,2026-08,2460.000,3,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MX,MEX,Mexico,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-08,905.000,3,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MX,MEX,Mexico,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-08,1.000,3,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MX,MEX,Mexico,IMPLNG,LNG imports,million cubic metres,2010-01,2026-08,0.000,3,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MX,MEX,Mexico,EXPLNG,LNG exports,million cubic metres,2010-01,2026-08,0.000,3,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MX,MEX,Mexico,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-08,3364.000,3,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MD,MDA,Moldova,INDPROD,Natural gas production,million cubic metres,2015-01,2026-03,0.000,1,79,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MD,MDA,Moldova,TOTIMPSB,Natural gas imports,million cubic metres,2015-01,2026-08,22.182,1,140,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MD,MDA,Moldova,TOTEXPSB,Natural gas exports,million cubic metres,2015-01,2026-03,0.000,1,79,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MD,MDA,Moldova,IMPLNG,LNG imports,million cubic metres,2015-01,2026-03,0.000,1,79,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MD,MDA,Moldova,EXPLNG,LNG exports,million cubic metres,2015-01,2026-03,0.000,1,79,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MD,MDA,Moldova,TOTDEMO,Observed gross inland deliveries,million cubic metres,2015-01,2026-08,21.963,1,140,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MD,MDA,Moldova,CLOSTLV,Closing gas stocks,million cubic metres,2015-01,2026-08,23.250,1,140,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MA,MAR,Morocco,INDPROD,Natural gas production,million cubic metres,2014-01,2025-12,2.048,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MA,MAR,Morocco,TOTIMPSB,Natural gas imports,million cubic metres,2014-01,2025-12,80.542,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MA,MAR,Morocco,TOTEXPSB,Natural gas exports,million cubic metres,2019-01,2025-12,0.000,1,84,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MA,MAR,Morocco,IMPLNG,LNG imports,million cubic metres,2014-01,2025-12,0.000,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MA,MAR,Morocco,EXPLNG,LNG exports,million cubic metres,2019-01,2025-12,0.000,1,84,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MA,MAR,Morocco,TOTDEMO,Observed gross inland deliveries,million cubic metres,2014-01,2025-12,82.590,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MA,MAR,Morocco,CLOSTLV,Closing gas stocks,million cubic metres,2014-01,2025-12,0.000,1,125,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MM,MMR,Myanmar,INDPROD,Natural gas production,million cubic metres,2012-01,2016-09,1681.880,1,48,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MM,MMR,Myanmar,TOTIMPSB,Natural gas imports,million cubic metres,2012-01,2016-09,0.000,1,49,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MM,MMR,Myanmar,TOTEXPSB,Natural gas exports,million cubic metres,2012-01,2016-09,1348.520,1,49,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MM,MMR,Myanmar,IMPLNG,LNG imports,million cubic metres,2012-01,2016-09,0.000,1,49,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MM,MMR,Myanmar,EXPLNG,LNG exports,million cubic metres,2012-01,2016-09,0.000,1,49,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MM,MMR,Myanmar,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-01,2016-09,283.390,1,49,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MM,MMR,Myanmar,CLOSTLV,Closing gas stocks,million cubic metres,2012-01,2012-03,0.000,1,3,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NL,NLD,Netherlands,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,672.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NL,NLD,Netherlands,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,5013.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NL,NLD,Netherlands,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,1968.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NL,NLD,Netherlands,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,2489.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NL,NLD,Netherlands,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,76.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NL,NLD,Netherlands,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,1755.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NL,NLD,Netherlands,CLOSTLV,Closing gas stocks,million cubic metres,2014-01,2026-09,9399.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NZ,NZL,New Zealand,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,169.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NZ,NZL,New Zealand,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NZ,NZL,New Zealand,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NZ,NZL,New Zealand,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NZ,NZL,New Zealand,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NZ,NZL,New Zealand,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,187.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NZ,NZL,New Zealand,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,109.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NG,NGA,Nigeria,INDPROD,Natural gas production,million cubic metres,2014-01,2026-09,4516.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NG,NGA,Nigeria,TOTIMPSB,Natural gas imports,million cubic metres,2014-01,2026-09,0.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NG,NGA,Nigeria,TOTEXPSB,Natural gas exports,million cubic metres,2014-01,2026-09,2147.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NG,NGA,Nigeria,IMPLNG,LNG imports,million cubic metres,2014-01,2026-09,0.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NG,NGA,Nigeria,EXPLNG,LNG exports,million cubic metres,2014-01,2026-09,2037.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NG,NGA,Nigeria,TOTDEMO,Observed gross inland deliveries,million cubic metres,2016-01,2026-09,2395.000,1,129,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MK,MKD,North Macedonia,INDPROD,Natural gas production,million cubic metres,2019-01,2022-09,0.000,1,43,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MK,MKD,North Macedonia,TOTIMPSB,Natural gas imports,million cubic metres,2015-01,2022-09,37.126,1,93,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MK,MKD,North Macedonia,TOTEXPSB,Natural gas exports,million cubic metres,2015-01,2022-09,0.000,1,93,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MK,MKD,North Macedonia,IMPLNG,LNG imports,million cubic metres,2019-01,2022-09,0.000,1,45,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MK,MKD,North Macedonia,EXPLNG,LNG exports,million cubic metres,2019-01,2022-09,0.000,1,45,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MK,MKD,North Macedonia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2015-01,2022-09,37.350,1,93,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+MK,MKD,North Macedonia,CLOSTLV,Closing gas stocks,million cubic metres,2019-01,2020-09,0.000,1,21,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NO,NOR,Norway,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,9242.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NO,NOR,Norway,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,10.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NO,NOR,Norway,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,8968.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NO,NOR,Norway,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,10.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NO,NOR,Norway,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,615.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NO,NOR,Norway,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,381.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+NO,NOR,Norway,CLOSTLV,Closing gas stocks,million cubic metres,2013-01,2026-09,52.000,2,165,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+OM,OMN,Oman,INDPROD,Natural gas production,million cubic metres,2011-01,2015-05,2312.820,1,53,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+OM,OMN,Oman,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2015-05,177.880,1,53,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+OM,OMN,Oman,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2015-05,704.601,1,53,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+OM,OMN,Oman,IMPLNG,LNG imports,million cubic metres,2011-01,2015-05,0.000,1,53,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+OM,OMN,Oman,EXPLNG,LNG exports,million cubic metres,2011-01,2015-05,705.000,1,53,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+OM,OMN,Oman,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2014-04,1214.538,1,40,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PA,PAN,Panama,TOTIMPSB,Natural gas imports,million cubic metres,2023-01,2026-05,151.274,1,19,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PA,PAN,Panama,CLOSTLV,Closing gas stocks,million cubic metres,2023-01,2023-12,88.820,1,12,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PG,PNG,Papua New Guinea,INDPROD,Natural gas production,million cubic metres,2013-01,2019-05,796.000,3,68,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PG,PNG,Papua New Guinea,TOTIMPSB,Natural gas imports,million cubic metres,2013-01,2019-05,0.000,3,68,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PG,PNG,Papua New Guinea,TOTEXPSB,Natural gas exports,million cubic metres,2013-01,2019-05,1014.000,3,53,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PG,PNG,Papua New Guinea,TOTDEMO,Observed gross inland deliveries,million cubic metres,2013-01,2017-03,25.000,3,51,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PG,PNG,Papua New Guinea,CLOSTLV,Closing gas stocks,million cubic metres,2013-01,2017-03,0.000,3,51,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PE,PER,Peru,INDPROD,Natural gas production,million cubic metres,2009-01,2025-12,1287.000,3,202,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PE,PER,Peru,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2016-08,0.000,3,78,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PE,PER,Peru,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2025-12,410.000,3,190,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PE,PER,Peru,EXPLNG,LNG exports,million cubic metres,2023-01,2025-12,410.000,3,36,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PE,PER,Peru,TOTDEMO,Observed gross inland deliveries,million cubic metres,2009-01,2025-12,677.000,3,202,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PE,PER,Peru,CLOSTLV,Closing gas stocks,million cubic metres,2009-01,2016-08,0.000,3,79,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PH,PHL,Philippines,INDPROD,Natural gas production,million cubic metres,2009-01,2026-09,184.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PH,PHL,Philippines,TOTIMPSB,Natural gas imports,million cubic metres,2009-01,2026-09,81.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PH,PHL,Philippines,TOTEXPSB,Natural gas exports,million cubic metres,2009-01,2026-09,0.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PH,PHL,Philippines,IMPLNG,LNG imports,million cubic metres,2021-07,2026-08,0.000,3,58,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PH,PHL,Philippines,EXPLNG,LNG exports,million cubic metres,2021-07,2026-08,0.000,3,58,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PH,PHL,Philippines,TOTDEMO,Observed gross inland deliveries,million cubic metres,2009-01,2026-09,484.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PH,PHL,Philippines,CLOSTLV,Closing gas stocks,million cubic metres,2009-01,2026-09,90.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PL,POL,Poland,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PL,POL,Poland,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,1404.121,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PL,POL,Poland,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,28.351,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PL,POL,Poland,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,396.638,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PL,POL,Poland,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.886,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PL,POL,Poland,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,1282.590,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PL,POL,Poland,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,3677.188,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PT,PRT,Portugal,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PT,PRT,Portugal,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,504.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PT,PRT,Portugal,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,202.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PT,PRT,Portugal,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,494.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PT,PRT,Portugal,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PT,PRT,Portugal,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,309.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+PT,PRT,Portugal,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,423.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+QA,QAT,Qatar,INDPROD,Natural gas production,million cubic metres,2013-02,2026-10,10530.357,1,150,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+QA,QAT,Qatar,TOTIMPSB,Natural gas imports,million cubic metres,2013-02,2026-10,0.000,1,150,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+QA,QAT,Qatar,TOTEXPSB,Natural gas exports,million cubic metres,2013-02,2026-10,7191.998,1,150,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+QA,QAT,Qatar,IMPLNG,LNG imports,million cubic metres,2013-02,2026-10,0.000,1,150,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+QA,QAT,Qatar,EXPLNG,LNG exports,million cubic metres,2013-02,2026-10,5247.000,1,150,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+QA,QAT,Qatar,TOTDEMO,Observed gross inland deliveries,million cubic metres,2013-02,2026-10,2813.421,1,150,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RO,ROU,Romania,INDPROD,Natural gas production,million cubic metres,2014-01,2026-09,732.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RO,ROU,Romania,TOTIMPSB,Natural gas imports,million cubic metres,2014-01,2026-09,338.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RO,ROU,Romania,TOTEXPSB,Natural gas exports,million cubic metres,2014-01,2026-09,270.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RO,ROU,Romania,IMPLNG,LNG imports,million cubic metres,2020-01,2026-09,0.000,1,81,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RO,ROU,Romania,EXPLNG,LNG exports,million cubic metres,2020-01,2026-09,0.000,1,81,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RO,ROU,Romania,TOTDEMO,Observed gross inland deliveries,million cubic metres,2014-01,2026-09,465.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RO,ROU,Romania,CLOSTLV,Closing gas stocks,million cubic metres,2014-01,2026-09,2595.000,1,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RU,RUS,Russia,INDPROD,Natural gas production,million cubic metres,2009-01,2026-09,52086.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RU,RUS,Russia,TOTIMPSB,Natural gas imports,million cubic metres,2009-01,2022-03,0.000,3,140,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RU,RUS,Russia,TOTEXPSB,Natural gas exports,million cubic metres,2009-01,2022-03,0.000,3,158,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RU,RUS,Russia,IMPLNG,LNG imports,million cubic metres,2009-01,2024-12,0.000,2,153,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RU,RUS,Russia,EXPLNG,LNG exports,million cubic metres,2009-01,2021-07,0.000,3,149,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RU,RUS,Russia,CLOSTLV,Closing gas stocks,million cubic metres,2014-05,2026-09,51.000,3,149,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RS,SRB,Serbia,INDPROD,Natural gas production,million cubic metres,2024-01,2026-09,25.000,1,33,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RS,SRB,Serbia,TOTIMPSB,Natural gas imports,million cubic metres,2024-01,2026-09,705.000,1,33,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RS,SRB,Serbia,TOTEXPSB,Natural gas exports,million cubic metres,2024-01,2026-09,583.000,1,33,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RS,SRB,Serbia,IMPLNG,LNG imports,million cubic metres,2024-01,2026-09,0.000,1,33,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RS,SRB,Serbia,EXPLNG,LNG exports,million cubic metres,2024-01,2026-09,0.000,1,33,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RS,SRB,Serbia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2024-01,2026-09,146.000,1,33,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+RS,SRB,Serbia,CLOSTLV,Closing gas stocks,million cubic metres,2024-01,2026-09,620.000,1,33,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SG,SGP,Singapore,INDPROD,Natural gas production,million cubic metres,2013-06,2026-09,0.000,3,106,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SG,SGP,Singapore,TOTIMPSB,Natural gas imports,million cubic metres,2013-06,2026-09,1206.000,3,160,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SG,SGP,Singapore,TOTEXPSB,Natural gas exports,million cubic metres,2013-06,2026-09,0.000,3,147,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SG,SGP,Singapore,IMPLNG,LNG imports,million cubic metres,2021-07,2026-08,0.000,3,59,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SG,SGP,Singapore,EXPLNG,LNG exports,million cubic metres,2021-08,2026-08,0.000,3,58,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SK,SVK,Slovakia,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,3.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SK,SVK,Slovakia,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,317.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SK,SVK,Slovakia,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,12.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SK,SVK,Slovakia,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SK,SVK,Slovakia,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SK,SVK,Slovakia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,213.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SK,SVK,Slovakia,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,2383.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SI,SVN,Slovenia,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SI,SVN,Slovenia,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,123.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SI,SVN,Slovenia,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,65.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SI,SVN,Slovenia,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SI,SVN,Slovenia,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SI,SVN,Slovenia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,58.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SI,SVN,Slovenia,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ZA,ZAF,South Africa,INDPROD,Natural gas production,million cubic metres,2014-07,2024-12,0.000,1,126,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ZA,ZAF,South Africa,TOTIMPSB,Natural gas imports,million cubic metres,2012-09,2024-12,338.036,1,146,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ZA,ZAF,South Africa,TOTEXPSB,Natural gas exports,million cubic metres,2014-08,2024-12,0.000,1,125,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ZA,ZAF,South Africa,IMPLNG,LNG imports,million cubic metres,2014-08,2024-12,0.000,1,125,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ZA,ZAF,South Africa,EXPLNG,LNG exports,million cubic metres,2014-08,2024-12,0.000,1,125,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ZA,ZAF,South Africa,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-09,2024-12,337.297,1,146,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ZA,ZAF,South Africa,CLOSTLV,Closing gas stocks,million cubic metres,2012-09,2024-12,1.978,1,144,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KR,KOR,South Korea,INDPROD,Natural gas production,million cubic metres,2010-01,2026-08,0.000,1,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KR,KOR,South Korea,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-08,4969.000,1,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KR,KOR,South Korea,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-08,0.000,1,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KR,KOR,South Korea,IMPLNG,LNG imports,million cubic metres,2010-01,2026-08,4969.000,1,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KR,KOR,South Korea,EXPLNG,LNG exports,million cubic metres,2010-01,2026-08,0.000,1,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KR,KOR,South Korea,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-08,4281.000,1,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+KR,KOR,South Korea,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-08,4111.000,1,200,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ES,ESP,Spain,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,2.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ES,ESP,Spain,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,2478.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ES,ESP,Spain,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,145.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ES,ESP,Spain,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,1468.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ES,ESP,Spain,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,23.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ES,ESP,Spain,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,2313.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+ES,ESP,Spain,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,2749.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SR,SUR,Suriname,INDPROD,Natural gas production,million cubic metres,2025-01,2026-06,1.015,2,18,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SE,SWE,Sweden,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SE,SWE,Sweden,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,52.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SE,SWE,Sweden,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,1.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SE,SWE,Sweden,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,19.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SE,SWE,Sweden,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,1.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SE,SWE,Sweden,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,50.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+SE,SWE,Sweden,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,48.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CH,CHE,Switzerland,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,5.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CH,CHE,Switzerland,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,679.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CH,CHE,Switzerland,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,578.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CH,CHE,Switzerland,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CH,CHE,Switzerland,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CH,CHE,Switzerland,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,106.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+CH,CHE,Switzerland,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TW,TWN,Taiwan,INDPROD,Natural gas production,million cubic metres,2009-01,2026-09,5.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TW,TWN,Taiwan,TOTIMPSB,Natural gas imports,million cubic metres,2009-01,2026-09,2716.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TW,TWN,Taiwan,TOTEXPSB,Natural gas exports,million cubic metres,2009-01,2026-09,0.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TW,TWN,Taiwan,IMPLNG,LNG imports,million cubic metres,2021-07,2026-08,0.000,3,59,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TW,TWN,Taiwan,EXPLNG,LNG exports,million cubic metres,2021-07,2026-08,0.000,3,59,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TW,TWN,Taiwan,TOTDEMO,Observed gross inland deliveries,million cubic metres,2009-01,2026-09,2827.000,3,213,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TW,TWN,Taiwan,CLOSTLV,Closing gas stocks,million cubic metres,2009-01,2026-09,895.000,3,212,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TH,THA,Thailand,INDPROD,Natural gas production,million cubic metres,2009-01,2026-07,2691.000,3,211,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TH,THA,Thailand,TOTIMPSB,Natural gas imports,million cubic metres,2009-01,2026-07,1986.000,3,211,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TH,THA,Thailand,TOTEXPSB,Natural gas exports,million cubic metres,2009-01,2020-08,0.000,3,112,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TH,THA,Thailand,IMPLNG,LNG imports,million cubic metres,2021-07,2026-07,0.000,3,58,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TH,THA,Thailand,CLOSTLV,Closing gas stocks,million cubic metres,2018-01,2026-07,467.000,3,102,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TT,TTO,Trinidad and Tobago,INDPROD,Natural gas production,million cubic metres,2011-01,2026-06,1826.170,1,186,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TT,TTO,Trinidad and Tobago,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2026-09,0.000,3,187,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TT,TTO,Trinidad and Tobago,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2026-09,891.760,3,187,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TT,TTO,Trinidad and Tobago,IMPLNG,LNG imports,million cubic metres,2011-01,2026-09,0.000,3,187,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TT,TTO,Trinidad and Tobago,EXPLNG,LNG exports,million cubic metres,2011-01,2026-09,892.000,3,189,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TT,TTO,Trinidad and Tobago,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2026-06,972.110,1,186,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TN,TUN,Tunisia,INDPROD,Natural gas production,million cubic metres,2011-08,2026-06,98.423,2,179,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TN,TUN,Tunisia,TOTIMPSB,Natural gas imports,million cubic metres,2011-08,2026-06,388.555,2,179,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TN,TUN,Tunisia,TOTEXPSB,Natural gas exports,million cubic metres,2011-08,2026-06,0.000,2,179,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TN,TUN,Tunisia,IMPLNG,LNG imports,million cubic metres,2011-08,2026-06,0.000,2,179,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TN,TUN,Tunisia,EXPLNG,LNG exports,million cubic metres,2011-08,2026-06,0.000,2,179,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TN,TUN,Tunisia,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-08,2026-06,487.842,2,179,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TN,TUN,Tunisia,CLOSTLV,Closing gas stocks,million cubic metres,2011-08,2026-06,0.000,2,177,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TR,TUR,Türkiye,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,256.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TR,TUR,Türkiye,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,2685.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TR,TUR,Türkiye,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,260.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TR,TUR,Türkiye,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,190.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TR,TUR,Türkiye,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TR,TUR,Türkiye,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,2546.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+TR,TUR,Türkiye,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,5897.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UA,UKR,Ukraine,INDPROD,Natural gas production,million cubic metres,2011-05,2022-01,1634.000,1,129,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UA,UKR,Ukraine,TOTIMPSB,Natural gas imports,million cubic metres,2011-05,2022-01,233.000,1,129,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UA,UKR,Ukraine,TOTEXPSB,Natural gas exports,million cubic metres,2011-05,2022-01,17.000,1,129,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UA,UKR,Ukraine,IMPLNG,LNG imports,million cubic metres,2011-05,2022-01,0.000,1,121,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UA,UKR,Ukraine,EXPLNG,LNG exports,million cubic metres,2011-05,2022-01,0.000,1,118,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UA,UKR,Ukraine,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-05,2022-01,3574.000,1,129,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UA,UKR,Ukraine,CLOSTLV,Closing gas stocks,million cubic metres,2011-05,2022-01,10922.000,1,129,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AE,ARE,United Arab Emirates,INDPROD,Natural gas production,million cubic metres,2015-01,2017-01,0.000,2,25,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AE,ARE,United Arab Emirates,TOTIMPSB,Natural gas imports,million cubic metres,2015-01,2016-06,1835.341,2,18,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AE,ARE,United Arab Emirates,TOTEXPSB,Natural gas exports,million cubic metres,2015-01,2016-05,0.000,2,16,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AE,ARE,United Arab Emirates,IMPLNG,LNG imports,million cubic metres,2015-01,2017-01,0.000,2,25,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+AE,ARE,United Arab Emirates,EXPLNG,LNG exports,million cubic metres,2015-01,2016-05,0.000,2,16,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GB,GBR,United Kingdom,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,1995.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GB,GBR,United Kingdom,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,1555.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GB,GBR,United Kingdom,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,852.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GB,GBR,United Kingdom,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,387.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GB,GBR,United Kingdom,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,0.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GB,GBR,United Kingdom,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,2772.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+GB,GBR,United Kingdom,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,1535.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+US,USA,United States,INDPROD,Natural gas production,million cubic metres,2010-01,2026-09,101561.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+US,USA,United States,TOTIMPSB,Natural gas imports,million cubic metres,2010-01,2026-09,6441.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+US,USA,United States,TOTEXPSB,Natural gas exports,million cubic metres,2010-01,2026-09,24785.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+US,USA,United States,IMPLNG,LNG imports,million cubic metres,2010-01,2026-09,0.000,2,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+US,USA,United States,EXPLNG,LNG exports,million cubic metres,2010-01,2026-09,15538.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+US,USA,United States,TOTDEMO,Observed gross inland deliveries,million cubic metres,2010-01,2026-09,74930.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+US,USA,United States,CLOSTLV,Closing gas stocks,million cubic metres,2010-01,2026-09,99558.000,1,201,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UY,URY,Uruguay,TOTIMPSB,Natural gas imports,million cubic metres,2011-07,2025-12,12.960,2,113,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+UY,URY,Uruguay,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-07,2025-12,11.211,2,113,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VE,VEN,Venezuela,INDPROD,Natural gas production,million cubic metres,2011-01,2026-06,1858.070,1,186,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VE,VEN,Venezuela,TOTIMPSB,Natural gas imports,million cubic metres,2011-01,2026-02,0.000,1,182,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VE,VEN,Venezuela,TOTEXPSB,Natural gas exports,million cubic metres,2011-01,2026-02,0.000,1,182,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VE,VEN,Venezuela,IMPLNG,LNG imports,million cubic metres,2011-01,2026-02,0.000,1,182,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VE,VEN,Venezuela,EXPLNG,LNG exports,million cubic metres,2011-01,2026-02,0.000,1,182,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VE,VEN,Venezuela,TOTDEMO,Observed gross inland deliveries,million cubic metres,2011-01,2026-06,1475.380,1,186,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VN,VNM,Vietnam,INDPROD,Natural gas production,million cubic metres,2012-01,2023-02,654.000,3,23,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VN,VNM,Vietnam,TOTIMPSB,Natural gas imports,million cubic metres,2012-01,2023-02,0.000,3,23,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VN,VNM,Vietnam,TOTEXPSB,Natural gas exports,million cubic metres,2012-01,2023-02,0.000,3,23,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VN,VNM,Vietnam,IMPLNG,LNG imports,million cubic metres,2022-01,2023-02,0.000,3,14,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VN,VNM,Vietnam,EXPLNG,LNG exports,million cubic metres,2022-01,2023-02,0.000,3,14,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VN,VNM,Vietnam,TOTDEMO,Observed gross inland deliveries,million cubic metres,2012-01,2013-03,914.000,3,9,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip
+VN,VNM,Vietnam,CLOSTLV,Closing gas stocks,million cubic metres,2012-01,2013-03,0.000,3,9,https://www.jodidata.org/jodi-publisher/gas/31/GAS_world_NewFormat.zip

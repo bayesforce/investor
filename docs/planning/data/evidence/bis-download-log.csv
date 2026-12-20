@@ -1,0 +1,4 @@
+flow,source_url,archive_bytes,raw_csv_rows,sha256
+WS_CBPOL,https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip,4154044,736129,8bbdad3105722c0b1aaa582592f66a55e5ea72c5a507e99a622ea188e1ed922e
+WS_DSR,https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip,40238,7248,617300c095e2f510a5b4357ec0c19f8a3c17e59a798b976d81b31fd3e8dc0e2a
+WS_TC,https://data.bis.org/static/bulk/WS_TC_csv_flat.zip,1823953,189532,b63b150dda1a9d84f30b398f0bbf2c2ca2bf785e987bd69fafe8d1f741526713

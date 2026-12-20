@@ -1,0 +1,51 @@
+# Consumption data price ladder
+
+Research snapshot: **19 December 2026**. The ladder is sorted by **recurring published monthly price**. Approximate INR uses the same planning exchange rate as the earlier data folders (USD 1 ≈ ₹92.31 on 18 December 2026); it is only a comparison aid. Annual billing, taxes, custom API terms and external redistribution can change the actual cost. Each row says what the price buys for *consumption*; an API quota alone does not make a product-level spending series available.
+
+## ₹0: official releases, bulk files and free APIs
+
+| Source | Actual data and geography | Frequency, freshness and history | Quota / maximum pull | What is missing or restricted |
+| --- | --- | --- | --- | --- |
+| [World Bank WDI](https://api.worldbank.org/v2/indicator?source=2&format=json) | Annual household+NPISH consumption levels, per-capita real amount, PPP, growth and GDP share; [178 measured roster countries](evidence/wdi-household-consumption-latest.csv) have at least one of six selected series | Annual, latest year varies by country/indicator | Free API; measured `per_page=20000` query returns a complete indicator history in one response; no public hard request cap established | No food/transport/health mix. Source combines households and NPISHs. |
+| [World Bank ICP](https://www.worldbank.org/en/programs/icp/data) | PPP-adjusted and nominal expenditure at 45 published headings, 2021 reference cycle | 2021 benchmark, revised 2017; select PPP time series 2018–2020 and extrapolated GDP PPPs 2022–2023 | DataBank table/CSV download; public hard API quota not established | Not current monthly spending. Detailed unpublished microprice data follow access policy. |
+| [Eurostat COICOP](https://ec.europa.eu/eurostat/en/web/user-guides/data-browser/api-data-access/api-introduction) | Household expenditure by purpose for Europe; [2018](evidence/eurostat-consumption-shares-coicop2018-latest.csv) and [1999](evidence/eurostat-consumption-shares-coicop1999-latest.csv) measured extracts | Annual; selected latest 2023–2025 in 2018 extract | Free REST/SDMX; measured filtered 2018 JSON was ~129 KB and 9,540 nonblank cells; no single published hard request cap found | API shows current revision, not historical release vintages. Versions need separate category keys. |
+| [OECD](https://www.oecd.org/en/data/insights/data-explainers/2024/11/Api-best-practices-and-recommendations.html) | COICOP household spending, income/saving, consumer sentiment and retail for participating countries | Series-specific annual, quarterly or monthly | Free SDMX, **60 data downloads/hour** | Exact dataset/facet and historical vintages need a query test. |
+| [FAOSTAT Food Balances](https://www.fao.org/faostat/en/#data/FBS) | Food availability by product/food group and nutrition per person; [181 measured roster geographies](evidence/faostat-food-supply-selected-latest.csv) | Annual 2010–2024 in 23 Nov 2026 bulk release | Complete normalized ZIP ~65 MB (CSV ~703 MB), no key; API quota not tested | Supply available for human use, **not** amount bought or eaten. |
+| [FAOSTAT survey-based Food and Diet](https://www.fao.org/faostat/en/#data/HCES) | [Household apparent intake in 36](evidence/faostat-household-food-apparent-intake-latest.csv) and [individual intake in five](evidence/faostat-individual-food-intake-latest.csv) measured roster geographies | Survey wave dates, not monthly/annual continuity | Complete normalized ZIPs ~11 MB and ~18 MB; no key for bulk | Household apparent and individual actual intake differ. FAO’s India household wave is 2012, while national HCES is newer. |
+| [World Bank PIP](https://pip.worldbank.org/use-pip), [Global Consumption Database](https://datacatalog.worldbank.org/search/dataset/0061549/global-consumption-database-2010-version-2014-03) | Survey welfare distributions; 2010 category/income/urban-rural matrix for 92 low/middle-income countries | Survey-vintage or 2010-only | Free API/download; hard quota not established | PIP lacks universal product spending; the 2010 matrix is stale for current market sizing. |
+| [World Bank GEM retail](https://datacatalog.worldbank.org/search/dataset/0037798/global-economic-monitor) | [28 measured mapped monthly retail-volume indices](evidence/world-bank-gem-retail-latest.csv) | Monthly; downloaded ZIP latest month varies, mostly 2026 | Complete ZIP ~11 MB; no key | Index only, not currency spend or services; use national source for newer releases. |
+| [US BEA](https://apps.bea.gov/api/_pdf/bea_web_service_api_user_guide.pdf), [BLS API](https://www.bls.gov/developers/api_faqs.htm), [Census retail](https://www.census.gov/retail/sales.html) | Monthly US PCE categories, monthly retail, annual survey spending by household type | Monthly official macro/retail; survey annual | BEA free key **100 req/min, 100 MB/min, 30 errors/min**; BLS API **25/day without key** or **500/day with free registration**, up to 25/50 series per call; Census bulk tables | BLS API is for published series; CE microdata is a separate download with survey-design requirements. |
+| [India MoSPI](https://esankhyiki.mospi.gov.in/catalogue-main/catalogue?product=HCES), [China NBS](https://www.stats.gov.cn/english/), [UK ONS](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/datasets/retailsales/current), [Japan FIES](https://www.stat.go.jp/english/data/kakei/), [Brazil IBGE](https://www.ibge.gov.br/en/statistics/economic/trade/18159-monthly-survey-of-trade.html) | National household budget surveys and retail/PFCE series | Survey waves versus monthly/quarterly releases | Free downloadable tables; no universal cross-country API or verified one-call maximum | Classification, market boundary and publication delay differ. |
+| [NPCI UPI](https://www.npci.org.in/product/upi/product-statistics?financialYear=2026-27), [BCB Pix](https://dadosabertos.bcb.gov.br/dataset/pix), [Google Trends](https://support.google.com/trends/answer/4365533) | Payment volume/value and relative search-interest proxies | Monthly/daily or query-specific | Public tables/open files/UI; hard bulk quotas not established | Payments include transfers and business flows; search index is 0–100 relative interest, not spending. |
+
+At zero subscription cost, Investor can build a useful **annual level + category mix + monthly retail proxy**. Current product-level *transaction* spending across all countries, retailers, cash/card channels and customer groups is not published as a free global feed.
+
+## $29.99/month (≈₹2,768): Trading Economics Basic, monitoring only
+
+| Source | What it adds | Quota and rights | Consumption limitation |
+| --- | --- | --- | --- |
+| [Trading Economics Basic](https://tradingeconomics.com/analytics/pricing.aspx?source=developer) | Website history, charts, alerts and forecasts for economic indicators | One-user web plan; **no API and no data export** | Useful to inspect retail/PCE series, not a feed for Investor. Seven-day $4.99 trial is temporary and not a monthly ingestion tier. |
+
+## $199/month (≈₹18,370): Trading Economics Standard
+
+| Source | What it adds | Quota and rights | Consumption limitation |
+| --- | --- | --- | --- |
+| [Trading Economics Standard](https://tradingeconomics.com/analytics/pricing.aspx?source=developer) | Unified API for cross-country consumer spending, retail and sentiment where catalogued, plus calendar | **500 REST requests/month** and **500 series exports/month** in published plan; seven-day trial $49 | Check the exact indicator list, response size and source revisions. External redistribution is **enterprise**, not implied by Standard. |
+
+## $399/month (≈₹36,832): Trading Economics Professional
+
+| Source | What it adds | Quota and rights | Consumption limitation |
+| --- | --- | --- | --- |
+| [Trading Economics Professional](https://tradingeconomics.com/analytics/pricing.aspx?source=developer) | Standard coverage with bulk download and higher API allowance | **5,000 REST requests/month** and **5,000 series exports/month**; seven-day trial $99 | Convenience and capacity, not household survey microdata or retailer scanner transactions. External distribution still requires enterprise terms. |
+
+## Quote-led: category, transaction and panel data
+
+| Vendor class | What the paid contract may unlock | Cost and payload status | Essential contract question |
+| --- | --- | --- | --- |
+| [Trading Economics Enterprise](https://tradingeconomics.com/analytics/pricing.aspx?source=developer) | White-label/API distribution, up to 1 million monthly requests/series exports in published marketing | **Quote required** | Which national source and indicator, update latency, customer-display rights and archive length? |
+| [Euromonitor Passport](https://www.euromonitor.com/passport) | Country/category market size, channel and brand shares, consumer forecasts; API/content licence add-on | **Quote required**, often annual | Which categories, countries, vintages, exports and redistribution entitlement? |
+| [NIQ](https://nielseniq.com/global/en/solutions/retail-measurement-services/), [Circana](https://www.circana.com/solutions/retail/), [Kantar](https://www.kantar.com/) | Retail scanner and household-purchase panels | **Quote required**, retailer/product/region scope contractual | What share of the market is actually observed versus projected? Can Investor store and show aggregates? |
+| [Mastercard SpendingPulse](https://www.mastercardservices.com/en/industries/retail/insights/spendingpulse), [Visa](https://www.visa.com/en-us/solutions/acceptance/business-analytics), bank/card data aggregators | Timelier spending by merchant category/geography | **Quote required** | Card coverage, cash/P2P exclusions, merchant recodes, refunds, latency and derived-data rights? |
+| [Similarweb](https://www.similarweb.com/), [Placer.ai](https://www.placer.ai/) | Web/app demand and store footfall | **Quote required** for enterprise data integration | Is the feature a visit/intent proxy or an actual purchase? How is the panel calibrated? |
+
+**Purchase rule:** name the missing country, category, cohort, channel and cadence. Prove one representative payload and get written rights to store, derive and display it to Investor users. If official data already answers the question, a paid wrapper mainly buys convenience or release handling.

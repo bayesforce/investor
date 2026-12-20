@@ -1,0 +1,35 @@
+# FX coverage, measured evidence and unresolved work
+
+Research snapshot: **19 December 2026**. These are reproducible public downloads and request observations. Vendor pricing and documentation are attributed in the [price ladder](price-ladder.md). No paid plan was purchased, no broker credentials were used and no production ingestion job was started.
+
+## 1. Downloaded and counted
+
+| Source | Actual work | Result and interpretation |
+| --- | --- | --- |
+| [BIS bilateral CSV flat ZIP](https://data.bis.org/static/bulk/WS_XRU_csv_flat.zip) | Downloaded 10,370,958-byte ZIP, streamed the 450,394,126-byte CSV, counted every non-empty observation by area/currency/frequency/collection | **1,234 grouped series**, **192 areas**, **82 daily**, and 384 each at monthly, quarterly and annual frequency. 184/199 project geographies matched an area; 80/199 had a daily area series. The ZIP is a snapshot, not a stable live-data SLA. [Series evidence](evidence/bis-bilateral-series.csv). |
+| [BIS effective-rate CSV flat ZIP](https://data.bis.org/static/bulk/WS_EER_csv_flat.zip) | Downloaded 6,657,468-byte ZIP, streamed the 297,555,289-byte CSV, counted non-empty observations by area/type/basket/frequency | **271 grouped series** for **64 areas**, including **90 daily** and 181 monthly series. A daily nominal index and a monthly real index are different measures. [Series evidence](evidence/bis-effective-series.csv). |
+| [SIX ISO 4217 List One XML](https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml) | Downloaded current list published **17 Sep 2026**, checked every selected roster currency code against it | Used with CLDR territory mapping and explicit overrides for euro adoption, redenominations and countries with more than one circulating currency. A country-to-currency mapping is a planning crosswalk, not a legal tender opinion. [Country coverage](evidence/country-currency-coverage.csv). |
+| [Frankfurter v2 currency endpoint](https://api.frankfurter.dev/v2/currencies) | Requested public JSON and counted `type` values | Response had **200 entries: 161 currency, 35 crypto and 4 metal**. Marketing text elsewhere gives different totals, so the file reports the actual response. Every selected roster currency code was present; this does not prove that every currency cross is an independently traded pair or fresh every day. |
+| [Frankfurter v2 provider endpoint](https://api.frankfurter.dev/v2/providers) | Requested public JSON | **133 provider records** returned. A provider-attributed USD/INR three-date query returned three rows. One larger six-currency request timed out, so no general response-size ceiling is inferred. [Request log](evidence/request-log.csv). |
+| [ECB EXR multi-series request](https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+INR+BRL+CNY.EUR.SP00.A?startPeriod=2026-12-15&endPeriod=2026-12-17&format=csvdata) | Requested six named EUR rates for three dates | HTTP 200 CSV. Actual rows and missing market days must be inspected for production; this establishes the multi-code API route only. |
+| [BCB PTAX OData sample](https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao=%2712-17-2026%27&$top=2&$format=json) | Requested USD/BRL PTAX on **17 Dec 2026** | HTTP 200 JSON with one bid/ask/time record. This proves the public OData route for that date, not historical completeness or rate limits. |
+
+The BIS `CURRENCY` field can label a **backdated comparable series** with today's code. For example, its BRL-labelled daily series starts in 1984, while the Brazilian real began in 1994. Do not interpret 1984 as a BRL trade. The [BIS methodology](https://www.bis.org/pages/statistics/xrusd-documentation.pdf) explains backdating and source composition. The national [BCB archive](https://opendata.bcb.gov.br/pt_PT/dataset/exchange-rates-daily-bulletins) explains its pre-real regimes.
+
+Frankfurter currency metadata can show an `end_date` beyond the current research date for pegged/carried-forward values. The country CSV therefore records **code presence and metadata start**, not an asserted last observed trading date. Its default rates blend official providers; use the `providers` filter or `expand=providers` to preserve source attribution. [Frankfurter docs](https://frankfurter.dev/).
+
+## 2. Country crosswalk method
+
+Start with the 199 folder-01/02 filenames and their stored ISO-3 country/economy keys. Convert to ISO-2 (Kosovo handled separately), take the locale currency list, then reconcile against SIX List One and explicit official changes. The crosswalk documents multi-currency cases such as Bhutan, Haiti, Lesotho, Namibia, Panama, Palestine and Zimbabwe. Bulgaria and Croatia map to EUR as of this snapshot; SLE and ZWG replace their older codes. [ECB Bulgaria](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html) · [ECB Croatia](https://www.ecb.europa.eu/press/pr/date/2023/html/ecb.pr230101~2046d0fd6f.en.html) · [SIX SLE notice](https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/amendments/dl_currency_iso_amendment_171.pdf) · [Zimbabwe reserve bank](https://www.rbz.co.zw/documents/press/2024/July/PRESS_STATEMENT_ON_ZiG_CURRENCY_CODE.pdf).
+
+The BIS area code is matched to ISO-2 where possible. A missing BIS area is written as **not in this downloaded archive**, and a missing daily series is distinct from a missing monthly series. The [BIS CSV](evidence/bis-bilateral-series.csv) contains full first and last non-empty reference periods and counts. The 199 [country files](countries/) show the most relevant current-currency row and link to that full evidence.
+
+## 3. What remains to check for implementation
+
+- Exact pair inventory, quote side, first/last minute and tick observation, missing bars and newest timestamp on authenticated FX APIs. Their public pricing pages alone do not establish payload access.
+- Current redistribution and internal analytics rights for the exact product. Publicly viewable FBIL, CFETS and some other benchmark data may require written licences even if the page is free.
+- Country-specific national FX pages outside the six deeper profiles. The companion [monetary/fiscal profiles](../02-monetary-fiscal-and-sovereign/README.md) give authority links but do not constitute verified FX downloads.
+- Effective-date maps for currency replacements, dual-currency circulation, official vs parallel-market rates and onshore/offshore markets. A one-row current ISO code cannot express the full historical regime.
+- A vendor evaluation using same-time quotes, historical revisions, stable pagination and a rate-quality sample for the planned pairs. Never infer unlimited live feed capacity from an unlimited REST request claim.
+
+The price research uses advertised plans as of the snapshot; fees can change. `Not established` in a table means an actual published or authenticated limit was not found. It does not mean unlimited.

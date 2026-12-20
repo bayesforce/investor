@@ -1,0 +1,203 @@
+# FX country index
+
+199 pages follow the same country roster as folders 01 and 02. Six markets have local official-source and selected paid-price tables. The other pages contain measured BIS series, currency-code coverage, and links to the worldwide [price ladder](../price-ladder.md).
+
+- [Afghanistan](afghanistan.md) — AFN
+- [Albania](albania.md) — ALL
+- [Algeria](algeria.md) — DZD
+- [Andorra](andorra.md) — EUR
+- [Angola](angola.md) — AOA
+- [Antigua and Barbuda](antigua-and-barbuda.md) — XCD
+- [Argentina](argentina.md) — ARS
+- [Armenia](armenia.md) — AMD
+- [Australia](australia.md) — AUD
+- [Austria](austria.md) — EUR
+- [Azerbaijan](azerbaijan.md) — AZN
+- [Bahamas](bahamas.md) — BSD
+- [Bahrain](bahrain.md) — BHD
+- [Bangladesh](bangladesh.md) — BDT
+- [Barbados](barbados.md) — BBD
+- [Belarus](belarus.md) — BYN
+- [Belgium](belgium.md) — EUR
+- [Belize](belize.md) — BZD
+- [Benin](benin.md) — XOF
+- [Bhutan](bhutan.md) — INR, BTN
+- [Bolivia](bolivia.md) — BOB
+- [Bosnia and Herzegovina](bosnia-and-herzegovina.md) — BAM
+- [Botswana](botswana.md) — BWP
+- [Brazil](brazil.md) — BRL
+- [Brunei](brunei.md) — BND
+- [Bulgaria](bulgaria.md) — EUR
+- [Burkina Faso](burkina-faso.md) — XOF
+- [Burundi](burundi.md) — BIF
+- [Cabo Verde](cabo-verde.md) — CVE
+- [Cambodia](cambodia.md) — KHR
+- [Cameroon](cameroon.md) — XAF
+- [Canada](canada.md) — CAD
+- [Central African Republic](central-african-republic.md) — XAF
+- [Chad](chad.md) — XAF
+- [Chile](chile.md) — CLP
+- [China](china.md) — CNY
+- [Colombia](colombia.md) — COP
+- [Comoros](comoros.md) — KMF
+- [Congo (Democratic Republic)](congo-democratic-republic.md) — CDF
+- [Congo (Republic)](congo-republic.md) — XAF
+- [Costa Rica](costa-rica.md) — CRC
+- [Côte d’Ivoire](cote-divoire.md) — XOF
+- [Croatia](croatia.md) — EUR
+- [Cuba](cuba.md) — CUP
+- [Cyprus](cyprus.md) — EUR
+- [Czechia](czechia.md) — CZK
+- [Denmark](denmark.md) — DKK
+- [Djibouti](djibouti.md) — DJF
+- [Dominica](dominica.md) — XCD
+- [Dominican Republic](dominican-republic.md) — DOP
+- [Ecuador](ecuador.md) — USD
+- [Egypt](egypt.md) — EGP
+- [El Salvador](el-salvador.md) — USD
+- [Equatorial Guinea](equatorial-guinea.md) — XAF
+- [Eritrea](eritrea.md) — ERN
+- [Estonia](estonia.md) — EUR
+- [Eswatini](eswatini.md) — SZL
+- [Ethiopia](ethiopia.md) — ETB
+- [Fiji](fiji.md) — FJD
+- [Finland](finland.md) — EUR
+- [France](france.md) — EUR
+- [Gabon](gabon.md) — XAF
+- [Gambia](gambia.md) — GMD
+- [Georgia](georgia.md) — GEL
+- [Germany](germany.md) — EUR
+- [Ghana](ghana.md) — GHS
+- [Greece](greece.md) — EUR
+- [Grenada](grenada.md) — XCD
+- [Guatemala](guatemala.md) — GTQ
+- [Guinea-Bissau](guinea-bissau.md) — XOF
+- [Guinea](guinea.md) — GNF
+- [Guyana](guyana.md) — GYD
+- [Haiti](haiti.md) — HTG, USD
+- [Holy See](holy-see.md) — EUR
+- [Honduras](honduras.md) — HNL
+- [Hong Kong SAR](hong-kong-sar.md) — HKD
+- [Hungary](hungary.md) — HUF
+- [Iceland](iceland.md) — ISK
+- [India](india.md) — INR
+- [Indonesia](indonesia.md) — IDR
+- [Iran](iran.md) — IRR
+- [Iraq](iraq.md) — IQD
+- [Ireland](ireland.md) — EUR
+- [Israel](israel.md) — ILS
+- [Italy](italy.md) — EUR
+- [Jamaica](jamaica.md) — JMD
+- [Japan](japan.md) — JPY
+- [Jordan](jordan.md) — JOD
+- [Kazakhstan](kazakhstan.md) — KZT
+- [Kenya](kenya.md) — KES
+- [Kiribati](kiribati.md) — AUD
+- [Kosovo](kosovo.md) — EUR
+- [Kuwait](kuwait.md) — KWD
+- [Kyrgyzstan](kyrgyzstan.md) — KGS
+- [Laos](laos.md) — LAK
+- [Latvia](latvia.md) — EUR
+- [Lebanon](lebanon.md) — LBP
+- [Lesotho](lesotho.md) — ZAR, LSL
+- [Liberia](liberia.md) — LRD
+- [Libya](libya.md) — LYD
+- [Liechtenstein](liechtenstein.md) — CHF
+- [Lithuania](lithuania.md) — EUR
+- [Luxembourg](luxembourg.md) — EUR
+- [Macao SAR](macao-sar.md) — MOP
+- [Madagascar](madagascar.md) — MGA
+- [Malawi](malawi.md) — MWK
+- [Malaysia](malaysia.md) — MYR
+- [Maldives](maldives.md) — MVR
+- [Mali](mali.md) — XOF
+- [Malta](malta.md) — EUR
+- [Marshall Islands](marshall-islands.md) — USD
+- [Mauritania](mauritania.md) — MRU
+- [Mauritius](mauritius.md) — MUR
+- [Mexico](mexico.md) — MXN
+- [Micronesia](micronesia.md) — USD
+- [Moldova](moldova.md) — MDL
+- [Monaco](monaco.md) — EUR
+- [Mongolia](mongolia.md) — MNT
+- [Montenegro](montenegro.md) — EUR
+- [Morocco](morocco.md) — MAD
+- [Mozambique](mozambique.md) — MZN
+- [Myanmar](myanmar.md) — MMK
+- [Namibia](namibia.md) — ZAR, NAD
+- [Nauru](nauru.md) — AUD
+- [Nepal](nepal.md) — NPR
+- [Netherlands](netherlands.md) — EUR
+- [New Zealand](new-zealand.md) — NZD
+- [Nicaragua](nicaragua.md) — NIO
+- [Niger](niger.md) — XOF
+- [Nigeria](nigeria.md) — NGN
+- [North Korea](north-korea.md) — KPW
+- [North Macedonia](north-macedonia.md) — MKD
+- [Norway](norway.md) — NOK
+- [Oman](oman.md) — OMR
+- [Pakistan](pakistan.md) — PKR
+- [Palau](palau.md) — USD
+- [Palestine](palestine.md) — ILS, JOD, USD
+- [Panama](panama.md) — PAB, USD
+- [Papua New Guinea](papua-new-guinea.md) — PGK
+- [Paraguay](paraguay.md) — PYG
+- [Peru](peru.md) — PEN
+- [Philippines](philippines.md) — PHP
+- [Poland](poland.md) — PLN
+- [Portugal](portugal.md) — EUR
+- [Qatar](qatar.md) — QAR
+- [Romania](romania.md) — RON
+- [Russia](russia.md) — RUB
+- [Rwanda](rwanda.md) — RWF
+- [Saint Kitts and Nevis](saint-kitts-and-nevis.md) — XCD
+- [Saint Lucia](saint-lucia.md) — XCD
+- [Saint Vincent and the Grenadines](saint-vincent-and-the-grenadines.md) — XCD
+- [Samoa](samoa.md) — WST
+- [San Marino](san-marino.md) — EUR
+- [São Tomé and Príncipe](sao-tome-and-principe.md) — STN
+- [Saudi Arabia](saudi-arabia.md) — SAR
+- [Senegal](senegal.md) — XOF
+- [Serbia](serbia.md) — RSD
+- [Seychelles](seychelles.md) — SCR
+- [Sierra Leone](sierra-leone.md) — SLE
+- [Singapore](singapore.md) — SGD
+- [Slovakia](slovakia.md) — EUR
+- [Slovenia](slovenia.md) — EUR
+- [Solomon Islands](solomon-islands.md) — SBD
+- [Somalia](somalia.md) — SOS
+- [South Africa](south-africa.md) — ZAR
+- [South Korea](south-korea.md) — KRW
+- [South Sudan](south-sudan.md) — SSP
+- [Spain](spain.md) — EUR
+- [Sri Lanka](sri-lanka.md) — LKR
+- [Sudan](sudan.md) — SDG
+- [Suriname](suriname.md) — SRD
+- [Sweden](sweden.md) — SEK
+- [Switzerland](switzerland.md) — CHF
+- [Syria](syria.md) — SYP
+- [Taiwan](taiwan.md) — TWD
+- [Tajikistan](tajikistan.md) — TJS
+- [Tanzania](tanzania.md) — TZS
+- [Thailand](thailand.md) — THB
+- [Timor-Leste](timor-leste.md) — USD
+- [Togo](togo.md) — XOF
+- [Tonga](tonga.md) — TOP
+- [Trinidad and Tobago](trinidad-and-tobago.md) — TTD
+- [Tunisia](tunisia.md) — TND
+- [Türkiye](turkiye.md) — TRY
+- [Turkmenistan](turkmenistan.md) — TMT
+- [Tuvalu](tuvalu.md) — AUD
+- [Uganda](uganda.md) — UGX
+- [Ukraine](ukraine.md) — UAH
+- [United Arab Emirates](united-arab-emirates.md) — AED
+- [United Kingdom](united-kingdom.md) — GBP
+- [United States](united-states.md) — USD
+- [Uruguay](uruguay.md) — UYU
+- [Uzbekistan](uzbekistan.md) — UZS
+- [Vanuatu](vanuatu.md) — VUV
+- [Venezuela](venezuela.md) — VES
+- [Vietnam](vietnam.md) — VND
+- [Yemen](yemen.md) — YER
+- [Zambia](zambia.md) — ZMW
+- [Zimbabwe](zimbabwe.md) — ZWG, USD

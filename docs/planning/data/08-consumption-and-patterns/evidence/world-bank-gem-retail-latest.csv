@@ -1,0 +1,29 @@
+iso3,country,source_country_label,series,frequency,first_period,latest_period,non_null_periods,latest_index_value,source_url
+BEL,Belgium,Belgium,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M07,357,89.9166,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+BRA,Brazil,Brazil,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M07,319,109.5978,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+CAN,Canada,Canada,"Retail Sales Volume Index, seasonally adjusted",monthly,1997M01,2026M07,355,110.4023,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+CHE,Switzerland,Switzerland,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M07,319,154.2646,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+CZE,Czechia,Czech Republic,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M07,319,180.1190,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+DEU,Germany,Germany,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M08,358,108.5904,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+DNK,Denmark,Denmark,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M08,320,93.8166,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+ESP,Spain,Spain,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M08,320,87.8459,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+FIN,Finland,Finland,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M08,358,99.0167,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+FRA,France,France,"Retail Sales Volume Index, seasonally adjusted",monthly,1999M01,2026M07,331,129.2387,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+GBR,United Kingdom,United Kingdom,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M08,358,105.5882,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+GRC,Greece,Greece,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M07,319,90.4481,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+HUN,Hungary,Hungary,"Retail Sales Volume Index, seasonally adjusted",monthly,1998M01,2026M07,343,103.3005,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+IRL,Ireland,Ireland,"Retail Sales Volume Index, seasonally adjusted",monthly,2015M01,2026M08,140,137.4157,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+ITA,Italy,Italy,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M07,319,75.7754,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+JPN,Japan,Japan,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M08,358,65.9082,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+KOR,South Korea,"Korea, Rep.","Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M08,358,105.1396,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+LVA,Latvia,Latvia,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M08,320,191.8910,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+MEX,Mexico,Mexico,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M07,357,103.1954,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+NOR,Norway,Norway,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M08,358,46.1702,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+PRT,Portugal,Portugal,"Retail Sales Volume Index, seasonally adjusted",monthly,2010M01,2026M08,200,106.4337,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+ROU,Romania,Romania,"Retail Sales Volume Index, seasonally adjusted",monthly,2005M01,2026M07,259,272.0117,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+SGP,Singapore,Singapore,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M07,357,113.7986,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+SVN,Slovenia,Slovenia,"Retail Sales Volume Index, seasonally adjusted",monthly,2000M01,2026M07,319,150.9601,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+SWE,Sweden,Sweden,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M08,358,104.3560,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+TUR,Türkiye,Turkey,"Retail Sales Volume Index, seasonally adjusted",monthly,2010M01,2026M07,199,11.5604,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+USA,United States,United States,"Retail Sales Volume Index, seasonally adjusted",monthly,1996M11,2026M08,357,137.7308,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip
+ZAF,South Africa,South Africa,"Retail Sales Volume Index, seasonally adjusted",monthly,1998M01,2026M07,343,63.9668,https://datacatalogfiles.worldbank.org/ddh-published/0037798/DR0092042/GemDataEXTR.zip

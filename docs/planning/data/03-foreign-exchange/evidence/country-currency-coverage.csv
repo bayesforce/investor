@@ -1,0 +1,200 @@
+country,slug,iso3,iso2,currencies_current_snapshot,currency_mapping_note,bis_area_in_archive,bis_area_daily,bis_current_currency_daily_first,bis_current_currency_daily_last,bis_current_currency_daily_count,bis_area_monthly,bis_area_quarterly,bis_area_annual,bis_effective_area,frankfurter_currency_codes_present,frankfurter_currency_metadata_start,country_file
+Afghanistan,afghanistan,AFG,AF,AFN,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,AFN,AFN:2003-01-07,countries/afghanistan.md
+Albania,albania,ALB,AL,ALL,"CLDR territory currency mapping, checked against SIX List One",True,True,1998-12-01,2026-12-14,7545,True,True,True,False,ALL,ALL:1998-07-07,countries/albania.md
+Algeria,algeria,DZA,DZ,DZD,"CLDR territory currency mapping, checked against SIX List One",True,True,1995-01-01,2026-12-02,9450,True,True,True,True,DZD,DZD:1998-07-07,countries/algeria.md
+Andorra,andorra,AND,AD,EUR,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,EUR,EUR:1999-01-01,countries/andorra.md
+Angola,angola,AGO,AO,AOA,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,AOA,AOA:1999-01-04,countries/angola.md
+Antigua and Barbuda,antigua-and-barbuda,ATG,AG,XCD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XCD,XCD:1999-01-04,countries/antigua-and-barbuda.md
+Argentina,argentina,ARG,AR,ARS,"CLDR territory currency mapping, checked against SIX List One",True,True,1992-01-02,2026-12-08,9592,True,True,True,True,ARS,ARS:1998-07-07,countries/argentina.md
+Armenia,armenia,ARM,AM,AMD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,AMD,AMD:1994-03-18,countries/armenia.md
+Australia,australia,AUS,AU,AUD,"CLDR territory currency mapping, checked against SIX List One",True,True,1971-01-04,2026-12-15,14531,True,True,True,True,AUD,AUD:1971-01-04,countries/australia.md
+Austria,austria,AUT,AT,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1957-01-01,2026-12-15,19651,True,True,True,True,EUR,EUR:1999-01-01,countries/austria.md
+Azerbaijan,azerbaijan,AZE,AZ,AZN,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,AZN,AZN:2006-01-02,countries/azerbaijan.md
+Bahamas,bahamas,BHS,BS,BSD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,BSD,BSD:1999-01-04,countries/bahamas.md
+Bahrain,bahrain,BHR,BH,BHD,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2019-01-25,6589,True,True,True,False,BHD,BHD:1998-07-07,countries/bahrain.md
+Bangladesh,bangladesh,BGD,BD,BDT,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,BDT,BDT:1992-03-25,countries/bangladesh.md
+Barbados,barbados,BRB,BB,BBD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,BBD,BBD:1975-07-05,countries/barbados.md
+Belarus,belarus,BLR,BY,BYN,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,BYN,BYN:2016-07-01,countries/belarus.md
+Belgium,belgium,BEL,BE,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-09-01,2026-12-15,20869,True,True,True,True,EUR,EUR:1999-01-01,countries/belgium.md
+Belize,belize,BLZ,BZ,BZD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,BZD,BZD:1976-05-11,countries/belize.md
+Benin,benin,BEN,BJ,XOF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XOF,XOF:1998-07-07,countries/benin.md
+Bhutan,bhutan,BTN,BT,INR;BTN,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,INR;BTN,INR:1973-01-02;BTN:1974-01-01,countries/bhutan.md
+Bolivia,bolivia,BOL,BO,BOB,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,BOB,BOB:1998-07-07,countries/bolivia.md
+Bosnia and Herzegovina,bosnia-and-herzegovina,BIH,BA,BAM,"CLDR territory currency mapping, checked against SIX List One",True,True,1998-01-06,2026-11-30,9709,True,True,True,True,BAM,BAM:1998-01-06,countries/bosnia-and-herzegovina.md
+Botswana,botswana,BWA,BW,BWP,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,BWP,BWP:1999-01-04,countries/botswana.md
+Brazil,brazil,BRA,BR,BRL,"CLDR territory currency mapping, checked against SIX List One",True,True,1984-12-01,2026-12-15,11924,True,True,True,True,BRL,BRL:1994-07-01,countries/brazil.md
+Brunei,brunei,BRN,BN,BND,"CLDR territory currency mapping, checked against SIX List One",True,True,1998-09-04,2026-12-15,8042,True,True,True,False,BND,BND:1981-01-02,countries/brunei.md
+Bulgaria,bulgaria,BGR,BG,EUR,"Explicit current-snapshot override, checked against SIX List One; see method",True,True,1991-02-19,2026-12-15,9219,True,True,True,True,EUR,EUR:1999-01-01,countries/bulgaria.md
+Burkina Faso,burkina-faso,BFA,BF,XOF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XOF,XOF:1998-07-07,countries/burkina-faso.md
+Burundi,burundi,BDI,BI,BIF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,BIF,BIF:1999-01-04,countries/burundi.md
+Cabo Verde,cabo-verde,CPV,CV,CVE,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,CVE,CVE:1998-07-08,countries/cabo-verde.md
+Cambodia,cambodia,KHM,KH,KHR,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,KHR,KHR:1999-01-04,countries/cambodia.md
+Cameroon,cameroon,CMR,CM,XAF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XAF,XAF:1998-07-07,countries/cameroon.md
+Canada,canada,CAN,CA,CAD,"CLDR territory currency mapping, checked against SIX List One",True,True,1945-01-01,2026-12-15,23435,True,True,True,True,CAD,CAD:1953-05-11,countries/canada.md
+Central African Republic,central-african-republic,CAF,CF,XAF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XAF,XAF:1998-07-07,countries/central-african-republic.md
+Chad,chad,TCD,TD,XAF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XAF,XAF:1998-07-07,countries/chad.md
+Chile,chile,CHL,CL,CLP,"CLDR territory currency mapping, checked against SIX List One",True,True,1982-08-09,2026-12-15,16200,True,True,True,True,CLP,CLP:1982-08-09,countries/chile.md
+China,china,CHN,CN,CNY,"CLDR territory currency mapping, checked against SIX List One",True,True,1981-01-02,2026-12-15,11922,True,True,True,True,CNY,CNY:1981-01-02,countries/china.md
+Colombia,colombia,COL,CO,COP,"CLDR territory currency mapping, checked against SIX List One",True,True,1967-03-22,2026-12-14,21816,True,True,True,True,COP,COP:1998-07-07,countries/colombia.md
+Comoros,comoros,COM,KM,KMF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,KMF,KMF:1999-01-04,countries/comoros.md
+Congo (Democratic Republic),congo-democratic-republic,COD,CD,CDF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,CDF,CDF:1999-04-02,countries/congo-democratic-republic.md
+Congo (Republic),congo-republic,COG,CG,XAF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XAF,XAF:1998-07-07,countries/congo-republic.md
+Costa Rica,costa-rica,CRI,CR,CRC,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,CRC,CRC:1983-01-01,countries/costa-rica.md
+Côte d’Ivoire,cote-divoire,CIV,CI,XOF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XOF,XOF:1998-07-07,countries/cote-divoire.md
+Croatia,croatia,HRV,HR,EUR,"Explicit current-snapshot override, checked against SIX List One; see method",True,True,1992-01-01,2026-12-15,9892,True,True,True,True,EUR,EUR:1999-01-01,countries/croatia.md
+Cuba,cuba,CUB,CU,CUP,"Explicit current-snapshot override, checked against SIX List One; see method",False,False,,,,False,False,False,False,CUP,CUP:1999-01-04,countries/cuba.md
+Cyprus,cyprus,CYP,CY,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1990-01-02,2026-12-15,9575,True,True,True,True,EUR,EUR:1999-01-01,countries/cyprus.md
+Czechia,czechia,CZE,CZ,CZK,"CLDR territory currency mapping, checked against SIX List One",True,True,1993-01-04,2026-12-15,8791,True,True,True,True,CZK,CZK:1991-01-01,countries/czechia.md
+Denmark,denmark,DNK,DK,DKK,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-09-01,2026-12-15,20869,True,True,True,True,DKK,DKK:1949-12-21,countries/denmark.md
+Djibouti,djibouti,DJI,DJ,DJF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,DJF,DJF:1999-01-04,countries/djibouti.md
+Dominica,dominica,DMA,DM,XCD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XCD,XCD:1999-01-04,countries/dominica.md
+Dominican Republic,dominican-republic,DOM,DO,DOP,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,DOP,DOP:1991-01-02,countries/dominican-republic.md
+Ecuador,ecuador,ECU,EC,USD,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,USD,USD:1948-06-21,countries/ecuador.md
+Egypt,egypt,EGY,EG,EGP,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,EGP,EGP:1994-03-24,countries/egypt.md
+El Salvador,el-salvador,SLV,SV,USD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,USD,USD:1948-06-21,countries/el-salvador.md
+Equatorial Guinea,equatorial-guinea,GNQ,GQ,XAF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XAF,XAF:1998-07-07,countries/equatorial-guinea.md
+Eritrea,eritrea,ERI,ER,ERN,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,ERN,ERN:1999-01-04,countries/eritrea.md
+Estonia,estonia,EST,EE,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1992-06-23,2026-12-15,8930,True,True,True,True,EUR,EUR:1999-01-01,countries/estonia.md
+Eswatini,eswatini,SWZ,SZ,SZL,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,SZL,SZL:1999-01-04,countries/eswatini.md
+Ethiopia,ethiopia,ETH,ET,ETB,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,ETB,ETB:1998-07-07,countries/ethiopia.md
+Fiji,fiji,FJI,FJ,FJD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,FJD,FJD:1999-01-04,countries/fiji.md
+Finland,finland,FIN,FI,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1971-01-04,2026-12-15,14535,True,True,True,True,EUR,EUR:1999-01-01,countries/finland.md
+France,france,FRA,FR,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-09-01,2026-12-15,20869,True,True,True,True,EUR,EUR:1999-01-01,countries/france.md
+Gabon,gabon,GAB,GA,XAF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XAF,XAF:1998-07-07,countries/gabon.md
+Gambia,gambia,GMB,GM,GMD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,GMD,GMD:1999-01-04,countries/gambia.md
+Georgia,georgia,GEO,GE,GEL,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,GEL,GEL:1995-09-29,countries/georgia.md
+Germany,germany,DEU,DE,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-09-01,2026-12-15,20869,True,True,True,True,EUR,EUR:1999-01-01,countries/germany.md
+Ghana,ghana,GHA,GH,GHS,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,GHS,GHS:2007-07-02,countries/ghana.md
+Greece,greece,GRC,GR,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1977-06-10,2026-12-15,12854,True,True,True,True,EUR,EUR:1999-01-01,countries/greece.md
+Grenada,grenada,GRD,GD,XCD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XCD,XCD:1999-01-04,countries/grenada.md
+Guatemala,guatemala,GTM,GT,GTQ,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,GTQ,GTQ:1999-01-04,countries/guatemala.md
+Guinea-Bissau,guinea-bissau,GNB,GW,XOF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XOF,XOF:1998-07-07,countries/guinea-bissau.md
+Guinea,guinea,GIN,GN,GNF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,GNF,GNF:1998-07-07,countries/guinea.md
+Guyana,guyana,GUY,GY,GYD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,GYD,GYD:1993-04-13,countries/guyana.md
+Haiti,haiti,HTI,HT,HTG;USD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,HTG;USD,HTG:1999-01-04;USD:1948-06-21,countries/haiti.md
+Holy See,holy-see,VAT,VA,EUR,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,EUR,EUR:1999-01-01,countries/holy-see.md
+Honduras,honduras,HND,HN,HNL,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,HNL,HNL:1999-01-04,countries/honduras.md
+Hong Kong SAR,hong-kong-sar,HKG,HK,HKD,"CLDR territory currency mapping, checked against SIX List One",True,True,1981-01-02,2026-12-15,11922,True,True,True,True,HKD,HKD:1981-01-02,countries/hong-kong-sar.md
+Hungary,hungary,HUN,HU,HUF,"CLDR territory currency mapping, checked against SIX List One",True,True,1949-01-03,2026-12-15,23988,True,True,True,True,HUF,HUF:1993-06-25,countries/hungary.md
+Iceland,iceland,ISL,IS,ISK,"CLDR territory currency mapping, checked against SIX List One",True,True,1981-01-01,2026-12-14,14545,True,True,True,True,ISK,ISK:1980-01-02,countries/iceland.md
+India,india,IND,IN,INR,"CLDR territory currency mapping, checked against SIX List One",True,True,1973-01-02,2026-12-15,14010,True,True,True,True,INR,INR:1973-01-02,countries/india.md
+Indonesia,indonesia,IDN,ID,IDR,"CLDR territory currency mapping, checked against SIX List One",True,True,1988-01-01,2026-12-15,10065,True,True,True,True,IDR,IDR:1984-01-04,countries/indonesia.md
+Iran,iran,IRN,IR,IRR,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2019-01-18,5412,True,True,True,False,IRR,IRR:1992-03-25,countries/iran.md
+Iraq,iraq,IRQ,IQ,IQD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,IQD,IQD:1999-01-04,countries/iraq.md
+Ireland,ireland,IRL,IE,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1971-01-04,2026-12-15,14535,True,True,True,True,EUR,EUR:1999-01-01,countries/ireland.md
+Israel,israel,ISR,IL,ILS,"CLDR territory currency mapping, checked against SIX List One",True,True,1977-01-03,2026-12-15,14197,True,True,True,True,ILS,ILS:1996-04-11,countries/israel.md
+Italy,italy,ITA,IT,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1955-08-22,2026-12-15,20149,True,True,True,True,EUR,EUR:1999-01-01,countries/italy.md
+Jamaica,jamaica,JAM,JM,JMD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,JMD,JMD:1993-04-13,countries/jamaica.md
+Japan,japan,JPN,JP,JPY,"CLDR territory currency mapping, checked against SIX List One",True,True,1969-12-01,2026-12-15,14934,True,True,True,True,JPY,JPY:1969-12-01,countries/japan.md
+Jordan,jordan,JOR,JO,JOD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,JOD,JOD:1995-10-23,countries/jordan.md
+Kazakhstan,kazakhstan,KAZ,KZ,KZT,"CLDR territory currency mapping, checked against SIX List One",True,True,2006-04-03,2019-03-29,3413,True,True,True,False,KZT,KZT:1993-12-16,countries/kazakhstan.md
+Kenya,kenya,KEN,KE,KES,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,KES,KES:1998-07-07,countries/kenya.md
+Kiribati,kiribati,KIR,KI,AUD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,AUD,AUD:1971-01-04,countries/kiribati.md
+Kosovo,kosovo,XKX,XK,EUR,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,EUR,EUR:1999-01-01,countries/kosovo.md
+Kuwait,kuwait,KWT,KW,KWD,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2026-12-15,8440,True,True,True,False,KWD,KWD:1991-09-23,countries/kuwait.md
+Kyrgyzstan,kyrgyzstan,KGZ,KG,KGS,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,KGS,KGS:1993-11-04,countries/kyrgyzstan.md
+Laos,laos,LAO,LA,LAK,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,LAK,LAK:1999-01-04,countries/laos.md
+Latvia,latvia,LVA,LV,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1992-02-10,2026-12-15,9026,True,True,True,True,EUR,EUR:1999-01-01,countries/latvia.md
+Lebanon,lebanon,LBN,LB,LBP,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,LBP,LBP:1993-11-25,countries/lebanon.md
+Lesotho,lesotho,LSO,LS,ZAR;LSL,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,ZAR;LSL,ZAR:1980-01-02;LSL:1999-01-04,countries/lesotho.md
+Liberia,liberia,LBR,LR,LRD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,LRD,LRD:1999-01-04,countries/liberia.md
+Libya,libya,LBY,LY,LYD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,LYD,LYD:1999-01-04,countries/libya.md
+Liechtenstein,liechtenstein,LIE,LI,CHF,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,CHF,CHF:1949-12-21,countries/liechtenstein.md
+Lithuania,lithuania,LTU,LT,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1993-06-25,2026-12-15,8667,True,True,True,True,EUR,EUR:1999-01-01,countries/lithuania.md
+Luxembourg,luxembourg,LUX,LU,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1978-12-28,2026-12-15,12448,True,True,True,True,EUR,EUR:1999-01-01,countries/luxembourg.md
+Macao SAR,macao-sar,MAC,MO,MOP,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MOP,MOP:1983-01-01,countries/macao-sar.md
+Madagascar,madagascar,MDG,MG,MGA,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MGA,MGA:2005-01-03,countries/madagascar.md
+Malawi,malawi,MWI,MW,MWK,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MWK,MWK:1999-01-04,countries/malawi.md
+Malaysia,malaysia,MYS,MY,MYR,"CLDR territory currency mapping, checked against SIX List One",True,True,1971-01-04,2026-12-15,14531,True,True,True,True,MYR,MYR:1971-01-04,countries/malaysia.md
+Maldives,maldives,MDV,MV,MVR,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MVR,MVR:1999-01-04,countries/maldives.md
+Mali,mali,MLI,ML,XOF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XOF,XOF:1998-07-07,countries/mali.md
+Malta,malta,MLT,MT,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1989-11-14,2026-12-15,9610,True,True,True,True,EUR,EUR:1999-01-01,countries/malta.md
+Marshall Islands,marshall-islands,MHL,MH,USD,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,USD,USD:1948-06-21,countries/marshall-islands.md
+Mauritania,mauritania,MRT,MR,MRU,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MRU,MRU:2018-01-02,countries/mauritania.md
+Mauritius,mauritius,MUS,MU,MUR,"CLDR territory currency mapping, checked against SIX List One",True,True,2003-03-03,2026-12-15,6788,True,True,True,False,MUR,MUR:1999-01-04,countries/mauritius.md
+Mexico,mexico,MEX,MX,MXN,"CLDR territory currency mapping, checked against SIX List One",True,True,1954-04-19,2026-12-15,18846,True,True,True,True,MXN,MXN:1991-11-12,countries/mexico.md
+Micronesia,micronesia,FSM,FM,USD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,USD,USD:1948-06-21,countries/micronesia.md
+Moldova,moldova,MDA,MD,MDL,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MDL,MDL:1993-12-06,countries/moldova.md
+Monaco,monaco,MCO,MC,EUR,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,EUR,EUR:1999-01-01,countries/monaco.md
+Mongolia,mongolia,MNG,MN,MNT,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MNT,MNT:1998-07-07,countries/mongolia.md
+Montenegro,montenegro,MNE,ME,EUR,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,EUR,EUR:1999-01-01,countries/montenegro.md
+Morocco,morocco,MAR,MA,MAD,"CLDR territory currency mapping, checked against SIX List One",True,True,1996-04-01,2026-08-28,7767,True,True,True,True,MAD,MAD:1998-01-02,countries/morocco.md
+Mozambique,mozambique,MOZ,MZ,MZN,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MZN,MZN:2006-07-03,countries/mozambique.md
+Myanmar,myanmar,MMR,MM,MMK,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,MMK,MMK:1992-03-25,countries/myanmar.md
+Namibia,namibia,NAM,NA,ZAR;NAD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,ZAR;NAD,ZAR:1980-01-02;NAD:1999-02-01,countries/namibia.md
+Nauru,nauru,NRU,NR,AUD,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,AUD,AUD:1971-01-04,countries/nauru.md
+Nepal,nepal,NPL,NP,NPR,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2019-01-18,6172,True,True,True,False,NPR,NPR:1992-03-25,countries/nepal.md
+Netherlands,netherlands,NLD,NL,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-09-01,2026-12-15,20869,True,True,True,True,EUR,EUR:1999-01-01,countries/netherlands.md
+New Zealand,new-zealand,NZL,NZ,NZD,"CLDR territory currency mapping, checked against SIX List One",True,True,1971-01-04,2026-12-15,14531,True,True,True,True,NZD,NZD:1971-01-04,countries/new-zealand.md
+Nicaragua,nicaragua,NIC,NI,NIO,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,NIO,NIO:1999-01-04,countries/nicaragua.md
+Niger,niger,NER,NE,XOF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XOF,XOF:1998-07-07,countries/niger.md
+Nigeria,nigeria,NGA,NG,NGN,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,NGN,NGN:1999-01-04,countries/nigeria.md
+North Korea,north-korea,PRK,KP,KPW,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,KPW,KPW:1999-01-04,countries/north-korea.md
+North Macedonia,north-macedonia,MKD,MK,MKD,"CLDR territory currency mapping, checked against SIX List One",True,True,1993-01-05,2026-12-10,11159,True,True,True,True,MKD,MKD:1993-01-01,countries/north-macedonia.md
+Norway,norway,NOR,NO,NOK,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-12-14,2026-12-15,20765,True,True,True,True,NOK,NOK:1949-12-21,countries/norway.md
+Oman,oman,OMN,OM,OMR,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2026-12-15,9484,True,True,True,False,OMR,OMR:1986-01-01,countries/oman.md
+Pakistan,pakistan,PAK,PK,PKR,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2019-03-29,6245,True,True,True,False,PKR,PKR:1992-03-25,countries/pakistan.md
+Palau,palau,PLW,PW,USD,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,USD,USD:1948-06-21,countries/palau.md
+Palestine,palestine,PSE,PS,ILS;JOD;USD,"Explicit current-snapshot override, checked against SIX List One; see method",False,False,,,,False,False,False,False,ILS;JOD;USD,ILS:1996-04-11;JOD:1995-10-23;USD:1948-06-21,countries/palestine.md
+Panama,panama,PAN,PA,PAB;USD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,PAB;USD,PAB:1998-07-07;USD:1948-06-21,countries/panama.md
+Papua New Guinea,papua-new-guinea,PNG,PG,PGK,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,PGK,PGK:1999-01-04,countries/papua-new-guinea.md
+Paraguay,paraguay,PRY,PY,PYG,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,PYG,PYG:1999-01-04,countries/paraguay.md
+Peru,peru,PER,PE,PEN,"CLDR territory currency mapping, checked against SIX List One",True,True,1990-08-01,2026-12-15,9320,True,True,True,True,PEN,PEN:1997-01-02,countries/peru.md
+Philippines,philippines,PHL,PH,PHP,"CLDR territory currency mapping, checked against SIX List One",True,True,1978-01-03,2026-12-15,13246,True,True,True,True,PHP,PHP:1984-01-04,countries/philippines.md
+Poland,poland,POL,PL,PLN,"CLDR territory currency mapping, checked against SIX List One",True,True,1984-01-02,2026-12-15,11769,True,True,True,True,PLN,PLN:1995-01-03,countries/poland.md
+Portugal,portugal,PRT,PT,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1958-12-29,2026-12-15,19132,True,True,True,True,EUR,EUR:1999-01-01,countries/portugal.md
+Qatar,qatar,QAT,QA,QAR,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2026-12-15,9492,True,True,True,False,QAR,QAR:1997-01-23,countries/qatar.md
+Romania,romania,ROU,RO,RON,"CLDR territory currency mapping, checked against SIX List One",True,True,1990-02-01,2026-12-15,9478,True,True,True,True,RON,RON:1999-01-04,countries/romania.md
+Russia,russia,RUS,RU,RUB,"CLDR territory currency mapping, checked against SIX List One",True,True,1992-07-01,2026-12-15,10128,True,True,True,True,RUB,RUB:1998-01-02,countries/russia.md
+Rwanda,rwanda,RWA,RW,RWF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,RWF,RWF:1999-01-04,countries/rwanda.md
+Saint Kitts and Nevis,saint-kitts-and-nevis,KNA,KN,XCD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XCD,XCD:1999-01-04,countries/saint-kitts-and-nevis.md
+Saint Lucia,saint-lucia,LCA,LC,XCD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XCD,XCD:1999-01-04,countries/saint-lucia.md
+Saint Vincent and the Grenadines,saint-vincent-and-the-grenadines,VCT,VC,XCD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XCD,XCD:1999-01-04,countries/saint-vincent-and-the-grenadines.md
+Samoa,samoa,WSM,WS,WST,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,WST,WST:1999-01-04,countries/samoa.md
+San Marino,san-marino,SMR,SM,EUR,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,EUR,EUR:1999-01-01,countries/san-marino.md
+São Tomé and Príncipe,sao-tome-and-principe,STP,ST,STN,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,STN,STN:2012-01-03,countries/sao-tome-and-principe.md
+Saudi Arabia,saudi-arabia,SAU,SA,SAR,"CLDR territory currency mapping, checked against SIX List One",True,True,1988-12-29,2026-12-11,10085,True,True,True,True,SAR,SAR:1986-06-01,countries/saudi-arabia.md
+Senegal,senegal,SEN,SN,XOF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XOF,XOF:1998-07-07,countries/senegal.md
+Serbia,serbia,SRB,RS,RSD,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-02-01,2026-12-11,11990,True,True,True,True,RSD,RSD:2000-01-03,countries/serbia.md
+Seychelles,seychelles,SYC,SC,SCR,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,SCR,SCR:1999-01-04,countries/seychelles.md
+Sierra Leone,sierra-leone,SLE,SL,SLE,"Explicit current-snapshot override, checked against SIX List One; see method",True,False,,,,True,True,True,False,SLE,SLE:2022-07-01,countries/sierra-leone.md
+Singapore,singapore,SGP,SG,SGD,"CLDR territory currency mapping, checked against SIX List One",True,True,1981-01-02,2026-12-15,11922,True,True,True,True,SGD,SGD:1981-01-02,countries/singapore.md
+Slovakia,slovakia,SVK,SK,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1993-01-04,2026-12-15,8791,True,True,True,True,EUR,EUR:1999-01-01,countries/slovakia.md
+Slovenia,slovenia,SVN,SI,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1991-10-08,2026-12-15,9115,True,True,True,True,EUR,EUR:1999-01-01,countries/slovenia.md
+Solomon Islands,solomon-islands,SLB,SB,SBD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,SBD,SBD:1999-01-04,countries/solomon-islands.md
+Somalia,somalia,SOM,SO,SOS,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,SOS,SOS:1999-01-04,countries/somalia.md
+South Africa,south-africa,ZAF,ZA,ZAR,"CLDR territory currency mapping, checked against SIX List One",True,True,1970-01-02,2026-12-15,14898,True,True,True,True,ZAR,ZAR:1980-01-02,countries/south-africa.md
+South Korea,south-korea,KOR,KR,KRW,"CLDR territory currency mapping, checked against SIX List One",True,True,1964-05-04,2026-12-15,16877,True,True,True,True,KRW,KRW:1981-01-02,countries/south-korea.md
+South Sudan,south-sudan,SSD,SS,SSP,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,SSP,SSP:2013-01-21,countries/south-sudan.md
+Spain,spain,ESP,ES,EUR,"CLDR territory currency mapping, checked against SIX List One",True,True,1962-05-24,2026-12-15,17795,True,True,True,True,EUR,EUR:1999-01-01,countries/spain.md
+Sri Lanka,sri-lanka,LKA,LK,LKR,"CLDR territory currency mapping, checked against SIX List One",True,True,1973-01-02,2026-12-15,14075,True,True,True,False,LKR,LKR:1973-01-02,countries/sri-lanka.md
+Sudan,sudan,SDN,SD,SDG,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,SDG,SDG:2007-04-02,countries/sudan.md
+Suriname,suriname,SUR,SR,SRD,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,SRD,SRD:2004-03-01,countries/suriname.md
+Sweden,sweden,SWE,SE,SEK,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-09-01,2026-12-15,20869,True,True,True,True,SEK,SEK:1949-12-21,countries/sweden.md
+Switzerland,switzerland,CHE,CH,CHF,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-09-01,2026-12-15,20869,True,True,True,True,CHF,CHF:1949-12-21,countries/switzerland.md
+Syria,syria,SYR,SY,SYP,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,SYP,SYP:1998-07-07,countries/syria.md
+Taiwan,taiwan,TWN,TW,TWD,"CLDR territory currency mapping, checked against SIX List One",True,True,1983-10-03,2026-12-15,11233,True,True,True,True,TWD,TWD:1981-01-02,countries/taiwan.md
+Tajikistan,tajikistan,TJK,TJ,TJS,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,TJS,TJS:2000-10-30,countries/tajikistan.md
+Tanzania,tanzania,TZA,TZ,TZS,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,TZS,TZS:1998-07-07,countries/tanzania.md
+Thailand,thailand,THA,TH,THB,"CLDR territory currency mapping, checked against SIX List One",True,True,1981-01-02,2026-12-15,11922,True,True,True,True,THB,THB:1981-01-02,countries/thailand.md
+Timor-Leste,timor-leste,TLS,TL,USD,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,USD,USD:1948-06-21,countries/timor-leste.md
+Togo,togo,TGO,TG,XOF,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,XOF,XOF:1998-07-07,countries/togo.md
+Tonga,tonga,TON,TO,TOP,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,TOP,TOP:1999-01-04,countries/tonga.md
+Trinidad and Tobago,trinidad-and-tobago,TTO,TT,TTD,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2026-12-14,8894,True,True,True,False,TTD,TTD:1991-01-31,countries/trinidad-and-tobago.md
+Tunisia,tunisia,TUN,TN,TND,"CLDR territory currency mapping, checked against SIX List One",True,True,2010-06-14,2019-01-18,2148,True,True,True,False,TND,TND:1998-07-07,countries/tunisia.md
+Türkiye,turkiye,TUR,TR,TRY,"CLDR territory currency mapping, checked against SIX List One",True,True,1950-01-02,2026-12-15,24117,True,True,True,True,TRY,TRY:1996-04-16,countries/turkiye.md
+Turkmenistan,turkmenistan,TKM,TM,TMT,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,TMT,TMT:2009-01-01,countries/turkmenistan.md
+Tuvalu,tuvalu,TUV,TV,AUD,"CLDR territory currency mapping, checked against SIX List One",False,False,,,,False,False,False,False,AUD,AUD:1971-01-04,countries/tuvalu.md
+Uganda,uganda,UGA,UG,UGX,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,UGX,UGX:1999-01-04,countries/uganda.md
+Ukraine,ukraine,UKR,UA,UAH,"CLDR territory currency mapping, checked against SIX List One",True,True,1996-09-02,2026-12-15,11062,True,True,True,False,UAH,UAH:1996-09-02,countries/ukraine.md
+United Arab Emirates,united-arab-emirates,ARE,AE,AED,"CLDR territory currency mapping, checked against SIX List One",True,True,1994-01-03,2026-12-14,10636,True,True,True,True,AED,AED:1992-03-25,countries/united-arab-emirates.md
+United Kingdom,united-kingdom,GBR,GB,GBP,"CLDR territory currency mapping, checked against SIX List One",True,True,1953-08-10,2026-12-15,20891,True,True,True,True,GBP,GBP:1949-12-21,countries/united-kingdom.md
+United States,united-states,USA,US,USD,"CLDR territory currency mapping, checked against SIX List One",True,True,1949-01-03,2026-12-15,27384,True,True,True,True,USD,USD:1948-06-21,countries/united-states.md
+Uruguay,uruguay,URY,UY,UYU,"CLDR territory currency mapping, checked against SIX List One",True,True,1993-03-05,2026-12-11,12335,True,True,True,False,UYU,UYU:1998-07-07,countries/uruguay.md
+Uzbekistan,uzbekistan,UZB,UZ,UZS,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,UZS,UZS:1994-07-01,countries/uzbekistan.md
+Vanuatu,vanuatu,VUT,VU,VUV,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,VUV,VUV:1999-01-04,countries/vanuatu.md
+Venezuela,venezuela,VEN,VE,VES,"CLDR territory currency mapping, checked against SIX List One",True,True,,,,True,True,True,False,VES,VES:2018-05-29,countries/venezuela.md
+Vietnam,vietnam,VNM,VN,VND,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,VND,VND:1984-01-04,countries/vietnam.md
+Yemen,yemen,YEM,YE,YER,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,YER,YER:1998-07-07,countries/yemen.md
+Zambia,zambia,ZMB,ZM,ZMW,"CLDR territory currency mapping, checked against SIX List One",True,False,,,,True,True,True,False,ZMW,ZMW:2013-01-02,countries/zambia.md
+Zimbabwe,zimbabwe,ZWE,ZW,ZWG;USD,"Explicit current-snapshot override, checked against SIX List One; see method",True,False,,,,True,True,True,False,ZWG;USD,ZWG:2024-09-02;USD:1948-06-21,countries/zimbabwe.md

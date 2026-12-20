@@ -1,0 +1,24 @@
+# From sector to companies and market shares
+
+A sector page eventually needs named players. Start with the **population** of businesses and establishments, then locate individual firms and their activities. Stock exchange filings identify public companies well but omit many private, informal and foreign-owned participants. A registry may list inactive entities. Neither list alone is an industry census.
+
+| Initial market | Free public-company route | Broader population route | Access and caveat |
+| --- | --- | --- | --- |
+| **US** | [SEC EDGAR APIs](https://www.sec.gov/about/developer-resources): submissions and XBRL, with nightly bulk files | [Census Economic Census](https://www.census.gov/data/developers/data-sets/economic-census.html) and [AIES](https://www.census.gov/data/developers/data-sets/aies.2024.html) for industry totals/size bins | SEC guideline: **10 requests/second**, declared user agent; filings often arrive within minutes, with no guaranteed lag. Census business tables are mostly aggregate, not a free list of every firm. |
+| **India** | [SEBI corporate-filing links](https://www.sebi.gov.in/curation/corporate_filings.html) to NSE/BSE disclosures | MoSPI [ASI](https://www.mospi.gov.in/sites/default/files/press_release/PressNote_ASI_2023-24_publication_English-F.pdf) for registered factories; ministry, licence and state business registers | Listed filings and registered-factory totals have different populations. Verify whether a given registry field is public, fee-based or restricted. |
+| **China** | [SSE XBRL/performance disclosure](https://english.sse.com.cn/markets/dataservice/xbrl/) and [CNINFO filings](https://www.cninfo.com.cn/new/commonUrl?url=disclosure%2Flist%2Fnotice) | NBS economic census and activity tables; national business-registration and licence routes where accessible | Public filings are company-specific; full private-firm detail and publication rights need separate validation. Chinese/English versions may differ. |
+| **UK** | [Companies House API](https://developer.company-information.service.gov.uk/get-started) for company information and filings | ONS business demography/Annual Business Survey industry totals | API key/account required; published limit **600 requests/5 minutes**. Legal companies include inactive entities and do not provide full segment sales. Use official bulk products for universe-scale retrieval. |
+| **Japan** | FSA [EDINET API v2](https://disclosure2dl.edinet-fsa.go.jp/guide/static/disclosure/WEEK0060.html) for filing lists and documents | [Economic Census](https://www.stat.go.jp/english/data/e-census.html) and [Annual Business Survey](https://www.stat.go.jp/english/data/kkj/index.html) | EDINET API documentation lists JSON/ZIP/PDF responses; obtain a key and validate quota before bulk use. Census establishments and consolidated listed issuers have different scope. |
+| **Brazil** | [CVM open-data portal](https://dados.cvm.gov.br/) for regulated issuers and filings | IBGE [PIA](https://www.ibge.gov.br/estatisticas/economicas/industria/9042-pesquisa-industrialanual.html), commerce/services surveys and business registers | CVM covers regulated/public entities, not the full private economy; link CNPJ, CNAE and segment geography. |
+
+## Player identification workflow
+
+1. Set the market denominator: **GVA, domestic producer output, retail consumer spend, installed capacity or another explicit measure**. Do not calculate a market share until the denominator and geography/year match the numerator.
+2. Build the population from national censuses, licensing registers and industry regulators. Deduplicate legal entities, establishments, brands and ultimate parents. Record active status and coverage date.
+3. Bring in listed-company filings, official procurement/permit data and sector associations to identify named participants. Extract **product/geographic segments**, not consolidated worldwide revenue by default.
+4. Rank only the measured coverage. A “top listed companies” list is different from “top companies in the national market.” Show the unassigned private/informal/imported share and estimate range.
+5. For a multiproduct firm, keep multiple firm–activity links with stated allocation; never assign its full sales to every sector it touches. For theme markets (fintech, AI, EV, tourism), include cross-industry components without adding them to the official industry GDP total.
+
+## What can be inferred carefully
+
+When firms do not report domestic segment sales, triangulate plant output/capacity, regulatory volumes, public procurement, customer/transaction counts, product imports and parent-company segments. Use **low/base/high** estimates and identify which input is inferred. An importer's share of sales and a factory's share of domestic production can both be useful, but they answer different questions. [Data model](data-model.md) · [Sizing method](sizing-and-triangulation.md).

@@ -1,0 +1,200 @@
+iso3,country,bis_area,quarterly_series_variants,quarterly_first,quarterly_last,quarterly_numeric_rows,annual_series_variants,annual_first,annual_last,annual_numeric_rows
+AFG,Afghanistan,AF,0,,,0,0,,,0
+ALB,Albania,AL,0,,,0,0,,,0
+DZA,Algeria,DZ,0,,,0,0,,,0
+AND,Andorra,AD,0,,,0,0,,,0
+AGO,Angola,AO,0,,,0,0,,,0
+ATG,Antigua and Barbuda,AG,0,,,0,0,,,0
+ARG,Argentina,AR,26,2009-Q4,2026-Q2,926,5,1995,2025,139
+ARM,Armenia,AM,0,,,0,0,,,0
+AUS,Australia,AU,10,1988-Q2,2026-Q2,1530,5,1969,2025,204
+AUT,Austria,AT,160,1989-Q4,2026-Q2,4920,2,1989,2025,74
+AZE,Azerbaijan,AZ,0,,,0,0,,,0
+BHS,Bahamas,BS,0,,,0,0,,,0
+BHR,Bahrain,BH,0,,,0,0,,,0
+BGD,Bangladesh,BD,0,,,0,0,,,0
+BRB,Barbados,BB,0,,,0,0,,,0
+BLR,Belarus,BY,0,,,0,0,,,0
+BEL,Belgium,BE,160,1989-Q4,2026-Q2,4920,5,1989,2025,163
+BLZ,Belize,BZ,0,,,0,0,,,0
+BEN,Benin,BJ,0,,,0,0,,,0
+BTN,Bhutan,BT,0,,,0,0,,,0
+BOL,Bolivia,BO,0,,,0,0,,,0
+BIH,Bosnia and Herzegovina,BA,0,,,0,0,,,0
+BWA,Botswana,BW,0,,,0,0,,,0
+BRA,Brazil,BR,192,2018-Q1,2026-Q2,2208,5,1972,2025,155
+BRN,Brunei,BN,0,,,0,0,,,0
+BGR,Bulgaria,BG,160,2020-Q4,2026-Q2,3680,2,2014,2025,24
+BFA,Burkina Faso,BF,0,,,0,0,,,0
+BDI,Burundi,BI,0,,,0,0,,,0
+CPV,Cabo Verde,CV,0,,,0,0,,,0
+KHM,Cambodia,KH,0,,,0,0,,,0
+CMR,Cameroon,CM,0,,,0,0,,,0
+CAN,Canada,CA,50,1946-Q1,2026-Q2,4066,5,1975,2025,188
+CAF,Central African Republic,CF,0,,,0,0,,,0
+TCD,Chad,TD,0,,,0,0,,,0
+CHL,Chile,CL,0,,,0,4,2002,2025,75
+CHN,China,CN,0,,,0,1,2011,2025,15
+COL,Colombia,CO,6,2007-Q4,2026-Q2,450,5,1995,2025,124
+COM,Comoros,KM,0,,,0,0,,,0
+COD,Congo (Democratic Republic),CD,0,,,0,0,,,0
+COG,Congo (Republic),CG,0,,,0,0,,,0
+CRI,Costa Rica,CR,0,,,0,0,,,0
+CIV,Côte d’Ivoire,CI,0,,,0,0,,,0
+HRV,Croatia,HR,160,2020-Q4,2026-Q2,3644,2,1995,2025,62
+CUB,Cuba,CU,0,,,0,0,,,0
+CYP,Cyprus,CY,160,2004-Q1,2026-Q2,4350,2,2004,2025,44
+CZE,Czechia,CZ,112,2020-Q4,2026-Q2,2576,5,1999,2025,129
+DNK,Denmark,DK,112,2020-Q4,2026-Q2,2576,2,1993,2025,60
+DJI,Djibouti,DJ,0,,,0,0,,,0
+DMA,Dominica,DM,0,,,0,0,,,0
+DOM,Dominican Republic,DO,0,,,0,0,,,0
+ECU,Ecuador,EC,0,,,0,0,,,0
+EGY,Egypt,EG,0,,,0,0,,,0
+SLV,El Salvador,SV,0,,,0,0,,,0
+GNQ,Equatorial Guinea,GQ,0,,,0,0,,,0
+ERI,Eritrea,ER,0,,,0,0,,,0
+EST,Estonia,EE,160,2008-Q1,2026-Q2,4190,2,2008,2025,36
+SWZ,Eswatini,SZ,0,,,0,0,,,0
+ETH,Ethiopia,ET,0,,,0,0,,,0
+FJI,Fiji,FJ,0,,,0,0,,,0
+FIN,Finland,FI,160,1989-Q4,2026-Q2,4920,2,1989,2025,74
+FRA,France,FR,144,1989-Q4,2026-Q2,5450,2,1989,2025,74
+GAB,Gabon,GA,0,,,0,0,,,0
+GMB,Gambia,GM,0,,,0,0,,,0
+GEO,Georgia,GE,0,,,0,0,,,0
+DEU,Germany,DE,160,1989-Q4,2026-Q2,5110,5,1989,2025,143
+GHA,Ghana,GH,0,,,0,0,,,0
+GRC,Greece,GR,160,1995-Q1,2026-Q2,4662,2,1995,2025,56
+GRD,Grenada,GD,0,,,0,0,,,0
+GTM,Guatemala,GT,0,,,0,0,,,0
+GNB,Guinea-Bissau,GW,0,,,0,0,,,0
+GIN,Guinea,GN,0,,,0,0,,,0
+GUY,Guyana,GY,0,,,0,0,,,0
+HTI,Haiti,HT,0,,,0,0,,,0
+VAT,Holy See,VA,0,,,0,0,,,0
+HND,Honduras,HN,0,,,0,0,,,0
+HKG,Hong Kong SAR,HK,48,2004-Q4,2026-Q2,2904,5,1995,2025,126
+HUN,Hungary,HU,112,2020-Q4,2026-Q2,2576,5,1986,2025,149
+ISL,Iceland,IS,0,,,0,0,,,0
+IND,India,IN,22,1998-Q4,2026-Q2,1658,5,1995,2025,148
+IDN,Indonesia,ID,16,1999-Q2,2026-Q2,652,5,1999,2025,127
+IRN,Iran,IR,0,,,0,0,,,0
+IRQ,Iraq,IQ,0,,,0,0,,,0
+IRL,Ireland,IE,160,1989-Q4,2026-Q2,4772,2,1989,2025,54
+ISR,Israel,IL,6,1995-Q1,2026-Q2,756,5,1988,2025,162
+ITA,Italy,IT,160,1989-Q4,2026-Q2,4936,2,1989,2025,74
+JAM,Jamaica,JM,0,,,0,0,,,0
+JPN,Japan,JP,58,2012-Q1,2026-Q2,2824,2,2012,2025,28
+JOR,Jordan,JO,0,,,0,0,,,0
+KAZ,Kazakhstan,KZ,0,,,0,0,,,0
+KEN,Kenya,KE,0,,,0,0,,,0
+KIR,Kiribati,KI,0,,,0,0,,,0
+XKX,Kosovo,XK,0,,,0,0,,,0
+KWT,Kuwait,KW,0,,,0,0,,,0
+KGZ,Kyrgyzstan,KG,0,,,0,0,,,0
+LAO,Laos,LA,0,,,0,0,,,0
+LVA,Latvia,LV,160,2008-Q4,2026-Q2,4076,2,2011,2025,26
+LBN,Lebanon,LB,0,,,0,0,,,0
+LSO,Lesotho,LS,0,,,0,0,,,0
+LBR,Liberia,LR,0,,,0,0,,,0
+LBY,Libya,LY,0,,,0,0,,,0
+LIE,Liechtenstein,LI,0,,,0,0,,,0
+LTU,Lithuania,LT,160,2004-Q4,2026-Q2,4016,2,2012,2025,28
+LUX,Luxembourg,LU,160,1989-Q4,2026-Q2,4818,2,1989,2025,74
+MAC,Macao SAR,MO,0,,,0,0,,,0
+MDG,Madagascar,MG,0,,,0,0,,,0
+MWI,Malawi,MW,0,,,0,0,,,0
+MYS,Malaysia,MY,0,,,0,5,1972,2025,163
+MDV,Maldives,MV,0,,,0,0,,,0
+MLI,Mali,ML,0,,,0,0,,,0
+MLT,Malta,MT,160,2004-Q1,2026-Q2,4350,2,2004,2025,44
+MHL,Marshall Islands,MH,0,,,0,0,,,0
+MRT,Mauritania,MR,0,,,0,0,,,0
+MUS,Mauritius,MU,0,,,0,0,,,0
+MEX,Mexico,MX,54,2018-Q4,2026-Q2,1266,5,1995,2025,140
+FSM,Micronesia,FM,0,,,0,0,,,0
+MDA,Moldova,MD,0,,,0,0,,,0
+MCO,Monaco,MC,0,,,0,0,,,0
+MNG,Mongolia,MN,0,,,0,0,,,0
+MNE,Montenegro,ME,0,,,0,0,,,0
+MAR,Morocco,MA,0,,,0,0,,,0
+MOZ,Mozambique,MZ,0,,,0,0,,,0
+MMR,Myanmar,MM,0,,,0,0,,,0
+NAM,Namibia,NA,0,,,0,0,,,0
+NRU,Nauru,NR,0,,,0,0,,,0
+NPL,Nepal,NP,0,,,0,0,,,0
+NLD,Netherlands,NL,160,1989-Q4,2026-Q2,5268,2,1989,2025,74
+NZL,New Zealand,NZ,6,1990-Q1,2026-Q2,876,0,,,0
+NIC,Nicaragua,NI,0,,,0,0,,,0
+NER,Niger,NE,0,,,0,0,,,0
+NGA,Nigeria,NG,0,,,0,0,,,0
+PRK,North Korea,KP,0,,,0,0,,,0
+MKD,North Macedonia,MK,0,,,0,0,,,0
+NOR,Norway,NO,0,,,0,2,2005,2025,42
+OMN,Oman,OM,0,,,0,0,,,0
+PAK,Pakistan,PK,0,,,0,0,,,0
+PLW,Palau,PW,0,,,0,0,,,0
+PSE,Palestine,PS,0,,,0,0,,,0
+PAN,Panama,PA,0,,,0,0,,,0
+PNG,Papua New Guinea,PG,0,,,0,0,,,0
+PRY,Paraguay,PY,0,,,0,0,,,0
+PER,Peru,PE,2,1995-Q4,2026-Q2,246,5,1995,2025,131
+PHL,Philippines,PH,2,2015-Q1,2026-Q2,92,5,1974,2025,176
+POL,Poland,PL,112,2020-Q4,2026-Q2,2576,5,1994,2025,147
+PRT,Portugal,PT,160,1989-Q4,2026-Q2,4920,2,1989,2025,74
+QAT,Qatar,QA,0,,,0,0,,,0
+ROU,Romania,RO,112,2020-Q4,2026-Q2,2576,2,2008,2025,36
+RUS,Russia,RU,0,,,0,5,1996,2020,93
+RWA,Rwanda,RW,0,,,0,0,,,0
+KNA,Saint Kitts and Nevis,KN,0,,,0,0,,,0
+LCA,Saint Lucia,LC,0,,,0,0,,,0
+VCT,Saint Vincent and the Grenadines,VC,0,,,0,0,,,0
+WSM,Samoa,WS,0,,,0,0,,,0
+SMR,San Marino,SM,0,,,0,0,,,0
+STP,São Tomé and Príncipe,ST,0,,,0,0,,,0
+SAU,Saudi Arabia,SA,12,2018-Q3,2026-Q2,348,5,1995,2025,107
+SEN,Senegal,SN,0,,,0,0,,,0
+SRB,Serbia,RS,0,,,0,0,,,0
+SYC,Seychelles,SC,0,,,0,0,,,0
+SLE,Sierra Leone,SL,0,,,0,0,,,0
+SGP,Singapore,SG,48,2025-Q4,2026-Q2,144,5,1989,2025,167
+SVK,Slovakia,SK,160,1993-Q1,2026-Q2,4790,2,1993,2025,66
+SVN,Slovenia,SI,160,1998-Q4,2026-Q2,4560,2,1998,2025,56
+SLB,Solomon Islands,SB,0,,,0,0,,,0
+SOM,Somalia,SO,0,,,0,0,,,0
+ZAF,South Africa,ZA,188,1946-Q1,2026-Q2,7582,4,1946,2025,218
+KOR,South Korea,KR,44,2018-Q1,2026-Q2,1484,5,1997,2025,134
+SSD,South Sudan,SS,0,,,0,0,,,0
+ESP,Spain,ES,160,1989-Q4,2026-Q2,4920,5,1989,2025,167
+LKA,Sri Lanka,LK,0,,,0,0,,,0
+SDN,Sudan,SD,0,,,0,0,,,0
+SUR,Suriname,SR,0,,,0,0,,,0
+SWE,Sweden,SE,112,2020-Q4,2026-Q2,2576,2,1977,2025,77
+CHE,Switzerland,CH,12,1999-Q4,2026-Q2,1284,2,1999,2025,54
+SYR,Syria,SY,0,,,0,0,,,0
+TWN,Taiwan,TW,0,,,0,5,1995,2025,155
+TJK,Tajikistan,TJ,0,,,0,0,,,0
+TZA,Tanzania,TZ,0,,,0,0,,,0
+THA,Thailand,TH,0,,,0,5,1991,2025,143
+TLS,Timor-Leste,TL,0,,,0,0,,,0
+TGO,Togo,TG,0,,,0,0,,,0
+TON,Tonga,TO,0,,,0,0,,,0
+TTO,Trinidad and Tobago,TT,0,,,0,0,,,0
+TUN,Tunisia,TN,0,,,0,0,,,0
+TUR,Türkiye,TR,76,2018-Q1,2026-Q2,1750,5,2000,2025,127
+TKM,Turkmenistan,TM,0,,,0,0,,,0
+TUV,Tuvalu,TV,0,,,0,0,,,0
+UGA,Uganda,UG,0,,,0,0,,,0
+UKR,Ukraine,UA,0,,,0,0,,,0
+ARE,United Arab Emirates,AE,0,,,0,0,,,0
+GBR,United Kingdom,GB,48,1963-Q1,2026-Q2,2490,4,1995,2025,119
+USA,United States,US,6,1952-Q1,2026-Q2,1788,4,1952,2025,210
+URY,Uruguay,UY,0,,,0,0,,,0
+UZB,Uzbekistan,UZ,0,,,0,0,,,0
+VUT,Vanuatu,VU,0,,,0,0,,,0
+VEN,Venezuela,VE,0,,,0,0,,,0
+VNM,Vietnam,VN,0,,,0,0,,,0
+YEM,Yemen,YE,0,,,0,0,,,0
+ZMB,Zambia,ZM,0,,,0,0,,,0
+ZWE,Zimbabwe,ZW,0,,,0,0,,,0

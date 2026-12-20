@@ -1,0 +1,10 @@
+category,series,workbook_column,workbook_unit,non_null_months,first_month,last_month,current_to_2026M11,workbook_last_modified,source_url
+Energy,"Crude oil, average",B,($/bbl),803,1960M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Energy,"Crude oil, Brent",C,($/bbl),803,1960M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Energy,"Crude oil, Dubai",D,($/bbl),803,1960M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Energy,"Crude oil, WTI",E,($/bbl),539,1982M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Energy,"Coal, Australian",F,($/mt),683,1970M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Energy,"Coal, South African **",G,($/mt),515,1984M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Energy,"Natural gas, US",H,($/mmbtu),803,1960M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Energy,"Natural gas, Europe",I,($/mmbtu),803,1960M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+Energy,"Liquefied natural gas, Japan",J,($/mmbtu),599,1977M01,2026M11,1,2026-12-02,https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx

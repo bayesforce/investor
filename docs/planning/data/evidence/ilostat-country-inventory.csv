@@ -1,0 +1,742 @@
+id,ref_area,ref_area.label,freq,freq.label,data.start,data.end,last.update,n.records,n.indicator,source_query
+AFG_A,AFG,Afghanistan,A,Annual,1979,2030,11/12/2026 16:16:29,365543,1061,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AFG_Q,AFG,Afghanistan,Q,Quarterly,2005,2024,05/03/2026 17:35:54,2903,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AFG_M,AFG,Afghanistan,M,Monthly,2005,2025,13/02/2026 13:22:29,8742,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ALB_A,ALB,Albania,A,Annual,1960,2030,15/12/2026 07:07:04,1273533,731,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ALB_Q,ALB,Albania,Q,Quarterly,2003,2026,15/11/2026 07:27:13,1257566,226,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ALB_M,ALB,Albania,M,Monthly,2003,2026,15/11/2026 07:26:19,8718,6,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DZA_A,DZA,Algeria,A,Annual,1954,2030,11/12/2026 16:16:29,40320,160,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DZA_Q,DZA,Algeria,Q,Quarterly,2005,2026,22/11/2026 07:59:07,3071,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DZA_M,DZA,Algeria,M,Monthly,2005,2026,22/11/2026 07:58:13,7212,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ASM_A,ASM,American Samoa,A,Annual,1960,2010,25/10/2026 09:10:15,1364,14,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AND_A,AND,Andorra,A,Annual,1998,2025,04/12/2026 07:05:36,3123,35,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AND_Q,AND,Andorra,Q,Quarterly,2000,2015,12/02/2026 22:07:44,2064,2,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AND_M,AND,Andorra,M,Monthly,2000,2016,02/06/2023 06:59:39,3144,2,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AGO_A,AGO,Angola,A,Annual,1960,2030,11/12/2026 16:16:29,1203259,1041,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AGO_Q,AGO,Angola,Q,Quarterly,2002,2026,29/11/2026 08:10:25,1072197,582,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AGO_M,AGO,Angola,M,Monthly,2002,2026,22/11/2026 07:58:13,5739,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AIA_A,AIA,Anguilla,A,Annual,1974,2025,25/10/2026 09:10:15,2805,28,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AIA_Q,AIA,Anguilla,Q,Quarterly,1990,2026,13/09/2026 08:44:19,2430,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AIA_M,AIA,Anguilla,M,Monthly,1990,2026,13/09/2026 08:42:41,2430,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ATG_A,ATG,Antigua and Barbuda,A,Annual,1960,2026,09/12/2026 12:02:53,118423,636,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ATG_Q,ATG,Antigua and Barbuda,Q,Quarterly,2001,2026,30/08/2026 08:28:04,1374,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ATG_M,ATG,Antigua and Barbuda,M,Monthly,2001,2026,30/08/2026 08:27:05,3841,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARG_A,ARG,Argentina,A,Annual,1960,2030,17/12/2026 07:24:15,2241113,880,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARG_Q,ARG,Argentina,Q,Quarterly,2003,2026,22/11/2026 07:59:07,3798086,356,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARG_M,ARG,Argentina,M,Monthly,1990,2026,22/11/2026 07:58:13,5332,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARM_A,ARM,Armenia,A,Annual,1985,2030,11/12/2026 16:16:29,1170290,1093,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARM_Q,ARM,Armenia,Q,Quarterly,2004,2026,29/11/2026 08:10:25,736945,574,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARM_M,ARM,Armenia,M,Monthly,1998,2026,18/10/2026 08:17:26,9297,16,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ABW_A,ABW,Aruba,A,Annual,1960,2026,25/10/2026 09:10:15,7536,54,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ABW_Q,ABW,Aruba,Q,Quarterly,2001,2019,05/03/2026 17:35:54,2811,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ABW_M,ABW,Aruba,M,Monthly,2001,2020,13/02/2026 13:17:11,8413,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AUS_A,AUS,Australia,A,Annual,1949,2030,14/12/2026 10:50:04,1330516,549,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AUS_Q,AUS,Australia,Q,Quarterly,1948,2026,29/11/2026 08:10:25,579291,119,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AUS_M,AUS,Australia,M,Monthly,1948,2026,06/12/2026 07:34:10,382567,25,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AUT_A,AUT,Austria,A,Annual,1951,2030,11/12/2026 16:16:29,2455914,977,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AUT_Q,AUT,Austria,Q,Quarterly,1958,2026,15/12/2026 07:03:46,2833758,332,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AUT_M,AUT,Austria,M,Monthly,1958,2026,13/12/2026 07:44:50,29543,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AZE_A,AZE,Azerbaijan,A,Annual,1983,2030,11/12/2026 16:16:29,87151,160,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AZE_Q,AZE,Azerbaijan,Q,Quarterly,2005,2026,15/11/2026 07:27:13,3647,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+AZE_M,AZE,Azerbaijan,M,Monthly,1996,2026,15/11/2026 07:26:19,10193,12,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BHS_A,BHS,Bahamas,A,Annual,1953,2030,11/12/2026 16:16:29,287004,746,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BHS_Q,BHS,Bahamas,Q,Quarterly,2010,2026,29/11/2026 08:11:24,37935,325,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BHS_M,BHS,Bahamas,M,Monthly,2010,2026,11/10/2026 08:58:17,5037,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BHR_A,BHR,Bahrain,A,Annual,1959,2030,13/12/2026 07:58:05,32163,112,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BHR_Q,BHR,Bahrain,Q,Quarterly,2002,2026,29/11/2026 07:56:04,2810,8,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BHR_M,BHR,Bahrain,M,Monthly,2002,2026,06/12/2026 07:34:10,7343,8,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BGD_A,BGD,Bangladesh,A,Annual,1961,2030,11/12/2026 16:16:29,899024,1108,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BGD_Q,BGD,Bangladesh,Q,Quarterly,2010,2026,29/11/2026 08:11:24,903450,577,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BGD_M,BGD,Bangladesh,M,Monthly,2010,2026,18/10/2026 08:17:26,5602,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRB_A,BRB,Barbados,A,Annual,1960,2030,13/12/2026 07:58:05,479350,753,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRB_Q,BRB,Barbados,Q,Quarterly,1990,2026,29/11/2026 08:12:24,66188,191,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRB_M,BRB,Barbados,M,Monthly,1990,2026,06/12/2026 07:34:10,10103,19,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BLR_A,BLR,Belarus,A,Annual,1959,2030,13/12/2026 07:58:05,563301,538,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BLR_Q,BLR,Belarus,Q,Quarterly,2005,2026,01/11/2026 07:16:06,3401,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BLR_M,BLR,Belarus,M,Monthly,2003,2026,06/12/2026 07:34:10,10518,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BEL_A,BEL,Belgium,A,Annual,1947,2030,11/12/2026 16:16:29,2027253,821,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BEL_Q,BEL,Belgium,Q,Quarterly,1955,2026,13/12/2026 07:53:32,2116415,204,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BEL_M,BEL,Belgium,M,Monthly,1955,2026,13/12/2026 07:59:07,31829,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BLZ_A,BLZ,Belize,A,Annual,1960,2030,11/12/2026 16:16:29,363150,607,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BLZ_Q,BLZ,Belize,Q,Quarterly,2011,2026,29/11/2026 08:11:24,362315,438,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BLZ_M,BLZ,Belize,M,Monthly,1990,2026,01/11/2026 07:15:06,7181,16,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BEN_A,BEN,Benin,A,Annual,1961,2030,13/12/2026 07:58:05,248092,944,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BEN_Q,BEN,Benin,Q,Quarterly,2008,2026,18/10/2026 08:19:12,2475,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BEN_M,BEN,Benin,M,Monthly,2008,2026,06/12/2026 07:34:10,6980,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BMU_A,BMU,Bermuda,A,Annual,1969,2026,30/11/2026 07:10:16,17293,82,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BTN_A,BTN,Bhutan,A,Annual,1985,2030,11/12/2026 16:16:29,580631,693,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BTN_Q,BTN,Bhutan,Q,Quarterly,2013,2026,08/11/2026 07:43:06,174276,247,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BTN_M,BTN,Bhutan,M,Monthly,2012,2026,08/11/2026 07:42:16,5606,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BOL_A,BOL,"Bolivia, Plurinational State of",A,Annual,1950,2030,17/12/2026 07:24:15,2999609,1122,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BOL_Q,BOL,"Bolivia, Plurinational State of",Q,Quarterly,1989,2026,25/10/2026 21:27:00,1856154,464,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BOL_M,BOL,"Bolivia, Plurinational State of",M,Monthly,2005,2026,08/08/2026 08:07:04,622418,160,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BIH_A,BIH,Bosnia and Herzegovina,A,Annual,1984,2030,13/12/2026 07:58:05,2337093,938,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BIH_Q,BIH,Bosnia and Herzegovina,Q,Quarterly,2004,2026,29/11/2026 08:11:24,997821,495,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BIH_M,BIH,Bosnia and Herzegovina,M,Monthly,2000,2026,06/12/2026 07:34:10,15145,9,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BWA_A,BWA,Botswana,A,Annual,1964,2030,11/12/2026 16:16:29,931247,1074,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BWA_Q,BWA,Botswana,Q,Quarterly,1990,2026,29/11/2026 08:12:24,187438,537,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BWA_M,BWA,Botswana,M,Monthly,1990,2026,03/10/2026 08:12:06,8276,6,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRA_A,BRA,Brazil,A,Annual,1960,2030,11/12/2026 16:16:29,2319263,923,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRA_Q,BRA,Brazil,Q,Quarterly,1980,2026,29/11/2026 08:12:24,2287169,373,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRA_M,BRA,Brazil,M,Monthly,1980,2026,18/10/2026 08:17:26,8967,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VGB_A,VGB,British Virgin Islands,A,Annual,1960,2022,25/10/2026 09:40:05,2616,19,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VGB_Q,VGB,British Virgin Islands,Q,Quarterly,2013,2017,05/03/2026 17:52:39,549,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VGB_M,VGB,British Virgin Islands,M,Monthly,2013,2017,13/02/2026 13:05:27,1597,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRN_A,BRN,Brunei Darussalam,A,Annual,1960,2030,13/12/2026 07:58:05,1094638,970,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRN_Q,BRN,Brunei Darussalam,Q,Quarterly,2008,2026,01/11/2026 07:16:06,2234,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BRN_M,BRN,Brunei Darussalam,M,Monthly,2008,2026,06/12/2026 07:34:10,6453,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BGR_A,BGR,Bulgaria,A,Annual,1956,2030,11/12/2026 16:16:29,1621035,806,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BGR_Q,BGR,Bulgaria,Q,Quarterly,1993,2026,15/12/2026 07:03:46,1851360,206,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BGR_M,BGR,Bulgaria,M,Monthly,1995,2026,13/12/2026 07:44:50,29296,12,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BFA_A,BFA,Burkina Faso,A,Annual,1969,2030,13/12/2026 07:58:05,620887,1084,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BFA_Q,BFA,Burkina Faso,Q,Quarterly,2010,2026,25/10/2026 21:27:00,58029,432,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BFA_M,BFA,Burkina Faso,M,Monthly,2010,2026,06/12/2026 07:34:10,4185,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BDI_A,BDI,Burundi,A,Annual,1979,2030,11/12/2026 16:16:29,190567,891,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BDI_Q,BDI,Burundi,Q,Quarterly,1999,2026,18/10/2026 08:19:12,4027,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+BDI_M,BDI,Burundi,M,Monthly,1999,2026,18/10/2026 08:17:26,11584,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KHM_A,KHM,Cambodia,A,Annual,1962,2030,11/12/2026 16:16:29,1675003,1140,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KHM_Q,KHM,Cambodia,Q,Quarterly,2001,2026,08/05/2026 08:10:04,3755,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KHM_M,KHM,Cambodia,M,Monthly,2001,2026,30/05/2026 08:05:04,11108,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CMR_A,CMR,Cameroon,A,Annual,1969,2030,11/12/2026 16:16:29,269130,719,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CMR_Q,CMR,Cameroon,Q,Quarterly,2010,2025,21/03/2026 07:12:52,2130,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CMR_M,CMR,Cameroon,M,Monthly,2010,2026,20/04/2026 18:24:13,6313,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CAN_A,CAN,Canada,A,Annual,1914,2030,11/12/2026 16:16:29,1202938,476,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CAN_Q,CAN,Canada,Q,Quarterly,1914,2026,13/12/2026 07:53:32,2875712,227,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CAN_M,CAN,Canada,M,Monthly,1914,2026,13/12/2026 07:59:07,1834804,97,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CPV_A,CPV,Cape Verde,A,Annual,1960,2030,11/12/2026 16:16:29,192681,752,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CPV_Q,CPV,Cape Verde,Q,Quarterly,2005,2026,22/11/2026 07:59:07,3159,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CPV_M,CPV,Cape Verde,M,Monthly,2005,2026,22/11/2026 07:58:13,9255,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CYM_A,CYM,Cayman Islands,A,Annual,1960,2022,30/11/2026 07:10:16,40241,72,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CYM_Q,CYM,Cayman Islands,Q,Quarterly,2008,2016,05/03/2026 17:39:47,1267,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CYM_M,CYM,Cayman Islands,M,Monthly,2008,2016,13/02/2026 13:10:21,1267,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CAF_A,CAF,Central African Republic,A,Annual,1971,2030,11/12/2026 16:16:29,9356,81,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CAF_Q,CAF,Central African Republic,Q,Quarterly,2006,2026,01/11/2026 07:16:06,1076,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CAF_M,CAF,Central African Republic,M,Monthly,2006,2026,01/11/2026 07:15:06,3284,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TCD_A,TCD,Chad,A,Annual,1980,2030,11/12/2026 16:16:29,185245,511,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TCD_Q,TCD,Chad,Q,Quarterly,2010,2026,22/11/2026 07:59:07,2471,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TCD_M,TCD,Chad,M,Monthly,2010,2026,22/11/2026 07:58:13,7128,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHA_A,CHA,Channel Islands,A,Annual,1990,2030,11/12/2026 16:16:29,5453,18,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHL_A,CHL,Chile,A,Annual,1952,2030,17/12/2026 07:24:15,2456262,1120,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHL_Q,CHL,Chile,Q,Quarterly,1970,2026,06/12/2026 07:32:33,2978535,484,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHL_M,CHL,Chile,M,Monthly,1970,2026,06/12/2026 07:31:05,1159871,159,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHN_A,CHN,China,A,Annual,1969,2030,11/12/2026 16:16:29,49231,197,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHN_Q,CHN,China,Q,Quarterly,1993,2026,18/10/2026 08:19:12,406,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHN_M,CHN,China,M,Monthly,1993,2026,15/11/2026 07:26:19,1260,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COL_A,COL,Colombia,A,Annual,1951,2030,11/12/2026 16:16:29,2608659,1140,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COL_Q,COL,Colombia,Q,Quarterly,1970,2026,25/10/2026 21:27:00,4308149,563,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COL_M,COL,Colombia,M,Monthly,1970,2026,24/11/2026 07:53:06,1770056,161,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COM_A,COM,Comoros,A,Annual,1980,2030,11/12/2026 16:16:29,290323,1009,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COM_Q,COM,Comoros,Q,Quarterly,2010,2026,29/11/2026 07:56:04,1825,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COM_M,COM,Comoros,M,Monthly,2010,2026,29/11/2026 07:55:05,5382,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COG_A,COG,Congo,A,Annual,1974,2030,11/12/2026 16:16:29,146663,699,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COG_Q,COG,Congo,Q,Quarterly,2005,2026,20/09/2026 08:36:06,3007,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COG_M,COG,Congo,M,Monthly,2005,2026,11/10/2026 08:58:17,9016,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COD_A,COD,"Congo, Democratic Republic of the",A,Annual,1957,2030,11/12/2026 16:16:29,349473,884,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COD_Q,COD,"Congo, Democratic Republic of the",Q,Quarterly,2012,2016,05/03/2026 17:37:46,674,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COD_M,COD,"Congo, Democratic Republic of the",M,Monthly,2012,2017,13/02/2026 13:06:26,1967,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+COK_A,COK,Cook Islands,A,Annual,1956,2025,29/11/2026 08:03:19,231654,996,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CRI_A,CRI,Costa Rica,A,Annual,1963,2030,17/12/2026 07:24:15,2499314,1138,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CRI_Q,CRI,Costa Rica,Q,Quarterly,1976,2026,30/11/2026 07:05:50,3081762,459,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CRI_M,CRI,Costa Rica,M,Monthly,1976,2026,18/10/2026 08:17:26,13086,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HRV_A,HRV,Croatia,A,Annual,1981,2030,11/12/2026 16:16:29,1511455,798,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HRV_Q,HRV,Croatia,Q,Quarterly,1998,2026,15/12/2026 07:05:43,1709029,203,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HRV_M,HRV,Croatia,M,Monthly,1998,2026,13/12/2026 07:46:52,20756,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CUB_A,CUB,Cuba,A,Annual,1973,2030,11/12/2026 16:16:29,83365,215,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CUW_A,CUW,Curaçao,A,Annual,2000,2026,30/11/2026 07:10:16,10310,86,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CUW_Q,CUW,Curaçao,Q,Quarterly,2000,2019,05/03/2026 17:39:47,232,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CUW_M,CUW,Curaçao,M,Monthly,2000,2020,13/02/2026 13:23:10,686,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CYP_A,CYP,Cyprus,A,Annual,1946,2030,11/12/2026 16:16:29,2109499,871,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CYP_Q,CYP,Cyprus,Q,Quarterly,1990,2026,15/12/2026 07:03:46,2219800,284,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CYP_M,CYP,Cyprus,M,Monthly,1990,2026,13/12/2026 07:44:50,24370,9,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CZE_A,CZE,Czechia,A,Annual,1982,2030,13/12/2026 07:57:04,2362546,927,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CZE_Q,CZE,Czechia,Q,Quarterly,1991,2026,15/12/2026 07:03:46,2862134,307,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CZE_M,CZE,Czechia,M,Monthly,1991,2026,13/12/2026 07:44:50,29644,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CIV_A,CIV,Côte d'Ivoire,A,Annual,1975,2030,13/12/2026 07:58:05,661806,1108,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CIV_Q,CIV,Côte d'Ivoire,Q,Quarterly,1997,2026,18/10/2026 08:19:12,4280,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CIV_M,CIV,Côte d'Ivoire,M,Monthly,1997,2026,06/12/2026 07:34:10,12339,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DNK_A,DNK,Denmark,A,Annual,1950,2030,11/12/2026 16:59:06,1939615,796,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DNK_Q,DNK,Denmark,Q,Quarterly,1967,2026,13/12/2026 07:53:32,2157519,204,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DNK_M,DNK,Denmark,M,Monthly,1967,2026,13/12/2026 07:44:50,31943,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DJI_A,DJI,Djibouti,A,Annual,1990,2030,11/12/2026 16:16:29,183559,878,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DJI_Q,DJI,Djibouti,Q,Quarterly,2010,2026,29/11/2026 08:16:29,151543,415,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DJI_M,DJI,Djibouti,M,Monthly,2010,2026,18/10/2026 08:17:26,4482,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DMA_A,DMA,Dominica,A,Annual,1960,2026,25/10/2026 09:44:59,4984,45,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DMA_Q,DMA,Dominica,Q,Quarterly,2001,2025,18/04/2026 09:54:13,2270,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DMA_M,DMA,Dominica,M,Monthly,2001,2025,18/04/2026 09:53:37,6374,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DOM_A,DOM,Dominican Republic,A,Annual,1960,2030,17/12/2026 07:24:15,2866070,946,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DOM_Q,DOM,Dominican Republic,Q,Quarterly,1999,2026,25/10/2026 21:29:00,3474265,466,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DOM_M,DOM,Dominican Republic,M,Monthly,1999,2026,25/10/2026 21:25:18,887194,161,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ECU_A,ECU,Ecuador,A,Annual,1962,2030,17/12/2026 07:24:15,2636142,1028,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ECU_Q,ECU,Ecuador,Q,Quarterly,1969,2026,29/11/2026 08:16:29,2881197,452,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ECU_M,ECU,Ecuador,M,Monthly,1969,2026,25/10/2026 21:25:18,425542,155,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+EGY_A,EGY,Egypt,A,Annual,1960,2030,11/12/2026 16:16:29,1882464,1085,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+EGY_Q,EGY,Egypt,Q,Quarterly,2003,2026,06/12/2026 07:32:33,2338505,550,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+EGY_M,EGY,Egypt,M,Monthly,2003,2026,15/11/2026 07:26:19,6894,8,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLV_A,SLV,El Salvador,A,Annual,1961,2030,17/12/2026 07:24:15,1922614,941,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLV_Q,SLV,El Salvador,Q,Quarterly,2009,2026,25/10/2026 09:50:07,2671,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLV_M,SLV,El Salvador,M,Monthly,2009,2026,25/10/2026 09:49:12,7823,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GNQ_A,GNQ,Equatorial Guinea,A,Annual,1983,2030,13/12/2026 07:58:05,121462,769,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GNQ_Q,GNQ,Equatorial Guinea,Q,Quarterly,2010,2026,06/12/2026 07:35:04,2454,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GNQ_M,GNQ,Equatorial Guinea,M,Monthly,2010,2026,06/12/2026 07:34:10,6843,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ERI_A,ERI,Eritrea,A,Annual,1984,2030,11/12/2026 16:16:29,5651,31,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+EST_A,EST,Estonia,A,Annual,1980,2030,11/12/2026 16:16:29,1765903,849,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+EST_Q,EST,Estonia,Q,Quarterly,1997,2026,15/12/2026 07:03:46,1841152,203,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+EST_M,EST,Estonia,M,Monthly,1998,2026,13/12/2026 07:46:52,24149,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SWZ_A,SWZ,Eswatini,A,Annual,1956,2030,11/12/2026 16:16:29,535869,1135,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SWZ_Q,SWZ,Eswatini,Q,Quarterly,2006,2020,05/03/2026 17:52:39,2092,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SWZ_M,SWZ,Eswatini,M,Monthly,2005,2020,13/02/2026 13:13:16,6193,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ETH_A,ETH,Ethiopia,A,Annual,1981,2030,11/12/2026 16:16:29,417146,1002,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ETH_Q,ETH,Ethiopia,Q,Quarterly,2001,2026,11/10/2026 08:59:07,3446,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ETH_M,ETH,Ethiopia,M,Monthly,2000,2026,11/10/2026 08:58:17,10327,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FRO_A,FRO,Faroe Islands,A,Annual,1960,2013,25/10/2026 09:19:11,3746,11,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FLK_A,FLK,"Falkland Islands, Malvinas",A,Annual,1962,2016,30/11/2026 07:10:16,6297,62,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FJI_A,FJI,Fiji,A,Annual,1956,2030,11/12/2026 16:16:29,395374,1105,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FJI_Q,FJI,Fiji,Q,Quarterly,2008,2026,25/07/2026 08:11:06,2689,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FJI_M,FJI,Fiji,M,Monthly,2008,2026,25/07/2026 08:10:12,7537,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FIN_A,FIN,Finland,A,Annual,1955,2030,11/12/2026 16:16:29,1914168,818,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FIN_Q,FIN,Finland,Q,Quarterly,1955,2026,13/12/2026 07:53:32,2084779,204,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FIN_M,FIN,Finland,M,Monthly,1955,2026,30/11/2026 07:04:10,27705,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FRA_A,FRA,France,A,Annual,1955,2030,11/12/2026 16:16:29,2755048,1011,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FRA_Q,FRA,France,Q,Quarterly,1955,2026,15/12/2026 07:03:46,3075499,327,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FRA_M,FRA,France,M,Monthly,1955,2026,13/12/2026 07:59:07,32998,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GUF_A,GUF,French Guiana,A,Annual,1961,2022,30/11/2026 07:10:16,5148,44,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PYF_A,PYF,French Polynesia,A,Annual,1962,2030,11/12/2026 16:16:29,23346,59,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GAB_A,GAB,Gabon,A,Annual,1985,2030,11/12/2026 16:16:29,149327,829,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GAB_Q,GAB,Gabon,Q,Quarterly,2010,2025,21/03/2026 07:12:52,2393,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GAB_M,GAB,Gabon,M,Monthly,2010,2025,21/03/2026 07:08:53,6810,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GMB_A,GMB,Gambia,A,Annual,1973,2030,11/12/2026 16:16:29,522409,1129,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GMB_Q,GMB,Gambia,Q,Quarterly,2004,2026,30/11/2026 07:11:06,56153,567,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GMB_M,GMB,Gambia,M,Monthly,2004,2025,23/08/2026 08:15:08,9129,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GEO_A,GEO,Georgia,A,Annual,1990,2030,13/12/2026 07:58:05,1208113,914,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GEO_Q,GEO,Georgia,Q,Quarterly,2005,2026,29/11/2026 08:18:25,1265595,481,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GEO_M,GEO,Georgia,M,Monthly,2005,2026,06/12/2026 07:34:10,9983,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DEU_A,DEU,Germany,A,Annual,1955,2030,11/12/2026 16:16:29,1655743,813,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DEU_Q,DEU,Germany,Q,Quarterly,1955,2026,13/12/2026 07:53:32,1780257,205,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+DEU_M,DEU,Germany,M,Monthly,1955,2026,13/12/2026 07:44:50,31070,9,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GHA_A,GHA,Ghana,A,Annual,1960,2030,11/12/2026 16:16:29,1021128,1122,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GHA_Q,GHA,Ghana,Q,Quarterly,1997,2026,29/11/2026 08:18:25,511488,523,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GHA_M,GHA,Ghana,M,Monthly,1997,2026,18/10/2026 08:17:26,1033,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GIB_A,GIB,Gibraltar,A,Annual,1961,2018,25/10/2026 09:44:59,4681,25,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRC_A,GRC,Greece,A,Annual,1951,2030,11/12/2026 16:16:29,2685624,1013,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRC_Q,GRC,Greece,Q,Quarterly,1955,2026,15/12/2026 07:03:46,3160714,346,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRC_M,GRC,Greece,M,Monthly,1955,2026,13/12/2026 07:46:52,27295,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRL_A,GRL,Greenland,A,Annual,1960,2023,26/10/2026 18:50:21,6590,18,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRL_Q,GRL,Greenland,Q,Quarterly,2012,2015,05/03/2026 17:41:43,144,2,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRL_M,GRL,Greenland,M,Monthly,2012,2015,13/02/2026 13:06:26,144,2,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRD_A,GRD,Grenada,A,Annual,1960,2026,29/11/2026 07:44:54,359003,441,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRD_Q,GRD,Grenada,Q,Quarterly,2001,2026,25/10/2026 21:29:00,375450,219,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GRD_M,GRD,Grenada,M,Monthly,2001,2026,18/10/2026 08:17:26,10035,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GLP_A,GLP,Guadeloupe,A,Annual,1961,2021,25/10/2026 09:52:44,4409,42,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GLP_Q,GLP,Guadeloupe,Q,Quarterly,2010,2016,05/03/2026 17:41:43,709,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GLP_M,GLP,Guadeloupe,M,Monthly,2010,2016,13/02/2026 13:08:24,2068,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GUM_A,GUM,Guam,A,Annual,1950,2030,11/12/2026 16:16:29,22984,72,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GUM_Q,GUM,Guam,Q,Quarterly,1990,2002,24/03/2023 07:41:23,322,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GUM_M,GUM,Guam,M,Monthly,1990,2002,08/01/2024 18:56:52,330,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GTM_A,GTM,Guatemala,A,Annual,1964,2030,17/12/2026 07:24:15,2016119,1105,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GTM_Q,GTM,Guatemala,Q,Quarterly,2002,2026,29/11/2026 08:19:25,1046206,580,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GTM_M,GTM,Guatemala,M,Monthly,2005,2026,18/10/2026 08:17:26,770,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GGY_A,GGY,Guernsey,A,Annual,1996,2022,25/10/2026 09:21:04,857,10,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GIN_A,GIN,Guinea,A,Annual,1990,2030,11/12/2026 16:16:29,116619,514,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GIN_Q,GIN,Guinea,Q,Quarterly,2006,2026,04/07/2026 08:14:04,2912,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GIN_M,GIN,Guinea,M,Monthly,2006,2026,04/07/2026 08:13:05,8370,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GNB_A,GNB,Guinea-Bissau,A,Annual,1950,2030,13/12/2026 07:58:05,287802,980,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GNB_Q,GNB,Guinea-Bissau,Q,Quarterly,2010,2026,18/10/2026 08:19:12,561,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GNB_M,GNB,Guinea-Bissau,M,Monthly,2010,2026,06/12/2026 07:34:10,1728,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GUY_A,GUY,Guyana,A,Annual,1960,2030,11/12/2026 16:16:29,715765,951,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GUY_Q,GUY,Guyana,Q,Quarterly,2005,2026,29/11/2026 08:19:25,753023,494,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GUY_M,GUY,Guyana,M,Monthly,2005,2026,08/11/2026 07:42:16,770,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HTI_A,HTI,Haiti,A,Annual,1950,2030,11/12/2026 16:16:29,134950,683,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HTI_Q,HTI,Haiti,Q,Quarterly,1997,2026,29/11/2026 07:56:04,4529,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HTI_M,HTI,Haiti,M,Monthly,1997,2026,29/11/2026 07:55:05,13345,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HND_A,HND,Honduras,A,Annual,1961,2030,17/12/2026 07:24:15,2188406,1043,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HND_Q,HND,Honduras,Q,Quarterly,2000,2026,25/07/2026 08:11:06,3940,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HND_M,HND,Honduras,M,Monthly,1999,2026,25/07/2026 08:10:12,11598,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HKG_A,HKG,"Hong Kong, China",A,Annual,1961,2030,11/12/2026 16:16:29,326550,250,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HKG_Q,HKG,"Hong Kong, China",Q,Quarterly,1990,2026,29/11/2026 07:56:04,5996,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HKG_M,HKG,"Hong Kong, China",M,Monthly,1990,2026,29/11/2026 07:55:05,12299,9,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HUN_A,HUN,Hungary,A,Annual,1960,2030,11/12/2026 16:16:29,1684991,845,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HUN_Q,HUN,Hungary,Q,Quarterly,1980,2026,15/12/2026 07:05:43,1958238,203,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+HUN_M,HUN,Hungary,M,Monthly,1980,2026,13/12/2026 07:59:07,25640,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ISL_A,ISL,Iceland,A,Annual,1950,2030,14/12/2026 07:04:05,1501447,783,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ISL_Q,ISL,Iceland,Q,Quarterly,1955,2026,13/12/2026 07:53:32,1546288,204,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ISL_M,ISL,Iceland,M,Monthly,1955,2026,13/12/2026 07:46:52,23741,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IND_A,IND,India,A,Annual,1957,2030,11/12/2026 16:16:29,1179009,693,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IND_Q,IND,India,Q,Quarterly,1957,2026,29/11/2026 07:56:04,1363964,283,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IND_M,IND,India,M,Monthly,1957,2026,29/11/2026 07:55:05,3237,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IDN_A,IDN,Indonesia,A,Annual,1961,2030,11/12/2026 16:16:29,1714322,1089,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IDN_Q,IDN,Indonesia,Q,Quarterly,1968,2026,29/11/2026 08:19:25,1152032,574,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IDN_M,IDN,Indonesia,M,Monthly,1968,2026,15/11/2026 07:26:19,2077,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRN_A,IRN,"Iran, Islamic Republic of",A,Annual,1956,2030,11/12/2026 16:16:29,1427029,545,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRN_Q,IRN,"Iran, Islamic Republic of",Q,Quarterly,2004,2026,29/11/2026 07:56:04,1740043,212,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRN_M,IRN,"Iran, Islamic Republic of",M,Monthly,2001,2026,29/11/2026 07:55:05,1887,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRQ_A,IRQ,Iraq,A,Annual,1957,2030,11/12/2026 16:16:29,245618,979,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRQ_Q,IRQ,Iraq,Q,Quarterly,2009,2026,08/11/2026 07:43:06,1827,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRQ_M,IRQ,Iraq,M,Monthly,2009,2026,29/11/2026 07:55:05,5247,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRL_A,IRL,Ireland,A,Annual,1961,2030,13/12/2026 07:43:11,2132168,820,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRL_Q,IRL,Ireland,Q,Quarterly,1976,2026,13/12/2026 07:53:32,2811316,264,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IRL_M,IRL,Ireland,M,Monthly,1955,2026,13/12/2026 07:59:07,37280,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IMN_A,IMN,Isle of Man,A,Annual,1966,2022,30/11/2026 07:10:16,11686,66,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IMN_Q,IMN,Isle of Man,Q,Quarterly,2008,2015,15/09/2022 12:51:55,80,1,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+IMN_M,IMN,Isle of Man,M,Monthly,2008,2015,15/09/2022 12:51:55,258,1,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ISR_A,ISR,Israel,A,Annual,1969,2030,11/12/2026 17:03:06,918907,514,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ISR_Q,ISR,Israel,Q,Quarterly,1970,2026,29/11/2026 08:21:23,1298763,253,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ISR_M,ISR,Israel,M,Monthly,1970,2026,29/11/2026 07:46:08,522256,84,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ITA_A,ITA,Italy,A,Annual,1951,2030,11/12/2026 16:16:29,2222172,924,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ITA_Q,ITA,Italy,Q,Quarterly,1955,2026,13/12/2026 07:53:32,2305546,269,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ITA_M,ITA,Italy,M,Monthly,1955,2026,13/12/2026 07:59:07,35488,12,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JAM_A,JAM,Jamaica,A,Annual,1960,2030,11/12/2026 16:16:29,1132262,900,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JAM_Q,JAM,Jamaica,Q,Quarterly,1991,2026,29/11/2026 08:21:23,1861900,499,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JAM_M,JAM,Jamaica,M,Monthly,1991,2026,01/11/2026 07:15:06,2403,16,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JPN_A,JPN,Japan,A,Annual,1947,2030,11/12/2026 16:16:29,621511,277,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JPN_Q,JPN,Japan,Q,Quarterly,1953,2026,06/12/2026 07:32:33,945300,98,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JPN_M,JPN,Japan,M,Monthly,1953,2026,06/12/2026 07:31:05,615982,44,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JEY_A,JEY,Jersey,A,Annual,1990,2022,29/10/2026 07:01:05,1175,24,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JEY_Q,JEY,Jersey,Q,Quarterly,1990,2015,15/01/2018 12:08:25,205,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JEY_M,JEY,Jersey,M,Monthly,1990,2015,08/01/2024 18:56:52,481,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JOR_A,JOR,Jordan,A,Annual,1961,2030,17/12/2026 07:47:07,1080927,984,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JOR_Q,JOR,Jordan,Q,Quarterly,2006,2026,17/12/2026 07:46:09,1606834,501,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+JOR_M,JOR,Jordan,M,Monthly,2005,2026,22/11/2026 07:58:13,9498,6,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KAZ_A,KAZ,Kazakhstan,A,Annual,1982,2030,13/12/2026 07:57:04,62779,144,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KAZ_Q,KAZ,Kazakhstan,Q,Quarterly,1994,2026,11/10/2026 08:59:07,5654,21,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KAZ_M,KAZ,Kazakhstan,M,Monthly,1994,2026,11/10/2026 08:58:17,11411,18,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KEN_A,KEN,Kenya,A,Annual,1969,2030,11/12/2026 16:16:29,376238,1058,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KEN_Q,KEN,Kenya,Q,Quarterly,2009,2026,29/11/2026 08:22:24,272864,487,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KEN_M,KEN,Kenya,M,Monthly,2009,2026,11/10/2026 08:58:17,7676,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KIR_A,KIR,Kiribati,A,Annual,1978,2025,29/11/2026 08:05:20,344071,988,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KIR_Q,KIR,Kiribati,Q,Quarterly,2006,2026,15/11/2026 07:27:13,2059,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KIR_M,KIR,Kiribati,M,Monthly,2006,2026,15/11/2026 07:26:19,5699,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRK_A,PRK,"Korea, Democratic People's Republic of",A,Annual,1990,2030,11/12/2026 16:16:29,5476,18,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KOR_A,KOR,Republic of Korea,A,Annual,1952,2030,11/12/2026 16:16:29,1270489,629,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KOR_Q,KOR,Republic of Korea,Q,Quarterly,1951,2026,29/11/2026 08:22:24,2476456,278,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KOR_M,KOR,Republic of Korea,M,Monthly,1951,2026,13/12/2026 07:59:07,1183234,104,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KOS_A,KOS,Kosovo,A,Annual,2000,2025,29/11/2026 08:31:18,958060,699,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KOS_Q,KOS,Kosovo,Q,Quarterly,2005,2026,04/12/2026 07:06:10,1246934,279,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KOS_M,KOS,Kosovo,M,Monthly,2005,2026,18/10/2026 08:17:26,9371,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KWT_A,KWT,Kuwait,A,Annual,1965,2030,11/12/2026 16:16:29,27136,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KWT_Q,KWT,Kuwait,Q,Quarterly,2010,2026,25/07/2026 08:11:06,2460,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KWT_M,KWT,Kuwait,M,Monthly,2010,2026,22/11/2026 07:58:13,6764,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KGZ_A,KGZ,Kyrgyzstan,A,Annual,1983,2030,11/12/2026 16:16:29,725659,602,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KGZ_Q,KGZ,Kyrgyzstan,Q,Quarterly,1999,2026,25/10/2026 21:31:44,781236,185,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KGZ_M,KGZ,Kyrgyzstan,M,Monthly,1996,2026,01/08/2026 08:05:08,13030,19,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LAO_A,LAO,Lao People's Democratic Republic,A,Annual,1990,2030,11/12/2026 16:16:29,413646,1143,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LAO_Q,LAO,Lao People's Democratic Republic,Q,Quarterly,2005,2026,11/10/2026 08:59:07,3286,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LAO_M,LAO,Lao People's Democratic Republic,M,Monthly,2005,2026,08/11/2026 07:42:16,9595,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LVA_A,LVA,Latvia,A,Annual,1987,2030,11/12/2026 16:16:29,1738380,809,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LVA_Q,LVA,Latvia,Q,Quarterly,1991,2026,15/12/2026 07:05:43,2044779,248,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LVA_M,LVA,Latvia,M,Monthly,1991,2026,13/12/2026 07:59:07,27663,17,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBN_A,LBN,Lebanon,A,Annual,1990,2030,11/12/2026 16:16:29,159227,885,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBN_Q,LBN,Lebanon,Q,Quarterly,2008,2026,01/08/2026 08:06:06,2718,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBN_M,LBN,Lebanon,M,Monthly,2007,2026,27/09/2026 08:20:08,8075,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LSO_A,LSO,Lesotho,A,Annual,1966,2030,11/12/2026 16:16:29,304189,1109,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LSO_Q,LSO,Lesotho,Q,Quarterly,2005,2026,29/11/2026 07:56:04,3203,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LSO_M,LSO,Lesotho,M,Monthly,2005,2026,29/11/2026 07:55:05,9452,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBR_A,LBR,Liberia,A,Annual,1962,2030,11/12/2026 16:16:29,371054,1099,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBR_Q,LBR,Liberia,Q,Quarterly,2006,2026,25/07/2026 08:11:06,2990,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBR_M,LBR,Liberia,M,Monthly,2005,2026,25/07/2026 08:10:12,8856,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBY_A,LBY,Libya,A,Annual,1964,2030,11/12/2026 16:16:29,21917,59,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBY_Q,LBY,Libya,Q,Quarterly,2010,2026,08/11/2026 07:43:06,1748,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LBY_M,LBY,Libya,M,Monthly,2010,2026,08/11/2026 07:42:16,5030,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LIE_A,LIE,Liechtenstein,A,Annual,1960,2021,29/10/2026 07:01:05,3573,26,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LIE_Q,LIE,Liechtenstein,Q,Quarterly,2006,2014,09/10/2017 22:49:26,292,1,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LIE_M,LIE,Liechtenstein,M,Monthly,2006,2014,09/10/2017 22:49:48,884,1,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LTU_A,LTU,Lithuania,A,Annual,1983,2030,11/12/2026 16:16:29,1629800,817,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LTU_Q,LTU,Lithuania,Q,Quarterly,1991,2026,15/12/2026 07:05:43,1905807,242,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LTU_M,LTU,Lithuania,M,Monthly,1990,2026,13/12/2026 07:59:07,28692,17,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LUX_A,LUX,Luxembourg,A,Annual,1947,2030,11/12/2026 16:16:29,1969858,809,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LUX_Q,LUX,Luxembourg,Q,Quarterly,1955,2026,13/12/2026 07:54:35,1958638,203,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LUX_M,LUX,Luxembourg,M,Monthly,1955,2026,13/12/2026 07:46:52,35521,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MAC_A,MAC,"Macau, China",A,Annual,1960,2030,11/12/2026 16:16:29,102245,138,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MAC_Q,MAC,"Macau, China",Q,Quarterly,1996,2026,15/08/2026 08:15:04,29003,16,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MAC_M,MAC,"Macau, China",M,Monthly,1996,2026,15/08/2026 08:14:07,10613,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDG_A,MDG,Madagascar,A,Annual,1957,2030,11/12/2026 16:16:29,381935,1061,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDG_Q,MDG,Madagascar,Q,Quarterly,1999,2026,27/06/2026 08:09:07,3732,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDG_M,MDG,Madagascar,M,Monthly,1999,2026,27/06/2026 08:08:08,11116,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MWI_A,MWI,Malawi,A,Annual,1969,2030,11/12/2026 16:16:29,306278,1067,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MWI_Q,MWI,Malawi,Q,Quarterly,2010,2026,22/11/2026 07:59:07,1967,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MWI_M,MWI,Malawi,M,Monthly,2010,2026,22/11/2026 07:58:13,5775,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MYS_A,MYS,Malaysia,A,Annual,1970,2030,14/12/2026 15:10:31,239288,353,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MYS_Q,MYS,Malaysia,Q,Quarterly,1990,2026,01/11/2026 07:16:06,5699,20,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MYS_M,MYS,Malaysia,M,Monthly,1990,2026,22/11/2026 07:58:13,11991,14,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDV_A,MDV,Maldives,A,Annual,1977,2030,11/12/2026 16:58:04,453367,947,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDV_Q,MDV,Maldives,Q,Quarterly,1985,2026,29/11/2026 08:24:24,151008,387,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDV_M,MDV,Maldives,M,Monthly,1985,2026,15/11/2026 07:26:19,1483,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MLI_A,MLI,Mali,A,Annual,1976,2030,13/12/2026 07:58:05,1294019,1029,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MLI_Q,MLI,Mali,Q,Quarterly,2010,2026,18/10/2026 08:19:12,2271,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MLI_M,MLI,Mali,M,Monthly,2010,2026,06/12/2026 07:34:10,6583,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MLT_A,MLT,Malta,A,Annual,1957,2030,14/12/2026 10:46:00,921327,653,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MLT_Q,MLT,Malta,Q,Quarterly,1990,2026,15/12/2026 07:05:43,1307589,202,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MLT_M,MLT,Malta,M,Monthly,1995,2026,15/11/2026 07:17:50,24049,17,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MHL_A,MHL,Marshall Islands,A,Annual,1980,2026,29/11/2026 08:07:21,219557,990,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MTQ_A,MTQ,Martinique,A,Annual,1961,2022,30/11/2026 07:10:16,6186,31,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MTQ_Q,MTQ,Martinique,Q,Quarterly,2000,2018,05/03/2026 17:47:44,845,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MTQ_M,MTQ,Martinique,M,Monthly,2000,2018,13/02/2026 13:23:10,2444,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MRT_A,MRT,Mauritania,A,Annual,1977,2030,11/12/2026 16:16:29,281128,742,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MRT_Q,MRT,Mauritania,Q,Quarterly,2010,2026,03/11/2026 07:12:09,92298,244,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MRT_M,MRT,Mauritania,M,Monthly,2010,2026,27/09/2026 08:20:08,7158,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MUS_A,MUS,Mauritius,A,Annual,1952,2030,11/12/2026 16:16:29,1813778,711,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MUS_Q,MUS,Mauritius,Q,Quarterly,1990,2026,25/10/2026 21:31:44,2566565,335,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MUS_M,MUS,Mauritius,M,Monthly,1990,2026,29/11/2026 07:55:05,829318,123,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MEX_A,MEX,Mexico,A,Annual,1960,2030,17/12/2026 07:24:15,3021759,981,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MEX_Q,MEX,Mexico,Q,Quarterly,1969,2026,29/11/2026 07:51:44,5130980,396,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MEX_M,MEX,Mexico,M,Monthly,1969,2026,13/12/2026 07:59:07,481031,150,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FSM_A,FSM,"Micronesia, Federated States of",A,Annual,1999,2022,25/10/2026 21:48:03,61362,385,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FSM_Q,FSM,"Micronesia, Federated States of",Q,Quarterly,1998,2022,05/03/2026 17:41:43,1020,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+FSM_M,FSM,"Micronesia, Federated States of",M,Monthly,1998,2022,13/02/2026 13:25:09,1020,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDA_A,MDA,Republic of Moldova,A,Annual,1981,2030,11/12/2026 16:59:06,2321647,984,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDA_Q,MDA,Republic of Moldova,Q,Quarterly,1991,2026,29/11/2026 08:24:24,2198769,586,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MDA_M,MDA,Republic of Moldova,M,Monthly,1991,2026,27/09/2026 08:20:08,11124,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MCO_A,MCO,Monaco,A,Annual,1968,2025,14/12/2026 12:16:33,5732,52,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MNG_A,MNG,Mongolia,A,Annual,1990,2030,13/12/2026 07:41:05,2178468,1174,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MNG_Q,MNG,Mongolia,Q,Quarterly,2005,2026,29/11/2026 08:25:23,2750037,585,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MNG_M,MNG,Mongolia,M,Monthly,2005,2026,22/11/2026 07:58:13,9609,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MNE_A,MNE,Montenegro,A,Annual,1990,2030,11/12/2026 16:16:29,669398,560,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MNE_Q,MNE,Montenegro,Q,Quarterly,2010,2026,30/11/2026 07:05:50,1205433,287,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MNE_M,MNE,Montenegro,M,Monthly,2010,2026,01/11/2026 07:15:06,7279,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MSR_A,MSR,Montserrat,A,Annual,1960,2025,25/10/2026 21:21:10,41368,254,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MSR_Q,MSR,Montserrat,Q,Quarterly,2001,2025,22/05/2026 11:04:06,1854,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MSR_M,MSR,Montserrat,M,Monthly,2001,2025,22/05/2026 11:03:09,5199,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MAR_A,MAR,Morocco,A,Annual,1960,2030,11/12/2026 16:16:29,171151,304,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MAR_Q,MAR,Morocco,Q,Quarterly,1997,2026,01/11/2026 07:16:06,10042,23,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MAR_M,MAR,Morocco,M,Monthly,1997,2026,01/11/2026 07:15:06,12281,20,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MOZ_A,MOZ,Mozambique,A,Annual,1950,2030,11/12/2026 16:16:29,210420,824,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MOZ_Q,MOZ,Mozambique,Q,Quarterly,2004,2026,15/11/2026 07:27:13,2990,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MOZ_M,MOZ,Mozambique,M,Monthly,2004,2026,15/11/2026 07:26:19,8953,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MMR_A,MMR,Myanmar,A,Annual,1969,2030,11/12/2026 16:16:29,632380,1101,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MMR_Q,MMR,Myanmar,Q,Quarterly,2010,2020,29/11/2026 08:24:24,269390,452,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MMR_M,MMR,Myanmar,M,Monthly,2010,2020,13/02/2026 13:08:24,3571,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NAM_A,NAM,Namibia,A,Annual,1960,2030,11/12/2026 16:16:29,774876,933,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NAM_Q,NAM,Namibia,Q,Quarterly,2005,2026,18/07/2026 08:04:06,3227,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NAM_M,NAM,Namibia,M,Monthly,2005,2026,23/08/2026 08:15:08,9624,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NRU_A,NRU,Naoero,A,Annual,1966,2025,29/11/2026 08:31:18,254702,742,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NRU_Q,NRU,Naoero,Q,Quarterly,2010,2013,05/03/2026 17:49:41,74,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NRU_M,NRU,Naoero,M,Monthly,2010,2013,13/02/2026 13:08:24,223,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NPL_A,NPL,Nepal,A,Annual,1961,2030,11/12/2026 16:16:29,301026,1076,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NPL_Q,NPL,Nepal,Q,Quarterly,2005,2026,20/04/2026 18:25:06,1509,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NPL_M,NPL,Nepal,M,Monthly,2005,2026,20/04/2026 18:24:13,4144,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NLD_A,NLD,Netherlands,A,Annual,1960,2030,11/12/2026 16:16:29,2136887,752,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NLD_Q,NLD,Netherlands,Q,Quarterly,1960,2026,13/12/2026 07:54:35,2317204,204,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NLD_M,NLD,Netherlands,M,Monthly,1960,2026,13/12/2026 07:59:07,34954,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ANT_A,ANT,Netherlands Antilles,A,Annual,1960,2013,25/10/2026 09:44:59,16359,46,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NCL_A,NCL,New Caledonia,A,Annual,1963,2030,11/12/2026 16:16:29,182071,427,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NCL_Q,NCL,New Caledonia,Q,Quarterly,2010,2016,05/03/2026 17:47:44,1011,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NCL_M,NCL,New Caledonia,M,Monthly,2010,2017,13/02/2026 13:08:24,2972,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NZL_A,NZL,New Zealand,A,Annual,1915,2030,15/12/2026 07:01:03,159015,187,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NZL_Q,NZL,New Zealand,Q,Quarterly,1914,2026,08/11/2026 07:43:06,173710,30,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NZL_M,NZL,New Zealand,M,Monthly,1914,2026,08/11/2026 07:42:16,86040,26,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NIC_A,NIC,Nicaragua,A,Annual,1963,2030,17/12/2026 07:24:15,298793,836,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NIC_Q,NIC,Nicaragua,Q,Quarterly,2005,2026,16/09/2026 08:53:31,207737,467,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NIC_M,NIC,Nicaragua,M,Monthly,2005,2026,27/06/2026 08:08:08,7667,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NER_A,NER,Niger,A,Annual,1960,2030,13/12/2026 07:58:05,385892,954,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NER_Q,NER,Niger,Q,Quarterly,2010,2026,18/10/2026 08:19:12,1822,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NER_M,NER,Niger,M,Monthly,2010,2026,06/12/2026 07:34:10,5251,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NGA_A,NGA,Nigeria,A,Annual,1963,2030,11/12/2026 16:16:29,574924,1038,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NGA_Q,NGA,Nigeria,Q,Quarterly,2005,2026,30/11/2026 07:11:06,331668,424,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NGA_M,NGA,Nigeria,M,Monthly,2005,2026,27/09/2026 08:20:08,9672,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NIU_A,NIU,Niue,A,Annual,1986,2022,29/11/2026 08:07:21,132441,509,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NFK_A,NFK,Norfolk Island,A,Annual,1966,2011,25/10/2026 09:29:51,51,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MKD_A,MKD,North Macedonia,A,Annual,1982,2030,11/12/2026 16:16:29,2006164,750,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MKD_Q,MKD,North Macedonia,Q,Quarterly,1993,2026,15/12/2026 07:05:43,3005336,376,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MKD_M,MKD,North Macedonia,M,Monthly,1993,2026,20/09/2026 08:35:10,12992,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+MNP_A,MNP,Northern Mariana Islands,A,Annual,1984,2010,25/10/2026 09:27:29,1996,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NOR_A,NOR,Norway,A,Annual,1946,2030,11/12/2026 16:16:29,1861602,815,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NOR_Q,NOR,Norway,Q,Quarterly,1955,2026,13/12/2026 07:54:35,1993131,204,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+NOR_M,NOR,Norway,M,Monthly,1955,2026,13/12/2026 07:59:07,37772,11,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PSE_A,PSE,Occupied Palestinian Territory,A,Annual,1990,2030,15/12/2026 07:07:04,1878834,1025,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PSE_Q,PSE,Occupied Palestinian Territory,Q,Quarterly,1997,2025,25/10/2026 21:31:44,3373860,563,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PSE_M,PSE,Occupied Palestinian Territory,M,Monthly,1997,2024,13/02/2026 13:26:09,11784,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+OMN_A,OMN,Oman,A,Annual,1985,2030,17/12/2026 15:30:16,26767,92,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+OMN_Q,OMN,Oman,Q,Quarterly,2001,2026,06/12/2026 07:35:04,3730,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+OMN_M,OMN,Oman,M,Monthly,2001,2026,06/12/2026 07:34:10,10213,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PAK_A,PAK,Pakistan,A,Annual,1961,2030,17/12/2026 16:27:18,1625717,1119,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PAK_Q,PAK,Pakistan,Q,Quarterly,2008,2026,29/11/2026 08:26:25,1262381,581,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PAK_M,PAK,Pakistan,M,Monthly,2008,2026,06/12/2026 07:34:10,8359,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PLW_A,PLW,Palau,A,Annual,1990,2026,29/11/2026 08:31:18,207890,842,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PLW_Q,PLW,Palau,Q,Quarterly,2000,2025,21/03/2026 07:12:52,2825,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PLW_M,PLW,Palau,M,Monthly,2000,2025,21/03/2026 07:10:45,2825,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PAN_A,PAN,Panama,A,Annual,1950,2030,17/12/2026 07:24:15,2003334,1130,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PAN_Q,PAN,Panama,Q,Quarterly,2002,2026,15/11/2026 07:27:13,2803,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PAN_M,PAN,Panama,M,Monthly,2002,2026,15/11/2026 07:26:19,8122,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PNG_A,PNG,Papua New Guinea,A,Annual,1966,2030,11/12/2026 16:16:29,98303,481,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PNG_Q,PNG,Papua New Guinea,Q,Quarterly,2010,2025,21/03/2026 07:12:52,2322,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PNG_M,PNG,Papua New Guinea,M,Monthly,2010,2025,21/03/2026 07:10:45,2322,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRY_A,PRY,Paraguay,A,Annual,1962,2030,17/12/2026 07:24:15,1803096,777,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRY_Q,PRY,Paraguay,Q,Quarterly,2005,2026,10/11/2026 07:05:20,1537839,336,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRY_M,PRY,Paraguay,M,Monthly,2005,2026,01/11/2026 07:15:06,9318,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PER_A,PER,Peru,A,Annual,1961,2030,17/12/2026 07:24:15,2835246,1029,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PER_Q,PER,Peru,Q,Quarterly,1996,2026,29/11/2026 08:00:44,2932921,522,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PER_M,PER,Peru,M,Monthly,1996,2026,29/11/2026 07:59:06,907839,140,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PHL_A,PHL,Philippines,A,Annual,1960,2030,17/12/2026 17:18:32,1124143,697,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PHL_Q,PHL,Philippines,Q,Quarterly,1990,2026,15/12/2026 07:05:43,1756503,307,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PHL_M,PHL,Philippines,M,Monthly,2010,2026,25/10/2026 21:25:18,116286,109,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+POL_A,POL,Poland,A,Annual,1950,2030,16/12/2026 15:56:47,1860266,886,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+POL_Q,POL,Poland,Q,Quarterly,1989,2026,13/12/2026 07:55:52,2406536,357,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+POL_M,POL,Poland,M,Monthly,1989,2026,13/12/2026 07:46:52,24957,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRT_A,PRT,Portugal,A,Annual,1948,2030,11/12/2026 16:16:29,2394098,940,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRT_Q,PRT,Portugal,Q,Quarterly,1948,2026,13/12/2026 07:55:52,2895667,280,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRT_M,PRT,Portugal,M,Monthly,1948,2026,13/12/2026 07:46:52,48823,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRI_A,PRI,Puerto Rico,A,Annual,1960,2030,11/12/2026 16:16:29,144200,389,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRI_Q,PRI,Puerto Rico,Q,Quarterly,1976,2026,22/11/2026 07:55:40,1486,6,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+PRI_M,PRI,Puerto Rico,M,Monthly,1976,2026,22/11/2026 07:53:33,4796,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+QAT_A,QAT,Qatar,A,Annual,1986,2030,11/12/2026 16:16:29,104479,200,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+QAT_Q,QAT,Qatar,Q,Quarterly,2010,2025,05/03/2026 17:49:41,4424,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+QAT_M,QAT,Qatar,M,Monthly,2010,2025,13/02/2026 13:22:29,8084,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ROU_A,ROU,Romania,A,Annual,1956,2030,17/12/2026 07:35:05,1384758,840,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ROU_Q,ROU,Romania,Q,Quarterly,1994,2026,15/12/2026 07:05:43,1858976,204,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ROU_M,ROU,Romania,M,Monthly,1993,2026,13/12/2026 07:46:52,23023,10,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+RUS_A,RUS,Russian Federation,A,Annual,1980,2030,11/12/2026 17:03:06,1278577,659,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+RUS_Q,RUS,Russian Federation,Q,Quarterly,1992,2026,29/11/2026 08:27:23,2287240,344,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+RUS_M,RUS,Russian Federation,M,Monthly,1992,2026,22/11/2026 07:58:13,957282,136,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+RWA_A,RWA,Rwanda,A,Annual,1978,2030,11/12/2026 16:16:29,1191463,1162,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+RWA_Q,RWA,Rwanda,Q,Quarterly,2004,2026,29/11/2026 08:27:23,1287654,584,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+RWA_M,RWA,Rwanda,M,Monthly,2004,2026,18/10/2026 08:17:26,10125,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+REU_A,REU,Réunion,A,Annual,1961,2016,30/11/2026 07:10:16,13811,80,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SHN_A,SHN,Saint Helena,A,Annual,1966,2008,25/10/2026 09:35:54,2085,19,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KNA_A,KNA,Saint Kitts and Nevis,A,Annual,1960,2026,25/10/2026 09:25:07,2922,25,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KNA_Q,KNA,Saint Kitts and Nevis,Q,Quarterly,2005,2026,03/10/2026 08:13:05,3014,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+KNA_M,KNA,Saint Kitts and Nevis,M,Monthly,2005,2026,03/10/2026 08:12:06,8507,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LCA_A,LCA,Saint Lucia,A,Annual,1960,2030,11/12/2026 16:16:29,621890,450,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LCA_Q,LCA,Saint Lucia,Q,Quarterly,2001,2026,13/12/2026 07:54:35,1071563,220,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LCA_M,LCA,Saint Lucia,M,Monthly,2001,2026,11/10/2026 08:58:17,9265,18,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SPM_A,SPM,Saint Pierre and Miquelon,A,Annual,2019,2021,04/05/2026 12:49:21,44,1,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VCT_A,VCT,Saint Vincent and the Grenadines,A,Annual,1960,2030,11/12/2026 16:16:29,23741,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VCT_Q,VCT,Saint Vincent and the Grenadines,Q,Quarterly,2001,2026,20/09/2026 08:36:06,2472,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VCT_M,VCT,Saint Vincent and the Grenadines,M,Monthly,2001,2026,20/09/2026 08:35:10,6884,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+WSM_A,WSM,Samoa,A,Annual,1961,2030,11/12/2026 16:16:29,352883,1140,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+WSM_Q,WSM,Samoa,Q,Quarterly,2005,2026,25/10/2026 09:50:07,3117,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+WSM_M,WSM,Samoa,M,Monthly,2005,2026,25/10/2026 09:49:12,8759,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SMR_A,SMR,San Marino,A,Annual,1971,2025,30/11/2026 12:28:09,16340,57,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SMR_Q,SMR,San Marino,Q,Quarterly,2002,2026,22/11/2026 07:59:07,2728,10,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SMR_M,SMR,San Marino,M,Monthly,1990,2026,22/11/2026 07:58:13,9509,10,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+STP_A,STP,Sao Tome and Principe,A,Annual,1981,2030,11/12/2026 16:16:29,70519,387,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+STP_Q,STP,Sao Tome and Principe,Q,Quarterly,2010,2026,11/10/2026 08:59:07,694,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+STP_M,STP,Sao Tome and Principe,M,Monthly,2010,2026,11/10/2026 08:58:17,2069,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SAU_A,SAU,Saudi Arabia,A,Annual,1990,2030,11/12/2026 16:16:29,69333,157,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SAU_Q,SAU,Saudi Arabia,Q,Quarterly,1995,2026,29/11/2026 08:27:23,139225,73,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SAU_M,SAU,Saudi Arabia,M,Monthly,1995,2026,13/12/2026 07:59:07,7585,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SEN_A,SEN,Senegal,A,Annual,1981,2030,13/12/2026 07:58:05,1094355,1069,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SEN_Q,SEN,Senegal,Q,Quarterly,2000,2026,25/10/2026 21:31:44,1301587,556,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SEN_M,SEN,Senegal,M,Monthly,2000,2026,06/12/2026 07:34:10,10834,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SRB_A,SRB,Serbia,A,Annual,1990,2030,11/12/2026 16:16:29,2057816,1037,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SRB_Q,SRB,Serbia,Q,Quarterly,2004,2026,29/11/2026 08:28:23,2387206,475,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SRB_M,SRB,Serbia,M,Monthly,2004,2025,14/03/2026 21:12:23,9975,8,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SYC_A,SYC,Seychelles,A,Annual,1960,2026,01/12/2026 07:05:06,786709,828,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SYC_Q,SYC,Seychelles,Q,Quarterly,1990,2026,01/12/2026 07:06:07,923753,448,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SYC_M,SYC,Seychelles,M,Monthly,1990,2026,15/11/2026 07:26:19,10390,8,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLE_A,SLE,Sierra Leone,A,Annual,1990,2030,11/12/2026 16:16:29,263685,1101,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLE_Q,SLE,Sierra Leone,Q,Quarterly,2007,2026,22/11/2026 07:59:07,2994,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLE_M,SLE,Sierra Leone,M,Monthly,2007,2026,22/11/2026 07:58:13,8821,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SGP_A,SGP,Singapore,A,Annual,1957,2030,13/12/2026 07:58:05,246267,344,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SGP_Q,SGP,Singapore,Q,Quarterly,1992,2026,29/11/2026 08:28:23,176626,134,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SGP_M,SGP,Singapore,M,Monthly,1992,2026,06/12/2026 07:34:10,10142,10,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SVK_A,SVK,Slovakia,A,Annual,1982,2030,11/12/2026 16:59:06,2041752,880,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SVK_Q,SVK,Slovakia,Q,Quarterly,1990,2026,15/12/2026 07:05:43,2289396,273,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SVK_M,SVK,Slovakia,M,Monthly,1990,2026,13/12/2026 07:46:52,25618,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SVN_A,SVN,Slovenia,A,Annual,1980,2030,11/12/2026 16:16:29,1685843,789,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SVN_Q,SVN,Slovenia,Q,Quarterly,1980,2026,15/12/2026 07:05:43,1917579,205,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SVN_M,SVN,Slovenia,M,Monthly,1980,2026,13/12/2026 07:46:52,28229,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLB_A,SLB,Solomon Islands,A,Annual,1969,2030,11/12/2026 16:16:29,122761,517,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLB_Q,SLB,Solomon Islands,Q,Quarterly,2014,2026,15/11/2026 07:27:13,1562,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SLB_M,SLB,Solomon Islands,M,Monthly,2014,2026,15/11/2026 07:26:19,4336,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SOM_A,SOM,Somalia,A,Annual,1990,2030,11/12/2026 16:16:29,173990,1016,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SOM_Q,SOM,Somalia,Q,Quarterly,2015,2026,25/10/2026 09:50:07,1462,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SOM_M,SOM,Somalia,M,Monthly,2014,2026,25/10/2026 09:49:12,4063,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZAF_A,ZAF,South Africa,A,Annual,1957,2030,11/12/2026 16:16:29,3091170,932,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZAF_Q,ZAF,South Africa,Q,Quarterly,1957,2026,29/11/2026 08:30:24,4441481,501,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZAF_M,ZAF,South Africa,M,Monthly,1957,2026,01/11/2026 07:15:06,10986,16,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SSD_A,SSD,South Sudan,A,Annual,1990,2030,11/12/2026 16:16:29,55332,312,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SSD_Q,SSD,South Sudan,Q,Quarterly,2007,2025,21/03/2026 07:12:52,2415,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SSD_M,SSD,South Sudan,M,Monthly,2007,2025,21/03/2026 07:10:45,7169,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ESP_A,ESP,Spain,A,Annual,1950,2030,11/12/2026 16:16:29,2186012,905,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ESP_Q,ESP,Spain,Q,Quarterly,1954,2026,13/12/2026 07:53:32,3062222,291,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ESP_M,ESP,Spain,M,Monthly,1954,2026,13/12/2026 07:59:07,32872,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LKA_A,LKA,Sri Lanka,A,Annual,1946,2030,11/12/2026 16:16:29,1894896,1049,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LKA_Q,LKA,Sri Lanka,Q,Quarterly,1990,2026,25/11/2026 07:05:21,2832995,559,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+LKA_M,LKA,Sri Lanka,M,Monthly,1990,2026,18/10/2026 08:17:26,6498,24,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SDN_A,SDN,Sudan,A,Annual,1956,2030,11/12/2026 16:16:29,297643,1075,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SDN_Q,SDN,Sudan,Q,Quarterly,1996,2022,05/03/2026 17:51:37,4035,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SDN_M,SDN,Sudan,M,Monthly,1996,2023,13/02/2026 13:27:07,12269,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SUR_A,SUR,Suriname,A,Annual,1964,2030,11/12/2026 16:16:29,221839,728,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SUR_Q,SUR,Suriname,Q,Quarterly,2005,2026,01/11/2026 07:16:06,2979,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SUR_M,SUR,Suriname,M,Monthly,2005,2026,01/11/2026 07:15:06,8666,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SWE_A,SWE,Sweden,A,Annual,1955,2030,11/12/2026 16:16:29,1950787,794,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SWE_Q,SWE,Sweden,Q,Quarterly,1955,2026,13/12/2026 07:55:52,2049162,204,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SWE_M,SWE,Sweden,M,Monthly,1955,2026,13/12/2026 07:59:07,59240,22,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHE_A,CHE,Switzerland,A,Annual,1950,2030,11/12/2026 16:16:29,2937577,1003,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHE_Q,CHE,Switzerland,Q,Quarterly,1955,2026,15/12/2026 07:03:46,2319240,313,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+CHE_M,CHE,Switzerland,M,Monthly,1955,2026,13/12/2026 07:44:50,27218,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SYR_A,SYR,Syrian Arab Republic,A,Annual,1960,2030,11/12/2026 16:16:29,24415,86,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SYR_Q,SYR,Syrian Arab Republic,Q,Quarterly,2008,2019,05/03/2026 17:52:39,766,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+SYR_M,SYR,Syrian Arab Republic,M,Monthly,2008,2019,13/02/2026 13:08:24,856,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TWN_A,TWN,"Taiwan, China",A,Annual,1978,2030,11/12/2026 16:16:29,62114,91,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TWN_Q,TWN,"Taiwan, China",Q,Quarterly,1978,2021,07/04/2026 09:52:47,148089,19,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TWN_M,TWN,"Taiwan, China",M,Monthly,1978,2021,22/05/2026 10:52:15,243845,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TJK_A,TJK,Tajikistan,A,Annual,1990,2030,11/12/2026 16:16:29,293129,884,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TJK_Q,TJK,Tajikistan,Q,Quarterly,1994,2026,29/11/2026 07:56:04,399,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TJK_M,TJK,Tajikistan,M,Monthly,1994,2026,29/11/2026 07:55:05,1203,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TZA_A,TZA,"Tanzania, United Republic of",A,Annual,1978,2030,11/12/2026 16:16:29,862994,1121,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TZA_Q,TZA,"Tanzania, United Republic of",Q,Quarterly,2010,2026,29/11/2026 08:29:24,360831,419,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TZA_M,TZA,"Tanzania, United Republic of",M,Monthly,2010,2026,29/11/2026 07:55:05,592,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+THA_A,THA,Thailand,A,Annual,1971,2030,11/12/2026 16:16:29,1817854,1037,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+THA_Q,THA,Thailand,Q,Quarterly,2010,2026,29/11/2026 08:29:24,1874469,346,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+THA_M,THA,Thailand,M,Monthly,2010,2026,11/10/2026 08:58:17,4554,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TLS_A,TLS,Timor-Leste,A,Annual,1990,2030,11/12/2026 16:16:29,618481,1132,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TLS_Q,TLS,Timor-Leste,Q,Quarterly,2007,2026,01/11/2026 07:16:06,1715,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TLS_M,TLS,Timor-Leste,M,Monthly,2007,2026,01/11/2026 07:15:06,4534,4,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TGO_A,TGO,Togo,A,Annual,1954,2030,13/12/2026 07:58:05,460213,953,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TGO_Q,TGO,Togo,Q,Quarterly,1997,2026,18/10/2026 08:19:12,4224,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TGO_M,TGO,Togo,M,Monthly,1997,2026,06/12/2026 07:34:10,12141,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TKL_A,TKL,Tokelau,A,Annual,2013,2022,29/11/2026 08:09:20,63431,468,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TON_A,TON,Tonga,A,Annual,1966,2030,13/12/2026 07:58:05,487733,1117,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TON_Q,TON,Tonga,Q,Quarterly,2005,2026,06/12/2026 07:35:04,2363,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TON_M,TON,Tonga,M,Monthly,2005,2026,06/12/2026 07:34:10,6697,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TTO_A,TTO,Trinidad and Tobago,A,Annual,1946,2030,11/12/2026 16:16:29,381854,388,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TTO_Q,TTO,Trinidad and Tobago,Q,Quarterly,1990,2026,29/11/2026 08:29:24,698819,149,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TTO_M,TTO,Trinidad and Tobago,M,Monthly,1990,2026,01/11/2026 07:15:06,10994,13,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUN_A,TUN,Tunisia,A,Annual,1956,2030,11/12/2026 16:16:29,638763,1056,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUN_Q,TUN,Tunisia,Q,Quarterly,2005,2026,29/11/2026 08:29:24,102428,146,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUN_M,TUN,Tunisia,M,Monthly,2005,2026,25/10/2026 09:49:12,10154,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUR_A,TUR,Türkiye,A,Annual,1955,2030,11/12/2026 16:59:06,2317579,986,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUR_Q,TUR,Türkiye,Q,Quarterly,1955,2026,22/11/2026 07:55:40,285553,42,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUR_M,TUR,Türkiye,M,Monthly,1955,2026,13/12/2026 07:59:07,19050,7,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TKM_A,TKM,Turkmenistan,A,Annual,1990,2030,11/12/2026 16:16:29,21749,78,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TCA_A,TCA,Turks and Caicos Islands,A,Annual,1960,2020,25/10/2026 09:38:03,1579,16,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUV_A,TUV,Tuvalu,A,Annual,2000,2025,29/11/2026 08:09:20,233078,721,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUV_Q,TUV,Tuvalu,Q,Quarterly,2010,2012,05/03/2026 17:52:39,25,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+TUV_M,TUV,Tuvalu,M,Monthly,2010,2012,13/02/2026 13:08:24,25,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UGA_A,UGA,Uganda,A,Annual,1990,2030,11/12/2026 16:16:29,865033,1136,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UGA_Q,UGA,Uganda,Q,Quarterly,2010,2026,18/10/2026 08:19:12,196,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UGA_M,UGA,Uganda,M,Monthly,2010,2026,29/11/2026 07:55:05,590,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UKR_A,UKR,Ukraine,A,Annual,1959,2030,11/12/2026 16:16:29,202973,427,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UKR_Q,UKR,Ukraine,Q,Quarterly,1997,2026,25/10/2026 09:50:07,6721,23,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UKR_M,UKR,Ukraine,M,Monthly,1997,2026,22/11/2026 07:58:13,12452,18,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARE_A,ARE,United Arab Emirates,A,Annual,1975,2030,11/12/2026 16:16:29,413998,524,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARE_Q,ARE,United Arab Emirates,Q,Quarterly,2008,2025,29/03/2026 09:19:07,211,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ARE_M,ARE,United Arab Emirates,M,Monthly,2008,2025,29/03/2026 09:18:20,635,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GBR_A,GBR,United Kingdom of Great Britain and Northern Ireland,A,Annual,1955,2030,11/12/2026 16:16:29,3026458,1022,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GBR_Q,GBR,United Kingdom of Great Britain and Northern Ireland,Q,Quarterly,1955,2026,30/11/2026 07:05:50,4162412,350,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+GBR_M,GBR,United Kingdom of Great Britain and Northern Ireland,M,Monthly,1955,2026,29/11/2026 07:55:05,35864,12,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+USA_A,USA,United States of America,A,Annual,1947,2030,11/12/2026 16:16:29,2157855,848,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+USA_Q,USA,United States of America,Q,Quarterly,1948,2026,13/12/2026 07:55:52,3537021,382,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+USA_M,USA,United States of America,M,Monthly,1948,2026,17/12/2026 07:43:06,1938100,114,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VIR_A,VIR,United States Virgin Islands,A,Annual,1960,2030,11/12/2026 16:16:29,6466,38,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VIR_Q,VIR,United States Virgin Islands,Q,Quarterly,1975,2026,22/11/2026 07:55:40,648,1,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VIR_M,VIR,United States Virgin Islands,M,Monthly,1975,2026,22/11/2026 07:53:33,2258,2,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+URY_A,URY,Uruguay,A,Annual,1963,2030,17/12/2026 07:24:15,2412096,980,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+URY_Q,URY,Uruguay,Q,Quarterly,1998,2026,29/11/2026 08:29:24,3918256,501,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+URY_M,URY,Uruguay,M,Monthly,1998,2026,25/10/2026 21:25:18,1549301,161,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UZB_A,UZB,Uzbekistan,A,Annual,1990,2030,11/12/2026 17:03:06,42908,236,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UZB_Q,UZB,Uzbekistan,Q,Quarterly,1997,2026,08/11/2026 07:43:06,1184,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+UZB_M,UZB,Uzbekistan,M,Monthly,1997,2026,08/11/2026 07:42:16,3422,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VUT_A,VUT,Vanuatu,A,Annual,1967,2030,11/12/2026 16:16:29,508020,1077,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VUT_Q,VUT,Vanuatu,Q,Quarterly,1998,2025,26/04/2026 09:08:11,3327,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VUT_M,VUT,Vanuatu,M,Monthly,1998,2025,26/04/2026 09:07:28,3327,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VEN_A,VEN,"Venezuela, Bolivarian Republic of",A,Annual,1961,2030,11/12/2026 16:16:29,690457,560,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VEN_Q,VEN,"Venezuela, Bolivarian Republic of",Q,Quarterly,1990,2026,17/12/2026 07:40:04,401612,188,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VEN_M,VEN,"Venezuela, Bolivarian Republic of",M,Monthly,1999,2026,15/11/2026 07:26:19,13298,15,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VNM_A,VNM,Viet Nam,A,Annual,1985,2030,11/12/2026 16:16:29,1854440,939,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VNM_Q,VNM,Viet Nam,Q,Quarterly,2002,2026,29/11/2026 08:30:24,2621368,495,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+VNM_M,VNM,Viet Nam,M,Monthly,2001,2026,01/11/2026 07:15:06,10288,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+WLF_A,WLF,Wallis and Futuna,A,Annual,2013,2023,29/11/2026 08:09:20,153617,780,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ESH_A,ESH,Western Sahara,A,Annual,1990,2030,12/10/2026 09:59:09,5439,17,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+YEM_A,YEM,Yemen,A,Annual,1973,2030,11/12/2026 16:16:29,141343,807,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+YEM_Q,YEM,Yemen,Q,Quarterly,2010,2014,16/09/2026 08:58:23,186018,463,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+YEM_M,YEM,Yemen,M,Monthly,2010,2015,13/02/2026 13:08:24,169,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZMB_A,ZMB,Zambia,A,Annual,1969,2030,11/12/2026 16:16:29,1133821,1141,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZMB_Q,ZMB,Zambia,Q,Quarterly,2010,2026,29/11/2026 08:30:24,975986,579,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZMB_M,ZMB,Zambia,M,Monthly,2010,2026,15/11/2026 07:26:19,6738,3,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZWE_A,ZWE,Zimbabwe,A,Annual,1970,2030,11/12/2026 16:16:29,1015239,1091,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZWE_Q,ZWE,Zimbabwe,Q,Quarterly,2009,2025,29/11/2026 08:30:24,693942,534,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+ZWE_M,ZWE,Zimbabwe,M,Monthly,2009,2023,13/02/2026 13:22:29,6341,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X01_A,X01,World,A,Annual,1990,2030,11/12/2026 17:00:34,36879,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X02_A,X02,World: Low income,A,Annual,1990,2030,11/12/2026 17:00:34,36073,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X03_A,X03,World: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36113,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X04_A,X04,World: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36110,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X05_A,X05,World: High income,A,Annual,1990,2030,11/12/2026 17:00:34,36104,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X98_A,X98,World excluding India and China,A,Annual,1990,2030,11/12/2026 17:00:34,36090,89,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X99_A,X99,World: Lower-middle income excluding India,A,Annual,1990,2030,11/12/2026 17:00:34,36085,89,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+XA1_A,XA1,World: Upper-middle income excluding China,A,Annual,1990,2030,11/12/2026 17:00:34,36094,89,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X06_A,X06,Africa,A,Annual,1990,2030,11/12/2026 17:00:34,36856,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X07_A,X07,Africa: Low income,A,Annual,1990,2030,11/12/2026 17:00:34,36078,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X08_A,X08,Africa: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36100,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X09_A,X09,Africa: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37117,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X10_A,X10,Northern Africa,A,Annual,1990,2030,11/12/2026 17:00:34,36850,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X80_A,X80,Northern Africa: Low income,A,Annual,1990,2030,26/05/2026 09:54:18,7150,6,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X11_A,X11,Northern Africa: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36087,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X12_A,X12,Northern Africa: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36779,89,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X13_A,X13,Sub-Saharan Africa,A,Annual,1990,2030,11/12/2026 17:00:34,36856,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X14_A,X14,Sub-Saharan Africa: Low income,A,Annual,1990,2030,11/12/2026 17:00:34,36075,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X15_A,X15,Sub-Saharan Africa: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36092,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X16_A,X16,Sub-Saharan Africa: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37111,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X17_A,X17,Central Africa,A,Annual,1990,2030,11/12/2026 17:00:34,36851,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X18_A,X18,Eastern Africa,A,Annual,1990,2030,11/12/2026 17:00:34,36850,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X19_A,X19,Southern Africa,A,Annual,1990,2030,11/12/2026 17:00:34,37882,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X20_A,X20,Western Africa,A,Annual,1990,2030,11/12/2026 17:00:34,37885,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X21_A,X21,Americas,A,Annual,1990,2030,11/12/2026 17:00:34,36881,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X23_A,X23,Americas: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37106,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X24_A,X24,Americas: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36100,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X25_A,X25,Americas: High income,A,Annual,1990,2030,11/12/2026 17:00:34,36113,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X26_A,X26,Latin America and the Caribbean,A,Annual,1990,2030,11/12/2026 17:00:34,36863,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X28_A,X28,Latin America and the Caribbean: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37106,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X29_A,X29,Latin America and the Caribbean: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36100,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X30_A,X30,Latin America and the Caribbean: High income,A,Annual,1990,2030,11/12/2026 17:00:34,36068,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X31_A,X31,Caribbean,A,Annual,1990,2030,11/12/2026 17:00:34,36833,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X32_A,X32,Central America,A,Annual,1990,2030,11/12/2026 17:00:34,37891,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X33_A,X33,South America,A,Annual,1990,2030,11/12/2026 17:00:34,37911,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X34_A,X34,Northern America,A,Annual,1990,2030,11/12/2026 17:00:34,34599,103,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X35_A,X35,Northern America: High income,A,Annual,1990,2030,11/12/2026 17:00:34,33831,87,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X36_A,X36,Arab States,A,Annual,1990,2030,11/12/2026 17:00:34,37878,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X94_A,X94,Arab States: Low income,A,Annual,1990,2030,11/12/2026 17:00:34,37100,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X37_A,X37,Arab States: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37117,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X38_A,X38,Arab States: Upper-middle income,A,Annual,1990,2030,13/12/2026 07:41:05,33435,47,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X39_A,X39,Arab States: High income,A,Annual,1990,2030,11/12/2026 17:00:34,37100,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X40_A,X40,Asia and the Pacific,A,Annual,1990,2030,11/12/2026 17:00:34,36878,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X41_A,X41,Asia and the Pacific: Low income,A,Annual,1990,2030,11/12/2026 17:00:34,37090,89,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X42_A,X42,Asia and the Pacific: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36109,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X43_A,X43,Asia and the Pacific: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36106,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X44_A,X44,Asia and the Pacific: High income,A,Annual,1990,2030,11/12/2026 17:00:34,36088,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X45_A,X45,Eastern Asia,A,Annual,1990,2030,11/12/2026 17:00:34,36875,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X46_A,X46,Eastern Asia: Low income,A,Annual,1990,2030,26/05/2026 09:48:19,7140,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X86_A,X86,Eastern Asia: Lower-middle income,A,Annual,2004,2023,10/05/2024 14:09:33,600,2,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X47_A,X47,Eastern Asia: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36811,89,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X48_A,X48,Eastern Asia: High income,A,Annual,1990,2030,11/12/2026 17:00:34,36088,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X49_A,X49,South-Eastern Asia and the Pacific,A,Annual,1990,2030,11/12/2026 17:00:34,36872,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X51_A,X51,South-Eastern Asia and the Pacific: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36086,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X52_A,X52,South-Eastern Asia and the Pacific: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36107,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X53_A,X53,South-Eastern Asia and the Pacific: High income,A,Annual,1990,2030,11/12/2026 17:00:34,36075,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X54_A,X54,South-Eastern Asia,A,Annual,1990,2030,11/12/2026 17:00:34,37910,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X55_A,X55,Pacific Islands,A,Annual,1990,2030,11/12/2026 17:00:34,36845,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X56_A,X56,Southern Asia,A,Annual,1990,2030,11/12/2026 17:00:34,37906,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X57_A,X57,Southern Asia: Low income,A,Annual,1990,2030,26/05/2026 09:50:18,7140,5,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X58_A,X58,Southern Asia: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37144,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X59_A,X59,Southern Asia: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,36774,89,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X60_A,X60,Europe and Central Asia,A,Annual,1990,2030,11/12/2026 17:00:34,36868,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X61_A,X61,Europe and Central Asia: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37106,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X62_A,X62,Europe and Central Asia: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37115,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X63_A,X63,Europe and Central Asia: High income,A,Annual,1990,2030,11/12/2026 17:00:34,33809,87,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X64_A,X64,"Northern, Southern and Western Europe",A,Annual,1990,2030,11/12/2026 17:00:34,36864,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X65_A,X65,"Northern, Southern and Western Europe: Upper-middle income",A,Annual,1990,2030,11/12/2026 17:00:34,37104,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X66_A,X66,"Northern, Southern and Western Europe: High income",A,Annual,1990,2030,11/12/2026 17:00:34,33802,87,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X67_A,X67,Northern Europe,A,Annual,1990,2030,11/12/2026 17:00:34,34572,103,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X68_A,X68,Southern Europe,A,Annual,1990,2030,11/12/2026 17:00:34,36840,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X69_A,X69,Western Europe,A,Annual,1990,2030,11/12/2026 17:00:34,34572,103,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X70_A,X70,Eastern Europe,A,Annual,1990,2030,11/12/2026 17:00:34,36868,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X71_A,X71,Eastern Europe: Lower-middle income,A,Annual,2004,2023,10/05/2024 14:09:33,600,2,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X72_A,X72,Eastern Europe: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37107,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X73_A,X73,Eastern Europe: High income,A,Annual,1990,2030,11/12/2026 17:00:34,33820,87,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X78_A,X78,Central and Western Asia,A,Annual,1990,2030,11/12/2026 17:00:34,36851,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X75_A,X75,Central and Western Asia: Lower-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37106,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X76_A,X76,Central and Western Asia: Upper-middle income,A,Annual,1990,2030,11/12/2026 17:00:34,37116,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X77_A,X77,Central and Western Asia: High income,A,Annual,1990,2030,11/12/2026 17:00:34,33780,87,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X74_A,X74,Central Asia,A,Annual,1990,2030,11/12/2026 17:00:34,37885,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X79_A,X79,Western Asia,A,Annual,1990,2030,11/12/2026 17:00:34,36851,106,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X84_A,X84,ASEAN,A,Annual,1990,2030,11/12/2026 17:00:34,37142,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X97_A,X97,APEC,A,Annual,1990,2030,11/12/2026 17:00:34,36098,89,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X85_A,X85,BRICS,A,Annual,1990,2030,11/12/2026 17:00:34,37144,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X82_A,X82,European Union 28,A,Annual,1990,2030,11/12/2026 17:00:34,33810,87,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X92_A,X92,European Union 27,A,Annual,1990,2030,11/12/2026 17:00:34,33805,87,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X83_A,X83,G20,A,Annual,1990,2030,11/12/2026 17:00:34,36112,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X87_A,X87,World excluding BRICS,A,Annual,1990,2030,11/12/2026 17:00:34,36106,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X88_A,X88,G7,A,Annual,1990,2030,11/12/2026 17:00:34,33812,86,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X89_A,X89,MENA,A,Annual,1990,2030,11/12/2026 17:00:34,37111,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X90_A,X90,Arab League,A,Annual,1990,2030,11/12/2026 17:00:34,36096,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en
+X91_A,X91,CARICOM,A,Annual,1990,2030,11/12/2026 17:00:34,36067,90,https://rplumber.ilo.org/metadata/toc/ref_area?format=.csv&lang=en

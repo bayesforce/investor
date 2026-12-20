@@ -1,0 +1,10 @@
+source,url,method,result,response_bytes,observed,checked_at
+BIS bilateral bulk,https://data.bis.org/static/bulk/WS_XRU_csv_flat.zip,download,HTTP 200,10370958,192 areas; 1234 grouped nonempty series; 82 daily,2026-12-19 research snapshot
+BIS effective bulk,https://data.bis.org/static/bulk/WS_EER_csv_flat.zip,download,HTTP 200,6657468,64 areas; 271 grouped nonempty series,2026-12-19 research snapshot
+SIX ISO 4217 current list,https://www.six-group.com/dam/download/financial-information/data-center/iso-currrency/lists/list-one.xml,download,HTTP 200,47491,XML publication date 2026-09-17,2026-12-19 research snapshot
+Frankfurter v2 currencies,https://api.frankfurter.dev/v2/currencies,JSON GET,HTTP 200,29041,"200 entries: 161 currency, 35 crypto, 4 metal",2026-12-19 research snapshot
+Frankfurter v2 providers,https://api.frankfurter.dev/v2/providers,JSON GET,HTTP 200,158441,133 provider records,2026-12-19 research snapshot
+Frankfurter v2 USD/INR provider attribution,https://api.frankfurter.dev/v2/rates?from=2026-12-15&to=2026-12-17&base=USD&quotes=INR&expand=providers,JSON GET,HTTP 200,9273,3 date rows; each may include many contributing providers,2026-12-19 research snapshot
+Frankfurter v2 six quote test,"https://api.frankfurter.dev/v2/rates?from=2026-12-15&to=2026-12-17&base=USD&quotes=INR,GBP,JPY,BRL,CNY",JSON GET,Timeout,,25-second read timeout; no inferred payload cap,2026-12-19 research snapshot
+"ECB EXR six codes, three dates",https://data-api.ecb.europa.eu/service/data/EXR/D.USD+GBP+JPY+INR+BRL+CNY.EUR.SP00.A?startPeriod=2026-12-15&endPeriod=2026-12-17&format=csvdata,CSV GET,HTTP 200,4243,Multi-code request returned CSV; actual market-day rows vary,2026-12-19 research snapshot
+BCB PTAX sample,https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?%40dataCotacao=%2712-17-2026%27&%24top=2&%24format=json,JSON GET,HTTP 200,219,One 2026-12-17 buy/sell/timestamp record,2026-12-19 research snapshot

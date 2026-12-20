@@ -1,0 +1,9 @@
+reporter_iso3,partner_iso3,period,flow_code,trade_value_usd,http_status,result_status,source_url,retrieved_on
+IND,MNG,2024,M,1416378.039,200,reported_record,https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=699&period=2024&partnerCode=496&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=500,2026-12-19
+IND,MNG,2024,X,28845011.433,200,reported_record,https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=699&period=2024&partnerCode=496&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=500,2026-12-19
+MNG,IND,2024,,,429,rate_limited_no_observation,https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=496&period=2024&partnerCode=699&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=500,2026-12-19
+TUV,PNG,2024,,,200,no_rows_returned_not_zero,https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=798&period=2024&partnerCode=598&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=500,2026-12-19
+PNG,TUV,2024,,,429,rate_limited_no_observation,https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=598&period=2024&partnerCode=798&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=500,2026-12-19
+IND,PAK,2024,M,6420457.406,200,reported_record,https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=699&period=2024&partnerCode=586&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=500,2026-12-19
+IND,PAK,2024,X,1183104667.256,200,reported_record,https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=699&period=2024&partnerCode=586&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=500,2026-12-19
+PAK,IND,2024,,,429,rate_limited_no_observation,https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=586&period=2024&partnerCode=699&cmdCode=TOTAL&flowCode=X%2CM&maxRecords=500,2026-12-19
