@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159315865",
+    "name": "Brändö",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      21.059255,
+      60.448961,
+      21.096690000000024,
+      60.48078
+    ],
+    "label": [
+      21.078232191393507,
+      60.465094
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315841",
+    "name": "Eckerö",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      19.513194,
+      60.12995,
+      19.674327000000005,
+      60.260484
+    ],
+    "label": [
+      19.63148700584779,
+      60.195217
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315845",
+    "name": "Föglö",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      20.281315,
+      59.953624,
+      20.617931,
+      60.073635
+    ],
+    "label": [
+      20.358144425093926,
+      59.9885875
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315737",
+    "name": "Jomala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      19.646983,
+      60.07392,
+      20.27759900000001,
+      60.405585
+    ],
+    "label": [
+      19.926555606562104,
+      60.2399355
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315863",
+    "name": "Kumlinge",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      20.663422,
+      60.194566,
+      20.853038000000026,
+      60.367865
+    ],
+    "label": [
+      20.817306022793503,
+      60.258632500000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315867",
+    "name": "Kökar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      20.862071,
+      59.904486,
+      20.99659300000002,
+      59.957994
+    ],
+    "label": [
+      20.951269978967098,
+      59.9391745
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315853",
+    "name": "Lemland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      20.025256,
+      59.971436,
+      20.225217999999984,
+      60.094975
+    ],
+    "label": [
+      20.14293728543762,
+      60.032083
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315855",
+    "name": "Lumparland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      20.198253,
+      60.060492,
+      20.297618,
+      60.149604
+    ],
+    "label": [
+      20.242957513083713,
+      60.106024500000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315851",
+    "name": "Mariehamn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      19.91033,
+      60.047675,
+      19.965994000000023,
+      60.110769
+    ],
+    "label": [
+      19.94108945535458,
+      60.077012499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315861",
+    "name": "Sottunga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      20.635509,
+      60.109198,
+      20.688243,
+      60.151353
+    ],
+    "label": [
+      20.663370352678,
+      60.128525999999994
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315859",
+    "name": "Vårdö",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320621",
+    "countryId": "ne:adm0:1159320621",
+    "bounds": [
+      20.345388,
+      60.196763,
+      20.441417,
+      60.26968
+    ],
+    "label": [
+      20.408802960677622,
+      60.235338
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

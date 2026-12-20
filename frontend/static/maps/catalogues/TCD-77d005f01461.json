@@ -1,0 +1,442 @@
+[
+  {
+    "id": "ne:adm1:1159317317",
+    "name": "Bahr el Gazel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      15.590457,
+      13.047576,
+      17.992886999999996,
+      16.341869
+    ],
+    "label": [
+      16.943893830682548,
+      14.694544
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310379",
+    "name": "Batha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      16.939566,
+      12.155641,
+      20.304786999999976,
+      16.181958
+    ],
+    "label": [
+      18.892451114959215,
+      14.7699255
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310371",
+    "name": "Borkou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      15.468517,
+      15.383867,
+      20.893328999999994,
+      21.99685
+    ],
+    "label": [
+      18.312074055947974,
+      18.982947000000003
+    ],
+    "classification": "Préfecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317319",
+    "name": "Chari-Baguirmi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      14.894832,
+      9.814802,
+      17.53374100000002,
+      12.463299
+    ],
+    "label": [
+      16.33431184905982,
+      11.135987499999999
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317313",
+    "name": "Ennedi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      20.004278,
+      15.681318,
+      23.98440599999998,
+      21.02094
+    ],
+    "label": [
+      22.112030238920315,
+      18.450916
+    ],
+    "classification": "Préfecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310383",
+    "name": "Guéra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      17.254955,
+      9.866685,
+      20.174923999999976,
+      13.055575
+    ],
+    "label": [
+      18.05638771407559,
+      11.4413395
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310373",
+    "name": "Hadjer-Lamis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      14.481041,
+      11.493193,
+      17.62557099999998,
+      13.405125
+    ],
+    "label": [
+      15.461086650393344,
+      12.4487245
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310375",
+    "name": "Kanem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      13.608052,
+      13.168757,
+      16.671385999999984,
+      16.90491
+    ],
+    "label": [
+      15.023640725569368,
+      15.0393285
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310377",
+    "name": "Lac",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      13.449184,
+      12.999827,
+      15.560136999999997,
+      14.518266
+    ],
+    "label": [
+      14.166885201227402,
+      13.759913999999998
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311763",
+    "name": "Logone Occidental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      15.264009,
+      8.257636,
+      16.597105999999997,
+      9.238713
+    ],
+    "label": [
+      15.942787753498695,
+      8.749310999999999
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311765",
+    "name": "Logone Oriental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      15.210706,
+      7.455567,
+      17.249468999999976,
+      9.140424
+    ],
+    "label": [
+      16.46559288303343,
+      8.300475500000001
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317323",
+    "name": "Mandoul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      17.033462,
+      7.810801,
+      18.175431000000003,
+      9.643753
+    ],
+    "label": [
+      17.546522118128635,
+      8.7126565
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315949",
+    "name": "Mayo-Kebbi Est",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      14.722846,
+      9.18683,
+      16.246275000000026,
+      11.186036
+    ],
+    "label": [
+      15.83375651701368,
+      10.185852
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311767",
+    "name": "Mayo-Kebbi Ouest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      13.945949,
+      8.421822,
+      15.463893999999982,
+      9.995308
+    ],
+    "label": [
+      14.859593153823974,
+      9.2066235
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311773",
+    "name": "Moyen-Chari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      17.329516,
+      8.021953,
+      19.932091000000014,
+      10.618474
+    ],
+    "label": [
+      18.820574431979075,
+      9.3095775
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315945",
+    "name": "N'Djamena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      15.011827,
+      12.055648,
+      15.125295999999992,
+      12.180917
+    ],
+    "label": [
+      15.067486537662257,
+      12.123787
+    ],
+    "classification": "Capital",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310387",
+    "name": "Ouaddaï",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      20.000051,
+      12.667532,
+      22.275983999999994,
+      14.470745
+    ],
+    "label": [
+      21.241320870323513,
+      13.5676995
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311775",
+    "name": "Salamat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      18.846323,
+      9.063331,
+      22.364689999999996,
+      12.158948
+    ],
+    "label": [
+      20.686129012415428,
+      10.609934500000001
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317321",
+    "name": "Sila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      19.818977,
+      10.919154,
+      22.956458999999995,
+      13.092328
+    ],
+    "label": [
+      21.476131605389817,
+      12.01242
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311769",
+    "name": "Tandjilé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      15.437797,
+      8.991131,
+      17.561027000000024,
+      10.251674
+    ],
+    "label": [
+      16.544056353504946,
+      9.6210665
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317311",
+    "name": "Tibesti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      14.979909,
+      17.124537,
+      18.917119000000014,
+      23.44472
+    ],
+    "label": [
+      16.623700059033794,
+      20.3015915
+    ],
+    "classification": "Préfecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310381",
+    "name": "Wadi Fira",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321301",
+    "countryId": "ne:adm0:1159321301",
+    "bounds": [
+      20.000051,
+      13.917394,
+      23.119249000000025,
+      16.000677
+    ],
+    "label": [
+      21.36231875,
+      14.9468535
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

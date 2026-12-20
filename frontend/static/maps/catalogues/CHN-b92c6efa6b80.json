@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ne:adm1:1159310971",
+    "name": "Anhui",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      114.875914,
+      29.407869,
+      119.62978399999997,
+      34.642847
+    ],
+    "label": [
+      117.15576130211224,
+      32.027451
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310969",
+    "name": "Beijing",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      115.421823,
+      39.440435,
+      117.48857099999998,
+      41.047727
+    ],
+    "label": [
+      116.63932761676298,
+      40.248138
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310931",
+    "name": "Chongqing",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      105.285181,
+      28.19182,
+      110.175477,
+      32.19757
+    ],
+    "label": [
+      107.8507763311699,
+      30.1936095
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315795",
+    "name": "Fujian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      115.841281,
+      23.572654,
+      120.42921000000001,
+      28.325972
+    ],
+    "label": [
+      117.79122428542112,
+      25.965522
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310923",
+    "name": "Gansu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      92.764498,
+      32.594342,
+      108.705334,
+      42.787061
+    ],
+    "label": [
+      102.87796899870791,
+      37.693771999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310335",
+    "name": "Guangdong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      109.661225,
+      20.238267,
+      117.174622,
+      25.51759
+    ],
+    "label": [
+      112.30351717715578,
+      22.8790475
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310341",
+    "name": "Guangxi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      104.48306,
+      21.021186,
+      112.052572,
+      26.389888
+    ],
+    "label": [
+      108.99099508934067,
+      23.889317499999997
+    ],
+    "classification": "Autonomous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310929",
+    "name": "Guizhou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      103.596292,
+      24.631391,
+      109.52140800000001,
+      29.246096
+    ],
+    "label": [
+      106.63391157881904,
+      26.939493
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311749",
+    "name": "Hainan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      108.615245,
+      18.169338,
+      111.03467899999998,
+      20.16356
+    ],
+    "label": [
+      109.57709949293172,
+      19.164821500000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312747",
+    "name": "Hebei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      113.438379,
+      36.056559,
+      119.85019,
+      42.621456
+    ],
+    "label": [
+      115.65654637692398,
+      39.3397955
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312759",
+    "name": "Heilongjiang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      121.166899,
+      43.432698,
+      134.772579,
+      53.569444
+    ],
+    "label": [
+      127.57649955474463,
+      48.500347500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312749",
+    "name": "Henan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      110.327664,
+      31.395138,
+      116.64118000000002,
+      36.3653
+    ],
+    "label": [
+      113.07798261275286,
+      33.880077
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312741",
+    "name": "Hubei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      108.380393,
+      29.06634,
+      116.14725699999997,
+      33.266471
+    ],
+    "label": [
+      112.85955192244342,
+      31.167155
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312745",
+    "name": "Hunan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      108.787913,
+      24.642656,
+      114.23429899999996,
+      30.098396
+    ],
+    "label": [
+      111.3582581986541,
+      27.370022
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312757",
+    "name": "Inner Mongolia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      97.19068,
+      37.390328,
+      126.056265,
+      53.324059
+    ],
+    "label": [
+      118.36251781511976,
+      45.360125499999995
+    ],
+    "classification": "Autonomous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311859",
+    "name": "Jiangsu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      116.377217,
+      30.763704,
+      121.930383,
+      35.112586
+    ],
+    "label": [
+      119.94963689015691,
+      32.936840000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312753",
+    "name": "Jiangxi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      113.558526,
+      24.49959,
+      118.47626200000002,
+      30.05646
+    ],
+    "label": [
+      115.50193046386167,
+      27.278697
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312755",
+    "name": "Jilin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      121.649505,
+      40.859195,
+      131.281836,
+      46.293454
+    ],
+    "label": [
+      126.14180507132541,
+      43.576074500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312117",
+    "name": "Liaoning",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      118.847557,
+      38.720933,
+      125.768892,
+      43.472282
+    ],
+    "label": [
+      122.38859017368895,
+      41.100334000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312659",
+    "name": "Ningxia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      104.358519,
+      35.255316,
+      107.661677,
+      39.372998
+    ],
+    "label": [
+      105.97571783106987,
+      37.3161205
+    ],
+    "classification": "Autonomous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315645",
+    "name": "Paracel Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      111.192882,
+      15.775377,
+      112.736827,
+      16.933254
+    ],
+    "label": [
+      111.20172135160361,
+      15.783942
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310927",
+    "name": "Qinghai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      89.435141,
+      31.534742,
+      103.04035700000003,
+      39.324267
+    ],
+    "label": [
+      96.01594559275372,
+      35.4294655
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312661",
+    "name": "Shaanxi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      105.498553,
+      31.705249,
+      111.22673099999997,
+      39.580788
+    ],
+    "label": [
+      109.5644957953007,
+      35.651467499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312031",
+    "name": "Shandong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      114.834211,
+      34.397229,
+      122.68873100000002,
+      38.395453
+    ],
+    "label": [
+      117.99940888894471,
+      36.3327495
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311855",
+    "name": "Shanghai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      120.860768,
+      30.69124,
+      121.98659800000001,
+      31.841077
+    ],
+    "label": [
+      121.38222830880086,
+      31.0891105
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312739",
+    "name": "Shanxi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      110.237437,
+      34.583677,
+      114.54094700000002,
+      40.742578
+    ],
+    "label": [
+      112.44806888318621,
+      37.663903000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312663",
+    "name": "Sichuan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      97.360962,
+      26.034845,
+      108.523485,
+      34.299715
+    ],
+    "label": [
+      102.26889884253927,
+      30.1676165
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312751",
+    "name": "Tianjin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      116.68061,
+      38.559249,
+      118.01308599999999,
+      40.257026
+    ],
+    "label": [
+      117.35609122205283,
+      39.4079565
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312655",
+    "name": "Tibet",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      78.380983,
+      27.312385,
+      99.108814,
+      36.454829
+    ],
+    "label": [
+      87.05266111314478,
+      31.8854705
+    ],
+    "classification": "Autonomous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312657",
+    "name": "Xinjiang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      73.602256,
+      34.339961,
+      96.36633999999998,
+      49.165837
+    ],
+    "label": [
+      87.11170065276671,
+      41.756806499999996
+    ],
+    "classification": "Autonomous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312665",
+    "name": "Yunnan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      97.513252,
+      21.134473,
+      106.19995699999998,
+      29.223772
+    ],
+    "label": [
+      101.25084993169794,
+      25.181758
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311795",
+    "name": "Zhejiang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320471",
+    "countryId": "ne:adm0:1159320471",
+    "bounds": [
+      117.999237,
+      27.182196,
+      122.53109799999999,
+      31.177839
+    ],
+    "label": [
+      119.74518200162764,
+      29.180487999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

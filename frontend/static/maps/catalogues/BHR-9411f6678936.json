@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159316087",
+    "name": "Capital",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320413",
+    "countryId": "ne:adm0:1159320413",
+    "bounds": [
+      50.502023,
+      26.194241,
+      50.60914100000002,
+      26.242499
+    ],
+    "label": [
+      50.55173320120091,
+      26.221014500000003
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316085",
+    "name": "Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320413",
+    "countryId": "ne:adm0:1159320413",
+    "bounds": [
+      50.509951,
+      26.095932,
+      50.64566000000002,
+      26.194241
+    ],
+    "label": [
+      50.58087540364791,
+      26.140065999999997
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316089",
+    "name": "Muharraq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320413",
+    "countryId": "ne:adm0:1159320413",
+    "bounds": [
+      50.599504,
+      26.20264,
+      50.684302,
+      26.287439
+    ],
+    "label": [
+      50.63351846826799,
+      26.2455765
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316083",
+    "name": "Northern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320413",
+    "countryId": "ne:adm0:1159320413",
+    "bounds": [
+      50.38053,
+      26.046978,
+      50.55160599999999,
+      26.24258
+    ],
+    "label": [
+      50.49045515341077,
+      26.139233
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315657",
+    "name": "Southern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320413",
+    "countryId": "ne:adm0:1159320413",
+    "bounds": [
+      50.46046,
+      25.579891,
+      50.819875000000025,
+      26.128903
+    ],
+    "label": [
+      50.54238635094093,
+      25.961167500000002
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

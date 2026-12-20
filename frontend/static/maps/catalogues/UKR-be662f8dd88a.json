@@ -1,0 +1,502 @@
+[
+  {
+    "id": "ne:adm1:1159309609",
+    "name": "Cherkasy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      29.592799,
+      48.453322,
+      32.85544199999998,
+      50.251455
+    ],
+    "label": [
+      31.847878151064982,
+      49.352156
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309589",
+    "name": "Chernihiv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      30.508143,
+      50.343077,
+      33.48698000000002,
+      52.368949
+    ],
+    "label": [
+      31.82270627643162,
+      51.359759999999994
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309595",
+    "name": "Chernivtsi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      24.927554,
+      47.713938,
+      27.503829999999994,
+      48.678114
+    ],
+    "label": [
+      25.718616508888857,
+      48.1931955
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309625",
+    "name": "Dnipropetrovsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      32.983755,
+      47.473898,
+      36.927183000000014,
+      49.183045
+    ],
+    "label": [
+      35.15515410114153,
+      48.328226
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309627",
+    "name": "Donetsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      36.531135,
+      46.875556,
+      39.05552899999998,
+      49.23175
+    ],
+    "label": [
+      37.83903583821864,
+      48.053217000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309597",
+    "name": "Ivano-Frankivsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      23.532859,
+      47.710061,
+      25.646270000000015,
+      49.524678
+    ],
+    "label": [
+      24.673546547211735,
+      48.618221
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309631",
+    "name": "Kharkiv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      34.841471,
+      48.527038,
+      38.080858999999975,
+      50.431858
+    ],
+    "label": [
+      36.61931045375242,
+      49.478737499999994
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315873",
+    "name": "Kherson",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      31.504405,
+      45.717322,
+      35.279540999999995,
+      47.582858
+    ],
+    "label": [
+      33.36859967454004,
+      46.6515955
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309599",
+    "name": "Khmelnytskyi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      26.148409,
+      48.451591,
+      27.888975000000016,
+      50.587145
+    ],
+    "label": [
+      26.93880410246618,
+      49.520156
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309613",
+    "name": "Kirovohrad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      29.738165,
+      47.747525,
+      33.919460000000015,
+      49.2618
+    ],
+    "label": [
+      31.87900246357485,
+      48.506251500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309615",
+    "name": "Kyiv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      29.270493,
+      49.170642,
+      32.13915500000002,
+      51.493137
+    ],
+    "label": [
+      31.459549043244145,
+      50.331903
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315871",
+    "name": "Kyiv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      30.185994,
+      50.014155,
+      30.846046,
+      50.668153
+    ],
+    "label": [
+      30.604222267086854,
+      50.3404685
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309633",
+    "name": "Luhansk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      37.847334,
+      47.811527,
+      40.159542999999985,
+      50.062785
+    ],
+    "label": [
+      38.889783103462904,
+      48.9376075
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309601",
+    "name": "Lviv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      22.640922,
+      48.723693,
+      25.43387899999999,
+      50.64448
+    ],
+    "label": [
+      23.898215152195593,
+      49.684512999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309587",
+    "name": "Mykolaiv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      30.208988,
+      46.429877,
+      33.13661300000001,
+      48.220985
+    ],
+    "label": [
+      31.933365878602345,
+      47.4104395
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309617",
+    "name": "Odessa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      28.199498,
+      45.213568,
+      31.306803000000002,
+      48.222225
+    ],
+    "label": [
+      30.564800134056867,
+      46.7179495
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309635",
+    "name": "Poltava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      32.069495,
+      48.746276,
+      35.475075000000004,
+      50.546605
+    ],
+    "label": [
+      34.05850435714286,
+      49.647150499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309591",
+    "name": "Rivne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      25.063463,
+      50.013123,
+      27.705160999999976,
+      51.928511
+    ],
+    "label": [
+      26.647618923113882,
+      50.972845
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309623",
+    "name": "Sumy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      32.939519,
+      50.107226,
+      35.69220999999999,
+      52.360991
+    ],
+    "label": [
+      33.63768547999601,
+      51.2353495
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309603",
+    "name": "Ternopil",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      24.70705,
+      48.510114,
+      26.380539999999996,
+      50.265253
+    ],
+    "label": [
+      25.518211602854613,
+      49.384738
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309619",
+    "name": "Vinnytsia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      27.370402,
+      48.000502,
+      30.076127999999983,
+      49.8814
+    ],
+    "label": [
+      28.512839468808664,
+      48.940191
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309607",
+    "name": "Volyn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      23.593319,
+      50.294812,
+      26.09580299999999,
+      51.94975
+    ],
+    "label": [
+      24.933914151247315,
+      51.123521
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309605",
+    "name": "Zakarpattia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      22.13284,
+      47.897026,
+      24.641111000000024,
+      49.085532
+    ],
+    "label": [
+      23.025921414983063,
+      48.491678500000006
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309637",
+    "name": "Zaporizhzhia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      34.203732,
+      46.255145,
+      37.220912,
+      48.130189
+    ],
+    "label": [
+      35.677934184544256,
+      47.192184499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309621",
+    "name": "Zhytomyr",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321345",
+    "countryId": "ne:adm0:1159321345",
+    "bounds": [
+      27.192273,
+      49.582013,
+      29.73630400000002,
+      51.651965
+    ],
+    "label": [
+      28.342120837862918,
+      50.616846
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

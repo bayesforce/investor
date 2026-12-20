@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159310353",
+    "name": "Artemisa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -82.97802999999999,
+      22.559312,
+      -82.38794999999999,
+      23.073564
+    ],
+    "label": [
+      -82.68578420277795,
+      22.845039999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310333",
+    "name": "Camagüey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -78.656158,
+      20.518012,
+      -76.94481400000001,
+      22.437201
+    ],
+    "label": [
+      -77.83934747761774,
+      21.3962395
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310337",
+    "name": "Ciego de Ávila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -79.38890500000002,
+      20.712226,
+      -78.07065499999999,
+      22.561957
+    ],
+    "label": [
+      -78.59612208759597,
+      21.964396
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310363",
+    "name": "Cienfuegos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -80.94298700000002,
+      21.824766,
+      -80.02327500000001,
+      22.587097
+    ],
+    "label": [
+      -80.49283642547113,
+      22.203438
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310369",
+    "name": "Granma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -77.737213,
+      19.827826,
+      -76.17966000000001,
+      20.78421
+    ],
+    "label": [
+      -76.77843082220161,
+      20.3043075
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310365",
+    "name": "Guantánamo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -75.48967600000003,
+      19.882544,
+      -74.13288299999999,
+      20.556063
+    ],
+    "label": [
+      -74.80592554200452,
+      20.214199
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310361",
+    "name": "Havana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -82.53873599999997,
+      22.94785,
+      -82.07619899999997,
+      23.194241
+    ],
+    "label": [
+      -82.35054551470202,
+      23.0707755
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310339",
+    "name": "Holguín",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -76.721901,
+      20.396791,
+      -74.715168,
+      21.251899
+    ],
+    "label": [
+      -76.23576729022089,
+      20.823452
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310343",
+    "name": "Isla de la Juventud",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -83.191803,
+      21.437486,
+      -81.36937400000005,
+      21.954535
+    ],
+    "label": [
+      -82.823434455921,
+      21.6943425
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310357",
+    "name": "Las Tunas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -77.83113000000003,
+      20.677476,
+      -76.31354699999997,
+      21.45775
+    ],
+    "label": [
+      -76.85260039700381,
+      21.0675905
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310347",
+    "name": "Matanzas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -82.163971,
+      22.044013,
+      -80.47077400000006,
+      23.26557
+    ],
+    "label": [
+      -81.08446715921588,
+      22.630143500000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317123",
+    "name": "Mayabeque",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -82.45780400000001,
+      22.575074,
+      -81.59617700000001,
+      23.200507
+    ],
+    "label": [
+      -82.06548163371875,
+      22.879780500000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310345",
+    "name": "Pinar del Río",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -84.949615,
+      21.766832,
+      -82.82460200000003,
+      23.021226
+    ],
+    "label": [
+      -83.73427887478698,
+      22.399929
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310355",
+    "name": "Sancti Spíritus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -80.10102699999999,
+      21.548489,
+      -78.92719500000004,
+      22.674018
+    ],
+    "label": [
+      -79.35768733224069,
+      22.0183695
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310359",
+    "name": "Santiago de Cuba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -77.04784999999998,
+      19.879096,
+      -75.37547100000006,
+      20.573602
+    ],
+    "label": [
+      -75.95057819454742,
+      20.226633999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311759",
+    "name": "Villa Clara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320527",
+    "countryId": "ne:adm0:1159320527",
+    "bounds": [
+      -80.748425,
+      21.938506,
+      -79.32681200000002,
+      23.154608
+    ],
+    "label": [
+      -79.85214517838854,
+      22.5048155
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

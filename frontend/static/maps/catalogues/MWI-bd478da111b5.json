@@ -1,0 +1,562 @@
+[
+  {
+    "id": "ne:adm1:1159311225",
+    "name": "Balaka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.843073,
+      -15.324594,
+      35.31524000000002,
+      -14.755378
+    ],
+    "label": [
+      35.084852087561316,
+      -15.017171000000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311237",
+    "name": "Blantyre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.736361,
+      -16.031476,
+      35.14625799999999,
+      -15.351001
+    ],
+    "label": [
+      34.93655388350472,
+      -15.691031500000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311227",
+    "name": "Chikwawa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.231326,
+      -16.700849,
+      35.09613200000001,
+      -15.730323
+    ],
+    "label": [
+      34.725428622281896,
+      -16.225314
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311229",
+    "name": "Chiradzulu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      35.104039,
+      -16.005328,
+      35.340665,
+      -15.523083
+    ],
+    "label": [
+      35.21893579854249,
+      -15.758392
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309857",
+    "name": "Chitipa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.479073,
+      -10.584883,
+      34.620858999999996,
+      -9.477457
+    ],
+    "label": [
+      34.060695548727494,
+      -10.0362855
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311233",
+    "name": "Chitipa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      32.920863,
+      -10.573048,
+      33.94844999999998,
+      -9.381235
+    ],
+    "label": [
+      33.408073398342225,
+      -9.9764965
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311207",
+    "name": "Dedza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.618406,
+      -14.607014,
+      34.748401,
+      -13.850782
+    ],
+    "label": [
+      34.34816544600134,
+      -14.240422500000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311209",
+    "name": "Dowa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.422281,
+      -13.823394,
+      34.307860000000005,
+      -13.233972
+    ],
+    "label": [
+      33.78503720549453,
+      -13.535039000000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311193",
+    "name": "Kasungu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      32.905487,
+      -13.628263,
+      34.001986999999986,
+      -12.374281
+    ],
+    "label": [
+      33.46270883432984,
+      -12.997423000000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317167",
+    "name": "Likoma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.541798,
+      -12.12453,
+      34.76235300000002,
+      -11.970534
+    ],
+    "label": [
+      34.710335071204796,
+      -12.059211000000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311211",
+    "name": "Lilongwe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.252989,
+      -14.561841,
+      34.28362299999998,
+      -13.480469
+    ],
+    "label": [
+      33.742549930431494,
+      -14.0220375
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311205",
+    "name": "Machinga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      35.172613,
+      -15.258345,
+      35.90429899999998,
+      -14.543143
+    ],
+    "label": [
+      35.59956174401505,
+      -14.920354499999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311215",
+    "name": "Mangochi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.735999,
+      -14.762199,
+      35.750539,
+      -13.516283
+    ],
+    "label": [
+      35.11654637900156,
+      -14.199132500000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311217",
+    "name": "Mchinji",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      32.663308,
+      -14.230565,
+      33.35959700000001,
+      -13.336602
+    ],
+    "label": [
+      33.02262467144484,
+      -13.7838605
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311241",
+    "name": "Mulanje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      35.283097,
+      -16.208721,
+      35.79659099999998,
+      -15.606696
+    ],
+    "label": [
+      35.46011586579073,
+      -15.909674500000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311239",
+    "name": "Mwanza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.342218,
+      -15.812213,
+      34.765300000000025,
+      -15.575327
+    ],
+    "label": [
+      34.56304772701435,
+      -15.691031500000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311197",
+    "name": "Mzimba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.212629,
+      -12.722066,
+      34.10503,
+      -10.963723
+    ],
+    "label": [
+      33.55809358041438,
+      -11.840336
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317169",
+    "name": "Neno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.410023,
+      -15.610675,
+      35.054636000000016,
+      -15.200178
+    ],
+    "label": [
+      34.69336312683004,
+      -15.4066555
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311199",
+    "name": "Nkhata Bay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.715389,
+      -12.20494,
+      34.96461499999998,
+      -10.965687
+    ],
+    "label": [
+      34.20717168627924,
+      -11.584717999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311201",
+    "name": "Nkhotakota",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.7604,
+      -13.489616,
+      34.58276000000001,
+      -12.139207
+    ],
+    "label": [
+      34.16478996606085,
+      -12.809579
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311191",
+    "name": "Nsanje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.886613,
+      -17.135335,
+      35.31436100000002,
+      -16.331354
+    ],
+    "label": [
+      35.09149972884572,
+      -16.7370655
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311219",
+    "name": "Ntcheu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.380436,
+      -15.326403,
+      34.991849,
+      -14.303209
+    ],
+    "label": [
+      34.76856588456841,
+      -14.8153485
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311221",
+    "name": "Ntchisi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.61891,
+      -13.522275,
+      34.133606999999984,
+      -13.022771
+    ],
+    "label": [
+      33.86716459766923,
+      -13.2715925
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311243",
+    "name": "Phalombe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      35.496779,
+      -15.944349,
+      35.837558,
+      -15.459199
+    ],
+    "label": [
+      35.66750816223592,
+      -15.7251375
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311203",
+    "name": "Rumphi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      33.231697,
+      -11.108727,
+      34.67502000000002,
+      -10.451972
+    ],
+    "label": [
+      34.07386774954446,
+      -10.7757235
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311223",
+    "name": "Salima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.116709,
+      -14.114332,
+      34.863898000000006,
+      -13.403626
+    ],
+    "label": [
+      34.551503178355674,
+      -13.760064
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311189",
+    "name": "Thyolo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      34.891597,
+      -16.39909,
+      35.32252599999998,
+      -15.860944
+    ],
+    "label": [
+      35.13775692757672,
+      -16.129686999999997
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311235",
+    "name": "Zomba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321081",
+    "countryId": "ne:adm0:1159321081",
+    "bounds": [
+      35.011073,
+      -15.683435,
+      35.84053,
+      -15.207082
+    ],
+    "label": [
+      35.45708194695078,
+      -15.4360335
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159313297",
+    "name": "Australian Capital Territory",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      148.769452,
+      -35.919616,
+      149.4044,
+      -35.139509
+    ],
+    "label": [
+      148.95678328299525,
+      -35.5390965
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311169",
+    "name": "Jervis Bay Territory",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      150.613048,
+      -35.199395,
+      150.770356,
+      -35.120442
+    ],
+    "label": [
+      150.69837786225207,
+      -35.157525
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313269",
+    "name": "Lord Howe Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      159.044444,
+      -31.593357,
+      159.10645599999998,
+      -31.51922
+    ],
+    "label": [
+      159.08898793201956,
+      -31.555678
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315603",
+    "name": "Macquarie Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      158.832042,
+      -54.750421,
+      158.96322699999996,
+      -54.469334
+    ],
+    "label": [
+      158.89190222203092,
+      -54.608494
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313299",
+    "name": "New South Wales",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      141.000107,
+      -37.510292,
+      153.630626,
+      -28.149265
+    ],
+    "label": [
+      146.452766,
+      -32.8289585
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315809",
+    "name": "Northern Territory",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      129.000116,
+      -25.999911,
+      138.00018700000004,
+      -10.968357
+    ],
+    "label": [
+      133.50015150000002,
+      -18.4847375
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315807",
+    "name": "Queensland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      138.000173,
+      -29.170622,
+      153.548839,
+      -9.240167
+    ],
+    "label": [
+      143.062904,
+      -19.932265
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313267",
+    "name": "South Australia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      129.000092,
+      -38.070571,
+      141.000107,
+      -25.999911
+    ],
+    "label": [
+      136.9487577158148,
+      -32.035577
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313261",
+    "name": "Tasmania",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      143.837169,
+      -43.64129,
+      148.48454800000002,
+      -39.571466
+    ],
+    "label": [
+      146.66832980619603,
+      -42.1402725
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313263",
+    "name": "Victoria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      140.967086,
+      -39.144952,
+      149.97207500000002,
+      -33.986452
+    ],
+    "label": [
+      144.56051274851058,
+      -36.567406000000005
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315805",
+    "name": "Western Australia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320355",
+    "countryId": "ne:adm0:1159320355",
+    "bounds": [
+      112.919444,
+      -35.137872,
+      129.000116,
+      -13.723565
+    ],
+    "label": [
+      121.19797975,
+      -24.435805000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

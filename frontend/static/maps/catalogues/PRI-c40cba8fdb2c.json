@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315553",
+    "name": "Puerto Rico",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321363",
+    "countryId": "ne:adm0:1159321363",
+    "bounds": [
+      -67.937815,
+      17.922919,
+      -65.244618,
+      18.522773
+    ],
+    "label": [
+      -66.40148937793377,
+      18.2211615
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

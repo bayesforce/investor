@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315525",
+    "name": "Somaliland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321259",
+    "countryId": "ne:adm0:1159321259",
+    "bounds": [
+      42.647247,
+      7.996516,
+      48.93911200000002,
+      11.498928
+    ],
+    "label": [
+      46.08280659480968,
+      9.740104500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159316713",
+    "name": "Aimeliik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.482921,
+      7.391791,
+      134.56573500000002,
+      7.47029
+    ],
+    "label": [
+      134.53354686807336,
+      7.428007
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316723",
+    "name": "Airai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.510531,
+      7.355699,
+      134.601085,
+      7.431996
+    ],
+    "label": [
+      134.55592756354378,
+      7.394615
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316707",
+    "name": "Angaur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.136729,
+      6.884467,
+      134.17774500000002,
+      6.935004
+    ],
+    "label": [
+      134.15758059492435,
+      6.91413
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315517",
+    "name": "Hatohobei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      131.131114,
+      2.949042,
+      131.812999,
+      3.060289
+    ],
+    "label": [
+      131.16172981603205,
+      3.0402899999999997
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316735",
+    "name": "Kayangel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.692525,
+      8.050245,
+      134.72734299999996,
+      8.096618
+    ],
+    "label": [
+      134.7071998448023,
+      8.068169
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316711",
+    "name": "Koror",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.347179,
+      7.219143,
+      134.527354,
+      7.362698
+    ],
+    "label": [
+      134.44392574134486,
+      7.269496999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316727",
+    "name": "Melekeok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.594689,
+      7.488036,
+      134.63599699999997,
+      7.542207
+    ],
+    "label": [
+      134.61327316383972,
+      7.518116
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316731",
+    "name": "Ngaraard",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.622949,
+      7.591051,
+      134.663341,
+      7.686021
+    ],
+    "label": [
+      134.64975575853651,
+      7.6339585
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316733",
+    "name": "Ngarchelong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.62143,
+      7.684075,
+      134.660167,
+      7.734076
+    ],
+    "label": [
+      134.6403084071901,
+      7.7080755
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316719",
+    "name": "Ngardmau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.546397,
+      7.573029,
+      134.62364299999996,
+      7.6259
+    ],
+    "label": [
+      134.58828628117254,
+      7.594977999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316715",
+    "name": "Ngatpang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.487559,
+      7.431996,
+      134.58067900000003,
+      7.523527
+    ],
+    "label": [
+      134.53507745974818,
+      7.4764265000000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316725",
+    "name": "Ngchesar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.565735,
+      7.421129,
+      134.628194,
+      7.51232
+    ],
+    "label": [
+      134.59306380555554,
+      7.4576885
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316717",
+    "name": "Ngeremlengui",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.511567,
+      7.474026,
+      134.619907,
+      7.589841
+    ],
+    "label": [
+      134.55920313859704,
+      7.531256
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316729",
+    "name": "Ngiwal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.607765,
+      7.530504,
+      134.658214,
+      7.600115
+    ],
+    "label": [
+      134.63258712566525,
+      7.5652345
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316709",
+    "name": "Peleliu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      134.230479,
+      6.98432,
+      134.28500400000001,
+      7.07453
+    ],
+    "label": [
+      134.2607377762341,
+      7.027045
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316705",
+    "name": "Sonsorol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321171",
+    "countryId": "ne:adm0:1159321171",
+    "bounds": [
+      132.213878,
+      5.292222,
+      132.22673599999996,
+      5.310248
+    ],
+    "label": [
+      132.22064987645203,
+      5.298285
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

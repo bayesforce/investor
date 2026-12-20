@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ne:adm1:1159310503",
+    "name": "Azad Kashmir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321153",
+    "countryId": "ne:adm0:1159321153",
+    "bounds": [
+      73.400201,
+      32.823067,
+      75.25529499999999,
+      35.123654
+    ],
+    "label": [
+      73.90431668704139,
+      33.9729215
+    ],
+    "classification": "Centrally Administered Area",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310539",
+    "name": "Balochistan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321153",
+    "countryId": "ne:adm0:1159321153",
+    "bounds": [
+      60.844379,
+      24.892035,
+      70.258172,
+      32.061144
+    ],
+    "label": [
+      65.62405326827835,
+      28.478314500000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309347",
+    "name": "Federally Administered Tribal Areas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321153",
+    "countryId": "ne:adm0:1159321153",
+    "bounds": [
+      69.228001,
+      31.065753,
+      71.85972800000002,
+      34.937757
+    ],
+    "label": [
+      69.98167453912752,
+      33.002821
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310545",
+    "name": "Gilgit-Baltistan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321153",
+    "countryId": "ne:adm0:1159321153",
+    "bounds": [
+      72.515604,
+      34.496965,
+      77.048971,
+      37.054484
+    ],
+    "label": [
+      74.84322565733345,
+      35.767637
+    ],
+    "classification": "Centrally Administered Area",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310541",
+    "name": "Islamabad Capital Territory",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321153",
+    "countryId": "ne:adm0:1159321153",
+    "bounds": [
+      72.804993,
+      33.492271,
+      73.320517,
+      33.804345
+    ],
+    "label": [
+      73.0537208176995,
+      33.6507885
+    ],
+    "classification": "Capital Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309353",
+    "name": "Khyber Pakhtunkhwa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321153",
+    "countryId": "ne:adm0:1159321153",
+    "bounds": [
+      70.067796,
+      31.245277,
+      74.12470100000002,
+      36.896638
+    ],
+    "label": [
+      72.4392579703669,
+      34.073231
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309349",
+    "name": "Punjab",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321153",
+    "countryId": "ne:adm0:1159321153",
+    "bounds": [
+      69.330993,
+      27.701463,
+      75.35904800000003,
+      34.022781
+    ],
+    "label": [
+      72.26853855877881,
+      30.8649905
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309351",
+    "name": "Sindh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321153",
+    "countryId": "ne:adm0:1159321153",
+    "bounds": [
+      66.654145,
+      23.694525,
+      71.08277199999998,
+      28.52844
+    ],
+    "label": [
+      68.7627973415207,
+      26.1458595
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

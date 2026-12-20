@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ne:adm1:1159315169",
+    "name": "'Adan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      44.414692,
+      12.670152,
+      45.09319099999999,
+      12.924709
+    ],
+    "label": [
+      44.78480310084633,
+      12.798387
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308147",
+    "name": "'Amran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.59551,
+      15.504739,
+      44.425846999999976,
+      16.678982
+    ],
+    "label": [
+      44.017281873806844,
+      16.0999865
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315171",
+    "name": "Abyan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      45.099457,
+      12.936184,
+      47.32448099999999,
+      14.302435
+    ],
+    "label": [
+      46.29229743823511,
+      13.6211845
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309149",
+    "name": "Ad Dali'",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      44.406933,
+      13.516798,
+      45.180477999999994,
+      14.221665
+    ],
+    "label": [
+      44.80871208692321,
+      13.8707945
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309147",
+    "name": "Al Bayda'",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      44.630382,
+      13.8228,
+      46.043836,
+      14.814264
+    ],
+    "label": [
+      45.304293295162196,
+      14.315547500000001
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308133",
+    "name": "Al Hudaydah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      42.545746,
+      13.663764,
+      43.80500599999999,
+      15.914064
+    ],
+    "label": [
+      43.23914727480778,
+      14.796653
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309151",
+    "name": "Al Jawf",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      44.188755,
+      15.780071,
+      47.038658999999996,
+      17.429696
+    ],
+    "label": [
+      45.617332466446854,
+      16.614645
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309145",
+    "name": "Al Mahrah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      50.192368,
+      15.097378,
+      53.09034300000002,
+      18.979732
+    ],
+    "label": [
+      51.92430397099447,
+      16.9805925
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308141",
+    "name": "Al Mahwit",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.313873,
+      15.04425,
+      43.98421999999999,
+      15.563676
+    ],
+    "label": [
+      43.567792385619626,
+      15.2918705
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308143",
+    "name": "Dhamar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.531586,
+      14.07604,
+      44.86871400000001,
+      15.029367
+    ],
+    "label": [
+      44.36043080095051,
+      14.5524585
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315139",
+    "name": "Hadhramaut",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      46.339735,
+      12.111444,
+      54.54029400000002,
+      18.995638
+    ],
+    "label": [
+      48.6633406790742,
+      16.534378500000003
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308145",
+    "name": "Hajjah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      42.78948,
+      15.509674,
+      43.81668500000001,
+      16.684847
+    ],
+    "label": [
+      43.250055303170654,
+      16.093488999999998
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308149",
+    "name": "Ibb",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.68429,
+      13.703014,
+      44.71802500000001,
+      14.443563
+    ],
+    "label": [
+      44.21632843168844,
+      14.0716995
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308151",
+    "name": "Lahij",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.530748,
+      12.598049,
+      45.411677999999995,
+      14.031805
+    ],
+    "label": [
+      44.770920418141415,
+      13.306643000000001
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309155",
+    "name": "Ma'rib",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      44.642474,
+      14.49772,
+      46.832727999999975,
+      16.149686
+    ],
+    "label": [
+      45.47850277259853,
+      15.3244915
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315167",
+    "name": "Raymah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.534532,
+      14.374317,
+      43.98142899999999,
+      14.934024
+    ],
+    "label": [
+      43.742740422217636,
+      14.657529499999999
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308139",
+    "name": "Sa'dah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.108717,
+      16.608521,
+      44.972466,
+      17.522859
+    ],
+    "label": [
+      43.91098294270002,
+      17.0659615
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315163",
+    "name": "Sanaa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.571015,
+      14.756231,
+      45.16492299999999,
+      16.057005
+    ],
+    "label": [
+      44.452841264035655,
+      15.407497
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315165",
+    "name": "Sanaa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      44.119801,
+      15.29338,
+      44.39942100000002,
+      15.611916
+    ],
+    "label": [
+      44.188884314456175,
+      15.453729
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309153",
+    "name": "Shabwah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      45.525418,
+      13.632785,
+      48.681488,
+      15.675168
+    ],
+    "label": [
+      46.690833111758664,
+      14.656858
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308129",
+    "name": "Ta'izz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321425",
+    "countryId": "ne:adm0:1159321425",
+    "bounds": [
+      43.226329,
+      12.632148,
+      44.53323,
+      13.911994
+    ],
+    "label": [
+      43.795994061850706,
+      13.304576
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

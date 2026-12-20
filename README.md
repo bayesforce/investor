@@ -1,6 +1,6 @@
 # Investor
 
-Investor is a Bayesforce product. This repository contains a welcome UI and API scaffold.
+Investor is a Bayesforce product. This repository contains the Svelte research workspace and a FastAPI scaffold.
 
 ## Run with Docker
 
@@ -23,3 +23,5 @@ pnpm dev --host 127.0.0.1
 ```
 
 See [backend/README.md](backend/README.md) for the Python command.
+
+Open `/map` for the interactive administrative map workspace, also available under Economic Atlas → Map. It progressively reveals locally tiled countries, regions, cities and India districts, with a live metric scale. See the [geography source and rebuild instructions](frontend/src/lib/data/economic-atlas/geography/README.md).

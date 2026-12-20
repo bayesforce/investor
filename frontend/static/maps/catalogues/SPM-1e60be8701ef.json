@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ne:adm1:1159315961",
+    "name": "Miquelon-Langlade",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320647",
+    "countryId": "ne:adm0:1159320647",
+    "bounds": [
+      -56.39659599999999,
+      46.780748,
+      -56.235503999999935,
+      47.141262
+    ],
+    "label": [
+      -56.32496423197675,
+      46.962571499999996
+    ],
+    "classification": "Commune",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315673",
+    "name": "Saint Pierre and Miquelon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320647",
+    "countryId": "ne:adm0:1159320647",
+    "bounds": [
+      -56.24030499999998,
+      46.752753,
+      -56.14476499999995,
+      46.811591
+    ],
+    "label": [
+      -56.193754697803655,
+      46.7816225
+    ],
+    "classification": "Commune",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159310317",
+    "name": "Artibonite",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -73.12180999999998,
+      18.86443,
+      -72.20005800000001,
+      19.810781
+    ],
+    "label": [
+      -72.49654467204982,
+      19.3459335
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310319",
+    "name": "Centre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -72.36518999999998,
+      18.680682,
+      -71.63911100000001,
+      19.335771
+    ],
+    "label": [
+      -72.00572433343326,
+      19.0066955
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310297",
+    "name": "Grand'Anse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -74.48916600000001,
+      18.36012,
+      -73.71458899999993,
+      18.670315
+    ],
+    "label": [
+      -74.09816044444445,
+      18.517888
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310327",
+    "name": "Nippes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -73.784044,
+      18.220904,
+      -72.99773500000003,
+      18.587633
+    ],
+    "label": [
+      -73.31836730066827,
+      18.401409
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310323",
+    "name": "Nord",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -72.67584299999999,
+      19.258308,
+      -71.978883,
+      19.875721
+    ],
+    "label": [
+      -72.22455462687691,
+      19.5703045
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310321",
+    "name": "Nord-Est",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -72.11370599999998,
+      19.275465,
+      -71.70319,
+      19.732327
+    ],
+    "label": [
+      -71.89395676771395,
+      19.499947
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310329",
+    "name": "Nord-Ouest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -73.46812899999998,
+      19.614936,
+      -72.565177,
+      20.089789
+    ],
+    "label": [
+      -73.09425074403288,
+      19.7824105
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310299",
+    "name": "Ouest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -73.29963099999998,
+      18.262968,
+      -71.709339,
+      18.972847
+    ],
+    "label": [
+      -72.1601126957288,
+      18.614562499999998
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310255",
+    "name": "Sud",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -74.45264800000001,
+      18.025946,
+      -73.00693400000006,
+      18.429315
+    ],
+    "label": [
+      -73.88602847954223,
+      18.229112
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310325",
+    "name": "Sud-Est",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320839",
+    "countryId": "ne:adm0:1159320839",
+    "bounds": [
+      -73.01450399999999,
+      18.039252,
+      -71.721112,
+      18.401513
+    ],
+    "label": [
+      -72.78430169908492,
+      18.2203515
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

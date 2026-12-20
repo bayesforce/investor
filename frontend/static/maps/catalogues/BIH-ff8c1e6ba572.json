@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ne:adm1:1159315819",
+    "name": "Banja Luka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      16.263079,
+      44.067425,
+      17.92111799999998,
+      45.284524
+    ],
+    "label": [
+      17.35050669688608,
+      44.6790155
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315825",
+    "name": "Bijeljina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.72944,
+      44.538264,
+      19.376625999999987,
+      44.927543
+    ],
+    "label": [
+      19.065793039803786,
+      44.730803
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314617",
+    "name": "Bosnian Podrinje Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.582566,
+      43.575982,
+      19.057069000000013,
+      43.77057
+    ],
+    "label": [
+      18.82579162755841,
+      43.672546999999994
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315823",
+    "name": "Brčko",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.748038,
+      44.7448,
+      18.975409000000013,
+      44.892233
+    ],
+    "label": [
+      18.843314194697463,
+      44.819653
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312515",
+    "name": "Central Bosnia Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      17.144318,
+      43.770274,
+      18.165021000000024,
+      44.462285
+    ],
+    "label": [
+      17.58982140360814,
+      44.120879
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314619",
+    "name": "Doboj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      17.722206,
+      44.573854,
+      18.769128000000023,
+      45.149442
+    ],
+    "label": [
+      18.02337278837699,
+      44.854252
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315831",
+    "name": "Foča",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.348714,
+      43.233176,
+      19.507366999999988,
+      43.952357
+    ],
+    "label": [
+      19.099182080659503,
+      43.592449
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312519",
+    "name": "Herzegovina-Neretva Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      17.380934,
+      42.574393,
+      18.394731999999976,
+      43.860476
+    ],
+    "label": [
+      17.846069145153336,
+      43.2291965
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312511",
+    "name": "Livno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      16.186639,
+      43.527747,
+      17.53053799999998,
+      44.455268
+    ],
+    "label": [
+      16.906614423558146,
+      43.9861275
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314607",
+    "name": "Posavina Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.143698,
+      44.841538,
+      18.842129,
+      45.157451
+    ],
+    "label": [
+      18.300278933902014,
+      45.078461
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314613",
+    "name": "Sarajevo Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.006581,
+      43.574317,
+      18.60875900000002,
+      44.111365
+    ],
+    "label": [
+      18.32844060761788,
+      43.842575499999995
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315829",
+    "name": "Sarajevo-Romanija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.370341,
+      43.587917,
+      19.240940000000023,
+      44.120342
+    ],
+    "label": [
+      18.861689181807485,
+      43.896671999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315833",
+    "name": "Trebinje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      17.988504,
+      42.559212,
+      18.688399000000004,
+      43.445086
+    ],
+    "label": [
+      18.24077430657976,
+      43.002872499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314609",
+    "name": "Tuzla Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.078524,
+      44.14883,
+      19.031282999999974,
+      44.918639
+    ],
+    "label": [
+      18.658149368081048,
+      44.535168999999996
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312513",
+    "name": "Una-Sana Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      15.716074,
+      44.350531,
+      16.882524999999987,
+      45.218533
+    ],
+    "label": [
+      16.270120610163794,
+      44.777784499999996
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315827",
+    "name": "Vlasenica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      18.736572,
+      43.921512,
+      19.618884999999977,
+      44.594183
+    ],
+    "label": [
+      19.055238311684494,
+      44.255096
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312517",
+    "name": "West Herzegovina Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      17.062314,
+      43.072902,
+      17.750316999999995,
+      43.653511
+    ],
+    "label": [
+      17.49385148704347,
+      43.360403000000005
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314611",
+    "name": "Zenica-Doboj Canton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320417",
+    "countryId": "ne:adm0:1159320417",
+    "bounds": [
+      17.732808,
+      43.904504,
+      18.763072000000022,
+      44.72692
+    ],
+    "label": [
+      18.141645416666663,
+      44.310939000000005
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

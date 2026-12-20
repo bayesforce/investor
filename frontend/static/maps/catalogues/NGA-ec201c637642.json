@@ -1,0 +1,742 @@
+[
+  {
+    "id": "ne:adm1:1159313797",
+    "name": "Abia State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      7.163315,
+      4.817381,
+      7.957065,
+      6.022191
+    ],
+    "label": [
+      7.487874209583438,
+      5.4212585
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313845",
+    "name": "Adamawa State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      11.404297,
+      7.453557,
+      13.749839000000009,
+      10.942442
+    ],
+    "label": [
+      12.35286769635773,
+      9.2121905
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313767",
+    "name": "Akwa Ibom State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      7.462832,
+      4.497545,
+      8.35645599999998,
+      5.529921
+    ],
+    "label": [
+      7.781225532629908,
+      5.0016845
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313803",
+    "name": "Anambra State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      6.605726,
+      5.694278,
+      7.363716000000011,
+      6.776124
+    ],
+    "label": [
+      6.932645183000881,
+      6.235704999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313807",
+    "name": "Bauchi State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      8.696658,
+      9.496656,
+      11.07501400000001,
+      12.502441
+    ],
+    "label": [
+      9.307790781448603,
+      11.0040445
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313773",
+    "name": "Bayelsa State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      5.385997,
+      4.272162,
+      6.722640000000013,
+      5.39303
+    ],
+    "label": [
+      5.947033360294999,
+      4.8310405
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313775",
+    "name": "Benue State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      7.493734,
+      6.418208,
+      9.920975999999996,
+      8.133354
+    ],
+    "label": [
+      8.857411589892848,
+      7.280034000000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313795",
+    "name": "Borno State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      11.637151,
+      10.036029,
+      14.669936000000007,
+      13.714409
+    ],
+    "label": [
+      13.456883338046165,
+      11.8743275
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313777",
+    "name": "Cross River State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      7.869008,
+      4.704047,
+      9.488589999999988,
+      6.891673
+    ],
+    "label": [
+      8.386315455074335,
+      5.797657
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313811",
+    "name": "Delta State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      5.00302,
+      5.025042,
+      6.760858999999982,
+      6.535105
+    ],
+    "label": [
+      5.521630381206391,
+      5.7801375
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313817",
+    "name": "Ebonyi State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      7.526187,
+      5.690273,
+      8.438896,
+      6.791601
+    ],
+    "label": [
+      8.044920494185048,
+      6.241932
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313813",
+    "name": "Edo State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      4.979262,
+      5.740373,
+      6.719415000000026,
+      7.573362
+    ],
+    "label": [
+      5.8639192718711355,
+      6.657462
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313793",
+    "name": "Ekiti State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      4.907225,
+      7.280073,
+      5.811355999999989,
+      8.069585
+    ],
+    "label": [
+      5.293148286341761,
+      7.672580999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313815",
+    "name": "Enugu State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      6.905966,
+      5.928088,
+      7.862187000000006,
+      7.107835
+    ],
+    "label": [
+      7.377394272458988,
+      6.509461
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315159",
+    "name": "Federal Capital Territory",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      6.749594,
+      8.404707,
+      7.628196000000003,
+      9.351419
+    ],
+    "label": [
+      7.145799970190694,
+      8.859821
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313809",
+    "name": "Gombe State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      10.538613,
+      9.577659,
+      11.945555000000013,
+      11.330833
+    ],
+    "label": [
+      11.239266165469193,
+      10.465382
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313771",
+    "name": "Imo State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      6.62619,
+      5.182475,
+      7.404953999999975,
+      5.926254
+    ],
+    "label": [
+      7.020798904913018,
+      5.556922
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313829",
+    "name": "Jigawa State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      8.114988,
+      10.93339,
+      10.609512999999993,
+      12.983885
+    ],
+    "label": [
+      9.628171108154755,
+      11.97166
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313819",
+    "name": "Kaduna State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      6.093096,
+      8.999193,
+      8.785025000000019,
+      11.4955
+    ],
+    "label": [
+      7.905921352059398,
+      10.253237500000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313831",
+    "name": "Kano State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      7.692172,
+      10.544628,
+      9.350675000000024,
+      12.574685
+    ],
+    "label": [
+      8.528546915456886,
+      11.559476
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313833",
+    "name": "Katsina State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      6.875374,
+      11.112242,
+      8.97787199999999,
+      13.345285
+    ],
+    "label": [
+      7.487060316259724,
+      12.2428575
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313843",
+    "name": "Kebbi State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      3.466692,
+      10.099306,
+      6.027054000000021,
+      13.228133
+    ],
+    "label": [
+      4.05188491385048,
+      11.6625055
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313821",
+    "name": "Kogi State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      5.349162,
+      6.530351,
+      7.879239999999982,
+      8.738382
+    ],
+    "label": [
+      6.869562330420013,
+      7.6226875
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313781",
+    "name": "Kwara State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      2.722862,
+      7.967266,
+      6.215878999999973,
+      10.150363
+    ],
+    "label": [
+      4.586863254432982,
+      9.058375999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313783",
+    "name": "Lagos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      2.703841,
+      6.368352,
+      4.346329000000026,
+      6.704733
+    ],
+    "label": [
+      3.9674908528666823,
+      6.5363834999999995
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313827",
+    "name": "Nasarawa State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      6.938419,
+      7.775081,
+      9.615465000000029,
+      9.345941
+    ],
+    "label": [
+      8.177419331898346,
+      8.569425500000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313785",
+    "name": "Niger State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      3.572422,
+      8.206941,
+      7.338084999999978,
+      11.346646
+    ],
+    "label": [
+      5.797252520278885,
+      9.770760500000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313789",
+    "name": "Ogun State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      2.671695,
+      6.31685,
+      4.5949959999999805,
+      7.957964
+    ],
+    "label": [
+      3.2613591827926007,
+      7.133725999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313791",
+    "name": "Ondo State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      4.354908,
+      5.854781,
+      6.028396999999984,
+      7.77043
+    ],
+    "label": [
+      4.841077664803203,
+      6.818667
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313799",
+    "name": "Osun State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      4.0341,
+      6.979109,
+      5.064115000000015,
+      8.081471
+    ],
+    "label": [
+      4.52825117784794,
+      7.541736
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313801",
+    "name": "Oyo State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      2.671082,
+      7.044635,
+      4.563060000000007,
+      9.177528
+    ],
+    "label": [
+      3.6034269097831446,
+      8.0939895
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313825",
+    "name": "Plateau State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      8.558992,
+      8.347553,
+      10.653025000000014,
+      10.34539
+    ],
+    "label": [
+      9.623394663120068,
+      9.353977
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313763",
+    "name": "Rivers State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      6.385791,
+      4.338935,
+      7.584482999999977,
+      5.723165
+    ],
+    "label": [
+      6.8207111999031484,
+      5.028995999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313835",
+    "name": "Sokoto State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      4.120325,
+      11.538262,
+      6.7538789999999835,
+      13.880291
+    ],
+    "label": [
+      5.260710273947529,
+      12.696434499999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313779",
+    "name": "Taraba State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      9.1141,
+      6.42997,
+      11.971497,
+      9.602644
+    ],
+    "label": [
+      10.3561055411996,
+      7.995675
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313839",
+    "name": "Yobe State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      9.647657,
+      10.590232,
+      12.487537999999972,
+      13.382698
+    ],
+    "label": [
+      11.555396652438393,
+      11.995121000000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313837",
+    "name": "Zamfara State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321089",
+    "countryId": "ne:adm0:1159321089",
+    "bounds": [
+      5.023497,
+      10.862748,
+      7.233181999999999,
+      13.1749
+    ],
+    "label": [
+      6.0760332064761595,
+      12.0263595
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ne:adm1:1159317109",
+    "name": "Antipodes Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      178.717621,
+      -49.720798,
+      178.84392300000002,
+      -49.614923
+    ],
+    "label": [
+      178.77940477798802,
+      -49.667616499999994
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314923",
+    "name": "Auckland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      174.182302,
+      -37.293773,
+      175.56592899999998,
+      -36.062677
+    ],
+    "label": [
+      174.57962294136627,
+      -36.721897
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317113",
+    "name": "Auckland Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      165.886485,
+      -50.912042,
+      166.302013,
+      -50.522231
+    ],
+    "label": [
+      166.08620123994638,
+      -50.880548
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314931",
+    "name": "Bay of Plenty",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      175.809248,
+      -38.998539,
+      178.07732899999996,
+      -37.361505
+    ],
+    "label": [
+      176.87212389371132,
+      -38.178961
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317111",
+    "name": "Campbell Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      169.015391,
+      -52.600313,
+      169.293524,
+      -52.469188
+    ],
+    "label": [
+      169.1869640751131,
+      -52.5344235
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314911",
+    "name": "Canterbury",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      169.544205,
+      -45.060402,
+      174.08169299999997,
+      -41.914909
+    ],
+    "label": [
+      171.57189575473421,
+      -43.464685
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315477",
+    "name": "Chatham Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      -176.85497,
+      -44.341241,
+      -176.11388100000002,
+      -43.703383
+    ],
+    "label": [
+      -176.17698503725978,
+      -44.2775205
+    ],
+    "classification": "Special Island Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314927",
+    "name": "Gisborne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      177.172783,
+      -38.960707,
+      178.566173,
+      -37.551377
+    ],
+    "label": [
+      177.9073904783512,
+      -38.251435
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314929",
+    "name": "Hawke's Bay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      176.081821,
+      -40.45407,
+      177.998871,
+      -38.569842
+    ],
+    "label": [
+      176.56839247286757,
+      -39.510152500000004
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315483",
+    "name": "Kermadec Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      -177.957997,
+      -29.292169,
+      -177.848134,
+      -29.221938
+    ],
+    "label": [
+      -177.89334748674565,
+      -29.259617
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314925",
+    "name": "Manawatū-Whanganui",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      174.718381,
+      -40.775098,
+      176.629666,
+      -38.479575
+    ],
+    "label": [
+      175.57831540647015,
+      -39.6374255
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314909",
+    "name": "Marlborough",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      172.706285,
+      -42.471257,
+      174.40137800000002,
+      -40.708754
+    ],
+    "label": [
+      173.61454913589324,
+      -41.685066500000005
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314913",
+    "name": "Nelson",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      173.184975,
+      -41.388636,
+      173.591089,
+      -41.055684
+    ],
+    "label": [
+      173.41101622275488,
+      -41.216851500000004
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314933",
+    "name": "Northland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      172.674083,
+      -36.399509,
+      174.65621699999997,
+      -34.397638
+    ],
+    "label": [
+      173.97740767698895,
+      -35.4016255
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314919",
+    "name": "Otago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      168.1261,
+      -46.66074,
+      171.17253900000003,
+      -43.962639
+    ],
+    "label": [
+      170.00003779964732,
+      -45.312623
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317115",
+    "name": "Snares Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      166.56837,
+      -48.062433,
+      166.63746200000003,
+      -47.993585
+    ],
+    "label": [
+      166.60367352862806,
+      -48.0254045
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314877",
+    "name": "Southland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      166.466482,
+      -47.277602,
+      169.225051,
+      -44.265618
+    ],
+    "label": [
+      168.1710657656921,
+      -45.472467
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314935",
+    "name": "Taranaki",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      173.759288,
+      -39.85947,
+      174.99276099999997,
+      -38.707371
+    ],
+    "label": [
+      174.28047439439632,
+      -39.283677
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314915",
+    "name": "Tasman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      172.064051,
+      -42.312507,
+      173.28526799999997,
+      -40.50213
+    ],
+    "label": [
+      172.91834774257268,
+      -41.401323000000005
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317107",
+    "name": "Three Kings Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      172.114697,
+      -34.16925,
+      172.158393,
+      -34.144252
+    ],
+    "label": [
+      172.13616059972117,
+      -34.1589865
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315503",
+    "name": "Tokelau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      -172.502553,
+      -9.361749,
+      -171.18565799999996,
+      -8.543227
+    ],
+    "label": [
+      -171.19348048120975,
+      -9.347507499999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307719",
+    "name": "Waikato",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      174.617605,
+      -39.297291,
+      176.50760400000001,
+      -36.474705
+    ],
+    "label": [
+      175.3743355982806,
+      -37.881951
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307723",
+    "name": "Wellington",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      174.599946,
+      -41.620294,
+      176.34799199999998,
+      -40.674412
+    ],
+    "label": [
+      175.41007673070465,
+      -41.149305999999996
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314917",
+    "name": "West Coast",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321135",
+    "countryId": "ne:adm0:1159321135",
+    "bounds": [
+      168.103282,
+      -44.489997,
+      172.701635,
+      -40.77752
+    ],
+    "label": [
+      171.5743189076729,
+      -42.634
+    ],
+    "classification": "Regional Council",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

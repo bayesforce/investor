@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ne:adm1:1159309671",
+    "name": "Akershus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      10.560232,
+      59.483599,
+      11.883741999999984,
+      60.622636
+    ],
+    "label": [
+      11.34424863985308,
+      60.0523425
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311133",
+    "name": "Aust-Agder",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      6.815068,
+      58.156928,
+      9.38658700000002,
+      59.691034
+    ],
+    "label": [
+      7.793161812294301,
+      58.922373
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315469",
+    "name": "Bouvet Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      3.345551,
+      -54.462498,
+      3.486664000000019,
+      -54.380141
+    ],
+    "label": [
+      3.41121465912153,
+      -54.427260000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309673",
+    "name": "Buskerud",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      7.467844,
+      59.432187,
+      10.623621000000014,
+      61.117665
+    ],
+    "label": [
+      8.975665710723998,
+      60.2771095
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311131",
+    "name": "Finnmark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      21.233914,
+      68.554835,
+      31.07699600000001,
+      71.165269
+    ],
+    "label": [
+      24.50695948102681,
+      69.8430515
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309675",
+    "name": "Hedmark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      9.656393,
+      59.884937,
+      12.888184000000024,
+      62.707801
+    ],
+    "label": [
+      11.850577684315418,
+      61.3153925
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309657",
+    "name": "Hordaland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      4.77947,
+      59.480164,
+      7.6788910000000214,
+      61.033174
+    ],
+    "label": [
+      7.115691860658773,
+      60.295559
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311109",
+    "name": "Møre og Romsdal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      5.390961,
+      61.963247,
+      9.580687000000012,
+      63.473293
+    ],
+    "label": [
+      8.34233847881547,
+      62.586777999999995
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309661",
+    "name": "Nord-Trøndelag",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      10.163339,
+      63.196866,
+      14.332073999999977,
+      65.1322
+    ],
+    "label": [
+      12.475277167145553,
+      64.1562785
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308743",
+    "name": "Nordland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      -9.117420999999979,
+      64.949834,
+      18.189291000000026,
+      71.180365
+    ],
+    "label": [
+      14.710978813073815,
+      66.78601699999999
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309677",
+    "name": "Oppland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      7.327904,
+      60.153383,
+      11.163972999999999,
+      62.389448
+    ],
+    "label": [
+      9.46314337575399,
+      61.269981
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309679",
+    "name": "Oslo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      10.349115,
+      59.802397,
+      10.934712999999988,
+      60.154726
+    ],
+    "label": [
+      10.656269086450873,
+      59.981339
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309655",
+    "name": "Rogaland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      5.164431,
+      58.272997,
+      7.2439299999999776,
+      59.859551
+    ],
+    "label": [
+      6.327205206637889,
+      59.0730435
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309659",
+    "name": "Sogn og Fjordane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      4.643809,
+      60.702342,
+      8.30856799999998,
+      62.214504
+    ],
+    "label": [
+      6.643505872922831,
+      61.4592145
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309689",
+    "name": "Svalbard",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      10.484386,
+      74.347357,
+      33.64039100000002,
+      80.770087
+    ],
+    "label": [
+      22.696974766511566,
+      79.85177250000001
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311113",
+    "name": "Sør-Trøndelag",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      8.271739,
+      62.274313,
+      12.279521999999986,
+      64.431708
+    ],
+    "label": [
+      10.809885634712355,
+      62.9595425
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309681",
+    "name": "Telemark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      7.092053,
+      58.784833,
+      9.884028,
+      60.197515
+    ],
+    "label": [
+      8.604577431817061,
+      59.489702
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309663",
+    "name": "Troms",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      15.638767,
+      68.350196,
+      22.933411999999976,
+      70.290432
+    ],
+    "label": [
+      20.649669208140672,
+      69.28736
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309669",
+    "name": "Vest-Agder",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      6.397635,
+      57.99315,
+      8.228831000000014,
+      59.208583
+    ],
+    "label": [
+      7.102259075765241,
+      58.60392950000001
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309685",
+    "name": "Vestfold",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      9.770133,
+      58.955634,
+      10.514170999999976,
+      59.695839
+    ],
+    "label": [
+      10.140264355499694,
+      59.3277655
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309653",
+    "name": "Østfold",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321109",
+    "countryId": "ne:adm0:1159321109",
+    "bounds": [
+      10.591645,
+      58.884727,
+      11.903542000000016,
+      59.805383
+    ],
+    "label": [
+      11.225454000443865,
+      59.3478865
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,4642 @@
+[
+  {
+    "id": "ne:adm1:1159313035",
+    "name": "Aberdeen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.3546569999999747,
+      57.082511,
+      -2.044667000000004,
+      57.240847
+    ],
+    "label": [
+      -2.171493346319769,
+      57.1590645
+    ],
+    "classification": "Unitary District (city)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313037",
+    "name": "Aberdeenshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.7964039999999954,
+      56.740383,
+      -1.7593480000000454,
+      57.704983
+    ],
+    "label": [
+      -2.7662729149554455,
+      57.2220115
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312691",
+    "name": "Anglesey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.693959000000007,
+      53.12995,
+      -4.042877000000033,
+      53.426947
+    ],
+    "label": [
+      -4.321678283491724,
+      53.2792015
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313051",
+    "name": "Angus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.395083999999997,
+      56.467027,
+      -2.435943000000009,
+      56.984636
+    ],
+    "label": [
+      -2.890421383334196,
+      56.729310999999996
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312801",
+    "name": "Antrim",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.498642000000018,
+      54.567471,
+      -6.022494999999992,
+      54.807146
+    ],
+    "label": [
+      -6.2551401847184005,
+      54.6822955
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312827",
+    "name": "Ards",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -5.82335999999998,
+      54.33808,
+      -5.43077599999998,
+      54.672301
+    ],
+    "label": [
+      -5.737535329461619,
+      54.5007185
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314743",
+    "name": "Argyll and Bute",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.989897999999982,
+      55.297065,
+      -4.558397999999954,
+      56.69123
+    ],
+    "label": [
+      -5.864233504851578,
+      56.4579535
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312785",
+    "name": "Armagh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.882184999999993,
+      54.173665,
+      -6.360020000000077,
+      54.464118
+    ],
+    "label": [
+      -6.620267363689962,
+      54.3166665
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312805",
+    "name": "Ballymena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.510294999999985,
+      54.776605,
+      -5.9447739999999385,
+      55.028269
+    ],
+    "label": [
+      -6.269391398672661,
+      54.9017395
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312821",
+    "name": "Ballymoney",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.6138540000000035,
+      54.910757,
+      -6.192536000000075,
+      55.149089
+    ],
+    "label": [
+      -6.388427129442781,
+      55.032300000000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312789",
+    "name": "Banbridge",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.4052879999999845,
+      54.242167,
+      -5.937797000000046,
+      54.444119
+    ],
+    "label": [
+      -6.170956376282728,
+      54.3477295
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312915",
+    "name": "Barking and Dagenham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.074575,
+      51.497736,
+      0.19332700000001068,
+      51.598918
+    ],
+    "label": [
+      0.14807894870579938,
+      51.548404500000004
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317555",
+    "name": "Barnet",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.2936199999999758,
+      51.551479,
+      -0.11998000000005504,
+      51.672195
+    ],
+    "label": [
+      -0.20370278263730807,
+      51.617822000000004
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317523",
+    "name": "Barnsley",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.816137000000026,
+      53.411006,
+      -1.2947439999999801,
+      53.606625
+    ],
+    "label": [
+      -1.4960658563611289,
+      53.505621500000004
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312879",
+    "name": "Bath and North East Somerset",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.714868000000024,
+      51.272995,
+      -2.2769610000000284,
+      51.420273
+    ],
+    "label": [
+      -2.4919836792229386,
+      51.346091
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317553",
+    "name": "Bedford",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.6545019999999795,
+      52.066486,
+      -0.2530800000000113,
+      52.308771
+    ],
+    "label": [
+      -0.46518419478179296,
+      52.1855755
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312829",
+    "name": "Belfast",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.065877,
+      54.540237,
+      -5.8078049999999735,
+      54.66302
+    ],
+    "label": [
+      -5.925282443030822,
+      54.599444000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312917",
+    "name": "Bexley",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.080311,
+      51.398517,
+      0.22464300000001458,
+      51.505177
+    ],
+    "label": [
+      0.14814789355670188,
+      51.4541075
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312865",
+    "name": "Birmingham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.0305680000000166,
+      52.377423,
+      -1.7333770000000186,
+      52.590795
+    ],
+    "label": [
+      -1.8719240486736983,
+      52.488098
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312951",
+    "name": "Blackburn with Darwen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.529194000000018,
+      53.624117,
+      -2.356621000000075,
+      53.772584
+    ],
+    "label": [
+      -2.452766294230673,
+      53.701516
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317483",
+    "name": "Blackpool",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.056629999999984,
+      53.745795,
+      -2.9452819999999633,
+      53.931952
+    ],
+    "label": [
+      -3.0011671732293643,
+      53.82772
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312731",
+    "name": "Blaenau Gwent",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.292843000000005,
+      51.700359,
+      -3.1067560000000753,
+      51.814667
+    ],
+    "label": [
+      -3.1813725014093874,
+      51.7612335
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317493",
+    "name": "Bolton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.558907999999974,
+      53.534341,
+      -2.3354649999999992,
+      53.644116
+    ],
+    "label": [
+      -2.458495729347737,
+      53.5936915
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312893",
+    "name": "Bournemouth",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.9285330000000158,
+      50.716042,
+      -1.797458000000006,
+      50.753181
+    ],
+    "label": [
+      -1.8689522382330153,
+      50.732941499999995
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317545",
+    "name": "Bracknell Forest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.8529040000000236,
+      51.331337,
+      -0.6794859999999403,
+      51.469686
+    ],
+    "label": [
+      -0.7512378093091752,
+      51.4009305
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317515",
+    "name": "Bradford",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.9778069999999843,
+      53.738804,
+      -1.6257969999999773,
+      53.96265
+    ],
+    "label": [
+      -1.8085938319248602,
+      53.838229
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312919",
+    "name": "Brent",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.32553000000001475,
+      51.522049,
+      -0.17900199999996858,
+      51.600985
+    ],
+    "label": [
+      -0.26923858613636026,
+      51.559591999999995
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312701",
+    "name": "Bridgend",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.751909000000012,
+      51.420441,
+      -3.4618249999999193,
+      51.641758
+    ],
+    "label": [
+      -3.5739795176951743,
+      51.5305645
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313585",
+    "name": "Brighton and Hove",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.23057499999998754,
+      50.784857,
+      0.017547999999976582,
+      50.891313
+    ],
+    "label": [
+      -0.1275563722470572,
+      50.839524499999996
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312881",
+    "name": "Bristol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.7293879999999717,
+      51.38012,
+      -2.5181349999999725,
+      51.531304
+    ],
+    "label": [
+      -2.584375251744185,
+      51.458397
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312921",
+    "name": "Bromley",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.07639799999998331,
+      51.282451,
+      0.1691420000000221,
+      51.439238
+    ],
+    "label": [
+      0.07221079896216592,
+      51.36224
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312873",
+    "name": "Buckinghamshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.141758999999979,
+      51.475773,
+      -0.4714389999999753,
+      52.073824
+    ],
+    "label": [
+      -0.8838670484854859,
+      51.776336
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317497",
+    "name": "Bury",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.376439000000005,
+      53.504136,
+      -2.251324000000011,
+      53.666905
+    ],
+    "label": [
+      -2.3019593831995318,
+      53.567781499999995
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312703",
+    "name": "Caerphilly",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.333847999999989,
+      51.543107,
+      -3.0318770000000086,
+      51.793273
+    ],
+    "label": [
+      -3.172956853591385,
+      51.664108
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317511",
+    "name": "Calderdale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.159759000000008,
+      53.639362,
+      -1.7388690000000224,
+      53.869942
+    ],
+    "label": [
+      -1.9485564245544227,
+      53.747012
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312899",
+    "name": "Cambridgeshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.48559799999998177,
+      52.002433,
+      0.5172089999999798,
+      52.725206
+    ],
+    "label": [
+      -0.03489765518360424,
+      52.3606285
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312925",
+    "name": "Camden",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.20473600000002534,
+      51.502438,
+      -0.09634499999998525,
+      51.566982
+    ],
+    "label": [
+      -0.14722591355166978,
+      51.5352525
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312711",
+    "name": "Cardiff",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.291369999999972,
+      51.453111,
+      -3.0656210000000783,
+      51.553003
+    ],
+    "label": [
+      -3.1874784470511455,
+      51.504039
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312693",
+    "name": "Carmarthenshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.767714000000012,
+      51.664252,
+      -3.641993999999954,
+      52.124209
+    ],
+    "label": [
+      -4.215677665424956,
+      51.893628500000005
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312809",
+    "name": "Carrickfergus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -5.905861000000016,
+      54.682311,
+      -5.692096000000049,
+      54.776605
+    ],
+    "label": [
+      -5.806869192244176,
+      54.735603499999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312777",
+    "name": "Castlereagh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -5.954746999999998,
+      54.479104,
+      -5.753390000000024,
+      54.61938
+    ],
+    "label": [
+      -5.868125931422435,
+      54.5506495
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312875",
+    "name": "Central Bedfordshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.6880659999999921,
+      51.801619,
+      -0.13060700000005454,
+      52.191905
+    ],
+    "label": [
+      -0.43281054437582106,
+      52.0003405
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312695",
+    "name": "Ceredigion",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.698571000000015,
+      52.028246,
+      -3.6519680000000108,
+      52.556069
+    ],
+    "label": [
+      -3.94920392183083,
+      52.292583500000006
+    ],
+    "classification": "Principality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312841",
+    "name": "Cheshire East",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.6674830000000043,
+      52.947156,
+      -1.9708820000000742,
+      53.380334
+    ],
+    "label": [
+      -2.312576091889607,
+      53.1617425
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317557",
+    "name": "Cheshire West and Chester",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.0959439999999745,
+      52.96654,
+      -2.4103090000000407,
+      53.330854
+    ],
+    "label": [
+      -2.7230715090359245,
+      53.148906499999995
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313045",
+    "name": "Clackmannanshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.8613869999999793,
+      56.072781,
+      -3.554196000000047,
+      56.215794
+    ],
+    "label": [
+      -3.7444866059368023,
+      56.1481235
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312819",
+    "name": "Coleraine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.8622629999999845,
+      54.910757,
+      -6.515307000000007,
+      55.225188
+    ],
+    "label": [
+      -6.703893389217637,
+      55.0656315
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312727",
+    "name": "Conwy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.008250999999973,
+      52.936692,
+      -3.4615400000000136,
+      53.337592
+    ],
+    "label": [
+      -3.7396323374130773,
+      53.137015500000004
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312667",
+    "name": "Cornwall",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -5.71564699999999,
+      49.959133,
+      -4.180043000000012,
+      50.922991
+    ],
+    "label": [
+      -4.63065683307801,
+      50.439887
+    ],
+    "classification": "Unitary Single-Tier County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317539",
+    "name": "Coventry",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.6400489999999763,
+      52.350784,
+      -1.4316900000000032,
+      52.444396
+    ],
+    "label": [
+      -1.5313470227454813,
+      52.406465499999996
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312791",
+    "name": "Craigavon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.583623999999986,
+      54.377146,
+      -6.210493999999983,
+      54.61106
+    ],
+    "label": [
+      -6.40335953145898,
+      54.494529
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312927",
+    "name": "Croydon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.16365400000000818,
+      51.289118,
+      0.013130999999987125,
+      51.417017
+    ],
+    "label": [
+      -0.05845342518281546,
+      51.35131
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312957",
+    "name": "Cumbria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.634185000000002,
+      54.063788,
+      -2.150328000000002,
+      55.190827
+    ],
+    "label": [
+      -2.9370664168671996,
+      54.615348499999996
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312845",
+    "name": "Darlington",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.6817780000000084,
+      54.441587,
+      -1.3969890000000191,
+      54.599975
+    ],
+    "label": [
+      -1.5284528848462147,
+      54.517861
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312719",
+    "name": "Denbighshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.585667000000001,
+      52.856619,
+      -3.0948179999999184,
+      53.351146
+    ],
+    "label": [
+      -3.3592143808807684,
+      53.102883000000006
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312911",
+    "name": "Derby",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.5460239999999885,
+      52.84184,
+      -1.3971179999999777,
+      52.937803
+    ],
+    "label": [
+      -1.4718466577798206,
+      52.884446499999996
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312913",
+    "name": "Derbyshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.0186310000000276,
+      52.683555,
+      -1.1602849999999876,
+      53.533012
+    ],
+    "label": [
+      -1.543317554063076,
+      53.1043945
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312781",
+    "name": "Derry",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -7.41575499999999,
+      54.805751,
+      -7.010289999999998,
+      55.069322
+    ],
+    "label": [
+      -7.24539532326448,
+      54.938972500000006
+    ],
+    "classification": "London Borough (city)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312687",
+    "name": "Devon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.679799000000003,
+      50.212388,
+      -2.882272999999998,
+      51.247707
+    ],
+    "label": [
+      -3.6586657083952114,
+      50.7299625
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317525",
+    "name": "Doncaster",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.3444600000000264,
+      53.378551,
+      -0.8552910000000224,
+      53.659955
+    ],
+    "label": [
+      -1.1192537072377038,
+      53.5229995
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312895",
+    "name": "Dorset",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.9491939999999772,
+      50.527655,
+      -1.6729219999999714,
+      51.083291
+    ],
+    "label": [
+      -2.348524043801475,
+      50.8041085
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312817",
+    "name": "Down",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.078382999999974,
+      54.169665,
+      -5.540678999999955,
+      54.49161
+    ],
+    "label": [
+      -5.75596823916359,
+      54.334207
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317529",
+    "name": "Dudley",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.177535999999975,
+      52.422175,
+      -2.0260620000000813,
+      52.564538
+    ],
+    "label": [
+      -2.1287873734201335,
+      52.494874499999995
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313069",
+    "name": "Dumfries and Galloway",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -5.180653000000007,
+      54.632961,
+      -2.8502879999999777,
+      55.462455
+    ],
+    "label": [
+      -3.844334179282667,
+      55.048734
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313053",
+    "name": "Dundee",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.0793409999999994,
+      56.452135,
+      -2.8193390000000136,
+      56.518178
+    ],
+    "label": [
+      -2.9511851435902345,
+      56.482289
+    ],
+    "classification": "Unitary District (city)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312793",
+    "name": "Dungannon and South Tyrone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -7.364455000000021,
+      54.321904,
+      -6.5278129999999805,
+      54.576617
+    ],
+    "label": [
+      -6.957104311184517,
+      54.4488215
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312847",
+    "name": "Durham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.3539329999999836,
+      54.449648,
+      -1.245346999999981,
+      54.904659
+    ],
+    "label": [
+      -1.8227617316773137,
+      54.6739625
+    ],
+    "classification": "Unitary Single-Tier County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312929",
+    "name": "Ealing",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.4069719999999961,
+      51.488279,
+      -0.23553600000002461,
+      51.549309
+    ],
+    "label": [
+      -0.3031834577941529,
+      51.518613
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313009",
+    "name": "East Ayrshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.625759000000016,
+      55.142009,
+      -3.960811999999976,
+      55.759284
+    ],
+    "label": [
+      -4.244081097193313,
+      55.449884499999996
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313011",
+    "name": "East Dunbartonshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.36479300000002,
+      55.888708,
+      -4.039593000000082,
+      56.02857
+    ],
+    "label": [
+      -4.200365749703046,
+      55.958186999999995
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313057",
+    "name": "East Lothian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.061193000000003,
+      55.821658,
+      -2.3603949999999827,
+      56.064846
+    ],
+    "label": [
+      -2.715546449055628,
+      55.938588499999994
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313015",
+    "name": "East Renfrewshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.51793600000002,
+      55.685542,
+      -4.218936000000042,
+      55.819125
+    ],
+    "label": [
+      -4.383287715205184,
+      55.7550465
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312955",
+    "name": "East Riding of Yorkshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.1097459999999728,
+      53.562893,
+      0.14926200000002154,
+      54.169924
+    ],
+    "label": [
+      -0.5202696651104968,
+      53.851739
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313593",
+    "name": "East Sussex",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.12861700000001974,
+      50.747016,
+      0.872743000000014,
+      51.144114
+    ],
+    "label": [
+      0.36119672739614833,
+      50.946761499999994
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313059",
+    "name": "Edinburgh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.4511269999999854,
+      55.811684,
+      -3.077919999999949,
+      55.996771
+    ],
+    "label": [
+      -3.2632463871393336,
+      55.908939000000004
+    ],
+    "classification": "Unitary District (city)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312931",
+    "name": "Enfield",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.16597000000001572,
+      51.601063,
+      -0.0026040000000193686,
+      51.689093
+    ],
+    "label": [
+      -0.07705389130434864,
+      51.641473500000004
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312985",
+    "name": "Essex",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.012835999999992964,
+      51.508368,
+      1.2882589999999823,
+      52.084935
+    ],
+    "label": [
+      0.5374378675669471,
+      51.79652
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313041",
+    "name": "Falkirk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.011274000000014,
+      55.895219,
+      -3.505333000000064,
+      56.051669
+    ],
+    "label": [
+      -3.7775630178612936,
+      55.976609499999995
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312825",
+    "name": "Fermanagh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -8.173836999999992,
+      54.113597,
+      -7.145889999999952,
+      54.604763
+    ],
+    "label": [
+      -7.657854336606521,
+      54.360662000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313055",
+    "name": "Fife",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.7464899999999943,
+      56.023383,
+      -2.576812000000018,
+      56.457994
+    ],
+    "label": [
+      -2.9918414292907487,
+      56.24257
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312721",
+    "name": "Flintshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.3821140000000014,
+      53.066374,
+      -2.9114450000000147,
+      53.351793
+    ],
+    "label": [
+      -3.1397691878613565,
+      53.2100865
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317481",
+    "name": "Gateshead",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.850578999999982,
+      54.885975,
+      -1.5192230000000677,
+      55.002741
+    ],
+    "label": [
+      -1.6693006352598854,
+      54.946854
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313017",
+    "name": "Glasgow",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.356833999999992,
+      55.784502,
+      -4.069901000000073,
+      55.91607
+    ],
+    "label": [
+      -4.217476106122653,
+      55.846514
+    ],
+    "classification": "Unitary District (city)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312871",
+    "name": "Gloucestershire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.6843529999999873,
+      51.577162,
+      -1.612273000000016,
+      52.10576
+    ],
+    "label": [
+      -2.144077030889015,
+      51.841177
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312933",
+    "name": "Greenwich",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.026737000000025546,
+      51.422598,
+      0.12139300000001185,
+      51.5028
+    ],
+    "label": [
+      0.051171753032927834,
+      51.462453499999995
+    ],
+    "classification": "London Borough (royal)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312729",
+    "name": "Gwynedd",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.762847000000022,
+      52.542426,
+      -3.423377000000073,
+      53.248733
+    ],
+    "label": [
+      -3.7899037765839236,
+      52.896463499999996
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314779",
+    "name": "Hackney",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.0941490000000158,
+      51.515977,
+      -0.010536000000001877,
+      51.573597
+    ],
+    "label": [
+      -0.04046319225352111,
+      51.544748
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312839",
+    "name": "Halton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.1863500000000045,
+      53.287143,
+      -2.9264140000000793,
+      53.43476
+    ],
+    "label": [
+      -3.06091014484009,
+      53.348029
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317559",
+    "name": "Halton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.810333000000014,
+      53.291388,
+      -2.5694500000000176,
+      53.388266
+    ],
+    "label": [
+      -2.6760641449256,
+      53.3395225
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312935",
+    "name": "Hammersmith and Fulham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.24452700000000505,
+      51.46735,
+      -0.1711729999999534,
+      51.526468
+    ],
+    "label": [
+      -0.22311236430611336,
+      51.4960045
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312861",
+    "name": "Hampshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.9500560000000178,
+      50.71898,
+      -0.7252990000000068,
+      51.376348
+    ],
+    "label": [
+      -1.237758695715067,
+      51.048822
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314781",
+    "name": "Haringey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.16269799999997758,
+      51.560057,
+      -0.02996699999999919,
+      51.60778
+    ],
+    "label": [
+      -0.09626763001540423,
+      51.584345
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314783",
+    "name": "Harrow",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.3997889999999984,
+      51.548378,
+      -0.2667999999999324,
+      51.638347
+    ],
+    "label": [
+      -0.33349639618277327,
+      51.595223000000004
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312849",
+    "name": "Hartlepool",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.3884889999999928,
+      54.606616,
+      -1.1647030000000314,
+      54.725399
+    ],
+    "label": [
+      -1.2548614357518983,
+      54.6684025
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313587",
+    "name": "Havering",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.14811,
+      51.482672,
+      0.33610900000002175,
+      51.629123
+    ],
+    "label": [
+      0.25734216080961125,
+      51.555302999999995
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314797",
+    "name": "Herefordshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.1246620000000007,
+      51.817665,
+      -2.3485070000000405,
+      52.391324
+    ],
+    "label": [
+      -2.730515605883271,
+      52.103345
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312877",
+    "name": "Hertfordshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.7300270000000069,
+      51.590934,
+      0.19916599999999107,
+      52.069664
+    ],
+    "label": [
+      -0.09377367501012529,
+      51.831746499999994
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314817",
+    "name": "Highland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.783843999999988,
+      56.496894,
+      -3.019113999999945,
+      58.677069
+    ],
+    "label": [
+      -5.071241545238148,
+      57.5869815
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314755",
+    "name": "Hillingdon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.49719900000002326,
+      51.452209,
+      -0.36780099999998583,
+      51.617444
+    ],
+    "label": [
+      -0.4270631731710385,
+      51.541505
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312937",
+    "name": "Hounslow",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.44144000000000005,
+      51.413658,
+      -0.23669799999993302,
+      51.49634
+    ],
+    "label": [
+      -0.3728842041824263,
+      51.4547405
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313019",
+    "name": "Inverclyde",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.892649000000006,
+      55.84238,
+      -4.584210999999982,
+      55.957913
+    ],
+    "label": [
+      -4.750847043792484,
+      55.906071
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314667",
+    "name": "Isle of Wight",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.5694879999999785,
+      50.582506,
+      -1.062326999999982,
+      50.773179
+    ],
+    "label": [
+      -1.3231296181715095,
+      50.6754215
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318099",
+    "name": "Isles of Scilly",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.348948000000007,
+      49.909613,
+      -6.284168999999963,
+      49.964342
+    ],
+    "label": [
+      -6.297201620160939,
+      49.918382
+    ],
+    "classification": "Unitary Single-Tier County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312939",
+    "name": "Islington",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.13096799999999575,
+      51.52347,
+      -0.0701190000000338,
+      51.570858
+    ],
+    "label": [
+      -0.09545109090908521,
+      51.547163999999995
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312943",
+    "name": "Kensington and Chelsea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.21625999999997703,
+      51.472647,
+      -0.14285400000005666,
+      51.522049
+    ],
+    "label": [
+      -0.1868687804744819,
+      51.49597850000001
+    ],
+    "classification": "London Borough (royal)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315381",
+    "name": "Kent",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.044396,
+      50.909369,
+      1.4482530000000224,
+      51.487676
+    ],
+    "label": [
+      0.7297258344234594,
+      51.196744
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312903",
+    "name": "Kingston upon Hull",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.4496960000000172,
+      53.714301,
+      -0.2956439999999816,
+      53.789844
+    ],
+    "label": [
+      -0.37090750075120127,
+      53.758101499999995
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314757",
+    "name": "Kingston upon Thames",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.3150140000000192,
+      51.324103,
+      -0.22478699999999208,
+      51.43345
+    ],
+    "label": [
+      -0.2700204056430071,
+      51.3787505
+    ],
+    "classification": "London Borough (royal)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314807",
+    "name": "Kirklees",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.023902000000021,
+      53.516062,
+      -1.5809570000000122,
+      53.764147
+    ],
+    "label": [
+      -1.806102502337731,
+      53.6442435
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312837",
+    "name": "Knowsley",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.9327969999999937,
+      53.321723,
+      -2.7547020000000657,
+      53.522441
+    ],
+    "label": [
+      -2.8457387013770594,
+      53.4248815
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314785",
+    "name": "Lambeth",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.14277600000002622,
+      51.408025,
+      -0.0745640000000094,
+      51.50528
+    ],
+    "label": [
+      -0.1123163369392442,
+      51.456911000000005
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312953",
+    "name": "Lancashire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.031696000000011,
+      53.491051,
+      -2.0325579999999945,
+      54.238292
+    ],
+    "label": [
+      -2.5199274930372715,
+      53.8756395
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312807",
+    "name": "Larne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.101922000000002,
+      54.752731,
+      -5.689848999999924,
+      55.055653
+    ],
+    "label": [
+      -5.944524741036604,
+      54.902045
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317517",
+    "name": "Leeds",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.7286490000000185,
+      53.693964,
+      -1.2872800000000097,
+      53.944925
+    ],
+    "label": [
+      -1.4913949352423952,
+      53.806525500000006
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314769",
+    "name": "Leicester",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.1799219999999764,
+      52.565267,
+      -1.05667399999993,
+      52.655856
+    ],
+    "label": [
+      -1.1188691056153854,
+      52.606815
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312901",
+    "name": "Leicestershire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.5830760000000055,
+      52.37825,
+      -0.6510660000000144,
+      52.96116
+    ],
+    "label": [
+      -1.1827122324550237,
+      52.664667
+    ],
+    "classification": "Kingdom",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314787",
+    "name": "Lewisham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.06670900000000302,
+      51.411177,
+      0.04413699999997789,
+      51.489571
+    ],
+    "label": [
+      -0.007757584571526647,
+      51.4499215
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312775",
+    "name": "Limavady",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -7.174181999999973,
+      54.815517,
+      -6.768624999999986,
+      55.19538
+    ],
+    "label": [
+      -6.9754880758407545,
+      55.0038265
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312983",
+    "name": "Lincolnshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.8015219999999772,
+      52.636477,
+      0.35661900000002333,
+      53.607994
+    ],
+    "label": [
+      -0.17955768131179836,
+      53.1289535
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312795",
+    "name": "Lisburn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.29640599999999,
+      54.376319,
+      -5.868112000000053,
+      54.622713
+    ],
+    "label": [
+      -6.062694823431882,
+      54.497836500000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317487",
+    "name": "Liverpool",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.0482279999999946,
+      53.331185,
+      -2.8736240000000066,
+      53.493259
+    ],
+    "label": [
+      -2.9491039694851113,
+      53.413047
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315835",
+    "name": "London",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.10254600000001801,
+      51.507864,
+      -0.06510699999995495,
+      51.526933
+    ],
+    "label": [
+      -0.08545501899840977,
+      51.516998
+    ],
+    "classification": "City Corporation",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314753",
+    "name": "Luton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.47717499999998836,
+      51.824382,
+      -0.3353230000000167,
+      51.921069
+    ],
+    "label": [
+      -0.41123422187295366,
+      51.872131
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312803",
+    "name": "Magherafelt",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.969749999999976,
+      54.695783,
+      -6.470064999999977,
+      54.945122
+    ],
+    "label": [
+      -6.689523689795207,
+      54.8216415
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317507",
+    "name": "Manchester",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.3311499999999796,
+      53.342171,
+      -2.182284999999979,
+      53.549443
+    ],
+    "label": [
+      -2.2703815,
+      53.444806
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313595",
+    "name": "Medway",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.445353,
+      51.312114,
+      0.7231550000000198,
+      51.491685
+    ],
+    "label": [
+      0.5351464323190392,
+      51.4008175
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317489",
+    "name": "Merseyside",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.8155849999999987,
+      53.37809,
+      -2.566426999999919,
+      53.528826
+    ],
+    "label": [
+      -2.6958062543795283,
+      53.454257
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312705",
+    "name": "Merthyr Tydfil",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.438286000000005,
+      51.648579,
+      -3.27527299999997,
+      51.827715
+    ],
+    "label": [
+      -3.3603943532417384,
+      51.7320365
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312945",
+    "name": "Merton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.24432100000001356,
+      51.379086,
+      -0.11869500000000244,
+      51.436344
+    ],
+    "label": [
+      -0.18227636043210654,
+      51.4073015
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312799",
+    "name": "Mid Ulster",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -7.000291000000004,
+      54.538764,
+      -6.418077999999923,
+      54.74162
+    ],
+    "label": [
+      -6.6948527142808,
+      54.641536
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312853",
+    "name": "Middlesbrough",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.2998890000000074,
+      54.486649,
+      -1.1795349999999871,
+      54.577496
+    ],
+    "label": [
+      -1.2515092348729882,
+      54.535328
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313061",
+    "name": "Midlothian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.3601770000000215,
+      55.711897,
+      -2.8208819999999832,
+      55.947843
+    ],
+    "label": [
+      -3.079115918201073,
+      55.827600000000004
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312867",
+    "name": "Milton Keynes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.8783649999999739,
+      51.947889,
+      -0.573654999999917,
+      52.192473
+    ],
+    "label": [
+      -0.7234070063528374,
+      52.067997500000004
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312733",
+    "name": "Monmouthshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.1568560000000048,
+      51.563499,
+      -2.6470429999999396,
+      51.983503
+    ],
+    "label": [
+      -2.8614388178562464,
+      51.775316000000004
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313039",
+    "name": "Moray",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.7546120000000087,
+      57.081994,
+      -2.705669000000057,
+      57.723334
+    ],
+    "label": [
+      -3.198878183777623,
+      57.4029565
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314711",
+    "name": "Moyle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.546116999999981,
+      54.982691,
+      -5.980984999999976,
+      55.311347
+    ],
+    "label": [
+      -6.134043359828102,
+      55.1162795
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312715",
+    "name": "Neath Port Talbot",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.933138999999983,
+      51.525796,
+      -3.545566000000008,
+      51.800198
+    ],
+    "label": [
+      -3.7054833053615823,
+      51.662868
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312843",
+    "name": "Newcastle upon Tyne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.7494740000000206,
+      54.953896,
+      -1.4899730000000773,
+      55.072143
+    ],
+    "label": [
+      -1.648720345496868,
+      55.0091925
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314789",
+    "name": "Newham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.011027000000012777,
+      51.491121,
+      0.09953400000000556,
+      51.563468
+    ],
+    "label": [
+      0.03840619246882774,
+      51.527062
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312735",
+    "name": "Newport",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.110036999999977,
+      51.507754,
+      -2.789747000000034,
+      51.649613
+    ],
+    "label": [
+      -2.971489302060605,
+      51.5763355
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312787",
+    "name": "Newry and Mourne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.672533999999985,
+      54.034573,
+      -5.86583399999995,
+      54.276894
+    ],
+    "label": [
+      -6.253262418152149,
+      54.1557275
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312811",
+    "name": "Newtownabbey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -6.084223000000009,
+      54.646837,
+      -5.877914999999916,
+      54.798568
+    ],
+    "label": [
+      -5.9752434932220035,
+      54.719929
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312989",
+    "name": "Norfolk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.15705,
+      52.353833,
+      1.7487090000000194,
+      52.986396
+    ],
+    "label": [
+      0.9522306980864952,
+      52.6656225
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313021",
+    "name": "North Ayrshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.920522000000005,
+      55.561932,
+      -4.501062999999988,
+      55.870802
+    ],
+    "label": [
+      -4.721364636745263,
+      55.72492
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312813",
+    "name": "North Down",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -5.870471000000009,
+      54.614393,
+      -5.5649680000000785,
+      54.680406
+    ],
+    "label": [
+      -5.719875308918558,
+      54.647743000000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312907",
+    "name": "North East Lincolnshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.2820960000000241,
+      53.426868,
+      0.021794999999997344,
+      53.62956
+    ],
+    "label": [
+      -0.092344746486914,
+      53.530026
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313023",
+    "name": "North Lanarkshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.171987999999999,
+      55.732722,
+      -3.706408999999951,
+      56.02578
+    ],
+    "label": [
+      -3.975340172756857,
+      55.880091
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312909",
+    "name": "North Lincolnshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.9433480000000145,
+      53.451053,
+      -0.19846899999998868,
+      53.71426
+    ],
+    "label": [
+      -0.5762711079093958,
+      53.5822855
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312883",
+    "name": "North Somerset",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.9921770000000265,
+      51.286327,
+      -2.6305569999999534,
+      51.496219
+    ],
+    "label": [
+      -2.797734537906517,
+      51.391283
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317473",
+    "name": "North Tyneside",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.6493399999999951,
+      54.983145,
+      -1.41291300000006,
+      55.069712
+    ],
+    "label": [
+      -1.5107674093045835,
+      55.028814999999994
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312961",
+    "name": "North Yorkshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.551441000000011,
+      53.619932,
+      -0.1998939999999152,
+      54.557411
+    ],
+    "label": [
+      -1.4965324032928267,
+      54.0923055
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314747",
+    "name": "Northamptonshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.321232000000009,
+      51.976337,
+      -0.3356069999999818,
+      52.636477
+    ],
+    "label": [
+      -0.8425059904232115,
+      52.307544
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312859",
+    "name": "Northumberland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.6850069999999846,
+      54.778569,
+      -1.4555849999999282,
+      55.805487
+    ],
+    "label": [
+      -2.0768681790941783,
+      55.2899235
+    ],
+    "classification": "Unitary Single-Tier County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314773",
+    "name": "Nottingham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.228808000000015,
+      52.872277,
+      -1.103027999999938,
+      52.995008
+    ],
+    "label": [
+      -1.1659399222609244,
+      52.929586
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314775",
+    "name": "Nottinghamshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.3297319999999786,
+      52.772257,
+      -0.6367000000000758,
+      53.487433
+    ],
+    "label": [
+      -1.00909617993903,
+      53.124354499999995
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317501",
+    "name": "Oldham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.2038590000000227,
+      53.46883,
+      -1.8972170000000688,
+      53.614661
+    ],
+    "label": [
+      -2.040627465622583,
+      53.5498575
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312783",
+    "name": "Omagh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -7.693375000000003,
+      54.404948,
+      -6.929751999999951,
+      54.777174
+    ],
+    "label": [
+      -7.31922070956459,
+      54.590208000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314819",
+    "name": "Orkney Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.4333389999999895,
+      58.730699,
+      -2.3924860000000763,
+      59.360907
+    ],
+    "label": [
+      -3.288022886081966,
+      58.8564315
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314815",
+    "name": "Outer Hebrides",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -13.691313999999977,
+      56.941881,
+      -6.150706000000071,
+      58.51203
+    ],
+    "label": [
+      -6.654999994597449,
+      58.122687
+    ],
+    "classification": "Island Area",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314751",
+    "name": "Oxfordshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.7092180000000212,
+      51.453087,
+      -0.8732490000000439,
+      52.161519
+    ],
+    "label": [
+      -1.3955625205151985,
+      51.805494499999995
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312697",
+    "name": "Pembrokeshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -5.310943000000009,
+      51.596503,
+      -4.494681000000071,
+      52.113471
+    ],
+    "label": [
+      -4.924415549392824,
+      51.854931
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313047",
+    "name": "Perth and Kinross",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.708906000000013,
+      56.128202,
+      -3.0556529999999498,
+      56.947429
+    ],
+    "label": [
+      -3.749678143134001,
+      56.5361875
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314767",
+    "name": "Peterborough",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.4907140000000254,
+      52.504134,
+      -0.04950000000002319,
+      52.663556
+    ],
+    "label": [
+      -0.2729939368690825,
+      52.584593999999996
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312963",
+    "name": "Plymouth",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.19147700000002,
+      50.347874,
+      -4.0366469999999595,
+      50.435475
+    ],
+    "label": [
+      -4.109285442224141,
+      50.395078
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312897",
+    "name": "Poole",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.026209999999992,
+      50.690823,
+      -1.8968980000000215,
+      50.769925
+    ],
+    "label": [
+      -1.9734279193517832,
+      50.734216
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314671",
+    "name": "Portsmouth",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.1030170000000226,
+      50.780951,
+      -0.9388319999999908,
+      50.857826
+    ],
+    "label": [
+      -1.061337872593115,
+      50.819424
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312699",
+    "name": "Powys",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.927455000000009,
+      51.75126,
+      -2.954983000000027,
+      52.87021
+    ],
+    "label": [
+      -3.3604058986108374,
+      52.310348000000005
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312891",
+    "name": "Reading",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.0837700000000154,
+      51.411932,
+      -0.964535000000069,
+      51.489106
+    ],
+    "label": [
+      -1.0274821911200716,
+      51.44351
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312967",
+    "name": "Redbridge",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.018066,
+      51.542074,
+      0.15239900000000262,
+      51.626461
+    ],
+    "label": [
+      0.07911864347052118,
+      51.579151499999995
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312855",
+    "name": "Redcar and Cleveland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.2197390000000041,
+      54.486597,
+      -0.7788360000000125,
+      54.646552
+    ],
+    "label": [
+      -1.0315421978770805,
+      54.570946000000006
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313025",
+    "name": "Renfrewshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.751693999999986,
+      55.762824,
+      -4.355774999999937,
+      55.929753
+    ],
+    "label": [
+      -4.47659875819456,
+      55.847108
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312709",
+    "name": "Rhondda Cynon Taf",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.5922299999999723,
+      51.496056,
+      -3.2275240000000167,
+      51.821592
+    ],
+    "label": [
+      -3.440253465245274,
+      51.662868
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312969",
+    "name": "Richmond upon Thames",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.38441499999998996,
+      51.384357,
+      -0.21266900000000533,
+      51.487245
+    ],
+    "label": [
+      -0.30042787160940354,
+      51.435543
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317499",
+    "name": "Rochdale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.258100000000013,
+      53.525711,
+      -1.9880899999999997,
+      53.696516
+    ],
+    "label": [
+      -2.1494274374145967,
+      53.600119
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314811",
+    "name": "Rotherham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.4060559999999782,
+      53.290779,
+      -1.1139319999999202,
+      53.477793
+    ],
+    "label": [
+      -1.2772061260116394,
+      53.3915265
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314771",
+    "name": "Rutland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.8051130000000057,
+      52.506666,
+      -0.4153180000000134,
+      52.74753
+    ],
+    "label": [
+      -0.6543859999999957,
+      52.630069500000005
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314809",
+    "name": "Salford",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.5113769999999818,
+      53.418807,
+      -2.298787999999945,
+      53.553758
+    ],
+    "label": [
+      -2.397576510007581,
+      53.487955
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317527",
+    "name": "Sandwell",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.0900589999999966,
+      52.459062,
+      -1.9028089999999906,
+      52.568094
+    ],
+    "label": [
+      -2.0159267376050543,
+      52.505874500000004
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313065",
+    "name": "Scottish Borders",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.5347659999999905,
+      55.111295,
+      -2.0228569999999877,
+      55.952681
+    ],
+    "label": [
+      -2.8601987618216187,
+      55.526405
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317485",
+    "name": "Sefton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.101918000000012,
+      53.48102,
+      -2.896122999999932,
+      53.709446
+    ],
+    "label": [
+      -3.0396424502334685,
+      53.603576000000004
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317521",
+    "name": "Sheffield",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.816137000000026,
+      53.289667,
+      -1.3936560000000213,
+      53.516062
+    ],
+    "label": [
+      -1.548005455719058,
+      53.3955005
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314821",
+    "name": "Shetland Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.11229400000002,
+      59.514106,
+      -0.7547910000000115,
+      60.847886
+    ],
+    "label": [
+      -1.5345748608335925,
+      60.247687
+    ],
+    "classification": "Unitary District (city)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314805",
+    "name": "Shropshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.215122000000008,
+      52.303552,
+      -2.2269639999999526,
+      52.989557
+    ],
+    "label": [
+      -2.7756290246135995,
+      52.6460895
+    ],
+    "classification": "Unitary Single-Tier County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317551",
+    "name": "Slough",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.6497479999999882,
+      51.433657,
+      -0.512805999999955,
+      51.530188
+    ],
+    "label": [
+      -0.550758831063627,
+      51.48155199999999
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317537",
+    "name": "Solihull",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.8353500000000054,
+      52.337167,
+      -1.619455999999957,
+      52.497468
+    ],
+    "label": [
+      -1.7078178491753193,
+      52.41462
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312889",
+    "name": "Somerset",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.8272799999999734,
+      50.82248,
+      -2.2361629999999764,
+      51.327462
+    ],
+    "label": [
+      -2.9944039688577337,
+      51.073575500000004
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313027",
+    "name": "South Ayrshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -5.0502819999999815,
+      54.99372,
+      -4.426572000000078,
+      55.59131
+    ],
+    "label": [
+      -4.64343866864845,
+      55.2889265
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312885",
+    "name": "South Gloucestershire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.678750999999977,
+      51.402858,
+      -2.2452840000000833,
+      51.67295
+    ],
+    "label": [
+      -2.4643516789805684,
+      51.539234
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313029",
+    "name": "South Lanarkshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.257874000000015,
+      55.289649,
+      -3.3944640000000277,
+      55.830804
+    ],
+    "label": [
+      -3.7325264423519564,
+      55.560019999999994
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317475",
+    "name": "South Tyneside",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.5322219999999902,
+      54.90948,
+      -1.3603409999999485,
+      55.000312
+    ],
+    "label": [
+      -1.4461347499999997,
+      54.956468
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312863",
+    "name": "Southampton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.4492979999999989,
+      50.85692,
+      -1.3058839999999918,
+      50.945237
+    ],
+    "label": [
+      -1.3611975220341561,
+      50.900123
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313597",
+    "name": "Southend-on-Sea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.634618,
+      51.528266,
+      0.8282790000000091,
+      51.577214
+    ],
+    "label": [
+      0.7142530977518495,
+      51.5555095
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314791",
+    "name": "Southwark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.10789499999998498,
+      51.419187,
+      -0.023145999999997002,
+      51.511585
+    ],
+    "label": [
+      -0.06420475192584474,
+      51.4662385
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314801",
+    "name": "Staffordshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.4503100000000018,
+      52.421607,
+      -1.5800270000000296,
+      53.213806
+    ],
+    "label": [
+      -1.9909344933655957,
+      52.816182
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313043",
+    "name": "Stirling",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.836959999999976,
+      55.957153,
+      -3.7391039999999975,
+      56.540787
+    ],
+    "label": [
+      -4.321648016744168,
+      56.249603
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317505",
+    "name": "Stockport",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.266426000000024,
+      53.321345,
+      -1.981424000000004,
+      53.437255
+    ],
+    "label": [
+      -2.121208916702529,
+      53.386199000000005
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312857",
+    "name": "Stockton-on-Tees",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.4344810000000052,
+      54.462154,
+      -1.211703,
+      54.626692
+    ],
+    "label": [
+      -1.3634343695960827,
+      54.539772
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314803",
+    "name": "Stoke-on-Trent",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.243655999999987,
+      52.938371,
+      -2.0903579999999806,
+      53.113606
+    ],
+    "label": [
+      -2.1731409426864268,
+      53.0251875
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312823",
+    "name": "Strabane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -7.929665999999997,
+      54.60075,
+      -6.896447000000023,
+      54.944372
+    ],
+    "label": [
+      -7.2818177984460455,
+      54.7718765
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312987",
+    "name": "Suffolk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.3497,
+      51.94009,
+      1.7711689999999862,
+      52.542168
+    ],
+    "label": [
+      0.9991591650779764,
+      52.242236000000005
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317479",
+    "name": "Sunderland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.5773159999999962,
+      54.796966,
+      -1.340820000000008,
+      54.921396
+    ],
+    "label": [
+      -1.4716432358857616,
+      54.859287
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314761",
+    "name": "Surrey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.8400209999999788,
+      51.070785,
+      0.06385199999999713,
+      51.477788
+    ],
+    "label": [
+      -0.3361089691946946,
+      51.279377
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312971",
+    "name": "Sutton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.2431060000000116,
+      51.319607,
+      -0.11003899999997202,
+      51.388466
+    ],
+    "label": [
+      -0.1644699406220613,
+      51.3536615
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312717",
+    "name": "Swansea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.297352999999987,
+      51.538764,
+      -3.8299160000000825,
+      51.766608
+    ],
+    "label": [
+      -3.969337804390414,
+      51.653632
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314763",
+    "name": "Swindon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.83990799999998,
+      51.460063,
+      -1.5804410000000644,
+      51.681032
+    ],
+    "label": [
+      -1.7496361052340499,
+      51.570625
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317503",
+    "name": "Tameside",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.225434000000007,
+      53.409207,
+      -1.9778070000000412,
+      53.508451
+    ],
+    "label": [
+      -2.098965208909722,
+      53.4638295
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312949",
+    "name": "Telford and Wrekin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.6631649999999922,
+      52.607022,
+      -2.323961000000054,
+      52.821582
+    ],
+    "label": [
+      -2.482284654834685,
+      52.703708500000005
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313591",
+    "name": "Thurrock",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      0.216633,
+      51.446369,
+      0.5471719999999891,
+      51.557939
+    ],
+    "label": [
+      0.34837504157668253,
+      51.502190999999996
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312965",
+    "name": "Torbay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.648661000000004,
+      50.376212,
+      -3.487457000000063,
+      50.50901
+    ],
+    "label": [
+      -3.600144727055974,
+      50.439859999999996
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312737",
+    "name": "Torfaen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.1284860000000094,
+      51.605739,
+      -2.961311999999964,
+      51.794539
+    ],
+    "label": [
+      -3.044583594709718,
+      51.6978395
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312973",
+    "name": "Tower Hamlets",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.0720309999999813,
+      51.479597,
+      0.019435999999984688,
+      51.543469
+    ],
+    "label": [
+      -0.030082621326108252,
+      51.5115335
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317509",
+    "name": "Trafford",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.4605680000000234,
+      53.359947,
+      -2.3031030000000783,
+      53.458829
+    ],
+    "label": [
+      -2.3788337823170416,
+      53.4129935
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312713",
+    "name": "Vale of Glamorgan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.5753109999999992,
+      51.384223,
+      -3.1600639999999203,
+      51.515771
+    ],
+    "label": [
+      -3.3446626659326206,
+      51.451188
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317519",
+    "name": "Wakefield",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.6199480000000221,
+      53.574095,
+      -1.211135000000013,
+      53.737961
+    ],
+    "label": [
+      -1.4257620358607341,
+      53.654973999999996
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317535",
+    "name": "Walsall",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.0556910000000244,
+      52.546762,
+      -1.8555920000000015,
+      52.665209
+    ],
+    "label": [
+      -1.9673338619555492,
+      52.610368
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312975",
+    "name": "Waltham Forest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.052729999999996835,
+      51.552409,
+      0.027626999999995405,
+      51.646615
+    ],
+    "label": [
+      -0.0048795284850776145,
+      51.5996545
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312979",
+    "name": "Wandsworth",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.24607800000001134,
+      51.417689,
+      -0.12233800000001338,
+      51.492103
+    ],
+    "label": [
+      -0.1936410874250799,
+      51.454508000000004
+    ],
+    "classification": "London Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314793",
+    "name": "Warrington",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.6805800000000204,
+      53.312302,
+      -2.4287870000000567,
+      53.462422
+    ],
+    "label": [
+      -2.558765334862743,
+      53.387026000000006
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314749",
+    "name": "Warwickshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.9444750000000113,
+      51.954917,
+      -1.1652720000000159,
+      52.676888
+    ],
+    "label": [
+      -1.5473405492199825,
+      52.315347
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317541",
+    "name": "West Berkshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.5845229999999901,
+      51.332448,
+      -1.0319729999999936,
+      51.553288
+    ],
+    "label": [
+      -1.3040533437958786,
+      51.442726
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313033",
+    "name": "West Dunbartonshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -4.601030999999978,
+      55.864032,
+      -4.351667000000077,
+      56.077818
+    ],
+    "label": [
+      -4.481399935091586,
+      55.9659385
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313063",
+    "name": "West Lothian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.8206139999999778,
+      55.769619,
+      -3.3905110000000036,
+      56.005595
+    ],
+    "label": [
+      -3.604123926751576,
+      55.886666500000004
+    ],
+    "classification": "Unitary District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314745",
+    "name": "West Sussex",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.9525199999999927,
+      50.730048,
+      0.03664400000002388,
+      51.161322
+    ],
+    "label": [
+      -0.5127500720322679,
+      50.9466065
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312981",
+    "name": "Westminster",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.2110930000000053,
+      51.483731,
+      -0.11221000000000458,
+      51.531842
+    ],
+    "label": [
+      -0.1463050345183878,
+      51.505138
+    ],
+    "classification": "London Borough (city)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317491",
+    "name": "Wigan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.7520230000000083,
+      53.435602,
+      -2.485036999999977,
+      53.613007
+    ],
+    "label": [
+      -2.616666966024172,
+      53.522443
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314765",
+    "name": "Wiltshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.3519699999999943,
+      50.950224,
+      -1.4858470000000352,
+      51.697982
+    ],
+    "label": [
+      -1.898521432133582,
+      51.320601999999994
+    ],
+    "classification": "Unitary Single-Tier County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317547",
+    "name": "Windsor and Maidenhead",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -0.8463249999999789,
+      51.366891,
+      -0.5757219999999847,
+      51.563339
+    ],
+    "label": [
+      -0.689996533628928,
+      51.466936000000004
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317543",
+    "name": "Wokingham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.0535169999999994,
+      51.350076,
+      -0.8114969999999175,
+      51.55104
+    ],
+    "label": [
+      -0.8931334664050451,
+      51.4456865
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317533",
+    "name": "Wolverhampton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.200583999999992,
+      52.54439,
+      -2.0343580000000543,
+      52.6341
+    ],
+    "label": [
+      -2.1111934277182867,
+      52.594516
+    ],
+    "classification": "Metropolitan Borough",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314799",
+    "name": "Worcestershire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -2.6429860000000076,
+      51.96272,
+      -1.7578199999999242,
+      52.444577
+    ],
+    "label": [
+      -2.1615290498905226,
+      52.200483
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312723",
+    "name": "Wrexham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -3.3907439999999838,
+      52.779104,
+      -2.716237999999919,
+      53.144604
+    ],
+    "label": [
+      -2.915978174221504,
+      52.9610445
+    ],
+    "classification": "Unitary Authority (wales)",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312947",
+    "name": "York",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320713",
+    "countryId": "ne:adm0:1159320713",
+    "bounds": [
+      -1.2348289999999906,
+      53.857281,
+      -0.9208679999999845,
+      54.040345
+    ],
+    "label": [
+      -1.0794938374752667,
+      53.957198
+    ],
+    "classification": "Unitary Authority",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

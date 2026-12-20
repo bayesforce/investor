@@ -1,0 +1,1722 @@
+[
+  {
+    "id": "ne:adm1:1159313241",
+    "name": "Altai Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      84.00493,
+      49.071011,
+      89.869171,
+      52.667793
+    ],
+    "label": [
+      86.96787663722557,
+      50.869324000000006
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313239",
+    "name": "Altai Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      77.784657,
+      50.634613,
+      87.18747400000001,
+      54.488044
+    ],
+    "label": [
+      82.66971294873473,
+      52.5590405
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313603",
+    "name": "Amur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      119.669523,
+      48.853453,
+      134.95644500000003,
+      57.040653
+    ],
+    "label": [
+      130.19748520831448,
+      52.9497275
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313111",
+    "name": "Arkhangelsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      35.857378,
+      60.645963,
+      69.03394600000001,
+      81.85871
+    ],
+    "label": [
+      41.43465963155782,
+      63.590886499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312521",
+    "name": "Astrakhan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      44.984159,
+      45.447903,
+      49.30599999999998,
+      48.868904
+    ],
+    "label": [
+      47.62678909333735,
+      47.2319885
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309535",
+    "name": "Autonomous Republic of Crimea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      32.481619,
+      44.381049,
+      36.638356999999985,
+      46.218106
+    ],
+    "label": [
+      34.24899198832781,
+      45.299262
+    ],
+    "classification": "Autonomous Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313195",
+    "name": "Bashkortostan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      53.140457,
+      51.572098,
+      59.97456199999999,
+      56.53841
+    ],
+    "label": [
+      56.33451012578884,
+      54.0559515
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313177",
+    "name": "Belgorod",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      35.282218,
+      49.803473,
+      39.272362999999984,
+      51.421564
+    ],
+    "label": [
+      37.24560262546504,
+      50.616162
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313153",
+    "name": "Bryansk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      31.247064,
+      51.826811,
+      35.31394799999998,
+      54.032723
+    ],
+    "label": [
+      33.12035458837963,
+      52.929612
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313219",
+    "name": "Chechen Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      44.838535,
+      42.470647,
+      46.67552899999998,
+      44.015195
+    ],
+    "label": [
+      45.76737385198072,
+      43.2537425
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313221",
+    "name": "Chelyabinsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      57.136285,
+      51.99261,
+      63.340351,
+      56.375784
+    ],
+    "label": [
+      61.52615839856571,
+      54.183773
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313109",
+    "name": "Chukotka Autonomous Okrug",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      157.691078,
+      61.814643,
+      191.005382,
+      71.600043
+    ],
+    "label": [
+      169.5008735,
+      65.973596
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313205",
+    "name": "Chuvash Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      45.920123,
+      54.630257,
+      48.412373,
+      56.335166
+    ],
+    "label": [
+      47.14149218463959,
+      55.490567
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313609",
+    "name": "Irkutsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      95.653108,
+      51.131866,
+      119.132811,
+      64.299719
+    ],
+    "label": [
+      109.00050157925898,
+      57.715586
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313123",
+    "name": "Ivanovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      39.385534,
+      56.368007,
+      43.86329699999999,
+      57.74986
+    ],
+    "label": [
+      41.65445960342255,
+      57.060833
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313605",
+    "name": "Jewish",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      130.529738,
+      47.661536,
+      134.986624,
+      49.485507
+    ],
+    "label": [
+      132.6585080581686,
+      48.5750205
+    ],
+    "classification": "Autonomous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313143",
+    "name": "Kabardino-Balkaria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      42.36256,
+      42.886882,
+      44.43370199999998,
+      43.998555
+    ],
+    "label": [
+      43.42051404076551,
+      43.456689
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312831",
+    "name": "Kaliningrad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      19.609548,
+      54.342937,
+      22.848351999999977,
+      55.28996
+    ],
+    "label": [
+      21.397111246089118,
+      54.824286
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313135",
+    "name": "Kaluga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      33.424244,
+      53.270547,
+      37.259049000000005,
+      55.319673
+    ],
+    "label": [
+      35.121227174617644,
+      54.2948775
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315449",
+    "name": "Kamchatka Krai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      155.551177,
+      50.863917,
+      174.51237700000001,
+      64.934254
+    ],
+    "label": [
+      159.81244446443168,
+      57.9023715
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313141",
+    "name": "Karachay-Cherkess Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      40.689966,
+      43.18057,
+      42.68321400000002,
+      44.494752
+    ],
+    "label": [
+      41.70500710692904,
+      43.836562
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313107",
+    "name": "Karelia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      29.277059,
+      60.645704,
+      37.942417999999975,
+      66.684147
+    ],
+    "label": [
+      33.26663969539885,
+      63.659913
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313243",
+    "name": "Kemerovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      84.410383,
+      52.168005,
+      89.44904200000002,
+      56.832965
+    ],
+    "label": [
+      86.81198690685495,
+      54.506376
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313583",
+    "name": "Khabarovsk Krai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      130.391659,
+      46.625914,
+      147.15880100000004,
+      62.574424
+    ],
+    "label": [
+      133.44402173982388,
+      54.6007925
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313235",
+    "name": "Khanty-Mansi Autonomous Okrug",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      59.223186,
+      58.589086,
+      85.973905,
+      65.717126
+    ],
+    "label": [
+      71.9329188683106,
+      62.1623815
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313199",
+    "name": "Kirov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      46.300461,
+      56.073012,
+      53.922011,
+      61.059116
+    ],
+    "label": [
+      50.16099481502987,
+      58.563660999999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313197",
+    "name": "Komi Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      45.427129,
+      59.208376,
+      66.20953000000003,
+      68.431276
+    ],
+    "label": [
+      53.08709901761955,
+      63.821349999999995
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313125",
+    "name": "Kostroma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      40.385163,
+      57.276349,
+      47.60436099999998,
+      59.632536
+    ],
+    "label": [
+      43.829017668406934,
+      58.4536545
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313179",
+    "name": "Krasnodar Krai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      36.577322,
+      43.38899,
+      41.729371000000015,
+      46.862955
+    ],
+    "label": [
+      38.06957728617768,
+      45.125992499999995
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313611",
+    "name": "Krasnoyarsk Krai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      76.051443,
+      51.781439,
+      113.89014700000001,
+      81.288804
+    ],
+    "label": [
+      95.84495916314584,
+      64.758076
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313223",
+    "name": "Kurgan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      61.966895,
+      54.16269,
+      68.73423400000001,
+      56.841802
+    ],
+    "label": [
+      65.45607204698086,
+      55.5021165
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313159",
+    "name": "Kursk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      34.079501,
+      50.90573,
+      38.50507099999999,
+      52.432976
+    ],
+    "label": [
+      36.153171493260444,
+      51.670334999999994
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313101",
+    "name": "Leningrad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      26.944509,
+      58.440309,
+      35.691805999999985,
+      61.321012
+    ],
+    "label": [
+      32.947944277778575,
+      59.878412499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313161",
+    "name": "Lipetsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      37.711838,
+      51.878953,
+      40.702766999999994,
+      53.592388
+    ],
+    "label": [
+      38.872380579330844,
+      52.734637
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313599",
+    "name": "Magadan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      144.71864,
+      58.832562,
+      163.46085499999998,
+      66.359387
+    ],
+    "label": [
+      154.0607036875,
+      62.598569499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313201",
+    "name": "Mari El Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      45.628667,
+      55.828169,
+      50.197587999999996,
+      57.330119
+    ],
+    "label": [
+      47.919245665745194,
+      56.580216
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313163",
+    "name": "Moscow",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      35.171321,
+      54.244674,
+      40.20646599999998,
+      56.953578
+    ],
+    "label": [
+      38.904376670886705,
+      55.594281
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313165",
+    "name": "Moscow",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      36.904342,
+      54.990824,
+      37.88854600000002,
+      56.059637
+    ],
+    "label": [
+      37.39934277680541,
+      55.4615785
+    ],
+    "classification": "Federal City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313115",
+    "name": "Murmansk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      28.410234,
+      66.054999,
+      41.39039100000002,
+      80.174872
+    ],
+    "label": [
+      34.732192745463415,
+      68.012356
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313117",
+    "name": "Nenets Autonomous Okrug",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      43.273673,
+      65.808076,
+      65.65442200000001,
+      70.479804
+    ],
+    "label": [
+      56.3273760369991,
+      67.8387305
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313127",
+    "name": "Nizhny Novgorod",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      41.781667,
+      54.471042,
+      47.768485,
+      58.089219
+    ],
+    "label": [
+      44.31839422799921,
+      56.2843685
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313149",
+    "name": "Novgorod",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      29.653415,
+      56.930634,
+      36.23740600000002,
+      59.432135
+    ],
+    "label": [
+      31.822031092788322,
+      58.182676
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313249",
+    "name": "Novosibirsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      75.086921,
+      53.32744,
+      85.079386,
+      57.250253
+    ],
+    "label": [
+      80.03475497458642,
+      55.2871685
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313237",
+    "name": "Omsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      70.383952,
+      53.430021,
+      76.31899099999998,
+      58.581024
+    ],
+    "label": [
+      73.18920708304884,
+      56.0028095
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313227",
+    "name": "Orenburg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      50.767009,
+      50.474646,
+      61.663657,
+      54.37725
+    ],
+    "label": [
+      53.52179622735612,
+      52.425883
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313167",
+    "name": "Oryol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      34.794703,
+      51.926598,
+      38.038433,
+      53.644039
+    ],
+    "label": [
+      36.40832568793393,
+      52.7852795
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313183",
+    "name": "Penza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      42.087488,
+      52.316135,
+      46.983209999999985,
+      54.017013
+    ],
+    "label": [
+      44.73660490707351,
+      53.168706
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314843",
+    "name": "Perm Krai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      51.774235,
+      56.099573,
+      59.47237000000001,
+      61.682178
+    ],
+    "label": [
+      56.40514698405926,
+      58.8918065
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313539",
+    "name": "Primorsky Krai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      130.379669,
+      42.295111,
+      139.02637600000003,
+      48.445002
+    ],
+    "label": [
+      135.12934990683272,
+      45.3709985
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313151",
+    "name": "Pskov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      27.328027,
+      55.57777,
+      31.51056299999999,
+      59.014383
+    ],
+    "label": [
+      29.218129115253987,
+      57.297796
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313137",
+    "name": "Republic of Adygea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      38.671883,
+      43.751232,
+      40.754133000000024,
+      45.193521
+    ],
+    "label": [
+      40.140114619601235,
+      44.471627
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313615",
+    "name": "Republic of Buryatia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      98.629153,
+      49.967353,
+      116.92746799999998,
+      57.243483
+    ],
+    "label": [
+      111.06854939512147,
+      53.6051005
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312441",
+    "name": "Republic of Dagestan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      45.104978,
+      41.192681,
+      48.57894900000002,
+      45.000509
+    ],
+    "label": [
+      46.93607309138123,
+      43.096888500000006
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313119",
+    "name": "Republic of Ingushetia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      44.49747,
+      42.609648,
+      45.18021900000002,
+      43.619844
+    ],
+    "label": [
+      45.00551934813822,
+      43.1205855
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313207",
+    "name": "Republic of Kalmykia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      41.647102,
+      44.751869,
+      47.53825899999998,
+      48.25907
+    ],
+    "label": [
+      45.43913460522174,
+      46.507717
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313245",
+    "name": "Republic of Khakassia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      87.834567,
+      51.316351,
+      91.84641499999998,
+      55.44559
+    ],
+    "label": [
+      90.36391593299652,
+      53.381574
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313181",
+    "name": "Republic of Mordovia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      42.183606,
+      53.66135,
+      46.742501000000004,
+      55.176762
+    ],
+    "label": [
+      44.56605082774578,
+      54.42443
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313145",
+    "name": "Republic of North Ossetia-Alania",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      43.386178,
+      42.55221,
+      44.944368,
+      43.830762
+    ],
+    "label": [
+      44.26094429491329,
+      43.193513499999995
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313215",
+    "name": "Republic of Tatarstan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      47.241902,
+      53.969161,
+      54.23093299999999,
+      56.676102
+    ],
+    "label": [
+      50.69771016953069,
+      55.3209645
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313169",
+    "name": "Rostov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      38.188707,
+      45.946808,
+      44.33438000000001,
+      50.22634
+    ],
+    "label": [
+      40.93173852379131,
+      48.0883835
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313185",
+    "name": "Ryazan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      38.671883,
+      53.334678,
+      42.699544,
+      55.339982
+    ],
+    "label": [
+      40.612172612281256,
+      54.3346425
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313099",
+    "name": "Saint Petersburg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      29.417898,
+      59.603856,
+      30.756190000000004,
+      60.266012
+    ],
+    "label": [
+      30.366537989742426,
+      59.936672
+    ],
+    "classification": "Federal City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313601",
+    "name": "Sakha Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      105.540153,
+      55.465194,
+      162.84693900000002,
+      77.1258
+    ],
+    "label": [
+      129.2693060769364,
+      64.73421450000001
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313257",
+    "name": "Sakhalin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      141.639008,
+      43.462795,
+      156.51099,
+      54.426825
+    ],
+    "label": [
+      143.01751463527327,
+      50.195258
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313209",
+    "name": "Samara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      47.945115,
+      51.7594,
+      52.53852999999998,
+      54.676353
+    ],
+    "label": [
+      50.11296830486389,
+      53.219257999999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313213",
+    "name": "Saratov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      42.479609,
+      49.809674,
+      50.79450099999997,
+      52.81011
+    ],
+    "label": [
+      46.59120311476511,
+      51.308097000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315877",
+    "name": "Sevastopol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      33.371104,
+      44.397974,
+      33.85206899999997,
+      44.852464
+    ],
+    "label": [
+      33.64469279922431,
+      44.6265935
+    ],
+    "classification": "Federal City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313155",
+    "name": "Smolensk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      30.762649,
+      53.414389,
+      35.39849099999998,
+      56.07451
+    ],
+    "label": [
+      32.879227006042434,
+      54.747834499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313147",
+    "name": "Stavropol Krai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      40.840846,
+      43.652116,
+      45.71734399999997,
+      46.241416
+    ],
+    "label": [
+      43.665959284721986,
+      44.9421665
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313225",
+    "name": "Sverdlovsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      57.218658,
+      56.053995,
+      66.197024,
+      61.993271
+    ],
+    "label": [
+      62.20449151209841,
+      59.029756500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313187",
+    "name": "Tambov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      39.951081,
+      51.594112,
+      43.237909,
+      53.823485
+    ],
+    "label": [
+      41.59378116966289,
+      52.7065245
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313233",
+    "name": "Tomsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      75.069144,
+      55.680581,
+      89.390647,
+      61.04723
+    ],
+    "label": [
+      81.57543849327047,
+      58.402301
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313171",
+    "name": "Tula",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      35.910294,
+      52.961677,
+      38.921996999999976,
+      54.838307
+    ],
+    "label": [
+      37.39626271987147,
+      53.8986225
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313613",
+    "name": "Tuva Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      88.7357,
+      49.725545,
+      99.24978700000003,
+      53.729072
+    ],
+    "label": [
+      94.13665207466175,
+      51.727011000000005
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313129",
+    "name": "Tver",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      30.780788,
+      55.631798,
+      38.30828700000001,
+      58.869482
+    ],
+    "label": [
+      35.32914586918292,
+      57.249270499999994
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313231",
+    "name": "Tyumen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      64.827392,
+      55.131985,
+      75.15947499999999,
+      59.989181
+    ],
+    "label": [
+      67.82592332759211,
+      57.562223
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313203",
+    "name": "Udmurt Republic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      51.115568,
+      55.85672,
+      54.399812,
+      58.543817
+    ],
+    "label": [
+      52.758486868928784,
+      57.199713
+    ],
+    "classification": "Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313217",
+    "name": "Ulyanovsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      45.791552,
+      52.567076,
+      50.25711899999999,
+      55.01628
+    ],
+    "label": [
+      47.41869228319089,
+      53.729098
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315597",
+    "name": "Unnamed administrative area",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      67.115815,
+      68.75731,
+      67.4074,
+      68.82038
+    ],
+    "label": [
+      67.3169290593178,
+      68.78821450000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313189",
+    "name": "Vladimir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      38.293405,
+      55.10891,
+      42.947901,
+      56.824697
+    ],
+    "label": [
+      40.60556008442789,
+      55.966894499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313173",
+    "name": "Volgograd",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      41.165787,
+      47.44465,
+      47.43446,
+      51.240439
+    ],
+    "label": [
+      44.4322632996562,
+      49.338474500000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313131",
+    "name": "Vologda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      34.729901,
+      58.490229,
+      47.13668899999999,
+      61.594432
+    ],
+    "label": [
+      41.05050182668219,
+      60.042472000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313191",
+    "name": "Voronezh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      38.139202,
+      49.541473,
+      42.905422999999985,
+      52.105011
+    ],
+    "label": [
+      40.0372643334197,
+      50.8234225
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313113",
+    "name": "Yamalo-Nenets Autonomous Okrug",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      62.018468,
+      62.177962,
+      86.03054199999997,
+      73.579047
+    ],
+    "label": [
+      69.1710626059089,
+      67.5763105
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313133",
+    "name": "Yaroslavl",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      37.345555,
+      56.538306,
+      41.163927,
+      58.953766
+    ],
+    "label": [
+      39.07756212850406,
+      57.746992
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313617",
+    "name": "Zabaykalsky Krai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321201",
+    "countryId": "ne:adm0:1159321201",
+    "bounds": [
+      107.744604,
+      49.134521,
+      122.139139,
+      58.407805
+    ],
+    "label": [
+      118.06537316772817,
+      53.772324999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

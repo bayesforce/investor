@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ne:adm1:1159311797",
+    "name": "Bumthang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      90.429137,
+      27.326162,
+      90.98093799999998,
+      28.090328
+    ],
+    "label": [
+      90.72695592968454,
+      27.699368999999997
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311823",
+    "name": "Chukha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      89.267244,
+      26.700989,
+      89.78225099999997,
+      27.30699
+    ],
+    "label": [
+      89.5484281801959,
+      27.010406
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311827",
+    "name": "Dagana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      89.623501,
+      26.799191,
+      90.06528300000002,
+      27.271824
+    ],
+    "label": [
+      89.87333961302207,
+      27.037381000000003
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311833",
+    "name": "Gasa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      89.417364,
+      27.715285,
+      90.597602,
+      28.358399
+    ],
+    "label": [
+      89.93022391334947,
+      28.0420745
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311801",
+    "name": "Geylegphug",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      89.735846,
+      26.696149,
+      90.95783899999998,
+      27.209321
+    ],
+    "label": [
+      90.44234855808915,
+      26.9507325
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311829",
+    "name": "Haa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      88.876116,
+      27.073774,
+      89.37090699999999,
+      27.625865
+    ],
+    "label": [
+      89.16888939341987,
+      27.342751999999997
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311803",
+    "name": "Lhuntse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      90.727723,
+      27.3805,
+      91.43648300000001,
+      28.091413
+    ],
+    "label": [
+      91.09171925000001,
+      27.737364
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311815",
+    "name": "Mongar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      90.931639,
+      26.937193,
+      91.47114099999999,
+      27.581314
+    ],
+    "label": [
+      91.19436582860398,
+      27.255868999999997
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311831",
+    "name": "Paro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      89.124655,
+      27.185189,
+      89.53151700000001,
+      27.748203
+    ],
+    "label": [
+      89.36255141190462,
+      27.466825
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311817",
+    "name": "Pemagatshel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      91.184233,
+      26.839783,
+      91.49677200000002,
+      27.16289
+    ],
+    "label": [
+      91.33252583204325,
+      27.002603
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311839",
+    "name": "Punakha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      89.608309,
+      27.519664,
+      90.03639600000002,
+      27.85352
+    ],
+    "label": [
+      89.79576748102602,
+      27.6879875
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311819",
+    "name": "Samdrup Jongkhar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      91.000368,
+      26.774077,
+      92.08391899999998,
+      27.241206
+    ],
+    "label": [
+      91.75894190567476,
+      27.0084295
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311835",
+    "name": "Samtse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      88.730067,
+      26.810561,
+      89.36889500000001,
+      27.280486
+    ],
+    "label": [
+      89.08095,
+      27.0460885
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311837",
+    "name": "Thimphu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      89.205843,
+      27.138551,
+      89.81656500000003,
+      27.990643
+    ],
+    "label": [
+      89.57240211628192,
+      27.562672
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311821",
+    "name": "Trashigang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      91.379518,
+      27.009928,
+      92.088776,
+      27.472433
+    ],
+    "label": [
+      91.65254577793928,
+      27.240792499999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311805",
+    "name": "Trashiyangtse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      91.297198,
+      27.36926,
+      91.72709199999997,
+      27.989375
+    ],
+    "label": [
+      91.45091763479562,
+      27.6813785
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311811",
+    "name": "Trongsa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      90.238141,
+      27.125683,
+      90.72415799999999,
+      27.776238
+    ],
+    "label": [
+      90.40404730424414,
+      27.4590735
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311799",
+    "name": "Tsirang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      90.0026,
+      26.809087,
+      90.331572,
+      27.176739
+    ],
+    "label": [
+      90.14764455808718,
+      26.9937535
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311813",
+    "name": "Wangdue Phodrang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      89.690681,
+      27.10323,
+      90.49233700000002,
+      28.072344
+    ],
+    "label": [
+      90.13274609071672,
+      27.5841435
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311809",
+    "name": "Zhemgang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320453",
+    "countryId": "ne:adm0:1159320453",
+    "bounds": [
+      90.516832,
+      26.77887,
+      91.184233,
+      27.378097
+    ],
+    "label": [
+      90.78858755028836,
+      27.076797
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

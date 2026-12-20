@@ -1,0 +1,502 @@
+[
+  {
+    "id": "ne:adm1:1159311403",
+    "name": "Ampara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.98806,
+      6.510272,
+      81.89031,
+      7.739114
+    ],
+    "label": [
+      81.69572224039753,
+      7.1196945
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311409",
+    "name": "Anuradhapura",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.955048,
+      7.815001,
+      80.98712899999998,
+      8.916536
+    ],
+    "label": [
+      80.44651518126521,
+      8.359709500000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311433",
+    "name": "Badulla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.780527,
+      6.542133,
+      81.27052300000003,
+      7.614936
+    ],
+    "label": [
+      81.09294473399481,
+      7.080537
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311383",
+    "name": "Batticaloa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      81.227011,
+      7.402804,
+      81.82325299999997,
+      8.263294
+    ],
+    "label": [
+      81.41776873273969,
+      7.8336045
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311439",
+    "name": "Colombo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.848155,
+      6.712009,
+      80.22159499999998,
+      6.977766
+    ],
+    "label": [
+      80.02269488665405,
+      6.846133
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311425",
+    "name": "Galle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.982107,
+      5.963817,
+      80.495273,
+      6.441026
+    ],
+    "label": [
+      80.22991653359364,
+      6.202128
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311441",
+    "name": "Gampaha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.813731,
+      6.909863,
+      80.20733200000001,
+      7.324773
+    ],
+    "label": [
+      80.01716505816815,
+      7.1168534999999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311427",
+    "name": "Hambantota",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.611752,
+      5.975637,
+      81.71204999999998,
+      6.578798
+    ],
+    "label": [
+      81.18223193910057,
+      6.276284
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311395",
+    "name": "Jaffna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.655772,
+      9.446194,
+      80.62598099999997,
+      9.829576
+    ],
+    "label": [
+      80.10339964300998,
+      9.708584
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311443",
+    "name": "Kalutara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.892829,
+      6.324886,
+      80.38189499999999,
+      6.820256
+    ],
+    "label": [
+      80.1303884655211,
+      6.5793935
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311397",
+    "name": "Kandy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.422099,
+      6.94229,
+      81.01400100000001,
+      7.489647
+    ],
+    "label": [
+      80.64348793907592,
+      7.211446499999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311437",
+    "name": "Kegalle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.149661,
+      6.830979,
+      80.54591599999998,
+      7.394717
+    ],
+    "label": [
+      80.32860196592247,
+      7.117318
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311417",
+    "name": "Kilinochchi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.052989,
+      9.209412,
+      80.614757,
+      9.680808
+    ],
+    "label": [
+      80.32458832827878,
+      9.402494999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311419",
+    "name": "Kurunegala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.900167,
+      7.25718,
+      80.57371799999999,
+      8.196193
+    ],
+    "label": [
+      80.26391942218467,
+      7.728353
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311387",
+    "name": "Mannar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.698009,
+      8.521909,
+      80.39781099999999,
+      9.237214
+    ],
+    "label": [
+      80.16251185342514,
+      8.8660355
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311399",
+    "name": "Matale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.494446,
+      7.387637,
+      80.99767100000003,
+      8.012302
+    ],
+    "label": [
+      80.65883137744638,
+      7.6994785
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311431",
+    "name": "Matara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.378794,
+      5.923733,
+      80.72969899999998,
+      6.396923
+    ],
+    "label": [
+      80.52332399407338,
+      6.1611484999999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311435",
+    "name": "Monaragala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.82962,
+      6.29574,
+      81.634118,
+      7.456109
+    ],
+    "label": [
+      81.37605917637612,
+      6.8776425
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311415",
+    "name": "Mullaitivu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.174983,
+      8.936819,
+      80.95834400000001,
+      9.454753
+    ],
+    "label": [
+      80.52851621901749,
+      9.186842500000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311401",
+    "name": "Nuwara Eliya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.432331,
+      6.753903,
+      80.96594199999998,
+      7.272011
+    ],
+    "label": [
+      80.75750148889543,
+      7.012401499999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311405",
+    "name": "Polonnaruwa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.756136,
+      7.65359,
+      81.33987300000001,
+      8.341197
+    ],
+    "label": [
+      81.04676050913596,
+      7.9960755
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311421",
+    "name": "Puttalam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      79.696788,
+      7.272089,
+      80.15317500000003,
+      8.572006
+    ],
+    "label": [
+      79.92246127769656,
+      7.924814
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311423",
+    "name": "Ratnapura",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.17705,
+      6.232307,
+      80.94754499999999,
+      6.924616
+    ],
+    "label": [
+      80.58907787382583,
+      6.581588
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311407",
+    "name": "Trincomalee",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.753035,
+      8.149916,
+      81.41667699999999,
+      8.988916
+    ],
+    "label": [
+      81.06990259745712,
+      8.5640325
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311413",
+    "name": "Vavuniya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321025",
+    "countryId": "ne:adm0:1159321025",
+    "bounds": [
+      80.173846,
+      8.546145,
+      80.78414399999997,
+      9.125671
+    ],
+    "label": [
+      80.49016538497497,
+      8.8339445
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

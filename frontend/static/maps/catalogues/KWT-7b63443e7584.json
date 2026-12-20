@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159311851",
+    "name": "Al Ahmadi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321009",
+    "countryId": "ne:adm0:1159321009",
+    "bounds": [
+      47.446323,
+      28.533505,
+      48.43278099999998,
+      29.26625
+    ],
+    "label": [
+      47.87976218490521,
+      28.8992305
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311849",
+    "name": "Al Farwaniyah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321009",
+    "countryId": "ne:adm0:1159321009",
+    "bounds": [
+      47.841659,
+      29.185041,
+      48.03456699999998,
+      29.330355
+    ],
+    "label": [
+      47.93891611166995,
+      29.256703
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311847",
+    "name": "Al Jahra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321009",
+    "countryId": "ne:adm0:1159321009",
+    "bounds": [
+      46.532436,
+      28.976243,
+      48.35954800000002,
+      30.098216
+    ],
+    "label": [
+      47.40688347947388,
+      29.535439500000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311845",
+    "name": "Capital",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321009",
+    "countryId": "ne:adm0:1159321009",
+    "bounds": [
+      47.858488,
+      29.309968,
+      48.39946400000002,
+      29.473131
+    ],
+    "label": [
+      48.339167156639405,
+      29.430166999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315229",
+    "name": "Hawally",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321009",
+    "countryId": "ne:adm0:1159321009",
+    "bounds": [
+      47.979687,
+      29.295373,
+      48.100265999999976,
+      29.369167
+    ],
+    "label": [
+      48.04307641171739,
+      29.3368615
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311853",
+    "name": "Mubarak Al-Kabeer",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321009",
+    "countryId": "ne:adm0:1159321009",
+    "bounds": [
+      48.008722,
+      29.208734,
+      48.106131000000005,
+      29.310418
+    ],
+    "label": [
+      48.05970660534771,
+      29.261029
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

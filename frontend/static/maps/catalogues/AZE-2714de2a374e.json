@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "ne:adm1:1159312243",
+    "name": "Absheron",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.85059,
+      39.953014,
+      49.888304000000005,
+      40.636848
+    ],
+    "label": [
+      49.18556127203123,
+      40.29674
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312139",
+    "name": "Agdam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.697904,
+      39.795272,
+      47.285724000000016,
+      40.221835
+    ],
+    "label": [
+      46.90447516345923,
+      40.0118735
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312245",
+    "name": "Agdash",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.207692,
+      40.298419,
+      47.61872699999998,
+      40.788854
+    ],
+    "label": [
+      47.407765944322634,
+      40.54551
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312309",
+    "name": "Aghjabadi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.072352,
+      39.708016,
+      47.75659999999999,
+      40.253719
+    ],
+    "label": [
+      47.38469241573249,
+      39.984717
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312215",
+    "name": "Agstafa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.097833,
+      40.94838,
+      45.770336999999984,
+      41.452923
+    ],
+    "label": [
+      45.540395543564244,
+      41.196
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312247",
+    "name": "Agsu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.079629,
+      40.27842,
+      48.65210000000002,
+      40.793867
+    ],
+    "label": [
+      48.30979219435601,
+      40.5364665
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312251",
+    "name": "Astara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.535641,
+      38.392645,
+      48.874278000000004,
+      38.602498
+    ],
+    "label": [
+      48.71311538407636,
+      38.504911
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312125",
+    "name": "Babek",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.11435,
+      38.968453,
+      45.560505999999975,
+      39.592918
+    ],
+    "label": [
+      45.34263889453688,
+      39.282228
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312135",
+    "name": "Baku",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      49.291906,
+      39.666571,
+      50.625743,
+      40.58747
+    ],
+    "label": [
+      49.4253305755491,
+      40.1181975
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312313",
+    "name": "Balakan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.179537,
+      41.554673,
+      46.71640500000001,
+      41.890442
+    ],
+    "label": [
+      46.3991711478825,
+      41.7226995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312253",
+    "name": "Barda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.969309,
+      40.153415,
+      47.52400399999999,
+      40.562589
+    ],
+    "label": [
+      47.215222436026416,
+      40.355108
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312255",
+    "name": "Beylagan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.432537,
+      39.571411,
+      47.889718000000016,
+      40.159487
+    ],
+    "label": [
+      47.624306916406255,
+      39.8634325
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312259",
+    "name": "Bilasuvar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.957708,
+      39.300702,
+      48.77855299999999,
+      39.716362
+    ],
+    "label": [
+      48.46307117759288,
+      39.528259
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312217",
+    "name": "Dashkasan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.819152,
+      40.260438,
+      46.22640899999999,
+      40.666717
+    ],
+    "label": [
+      45.99592333340485,
+      40.4652825
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312265",
+    "name": "Fuzuli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.019074,
+      39.366384,
+      47.624979999999994,
+      39.73835
+    ],
+    "label": [
+      47.3454989153646,
+      39.551811
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312219",
+    "name": "Gadabay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.37354,
+      40.297141,
+      45.912577999999996,
+      40.823219
+    ],
+    "label": [
+      45.677710608128436,
+      40.561775499999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312223",
+    "name": "Ganja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.298371,
+      40.622598,
+      46.41179199999999,
+      40.724622
+    ],
+    "label": [
+      46.35795432714211,
+      40.6795005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312285",
+    "name": "Gobustan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.661557,
+      40.29152,
+      49.26312300000001,
+      40.761698
+    ],
+    "label": [
+      48.96784033425534,
+      40.5254855
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312227",
+    "name": "Goranboy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.317773,
+      40.262995,
+      46.96212600000001,
+      40.965975
+    ],
+    "label": [
+      46.693133792164474,
+      40.6023025
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312267",
+    "name": "Goychay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.586377,
+      40.441666,
+      48.04795100000001,
+      40.674959
+    ],
+    "label": [
+      47.807315300272045,
+      40.555935500000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312225",
+    "name": "Goygol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.078976,
+      40.276172,
+      46.51093900000001,
+      40.832857
+    ],
+    "label": [
+      46.34290841241331,
+      40.552112
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312249",
+    "name": "Hajigabul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.440072,
+      39.812118,
+      49.35681199999999,
+      40.344721
+    ],
+    "label": [
+      48.934080875657585,
+      40.081830499999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312269",
+    "name": "Imishli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.74182,
+      39.566526,
+      48.37940400000002,
+      40.136052
+    ],
+    "label": [
+      47.9858613523659,
+      39.8529425
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312271",
+    "name": "Ismayilli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.732467,
+      40.512902,
+      48.49262700000003,
+      41.063127
+    ],
+    "label": [
+      48.15714166292511,
+      40.7829115
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312141",
+    "name": "Jabrayil",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.703486,
+      39.158903,
+      47.26132000000001,
+      39.477436
+    ],
+    "label": [
+      46.927847990971955,
+      39.3159475
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312261",
+    "name": "Jalilabad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.104329,
+      38.985734,
+      48.763773000000015,
+      39.419765
+    ],
+    "label": [
+      48.43906728251493,
+      39.194624000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312127",
+    "name": "Julfa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.467644,
+      38.93913,
+      45.90178800000001,
+      39.359142
+    ],
+    "label": [
+      45.663969646871294,
+      39.148450999999994
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312137",
+    "name": "Kalbajar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.576267,
+      39.796148,
+      46.761570000000006,
+      40.315059
+    ],
+    "label": [
+      46.318345530429205,
+      40.0581405
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317291",
+    "name": "Kangarli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.051237,
+      39.297007,
+      45.26619099999999,
+      39.599703
+    ],
+    "label": [
+      45.16757010685407,
+      39.448882499999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309437",
+    "name": "Khachmaz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.462211,
+      41.34851,
+      49.07869800000003,
+      41.845282
+    ],
+    "label": [
+      48.70160753653509,
+      41.595278
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312303",
+    "name": "Khizi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.769148,
+      40.505616,
+      49.53882900000002,
+      40.976156
+    ],
+    "label": [
+      49.2023299066654,
+      40.7387535
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312147",
+    "name": "Khojali",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.437145,
+      39.626936,
+      46.92362700000001,
+      40.018152
+    ],
+    "label": [
+      46.63221776349654,
+      39.8219005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309397",
+    "name": "Khojavend",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.640699,
+      39.377907,
+      47.33936399999999,
+      39.882966
+    ],
+    "label": [
+      46.945284171824085,
+      39.6324135
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312273",
+    "name": "Kurdamir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.851167,
+      40.030942,
+      48.46596199999999,
+      40.532307
+    ],
+    "label": [
+      48.17841583428587,
+      40.289311
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309399",
+    "name": "Lankaran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.883188,
+      39.438652,
+      46.73562800000002,
+      39.95813
+    ],
+    "label": [
+      46.29600293963932,
+      39.70107350000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312277",
+    "name": "Lankaran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.565594,
+      38.581676,
+      49.234302000000014,
+      39.270058
+    ],
+    "label": [
+      48.74093621250409,
+      38.7412495
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317287",
+    "name": "Lankaran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.826298,
+      38.72671,
+      48.863432999999986,
+      38.788044
+    ],
+    "label": [
+      48.843909359980884,
+      38.75981
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312281",
+    "name": "Lerik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.225635,
+      38.469154,
+      48.73044199999998,
+      38.939872
+    ],
+    "label": [
+      48.45685186744164,
+      38.705906999999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312279",
+    "name": "Masally",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.477796,
+      38.828354,
+      48.91822400000001,
+      39.154019
+    ],
+    "label": [
+      48.69916309780335,
+      38.990902000000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312229",
+    "name": "Mingachevir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.920578,
+      40.725318,
+      47.04868399999998,
+      40.780534
+    ],
+    "label": [
+      46.988300587876296,
+      40.757202500000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317283",
+    "name": "Naftalan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.811611,
+      40.495618,
+      46.84088700000001,
+      40.520158
+    ],
+    "label": [
+      46.82720999225664,
+      40.5086295
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312129",
+    "name": "Nakhchivan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.311529,
+      39.180296,
+      45.530895999999984,
+      39.245021
+    ],
+    "label": [
+      45.41721266811463,
+      39.214183
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312283",
+    "name": "Neftchala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.707963,
+      39.128465,
+      49.408946000000014,
+      39.548181
+    ],
+    "label": [
+      48.99778792645655,
+      39.339525
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309425",
+    "name": "Oghuz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.270221,
+      40.795598,
+      47.70042699999999,
+      41.261789
+    ],
+    "label": [
+      47.45975705449739,
+      41.0349635
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312121",
+    "name": "Ordubad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.718946,
+      38.862668,
+      46.13587100000001,
+      39.294124
+    ],
+    "label": [
+      45.88185947654682,
+      39.073494499999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312315",
+    "name": "Qabala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.525606,
+      40.639458,
+      48.03110499999997,
+      41.207134
+    ],
+    "label": [
+      47.787341105786865,
+      40.925836000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309427",
+    "name": "Qakh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.615539,
+      40.91094,
+      47.179250000000025,
+      41.569919
+    ],
+    "label": [
+      46.75099691340819,
+      41.2441115
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312231",
+    "name": "Qazax",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      44.960697,
+      40.967991,
+      45.398758999999984,
+      41.349918
+    ],
+    "label": [
+      45.27218366155567,
+      41.172371999999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309433",
+    "name": "Quba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.92646,
+      40.895075,
+      48.747236999999984,
+      41.483489
+    ],
+    "label": [
+      48.34567526022733,
+      41.197717999999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309401",
+    "name": "Qubadli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.36087,
+      39.128594,
+      46.82290999999998,
+      39.485084
+    ],
+    "label": [
+      46.622197882163675,
+      39.30153
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309435",
+    "name": "Qusar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.813491,
+      41.157695,
+      48.57546400000001,
+      41.722725
+    ],
+    "label": [
+      48.241912883059825,
+      41.4393965
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312289",
+    "name": "Saatly",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.214659,
+      39.614766,
+      48.703621999999996,
+      39.999884
+    ],
+    "label": [
+      48.45475480696711,
+      39.811136000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312291",
+    "name": "Sabirabad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.249644,
+      39.592131,
+      48.993164999999976,
+      40.137783
+    ],
+    "label": [
+      48.81257877576497,
+      39.8626445
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312119",
+    "name": "Sadarak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      44.774559,
+      39.63054,
+      44.95336000000003,
+      39.735965
+    ],
+    "label": [
+      44.82622905366733,
+      39.679904500000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312295",
+    "name": "Salyan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.740312,
+      39.34902,
+      49.358735000000024,
+      39.918571
+    ],
+    "label": [
+      49.115712263626364,
+      39.6378395
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312235",
+    "name": "Samukh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.087608,
+      40.681755,
+      46.759709999999984,
+      41.200174
+    ],
+    "label": [
+      46.5141697051551,
+      40.9507435
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312263",
+    "name": "Shabran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.642799,
+      40.855052,
+      49.17164100000002,
+      41.364866
+    ],
+    "label": [
+      48.792737202648944,
+      41.1160175
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312133",
+    "name": "Shahbuz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.357056,
+      39.285974,
+      45.80307499999998,
+      39.569782
+    ],
+    "label": [
+      45.58064587191471,
+      39.428576
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317281",
+    "name": "Shaki",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.147984,
+      41.155475,
+      47.219424000000004,
+      41.241544
+    ],
+    "label": [
+      47.18750921625735,
+      41.1938775
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312297",
+    "name": "Shamakhi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.389222,
+      40.268008,
+      48.80806000000001,
+      40.948457
+    ],
+    "label": [
+      48.568514696716434,
+      40.603013000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312233",
+    "name": "Shamkir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.72184,
+      40.557189,
+      46.310434999999984,
+      41.136663
+    ],
+    "label": [
+      45.99704632349475,
+      40.8434895
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312123",
+    "name": "Sharur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      44.823953,
+      39.387093,
+      45.16791999999998,
+      39.77039
+    ],
+    "label": [
+      45.02347680265527,
+      39.5798075
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309429",
+    "name": "Sheki",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.806787,
+      40.755704,
+      47.569841,
+      41.491732
+    ],
+    "label": [
+      47.075897499381796,
+      41.118511
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317285",
+    "name": "Shusha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.732998,
+      39.745133,
+      46.77693099999999,
+      39.771823
+    ],
+    "label": [
+      46.75318876247189,
+      39.759159999999994
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312287",
+    "name": "Siyazan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.823201,
+      40.869211,
+      49.371421,
+      41.186194
+    ],
+    "label": [
+      49.047723934485255,
+      41.0274445
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315903",
+    "name": "Stepanakert",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.741086,
+      39.800077,
+      46.80501400000003,
+      39.86336
+    ],
+    "label": [
+      46.767470664390075,
+      39.834300999999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312299",
+    "name": "Sumqayit",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      49.482696,
+      40.539955,
+      49.70971900000001,
+      40.662869
+    ],
+    "label": [
+      49.61346544685919,
+      40.6001445
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312143",
+    "name": "Susa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.526597,
+      39.588798,
+      46.790164000000004,
+      39.782714
+    ],
+    "label": [
+      46.66855792079172,
+      39.680574500000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312145",
+    "name": "Tartar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.499415,
+      40.032983,
+      47.08630499999998,
+      40.48001
+    ],
+    "label": [
+      46.78823787337569,
+      40.252272000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312237",
+    "name": "Tovuz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      45.442843,
+      40.594938,
+      46.20465300000001,
+      41.232102
+    ],
+    "label": [
+      45.65144442172794,
+      40.920474
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312301",
+    "name": "Ujar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.465455,
+      40.292166,
+      47.99260600000002,
+      40.534839
+    ],
+    "label": [
+      47.750309356271615,
+      40.406953
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312305",
+    "name": "Yardimli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.990745,
+      38.713193,
+      48.54761100000002,
+      39.029969
+    ],
+    "label": [
+      48.20266965974874,
+      38.870652
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312241",
+    "name": "Yevlakh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.731184,
+      40.415725,
+      47.262831000000006,
+      40.965975
+    ],
+    "label": [
+      47.02151878368313,
+      40.695604
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316489",
+    "name": "Yevlakh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.093055,
+      40.569834,
+      47.19434699999999,
+      40.640163
+    ],
+    "label": [
+      47.140734560232644,
+      40.602159
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312151",
+    "name": "Zangilan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.395286,
+      38.882176,
+      46.86639100000002,
+      39.227993
+    ],
+    "label": [
+      46.626362395401074,
+      39.0620615
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309439",
+    "name": "Zaqatala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      46.279871,
+      41.345023,
+      47.028261999999984,
+      41.8514
+    ],
+    "label": [
+      46.73872413527741,
+      41.596725
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312307",
+    "name": "Zardab",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      47.44282,
+      40.096726,
+      47.94434000000001,
+      40.390687
+    ],
+    "label": [
+      47.71348533249398,
+      40.244663
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317289",
+    "name": "Şirvan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320381",
+    "countryId": "ne:adm0:1159320381",
+    "bounds": [
+      48.870046,
+      39.903353,
+      48.96149700000001,
+      39.985188
+    ],
+    "label": [
+      48.91516095977216,
+      39.945221
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

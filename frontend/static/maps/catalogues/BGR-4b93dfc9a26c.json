@@ -1,0 +1,562 @@
+[
+  {
+    "id": "ne:adm1:1159314603",
+    "name": "Blagoevgrad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      22.845621,
+      41.312673,
+      24.197698000000003,
+      42.178304
+    ],
+    "label": [
+      23.482091855104276,
+      41.750462999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312445",
+    "name": "Burgas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      26.498982,
+      41.901164,
+      28.020355999999992,
+      42.98841
+    ],
+    "label": [
+      27.189115055086635,
+      42.445929500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312457",
+    "name": "Dobrich",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      27.200128,
+      43.353091,
+      28.603525999999988,
+      43.993336
+    ],
+    "label": [
+      27.900032989499742,
+      43.684323500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312487",
+    "name": "Gabrovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      24.867454,
+      42.73579,
+      25.627613999999994,
+      43.195865
+    ],
+    "label": [
+      25.21843541775231,
+      42.9645615
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312467",
+    "name": "Haskovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      25.210792,
+      41.562709,
+      26.552894999999978,
+      42.192748
+    ],
+    "label": [
+      25.865827470711878,
+      41.876463
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312479",
+    "name": "Kardzhali",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      24.993441,
+      41.238104,
+      26.17739899999998,
+      41.908579
+    ],
+    "label": [
+      25.450630098470125,
+      41.5689235
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312501",
+    "name": "Kyustendil",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      22.345023,
+      42.007408,
+      23.529758000000015,
+      42.635279
+    ],
+    "label": [
+      22.855058079047993,
+      42.321268
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312489",
+    "name": "Lovech",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      23.958362,
+      42.709435,
+      25.116534,
+      43.363813
+    ],
+    "label": [
+      24.47299450511536,
+      43.039634500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312497",
+    "name": "Montana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      22.724343,
+      43.111193,
+      23.633316999999977,
+      43.886592
+    ],
+    "label": [
+      23.136970752626915,
+      43.496776999999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312471",
+    "name": "Pazardzhik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      23.762509,
+      41.686345,
+      24.515743999999984,
+      42.629672
+    ],
+    "label": [
+      24.13981140299773,
+      42.155954
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312485",
+    "name": "Pernik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      22.425845,
+      42.36018,
+      23.27850699999999,
+      42.898858
+    ],
+    "label": [
+      22.872482846548067,
+      42.627631
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312493",
+    "name": "Pleven",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      23.950714,
+      43.201136,
+      25.285405000000026,
+      43.802418
+    ],
+    "label": [
+      24.677814163204605,
+      43.5014405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312475",
+    "name": "Plovdiv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      24.360198,
+      41.793341,
+      25.329544999999996,
+      42.792479
+    ],
+    "label": [
+      24.804213495916485,
+      42.2932585
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312449",
+    "name": "Razgrad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      26.161535,
+      43.342058,
+      27.01316300000002,
+      43.953286
+    ],
+    "label": [
+      26.598840805489495,
+      43.6475945
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312463",
+    "name": "Ruse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      25.464834,
+      43.318855,
+      26.39625000000001,
+      44.054926
+    ],
+    "label": [
+      25.95991183805046,
+      43.684208
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312453",
+    "name": "Shumen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      26.552519,
+      42.888907,
+      27.418926,
+      43.721621
+    ],
+    "label": [
+      27.013586946229776,
+      43.311865999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312461",
+    "name": "Silistra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      26.332335,
+      43.66563,
+      27.682515000000024,
+      44.177046
+    ],
+    "label": [
+      27.096347178127353,
+      43.922022
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312465",
+    "name": "Sliven",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      25.810859,
+      42.152725,
+      26.663726999999994,
+      43.041507
+    ],
+    "label": [
+      26.225615980998327,
+      42.597620000000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312477",
+    "name": "Smolyan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      24.063059,
+      41.307535,
+      25.15477500000003,
+      41.949429
+    ],
+    "label": [
+      24.587927542071633,
+      41.6266325
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312483",
+    "name": "Sofia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      22.739579,
+      42.084124,
+      24.47295600000001,
+      43.194935
+    ],
+    "label": [
+      23.967741435465225,
+      42.6404725
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312481",
+    "name": "Sofia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      23.059502,
+      42.416946,
+      23.654401000000007,
+      42.898002
+    ],
+    "label": [
+      23.33064825086054,
+      42.6511695
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312469",
+    "name": "Stara Zagora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      24.994371,
+      42.019606,
+      26.14334500000001,
+      42.78881
+    ],
+    "label": [
+      25.545790042518988,
+      42.403380999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312451",
+    "name": "Targovishte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      25.946148,
+      42.949058,
+      26.781341999999995,
+      43.547678
+    ],
+    "label": [
+      26.41480308690025,
+      43.249376
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312459",
+    "name": "Varna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      27.078482,
+      42.822064,
+      28.086996999999997,
+      43.571243
+    ],
+    "label": [
+      27.534077890699145,
+      43.19892
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312495",
+    "name": "Veliko Tarnovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      25.072506,
+      42.75739,
+      26.171973999999977,
+      43.690391
+    ],
+    "label": [
+      25.597489975242922,
+      43.230902
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312503",
+    "name": "Vidin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      22.349467,
+      43.38606,
+      23.052550999999994,
+      44.228435
+    ],
+    "label": [
+      22.698934152723663,
+      43.8074815
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312499",
+    "name": "Vratsa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      23.327186,
+      43.009158,
+      24.336704999999995,
+      43.845826
+    ],
+    "label": [
+      23.827947216454692,
+      43.4289775
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312447",
+    "name": "Yambol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320409",
+    "countryId": "ne:adm0:1159320409",
+    "bounds": [
+      26.129599,
+      41.872277,
+      27.089540999999997,
+      42.695844
+    ],
+    "label": [
+      26.61339240727777,
+      42.283142999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

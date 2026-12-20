@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ne:adm1:1159315655",
+    "name": "Central and Western District",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.112559,
+      22.257383,
+      114.16570100000001,
+      22.288723
+    ],
+    "label": [
+      114.13897590034071,
+      22.2746645
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316525",
+    "name": "Kowloon City",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.170032,
+      22.291083,
+      114.214854,
+      22.347988
+    ],
+    "label": [
+      114.19212230137867,
+      22.3206585
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316537",
+    "name": "Kwai Tsing",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.112488,
+      22.331999,
+      114.15947900000003,
+      22.379893
+    ],
+    "label": [
+      114.13333851187656,
+      22.355902999999998
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316531",
+    "name": "Kwun Tong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.205159,
+      22.281684,
+      114.243448,
+      22.334539
+    ],
+    "label": [
+      114.22682668186644,
+      22.3058275
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316551",
+    "name": "Lantau Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      113.837332,
+      22.177069,
+      114.15463299999999,
+      22.316164
+    ],
+    "label": [
+      113.92956054803396,
+      22.254503
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316547",
+    "name": "North District",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.082367,
+      22.468069,
+      114.33277399999997,
+      22.563946
+    ],
+    "label": [
+      114.18540466084565,
+      22.51576
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316533",
+    "name": "Sai Kung",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.223094,
+      22.258287,
+      114.401296,
+      22.446275
+    ],
+    "label": [
+      114.3567211013346,
+      22.352301500000003
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316535",
+    "name": "Sha Tin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.150524,
+      22.341871,
+      114.25196599999998,
+      22.435533
+    ],
+    "label": [
+      114.20513110491703,
+      22.386526
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316527",
+    "name": "Sham Shui Po",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.145684,
+      22.322252,
+      114.17627499999998,
+      22.344779
+    ],
+    "label": [
+      114.1613122358837,
+      22.334097
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316517",
+    "name": "Siu Ma Shan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.178884,
+      22.248887,
+      114.25147499999997,
+      22.291856
+    ],
+    "label": [
+      114.21695869099743,
+      22.2706485
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316519",
+    "name": "Southern District",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.112559,
+      22.189561,
+      114.25611400000003,
+      22.271511
+    ],
+    "label": [
+      114.20736934765267,
+      22.2294175
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316549",
+    "name": "Tai Po",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.125554,
+      22.3955,
+      114.36784899999998,
+      22.511949
+    ],
+    "label": [
+      114.17207493674479,
+      22.461554
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316539",
+    "name": "Tsuen Wan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      113.995632,
+      22.315835,
+      114.17315300000001,
+      22.417825
+    ],
+    "label": [
+      114.11067611946075,
+      22.3884765
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316543",
+    "name": "Tuen Mun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      113.896983,
+      22.350369,
+      114.03581700000001,
+      22.426785
+    ],
+    "label": [
+      113.97493150964576,
+      22.393256
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316515",
+    "name": "Wan Chai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.162485,
+      22.258232,
+      114.19500199999999,
+      22.279364
+    ],
+    "label": [
+      114.17910306033504,
+      22.2706485
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316529",
+    "name": "Wong Tai Sin District",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.18562,
+      22.333074,
+      114.23401799999999,
+      22.355703
+    ],
+    "label": [
+      114.20960569806107,
+      22.3412635
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316521",
+    "name": "Yau Tsim Mong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      114.159516,
+      22.288723,
+      114.177055,
+      22.323053
+    ],
+    "label": [
+      114.17156698548402,
+      22.3080305
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316545",
+    "name": "Yuen Long",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320473",
+    "countryId": "ne:adm0:1159320473",
+    "bounds": [
+      113.94101,
+      22.382234,
+      114.13959999999997,
+      22.522935
+    ],
+    "label": [
+      114.04860109505034,
+      22.4552655
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

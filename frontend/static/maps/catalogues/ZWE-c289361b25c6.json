@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159307833",
+    "name": "Bulawayo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      28.391115,
+      -20.249461,
+      28.701483999999994,
+      -20.029423
+    ],
+    "label": [
+      28.545409955858503,
+      -20.138666999999998
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307819",
+    "name": "Harare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      30.879025,
+      -18.054195,
+      31.222105,
+      -17.666105
+    ],
+    "label": [
+      31.06316427668638,
+      -17.860304499999998
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307827",
+    "name": "Manicaland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      31.198696,
+      -21.313685,
+      33.042768000000024,
+      -17.266115
+    ],
+    "label": [
+      32.04284561822866,
+      -19.2929295
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307817",
+    "name": "Mashonaland Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      30.044812,
+      -17.740881,
+      32.73095000000001,
+      -15.635995
+    ],
+    "label": [
+      31.597777386031474,
+      -16.689188
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307825",
+    "name": "Mashonaland East",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      30.363088,
+      -19.272363,
+      32.969089999999994,
+      -16.681616
+    ],
+    "label": [
+      31.627019133843703,
+      -17.9775845
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307837",
+    "name": "Mashonaland West",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      28.022993,
+      -18.861536,
+      30.982068000000027,
+      -15.614808
+    ],
+    "label": [
+      29.842848174457743,
+      -17.2365445
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307835",
+    "name": "Masvingo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      29.727984,
+      -22.39734,
+      32.40854300000001,
+      -19.155678
+    ],
+    "label": [
+      31.335095539072537,
+      -20.782788
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307821",
+    "name": "Matabeleland North",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      25.21937,
+      -20.337053,
+      29.22393199999999,
+      -16.865393
+    ],
+    "label": [
+      27.42922071913513,
+      -18.600310999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307831",
+    "name": "Matabeleland South",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      26.67717,
+      -22.344733,
+      31.09704800000003,
+      -19.487441
+    ],
+    "label": [
+      28.64145964262066,
+      -20.9186185
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307823",
+    "name": "Midlands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321441",
+    "countryId": "ne:adm0:1159321441",
+    "bounds": [
+      28.005195,
+      -21.042953,
+      30.859335999999985,
+      -17.130117
+    ],
+    "label": [
+      29.856977910631517,
+      -19.073952
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

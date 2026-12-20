@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315529",
+    "name": "Curaçao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321099",
+    "countryId": "ne:adm0:1159321099",
+    "bounds": [
+      -69.171742,
+      12.041327,
+      -68.739735,
+      12.391506
+    ],
+    "label": [
+      -69.03453309234179,
+      12.2120625
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

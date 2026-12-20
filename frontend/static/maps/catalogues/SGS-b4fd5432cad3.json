@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315467",
+    "name": "South Georgia and the South Sandwich Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320731",
+    "countryId": "ne:adm0:1159320731",
+    "bounds": [
+      -38.08702599999998,
+      -59.472752,
+      -26.239329000000055,
+      -53.972426
+    ],
+    "label": [
+      -36.49215382907623,
+      -54.429783
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

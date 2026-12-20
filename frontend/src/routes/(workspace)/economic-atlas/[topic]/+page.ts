@@ -2,7 +2,7 @@ import { error } from '@sveltejs/kit';
 import { economicAtlasNavigation } from '#lib/workspace/economic-atlas/atlasNavigation.ts';
 import type { EntryGenerator, PageLoad } from './$types';
 
-const topics = economicAtlasNavigation.filter((item) => item.id !== 'overview');
+const topics = economicAtlasNavigation.filter((item) => item.id !== 'overview' && item.id !== 'map');
 
 export const entries: EntryGenerator = () => topics.map((item) => ({ topic: item.id }));
 

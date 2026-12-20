@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ne:adm1:1159315791",
+    "name": "Al Sharqia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.272541,
+      30.190431,
+      32.289998000000026,
+      31.170356
+    ],
+    "label": [
+      31.7263418368985,
+      30.654511499999998
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310473",
+    "name": "Alexandria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      29.59807,
+      30.337089,
+      30.098480999999992,
+      31.333482
+    ],
+    "label": [
+      29.755361791892163,
+      30.8540085
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310485",
+    "name": "Aswan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.22505,
+      21.995351,
+      33.333707000000004,
+      25.269879
+    ],
+    "label": [
+      32.82168861969805,
+      23.641025
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310487",
+    "name": "Asyut",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      30.667203,
+      26.828776,
+      31.619032000000004,
+      27.634024
+    ],
+    "label": [
+      31.11334193502721,
+      27.234319999999997
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310469",
+    "name": "Beheira",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      29.62489,
+      29.898201,
+      30.879489999999976,
+      31.497992
+    ],
+    "label": [
+      30.40214832685574,
+      30.696447
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310481",
+    "name": "Beni Suef",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      29.749223,
+      28.715664,
+      31.258898999999985,
+      29.401229
+    ],
+    "label": [
+      30.93033309872211,
+      29.060745500000003
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310453",
+    "name": "Cairo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.221175,
+      29.759863,
+      31.936376999999993,
+      30.339027
+    ],
+    "label": [
+      31.572510196922387,
+      30.0428955
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310461",
+    "name": "Dakahlia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.213888,
+      30.570331,
+      32.25660199999999,
+      31.529664
+    ],
+    "label": [
+      31.497620967146375,
+      31.049681
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310465",
+    "name": "Damietta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.499246,
+      31.164791,
+      32.09376099999997,
+      31.53559
+    ],
+    "label": [
+      31.676069761991712,
+      31.348074
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310471",
+    "name": "Faiyum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      29.814852,
+      28.976242,
+      31.101854000000003,
+      29.737074
+    ],
+    "label": [
+      30.571735775384752,
+      29.331581999999997
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310447",
+    "name": "Gharbia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      30.751643,
+      30.565086,
+      31.305717000000016,
+      31.133087
+    ],
+    "label": [
+      31.017692446426743,
+      30.848776
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310477",
+    "name": "Giza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      27.324772,
+      27.667898,
+      31.93265600000001,
+      30.345822
+    ],
+    "label": [
+      29.41340067169774,
+      29.017066
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310449",
+    "name": "Ismailia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.763467,
+      30.203764,
+      32.79865000000001,
+      31.118773
+    ],
+    "label": [
+      32.358229544251074,
+      30.652083
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310483",
+    "name": "Kafr el-Sheikh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      30.355724,
+      30.982502,
+      31.34990700000003,
+      31.607896
+    ],
+    "label": [
+      30.901575726148906,
+      31.299614499999997
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317133",
+    "name": "Luxor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      32.624912,
+      25.683121,
+      32.669370000000015,
+      25.729935
+    ],
+    "label": [
+      32.64962558362003,
+      25.706014500000002
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310467",
+    "name": "Matrouh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      24.688343,
+      27.666503,
+      30.328619000000003,
+      31.65648
+    ],
+    "label": [
+      27.371916665185076,
+      29.6589145
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310479",
+    "name": "Minya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      28.653218,
+      27.608703,
+      30.960001999999974,
+      28.780957
+    ],
+    "label": [
+      30.102725837817623,
+      28.181097
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310451",
+    "name": "Monufia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      30.796084,
+      30.175445,
+      31.26215400000001,
+      30.71673
+    ],
+    "label": [
+      30.99253335936442,
+      30.4447315
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310489",
+    "name": "New Valley",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      24.981245,
+      21.994369,
+      32.93032099999999,
+      27.667898
+    ],
+    "label": [
+      28.929557250000002,
+      24.799391
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308413",
+    "name": "North Sinai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      32.59954,
+      29.489496,
+      34.886729,
+      31.314267
+    ],
+    "label": [
+      33.626505259333406,
+      30.4049155
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310463",
+    "name": "Port Said",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      32.25646,
+      30.973743,
+      32.60207200000002,
+      31.288804
+    ],
+    "label": [
+      32.390347282647056,
+      31.133822000000002
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310455",
+    "name": "Qalyubia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.056069,
+      30.114777,
+      31.593864999999994,
+      30.588392
+    ],
+    "label": [
+      31.213052915803395,
+      30.351649000000002
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310491",
+    "name": "Qena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.952345,
+      25.145701,
+      32.93114800000001,
+      26.262506
+    ],
+    "label": [
+      32.73655318276296,
+      25.706014500000002
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310441",
+    "name": "Red Sea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      30.815411,
+      21.995387,
+      36.899181,
+      29.298755
+    ],
+    "label": [
+      33.67390673504562,
+      25.677580499999998
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310495",
+    "name": "Sohag",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.299981,
+      26.131196,
+      32.30751700000002,
+      26.940113
+    ],
+    "label": [
+      31.758648184666463,
+      26.533032
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310497",
+    "name": "South Sinai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      32.651775,
+      27.728583,
+      34.88550900000001,
+      29.925202
+    ],
+    "label": [
+      33.90179283489044,
+      28.824530000000003
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310459",
+    "name": "Suez",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320575",
+    "countryId": "ne:adm0:1159320575",
+    "bounds": [
+      31.869146,
+      28.951334,
+      32.85482200000001,
+      30.265646
+    ],
+    "label": [
+      32.1332655914082,
+      29.6067975
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159310023",
+    "name": "Johor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      102.480598,
+      1.270453,
+      104.29468800000001,
+      2.891099
+    ],
+    "label": [
+      103.30668153353152,
+      2.0522525
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310065",
+    "name": "Kedah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      99.645228,
+      5.08093,
+      101.09427299999999,
+      6.526754
+    ],
+    "label": [
+      100.6705142159898,
+      5.7982645
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310069",
+    "name": "Kelantan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      101.343355,
+      4.555588,
+      102.66632300000003,
+      6.257514
+    ],
+    "label": [
+      102.07701328132504,
+      5.4088565
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315885",
+    "name": "Kuala Lumpur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      101.621735,
+      3.026921,
+      101.76312200000001,
+      3.232206
+    ],
+    "label": [
+      101.68780859085854,
+      3.1289565
+    ],
+    "classification": "Federal Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315889",
+    "name": "Labuan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      115.15919,
+      5.252183,
+      115.25977599999999,
+      5.387397
+    ],
+    "label": [
+      115.22013850950422,
+      5.3300845
+    ],
+    "classification": "Federal Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310071",
+    "name": "Melaka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      101.987071,
+      2.092977,
+      102.59935000000002,
+      2.492277
+    ],
+    "label": [
+      102.30109775755582,
+      2.297961
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310073",
+    "name": "Negeri Sembilan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      101.721201,
+      2.391328,
+      102.70456300000001,
+      3.283417
+    ],
+    "label": [
+      102.23233848519723,
+      2.8237555
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310075",
+    "name": "Pahang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      101.341959,
+      2.445949,
+      103.64031,
+      4.781466
+    ],
+    "label": [
+      102.59555985877952,
+      3.618411
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310059",
+    "name": "Penang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      100.178966,
+      5.12005,
+      100.55911299999997,
+      5.568983
+    ],
+    "label": [
+      100.25763792735806,
+      5.367906
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308887",
+    "name": "Perak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      100.364513,
+      3.668252,
+      101.75330400000001,
+      5.911346
+    ],
+    "label": [
+      101.01825180658841,
+      4.791182
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310067",
+    "name": "Perlis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      100.127289,
+      6.260528,
+      100.377659,
+      6.707964
+    ],
+    "label": [
+      100.25952456973576,
+      6.489863
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315887",
+    "name": "Putrajaya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      101.666901,
+      2.874243,
+      101.731134,
+      2.981214
+    ],
+    "label": [
+      101.70156213665277,
+      2.9238524999999997
+    ],
+    "classification": "Federal Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310033",
+    "name": "Sabah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      115.35963,
+      4.14595,
+      119.27808699999997,
+      7.35578
+    ],
+    "label": [
+      117.21633348055784,
+      5.585415
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310021",
+    "name": "Sarawak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      109.528436,
+      0.85137,
+      115.67540000000002,
+      4.962329
+    ],
+    "label": [
+      113.59621277275119,
+      2.9024855
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310027",
+    "name": "Selangor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      100.812266,
+      2.59585,
+      101.96450500000003,
+      3.861677
+    ],
+    "label": [
+      101.48505027581966,
+      3.2297255
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310077",
+    "name": "Terengganu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321083",
+    "countryId": "ne:adm0:1159321083",
+    "bounds": [
+      102.386288,
+      3.875319,
+      103.49642999999998,
+      5.854763
+    ],
+    "label": [
+      103.00266391808881,
+      4.8800525
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ne:adm1:1159315967",
+    "name": "Saint Croix",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321371",
+    "countryId": "ne:adm0:1159321371",
+    "bounds": [
+      -64.895172,
+      17.682766,
+      -64.55939699999999,
+      17.792629
+    ],
+    "label": [
+      -64.75742175972388,
+      17.7329775
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315963",
+    "name": "Saint John",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321371",
+    "countryId": "ne:adm0:1159321371",
+    "bounds": [
+      -64.80128500000001,
+      18.30331,
+      -64.66039,
+      18.37359
+    ],
+    "label": [
+      -64.7505183294862,
+      18.338434
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315559",
+    "name": "Saint Thomas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321371",
+    "countryId": "ne:adm0:1159321371",
+    "bounds": [
+      -65.041493,
+      18.304441,
+      -64.84008000000006,
+      18.386599
+    ],
+    "label": [
+      -64.92603256584316,
+      18.3440765
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

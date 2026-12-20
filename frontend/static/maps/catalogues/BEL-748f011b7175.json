@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159315391",
+    "name": "Antwerp",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      4.181998,
+      50.992107,
+      5.260433999999975,
+      51.496238
+    ],
+    "label": [
+      4.7616553250723594,
+      51.23279
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315379",
+    "name": "Brussels Capital",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      4.24557,
+      50.764639,
+      4.479745999999977,
+      50.914811
+    ],
+    "label": [
+      4.374514950618801,
+      50.846418
+    ],
+    "classification": "Capital Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315385",
+    "name": "East Flanders",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      3.330681,
+      50.721851,
+      4.333049000000017,
+      51.368001
+    ],
+    "label": [
+      3.815611444230545,
+      51.046962
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315383",
+    "name": "Flemish Brabant",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      3.887969,
+      50.688726,
+      5.1862259999999765,
+      51.051871
+    ],
+    "label": [
+      4.786872894359291,
+      50.872469499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308705",
+    "name": "Hainaut",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      2.842193,
+      49.933572,
+      4.615976999999987,
+      50.811613
+    ],
+    "label": [
+      4.1183720849263175,
+      50.354239500000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308707",
+    "name": "Limburg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      4.980916,
+      50.697253,
+      5.910158000000024,
+      51.288085
+    ],
+    "label": [
+      5.429210750608361,
+      50.9934515
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315375",
+    "name": "Liège",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      4.979107,
+      50.120456,
+      6.3745250000000055,
+      50.807641
+    ],
+    "label": [
+      5.772588601894027,
+      50.4608485
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315373",
+    "name": "Luxembourg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      4.968371,
+      49.495223,
+      6.033822999999984,
+      50.430772
+    ],
+    "label": [
+      5.448657221987771,
+      49.9626875
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315369",
+    "name": "Namur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      4.285971,
+      49.784146,
+      5.401200000000017,
+      50.647968
+    ],
+    "label": [
+      4.808922118160675,
+      50.213046500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315377",
+    "name": "Walloon Brabant",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      4.090221,
+      50.527175,
+      5.019102999999973,
+      50.808667
+    ],
+    "label": [
+      4.5459820552978965,
+      50.678379500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315387",
+    "name": "West Flanders",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320389",
+    "countryId": "ne:adm0:1159320389",
+    "bounds": [
+      2.5218,
+      50.700091,
+      3.5225040000000263,
+      51.375223
+    ],
+    "label": [
+      2.987897922620366,
+      51.029973999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

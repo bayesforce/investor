@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ne:adm1:1159310411",
+    "name": "Changhua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.243934,
+      23.772477,
+      120.68413800000002,
+      24.207085
+    ],
+    "label": [
+      120.48659841768173,
+      23.985100000000003
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308289",
+    "name": "Chiayi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.007656,
+      23.225198,
+      120.96215699999999,
+      23.640056
+    ],
+    "label": [
+      120.50841525012731,
+      23.4326035
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310413",
+    "name": "Chiayi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.373562,
+      23.445339,
+      120.50895500000001,
+      23.517273
+    ],
+    "label": [
+      120.43883708100168,
+      23.481823
+    ],
+    "classification": "Provincial City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310395",
+    "name": "Hsinchu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.914643,
+      24.433315,
+      121.412259,
+      24.951768
+    ],
+    "label": [
+      121.13437646055652,
+      24.6855735
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310393",
+    "name": "Hsinchu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.872709,
+      24.710378,
+      121.04592500000001,
+      24.85342
+    ],
+    "label": [
+      120.96601173173993,
+      24.782312
+    ],
+    "classification": "Provincial City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310415",
+    "name": "Hualien",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.988719,
+      23.106342,
+      121.772716,
+      24.37275
+    ],
+    "label": [
+      121.39359918894803,
+      23.7337715
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310389",
+    "name": "Kaohsiung",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.167491,
+      22.482887,
+      121.04959400000001,
+      23.475389
+    ],
+    "label": [
+      120.65137363756463,
+      22.987796
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310399",
+    "name": "Keelung",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      121.633124,
+      25.057644,
+      121.77482100000003,
+      25.169472
+    ],
+    "label": [
+      121.70492322970856,
+      25.1124725
+    ],
+    "classification": "Provincial City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315205",
+    "name": "Kinmen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      118.279552,
+      24.390544,
+      118.467355,
+      24.527968
+    ],
+    "label": [
+      118.37754509785177,
+      24.458731
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310401",
+    "name": "Miaoli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.621331,
+      24.292006,
+      121.26255199999997,
+      24.747757
+    ],
+    "label": [
+      120.86595840533306,
+      24.5188395
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310417",
+    "name": "Nantou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.62657,
+      23.436683,
+      121.349627,
+      24.243482
+    ],
+    "label": [
+      120.93950690091127,
+      23.8368395
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310407",
+    "name": "New Taipei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      121.287414,
+      24.681078,
+      122.005382,
+      25.287421
+    ],
+    "label": [
+      121.76682009641235,
+      24.9817055
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308287",
+    "name": "Penghu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      119.442393,
+      23.516588,
+      119.67066499999999,
+      23.679185
+    ],
+    "label": [
+      119.60164724145518,
+      23.563015
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310391",
+    "name": "Pingtung",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.411864,
+      21.904608,
+      120.91058400000003,
+      22.887647
+    ],
+    "label": [
+      120.653342173643,
+      22.3900645
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310419",
+    "name": "Taichung City",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.475421,
+      24.010757,
+      121.45670000000001,
+      24.455982
+    ],
+    "label": [
+      120.86267736826716,
+      24.233065
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308285",
+    "name": "Tainan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.052419,
+      22.896122,
+      120.65344199999998,
+      23.41392
+    ],
+    "label": [
+      120.33529305373632,
+      23.158834499999998
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310405",
+    "name": "Taipei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      121.462178,
+      24.970621,
+      121.65524099999999,
+      25.205852
+    ],
+    "label": [
+      121.55820371341875,
+      25.093197500000002
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310351",
+    "name": "Taitung",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.749147,
+      22.007758,
+      121.58887800000002,
+      23.438725
+    ],
+    "label": [
+      121.02679772631194,
+      22.839154999999998
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310409",
+    "name": "Taoyuan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.97169,
+      24.59545,
+      121.48331400000001,
+      25.123679
+    ],
+    "label": [
+      121.25466329081706,
+      24.8630565
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310397",
+    "name": "Yilan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      121.316451,
+      24.325804,
+      121.97233299999999,
+      24.997441
+    ],
+    "label": [
+      121.63435522402044,
+      24.654487
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310423",
+    "name": "Yunlin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321335",
+    "countryId": "ne:adm0:1159321335",
+    "bounds": [
+      120.124262,
+      23.508178,
+      120.74067200000002,
+      23.838454
+    ],
+    "label": [
+      120.40114549513393,
+      23.676907999999997
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

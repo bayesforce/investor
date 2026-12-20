@@ -1,0 +1,522 @@
+[
+  {
+    "id": "ne:adm1:1159316605",
+    "name": "Anse Boileau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.478001,
+      -4.739089,
+      55.507947,
+      -4.677836
+    ],
+    "label": [
+      55.49229542062378,
+      -4.709683
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316607",
+    "name": "Anse Etoile",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.439426,
+      -4.604518,
+      55.467220999999995,
+      -4.571384
+    ],
+    "label": [
+      55.45097889824217,
+      -4.591823
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316611",
+    "name": "Anse Royale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.504402,
+      -4.771348,
+      55.52808700000003,
+      -4.719832
+    ],
+    "label": [
+      55.51120522479102,
+      -4.746829
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316603",
+    "name": "Anse-aux-Pins",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.503963,
+      -4.689128,
+      55.52855499999998,
+      -4.677352
+    ],
+    "label": [
+      55.521225483715725,
+      -4.6850185
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316609",
+    "name": "Au Cap",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.500189,
+      -4.736832,
+      55.52808700000003,
+      -4.679588
+    ],
+    "label": [
+      55.51424766141449,
+      -4.710853500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316615",
+    "name": "Baie Lazare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.46349,
+      -4.777495,
+      55.51011,
+      -4.736364
+    ],
+    "label": [
+      55.48534983966732,
+      -4.7510414999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316617",
+    "name": "Baie Sainte Anne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.68282,
+      -4.350286,
+      55.787037999999995,
+      -4.276841
+    ],
+    "label": [
+      55.73940858276856,
+      -4.3197905
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316619",
+    "name": "Beau Vallon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.414422,
+      -4.623835,
+      55.440743999999995,
+      -4.586923
+    ],
+    "label": [
+      55.429411554543165,
+      -4.606494
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316621",
+    "name": "Bel Air",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.435036,
+      -4.65764,
+      55.464451,
+      -4.618115
+    ],
+    "label": [
+      55.451870418165754,
+      -4.641616
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316623",
+    "name": "Bel Ombre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.380478,
+      -4.641397,
+      55.431524000000024,
+      -4.612774
+    ],
+    "label": [
+      55.40470930305541,
+      -4.6255109999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316625",
+    "name": "Cascade",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.482724,
+      -4.680909,
+      55.513645999999994,
+      -4.651428
+    ],
+    "label": [
+      55.49751635861902,
+      -4.664213999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315499",
+    "name": "Coralline Seychelles",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      46.207367,
+      -9.755548,
+      56.28744599999999,
+      -5.42018
+    ],
+    "label": [
+      46.34959842552,
+      -9.3416075
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316627",
+    "name": "Glacis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.432687,
+      -4.586957,
+      55.46386000000001,
+      -4.560511
+    ],
+    "label": [
+      55.44831259183371,
+      -4.5728045
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316629",
+    "name": "Grand'Anse Praslin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.446451,
+      -4.706406,
+      55.495183,
+      -4.65764
+    ],
+    "label": [
+      55.473080090848974,
+      -4.6831125
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316633",
+    "name": "Grand'Anse Praslin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.643668,
+      -4.358425,
+      55.767994999999985,
+      -4.209909
+    ],
+    "label": [
+      55.71782897517557,
+      -4.327078500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316635",
+    "name": "La Digue",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.221446,
+      -4.592755,
+      55.95014400000002,
+      -3.791111
+    ],
+    "label": [
+      55.244222895083325,
+      -4.4718155
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316637",
+    "name": "La Rivière Anglaise",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.440744,
+      -4.620762,
+      55.45993699999997,
+      -4.597494
+    ],
+    "label": [
+      55.45263081986813,
+      -4.609669500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316655",
+    "name": "Les Mamelles",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.47411,
+      -4.665148,
+      55.48947499999997,
+      -4.647543
+    ],
+    "label": [
+      55.48092600789022,
+      -4.6567625
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316639",
+    "name": "Mont Buxton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.435914,
+      -4.620762,
+      55.448646,
+      -4.604518
+    ],
+    "label": [
+      55.44167938779669,
+      -4.610665
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316641",
+    "name": "Mont Fleuri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.455231,
+      -4.647104,
+      55.514426000000014,
+      -4.598366
+    ],
+    "label": [
+      55.50451782941102,
+      -4.605586499999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316643",
+    "name": "Plaisance",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.459183,
+      -4.672128,
+      55.47981699999997,
+      -4.634917
+    ],
+    "label": [
+      55.468018375,
+      -4.6539085
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316645",
+    "name": "Pointe La Rue",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.506301,
+      -4.680193,
+      55.52855499999998,
+      -4.666175
+    ],
+    "label": [
+      55.515207586915295,
+      -4.6726875
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316647",
+    "name": "Port Glaud",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.360512,
+      -4.680292,
+      55.459182999999996,
+      -4.623835
+    ],
+    "label": [
+      55.423290895251995,
+      -4.651778500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316657",
+    "name": "Roche Caiman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.474988,
+      -4.658519,
+      55.49202500000001,
+      -4.639938
+    ],
+    "label": [
+      55.48340518384789,
+      -4.6494855
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316651",
+    "name": "Saint Louis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.431524,
+      -4.630421,
+      55.447329000000025,
+      -4.615055
+    ],
+    "label": [
+      55.439063348964694,
+      -4.622298499999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316653",
+    "name": "Takamaka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321291",
+    "countryId": "ne:adm0:1159321291",
+    "bounds": [
+      55.49321,
+      -4.803769,
+      55.537915999999996,
+      -4.770066
+    ],
+    "label": [
+      55.51497813433379,
+      -4.7867565
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

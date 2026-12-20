@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "ne:adm1:1159315233",
+    "name": "Alabama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -88.486151,
+      30.223619,
+      -84.89794299999994,
+      35.009745
+    ],
+    "label": [
+      -86.73496788886533,
+      32.621928
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308731",
+    "name": "Alaska",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      172.476085,
+      51.215399,
+      230.01075300000002,
+      71.412502
+    ],
+    "label": [
+      -152.00629153252322,
+      63.086493000000004
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315341",
+    "name": "Arizona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -114.82210800000001,
+      31.327185,
+      -109.04662499999995,
+      37.003129
+    ],
+    "label": [
+      -111.68255964944296,
+      34.149699
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315355",
+    "name": "Arkansas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -94.61832900000002,
+      33.010942,
+      -89.667304,
+      36.499833
+    ],
+    "label": [
+      -92.45873714930484,
+      34.7527265
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308415",
+    "name": "California",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -124.409202,
+      32.531669,
+      -114.11906099999993,
+      41.99954
+    ],
+    "label": [
+      -119.98367889068385,
+      37.2605775
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315343",
+    "name": "Colorado",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -109.046625,
+      36.999809,
+      -102.03956900000009,
+      40.999833
+    ],
+    "label": [
+      -105.54701532534071,
+      39.031156499999994
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315301",
+    "name": "Connecticut",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -73.72296799999998,
+      41.001065,
+      -71.79574599999995,
+      42.054545
+    ],
+    "label": [
+      -72.66025294442952,
+      41.532109
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315325",
+    "name": "Delaware",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -75.78864399999998,
+      38.453276,
+      -75.04397499999999,
+      39.838627
+    ],
+    "label": [
+      -75.5766899295221,
+      39.143699
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315207",
+    "name": "Florida",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -87.62692300000003,
+      24.542548,
+      -80.03237899999999,
+      31.000102
+    ],
+    "label": [
+      -81.68062824648374,
+      28.059882
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311857",
+    "name": "Georgia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -85.605682,
+      30.362699,
+      -80.83568300000002,
+      35.000444
+    ],
+    "label": [
+      -83.25030636883639,
+      32.681474
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308409",
+    "name": "Hawaii",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -178.304366,
+      18.906117,
+      -154.81406400000006,
+      28.401679
+    ],
+    "label": [
+      -155.4532937734864,
+      19.5936865
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315339",
+    "name": "Idaho",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -117.21535,
+      41.99954,
+      -111.05023800000004,
+      48.992515
+    ],
+    "label": [
+      -115.44289459004327,
+      45.495512000000005
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315309",
+    "name": "Illinois",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -91.51893899999999,
+      36.978324,
+      -87.01881799999995,
+      42.511772
+    ],
+    "label": [
+      -89.45592364534546,
+      39.7525675
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315311",
+    "name": "Indiana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -88.11185899999998,
+      37.781938,
+      -84.783954,
+      41.759721
+    ],
+    "label": [
+      -86.17341001548519,
+      39.7888345
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315357",
+    "name": "Iowa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -96.63795800000003,
+      40.379521,
+      -90.14027699999997,
+      43.500956
+    ],
+    "label": [
+      -93.15651457163986,
+      41.9398355
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315359",
+    "name": "Kansas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -102.051263,
+      36.999809,
+      -94.61046799999991,
+      40.000102
+    ],
+    "label": [
+      -98.3316560324557,
+      38.5160565
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315313",
+    "name": "Kentucky",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -89.57794799999999,
+      36.498637,
+      -81.96522800000002,
+      39.14622
+    ],
+    "label": [
+      -84.73596304764541,
+      37.8195475
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315221",
+    "name": "Louisiana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -94.04323099999999,
+      28.928371,
+      -88.81094300000001,
+      33.014335
+    ],
+    "label": [
+      -91.64761794451327,
+      30.9746375
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308501",
+    "name": "Maine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -71.08495199999999,
+      43.083808,
+      -66.97732500000006,
+      47.459688
+    ],
+    "label": [
+      -69.17215757630376,
+      45.2702355
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315329",
+    "name": "Maryland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -79.487933,
+      37.931138,
+      -75.04397499999999,
+      39.721757
+    ],
+    "label": [
+      -76.73971327901748,
+      38.8323805
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312157",
+    "name": "Massachusetts",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -73.50724500000001,
+      41.239257,
+      -69.92467199999999,
+      42.886796
+    ],
+    "label": [
+      -72.0904501937957,
+      42.190253
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314665",
+    "name": "Michigan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -90.41254300000003,
+      41.696806,
+      -82.14544599999999,
+      48.305115
+    ],
+    "label": [
+      -84.51704106663782,
+      45.0155395
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315297",
+    "name": "Minnesota",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -97.229218,
+      43.500126,
+      -89.49896200000006,
+      49.369494
+    ],
+    "label": [
+      -94.50201042983869,
+      46.439164500000004
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315231",
+    "name": "Mississippi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -91.65734299999997,
+      30.181545,
+      -88.08815300000003,
+      35.000077
+    ],
+    "label": [
+      -89.7645584627308,
+      32.5912635
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315361",
+    "name": "Missouri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -95.77304100000003,
+      35.986186,
+      -89.11888999999996,
+      40.618803
+    ],
+    "label": [
+      -92.4989176410883,
+      38.319047
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315333",
+    "name": "Montana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -116.048944,
+      44.376615,
+      -104.03859299999999,
+      48.992618
+    ],
+    "label": [
+      -109.34276750000001,
+      46.687272
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315363",
+    "name": "Nebraska",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -104.053729,
+      40.000102,
+      -95.31725500000002,
+      43.00037
+    ],
+    "label": [
+      -100.02853578144314,
+      41.500919499999995
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315345",
+    "name": "Nevada",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -120.00075099999998,
+      35.003569,
+      -114.04020399999996,
+      42.000077
+    ],
+    "label": [
+      -116.63320277546507,
+      38.4586345
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315303",
+    "name": "New Hampshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -72.556171,
+      42.700859,
+      -70.70421300000004,
+      45.304293
+    ],
+    "label": [
+      -71.55265073431782,
+      44.008842
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315267",
+    "name": "New Jersey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -75.55821700000001,
+      38.924384,
+      -73.90713499999998,
+      41.356254
+    ],
+    "label": [
+      -74.38899883628636,
+      40.135366000000005
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315347",
+    "name": "New Mexico",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -109.04743000000002,
+      31.327391,
+      -103.00023799999991,
+      36.999809
+    ],
+    "label": [
+      -106.05063406592862,
+      34.126579
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312155",
+    "name": "New York",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -79.76300700000002,
+      40.499435,
+      -71.85741100000001,
+      45.010122
+    ],
+    "label": [
+      -76.08863796565693,
+      42.916505
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314887",
+    "name": "North Carolina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -84.32462800000002,
+      33.847968,
+      -75.45181199999996,
+      36.60955
+    ],
+    "label": [
+      -80.42472988811932,
+      35.2363955
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315337",
+    "name": "North Dakota",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -104.047574,
+      45.941752,
+      -96.55634200000003,
+      48.99267
+    ],
+    "label": [
+      -100.45516748597068,
+      47.45260450000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315315",
+    "name": "Ohio",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -84.82352900000001,
+      38.405522,
+      -80.52023300000002,
+      42.323782
+    ],
+    "label": [
+      -82.70918693114766,
+      40.369327999999996
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315365",
+    "name": "Oklahoma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -103.00080000000003,
+      33.647416,
+      -94.43908099999999,
+      36.999809
+    ],
+    "label": [
+      -97.22029007782379,
+      35.350065
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309549",
+    "name": "Oregon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -124.56676199999998,
+      41.99954,
+      -116.45499900000004,
+      46.255944
+    ],
+    "label": [
+      -120.52002627632432,
+      44.118607499999996
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315331",
+    "name": "Pennsylvania",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -80.52023300000002,
+      39.721049,
+      -74.69855400000006,
+      42.537705
+    ],
+    "label": [
+      -77.71864614250418,
+      41.14929600000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312213",
+    "name": "Rhode Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -71.87791400000003,
+      41.145779,
+      -71.12189699999999,
+      42.01641
+    ],
+    "label": [
+      -71.60652538209376,
+      41.656256
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315307",
+    "name": "South Carolina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -83.35548699999998,
+      32.032475,
+      -78.57315799999998,
+      35.218315
+    ],
+    "label": [
+      -80.56808066115875,
+      33.625553499999995
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315367",
+    "name": "South Dakota",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -104.056659,
+      42.518339,
+      -96.45355800000002,
+      45.942021
+    ],
+    "label": [
+      -100.25432688535,
+      44.2046915
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315319",
+    "name": "Tennessee",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -90.31266499999998,
+      34.983647,
+      -81.65885600000007,
+      36.689701
+    ],
+    "label": [
+      -86.33024197589273,
+      35.8381755
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315211",
+    "name": "Texas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -106.66217699999999,
+      25.843902,
+      -93.51476400000007,
+      36.500199
+    ],
+    "label": [
+      -99.6355402436831,
+      31.1569055
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315349",
+    "name": "Utah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -114.04254800000001,
+      36.999809,
+      -109.046332,
+      42.000077
+    ],
+    "label": [
+      -111.54391486018203,
+      39.500699999999995
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315305",
+    "name": "Vermont",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -73.43854399999998,
+      42.729277,
+      -71.50570700000003,
+      45.013731
+    ],
+    "label": [
+      -72.78154848918842,
+      43.871452000000005
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315259",
+    "name": "Virginia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -83.66747399999997,
+      36.539775,
+      -75.243336,
+      39.450834
+    ],
+    "label": [
+      -78.46738681273177,
+      37.993254
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309547",
+    "name": "Washington",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -124.73460699999998,
+      45.566313,
+      -116.878827,
+      48.992515
+    ],
+    "label": [
+      -119.72208710255691,
+      47.279608499999995
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315327",
+    "name": "Washington",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -77.11978099999999,
+      38.802768,
+      -76.90931499999999,
+      38.996136
+    ],
+    "label": [
+      -76.99160113973748,
+      38.900503
+    ],
+    "classification": "Federal District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315323",
+    "name": "West Virginia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -82.63737200000003,
+      37.204765,
+      -77.73468600000001,
+      40.646781
+    ],
+    "label": [
+      -80.29551407322546,
+      38.9261515
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315321",
+    "name": "Wisconsin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -92.901727,
+      42.491777,
+      -86.25062300000008,
+      47.308061
+    ],
+    "label": [
+      -89.72208245421137,
+      44.8982095
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315351",
+    "name": "Wyoming",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321369",
+    "countryId": "ne:adm0:1159321369",
+    "bounds": [
+      -111.05138599999998,
+      40.999833,
+      -104.05236200000002,
+      45.000102
+    ],
+    "label": [
+      -107.5518658944033,
+      42.9684855
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

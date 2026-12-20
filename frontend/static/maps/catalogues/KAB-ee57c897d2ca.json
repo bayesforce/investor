@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159308537",
+    "name": "Baikonur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320965",
+    "countryId": "ne:adm0:1159320965",
+    "bounds": [
+      62.800642,
+      45.565824,
+      63.96713399999999,
+      46.390839
+    ],
+    "label": [
+      63.383875,
+      45.957248
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

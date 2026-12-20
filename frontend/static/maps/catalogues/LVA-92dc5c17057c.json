@@ -1,0 +1,2382 @@
+[
+  {
+    "id": "ne:adm1:1159317743",
+    "name": "Aglona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.888468,
+      55.982261,
+      27.33900299999999,
+      56.210781
+    ],
+    "label": [
+      27.07952980165458,
+      56.0889595
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317601",
+    "name": "Aizkraukle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.138601,
+      56.585639,
+      25.29337399999997,
+      56.708218
+    ],
+    "label": [
+      25.236922,
+      56.650431499999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317577",
+    "name": "Aizpute",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.315891,
+      56.549952,
+      21.82438400000001,
+      56.867589
+    ],
+    "label": [
+      21.564900333333334,
+      56.708903
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317611",
+    "name": "Aknīste",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.649679,
+      56.04013,
+      26.02552300000002,
+      56.235249
+    ],
+    "label": [
+      25.821056499999997,
+      56.1364195
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317655",
+    "name": "Aloja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.574097,
+      57.612039,
+      25.098705999999993,
+      57.992198
+    ],
+    "label": [
+      24.79147350388544,
+      57.804844
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317569",
+    "name": "Alsunga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.391491,
+      56.903814,
+      21.706058999999982,
+      57.085611
+    ],
+    "label": [
+      21.584418526572914,
+      56.9919555
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311065",
+    "name": "Alūksne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.594222,
+      57.226378,
+      27.694409000000007,
+      57.627181
+    ],
+    "label": [
+      27.11057165389865,
+      57.427184999999994
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317625",
+    "name": "Auce",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.701436,
+      56.304161,
+      23.172570000000007,
+      56.601152
+    ],
+    "label": [
+      22.9363406660008,
+      56.452484999999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317633",
+    "name": "Babīte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.492034,
+      56.800048,
+      24.00099499999999,
+      56.991384
+    ],
+    "label": [
+      23.679495049256147,
+      56.896274500000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311097",
+    "name": "Baldone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.188165,
+      56.659591,
+      24.525459000000012,
+      56.788875
+    ],
+    "label": [
+      24.35720763309736,
+      56.7283795
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317733",
+    "name": "Baltinava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      27.416617,
+      56.836609,
+      27.74577899999997,
+      57.031455
+    ],
+    "label": [
+      27.602865291565656,
+      56.925002000000006
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311055",
+    "name": "Balvi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.928465,
+      56.782684,
+      27.664963,
+      57.284772
+    ],
+    "label": [
+      27.474644617839346,
+      57.032087000000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311073",
+    "name": "Bauska",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.981306,
+      56.257446,
+      24.572771999999986,
+      56.53679
+    ],
+    "label": [
+      24.31599399245235,
+      56.3919755
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317571",
+    "name": "Brocēni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.442234,
+      56.562026,
+      22.859256000000016,
+      56.851517
+    ],
+    "label": [
+      22.6574429252708,
+      56.703154
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317645",
+    "name": "Carnikava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.113026,
+      57.052824,
+      24.348807000000022,
+      57.199755
+    ],
+    "label": [
+      24.27367548346592,
+      57.125963
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317737",
+    "name": "Cibla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      27.56114,
+      56.481892,
+      28.132214999999974,
+      56.743358
+    ],
+    "label": [
+      27.78415630073097,
+      56.611635500000006
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311075",
+    "name": "Cēsis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.231478,
+      57.14741,
+      25.57592699999998,
+      57.330595
+    ],
+    "label": [
+      25.40943616003532,
+      57.240567999999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317741",
+    "name": "Dagda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      27.24063,
+      55.975416,
+      28.077541999999994,
+      56.261114
+    ],
+    "label": [
+      27.64195859338508,
+      56.121333
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311077",
+    "name": "Daugavpils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.226905,
+      55.666991,
+      26.981537000000003,
+      56.196906
+    ],
+    "label": [
+      26.780341758182132,
+      55.929894000000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315935",
+    "name": "Daugavpils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.437918,
+      55.826556,
+      26.631928000000016,
+      55.96213
+    ],
+    "label": [
+      26.554712319448246,
+      55.895148
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311079",
+    "name": "Dobele",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.776677,
+      56.433095,
+      23.525261999999998,
+      56.815912
+    ],
+    "label": [
+      23.13972429444422,
+      56.6264925
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317561",
+    "name": "Dundaga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.07796,
+      57.397946,
+      22.625135,
+      57.759711
+    ],
+    "label": [
+      22.425750603560665,
+      57.583248
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311049",
+    "name": "Durbe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.254063,
+      56.503048,
+      21.61863599999998,
+      56.756757
+    ],
+    "label": [
+      21.443075421202515,
+      56.6288365
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317637",
+    "name": "Engure",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.100524,
+      56.910448,
+      23.578602999999987,
+      57.318607
+    ],
+    "label": [
+      23.206442984147635,
+      57.118824000000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317649",
+    "name": "Garkalne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.162383,
+      56.944417,
+      24.565530000000024,
+      57.10595
+    ],
+    "label": [
+      24.37303200816183,
+      57.024854000000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317581",
+    "name": "Grobiņa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.020643,
+      56.326092,
+      21.437415999999985,
+      56.682137
+    ],
+    "label": [
+      21.204610789473683,
+      56.507351
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311081",
+    "name": "Gulbene",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.004129,
+      56.948411,
+      27.156565,
+      57.40647
+    ],
+    "label": [
+      26.61494667579104,
+      57.185824999999994
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317615",
+    "name": "Iecava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.006731,
+      56.501033,
+      24.387767999999994,
+      56.703671
+    ],
+    "label": [
+      24.173271432775373,
+      56.5975795
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317673",
+    "name": "Ikskile",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.435646,
+      56.812201,
+      24.73639700000001,
+      56.900067
+    ],
+    "label": [
+      24.58467905439008,
+      56.8554005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317745",
+    "name": "Ilūkste",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.795496,
+      55.796931,
+      26.392967,
+      56.167063
+    ],
+    "label": [
+      26.138791710873694,
+      55.984932
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317663",
+    "name": "Inčukalns",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.508735,
+      57.059236,
+      24.77991700000001,
+      57.14767
+    ],
+    "label": [
+      24.63113295151951,
+      57.102473
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317607",
+    "name": "Jaunjelgava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.949987,
+      56.402702,
+      25.607201999999972,
+      56.630723
+    ],
+    "label": [
+      25.28565007876243,
+      56.5251805
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317643",
+    "name": "Jaunpils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.787684,
+      56.690649,
+      23.123323000000028,
+      56.858601
+    ],
+    "label": [
+      22.933206343812742,
+      56.7828935
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311083",
+    "name": "Jelgava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.37804,
+      56.325969,
+      23.99231400000002,
+      56.894615
+    ],
+    "label": [
+      23.541542307414975,
+      56.6118795
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315931",
+    "name": "Jelgava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.617951,
+      56.591887,
+      23.807817999999997,
+      56.690499
+    ],
+    "label": [
+      23.715590394819387,
+      56.641784
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311085",
+    "name": "Jēkabpils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.680488,
+      56.066346,
+      26.345348,
+      56.495307
+    ],
+    "label": [
+      25.940543345978895,
+      56.279614
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317593",
+    "name": "Jēkabpils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.820737,
+      56.475676,
+      25.925366999999994,
+      56.535783
+    ],
+    "label": [
+      25.862090627725472,
+      56.504414
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317635",
+    "name": "Jūrmala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.473431,
+      56.922963,
+      23.95445000000001,
+      57.006334
+    ],
+    "label": [
+      23.712222622087246,
+      56.964783499999996
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317641",
+    "name": "Kandava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.44538,
+      56.802011,
+      22.955709000000013,
+      57.144574
+    ],
+    "label": [
+      22.64440234580639,
+      56.962296
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317599",
+    "name": "Koknese",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.257094,
+      56.591109,
+      25.69220999999999,
+      56.813096
+    ],
+    "label": [
+      25.429106386873052,
+      56.7042505
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317661",
+    "name": "Krimulda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.615817,
+      57.125419,
+      24.942125999999973,
+      57.410509
+    ],
+    "label": [
+      24.81539585244152,
+      57.272887
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317591",
+    "name": "Krustpils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.748057,
+      56.406428,
+      26.627760000000023,
+      56.665637
+    ],
+    "label": [
+      26.202082154124028,
+      56.5397575
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311057",
+    "name": "Krāslava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.932651,
+      55.787216,
+      27.760064,
+      56.080634
+    ],
+    "label": [
+      27.311497278532133,
+      55.936922
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311047",
+    "name": "Kuldīga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.436449,
+      56.687858,
+      22.508218,
+      57.177854
+    ],
+    "label": [
+      22.03023278079972,
+      56.932308
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317735",
+    "name": "Kārsava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      27.339861,
+      56.619438,
+      27.91889500000002,
+      56.871258
+    ],
+    "label": [
+      27.66835736761127,
+      56.7513945
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317679",
+    "name": "Lielvārde",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.799755,
+      56.620388,
+      25.097465999999997,
+      56.809603
+    ],
+    "label": [
+      24.922906473369185,
+      56.714144000000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315925",
+    "name": "Liepāja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      20.992198,
+      56.445868,
+      21.10322000000002,
+      56.615046
+    ],
+    "label": [
+      21.03952810015023,
+      56.565798
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311089",
+    "name": "Limbaži",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.394893,
+      57.223071,
+      25.08780200000001,
+      57.770695
+    ],
+    "label": [
+      24.801719021580425,
+      57.495031
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311059",
+    "name": "Ludza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      27.486002,
+      56.181946,
+      28.16787199999999,
+      56.575927
+    ],
+    "label": [
+      27.82153224286007,
+      56.38115
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317749",
+    "name": "Līvāni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.088516,
+      56.183341,
+      26.60120999999998,
+      56.517894
+    ],
+    "label": [
+      26.320893572461166,
+      56.350641499999995
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311091",
+    "name": "Madona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.748152,
+      56.586701,
+      26.95332400000001,
+      57.100391
+    ],
+    "label": [
+      26.12464591088625,
+      56.843464499999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317677",
+    "name": "Mālpils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.807406,
+      56.921487,
+      25.147539999999992,
+      57.104559
+    ],
+    "label": [
+      24.99213395144462,
+      57.0136935
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317631",
+    "name": "Mārupe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.822811,
+      56.82642,
+      24.066253000000017,
+      56.93867
+    ],
+    "label": [
+      23.93824702407305,
+      56.8755855
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317565",
+    "name": "Mērsrags",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.920062,
+      57.23847,
+      23.160150999999985,
+      57.394477
+    ],
+    "label": [
+      23.040552408176367,
+      57.3154615
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311071",
+    "name": "Nereta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.870967,
+      56.159876,
+      25.408558000000028,
+      56.49567
+    ],
+    "label": [
+      25.1631226923392,
+      56.328991
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317583",
+    "name": "Nīca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      20.968598,
+      56.166192,
+      21.226346999999976,
+      56.498784
+    ],
+    "label": [
+      21.07819602170377,
+      56.3369
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311093",
+    "name": "Ogre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.587657,
+      56.69685,
+      25.555680999999993,
+      56.994454
+    ],
+    "label": [
+      25.102045929662154,
+      56.8441015
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317629",
+    "name": "Olaine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.756307,
+      56.668066,
+      24.230455000000006,
+      56.886116
+    ],
+    "label": [
+      23.977696903146438,
+      56.8121175
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317617",
+    "name": "Ozolnieki",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.670845,
+      56.501719,
+      24.11023899999998,
+      56.745839
+    ],
+    "label": [
+      23.943996249999998,
+      56.625872
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311095",
+    "name": "Preiļi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.460601,
+      56.111097,
+      26.88846799999999,
+      56.449813
+    ],
+    "label": [
+      26.703676029336073,
+      56.2792205
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317579",
+    "name": "Priekule",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.354267,
+      56.265792,
+      21.750819999999976,
+      56.571272
+    ],
+    "label": [
+      21.54822062037037,
+      56.42523
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317589",
+    "name": "Pāvilosta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.046153,
+      56.635233,
+      21.49339600000002,
+      56.973629
+    ],
+    "label": [
+      21.189627891210424,
+      56.80103
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317597",
+    "name": "Pļaviņas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.493582,
+      56.576289,
+      25.935708999999974,
+      56.828185
+    ],
+    "label": [
+      25.721989740074648,
+      56.704457000000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317753",
+    "name": "Riebiņi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.537109,
+      56.124239,
+      27.03801900000002,
+      56.558848
+    ],
+    "label": [
+      26.817036868486277,
+      56.347576000000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311107",
+    "name": "Riga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.926931,
+      56.872498,
+      24.320200999999997,
+      57.088723
+    ],
+    "label": [
+      24.153366651846284,
+      56.981896500000005
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317563",
+    "name": "Roja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.567978,
+      57.374699,
+      22.994594000000006,
+      57.674199
+    ],
+    "label": [
+      22.70499526647973,
+      57.522163
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317667",
+    "name": "Ropaži",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.371677,
+      56.870353,
+      24.817844999999977,
+      57.061024
+    ],
+    "label": [
+      24.598009205188923,
+      56.955343
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317587",
+    "name": "Rucava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      20.969086,
+      56.072618,
+      21.48549300000002,
+      56.35594
+    ],
+    "label": [
+      21.196205811178523,
+      56.214963499999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317727",
+    "name": "Rugāji",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.860046,
+      56.861207,
+      27.33231599999999,
+      57.114504
+    ],
+    "label": [
+      27.059780376627455,
+      56.988181
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317619",
+    "name": "Rundāle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.836199,
+      56.312404,
+      24.155349,
+      56.502546
+    ],
+    "label": [
+      23.969581852705723,
+      56.40679
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311061",
+    "name": "Rēzekne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.772557,
+      56.170758,
+      27.715497000000028,
+      56.831105
+    ],
+    "label": [
+      27.14889214083736,
+      56.504174
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315933",
+    "name": "Rēzekne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      27.274284,
+      56.474906,
+      27.365537000000018,
+      56.560761
+    ],
+    "label": [
+      27.318542422248697,
+      56.518043
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317595",
+    "name": "Sala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.558626,
+      56.35101,
+      25.84299900000002,
+      56.617268
+    ],
+    "label": [
+      25.703013364012424,
+      56.476977500000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317653",
+    "name": "Salacgrīva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.285981,
+      57.400013,
+      24.649193000000025,
+      57.94742
+    ],
+    "label": [
+      24.42235854616905,
+      57.676128500000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317671",
+    "name": "Salaspils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.176803,
+      56.824632,
+      24.45735000000002,
+      56.930401
+    ],
+    "label": [
+      24.348829295391933,
+      56.875613
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311063",
+    "name": "Saldus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.945565,
+      56.349094,
+      22.859602999999993,
+      56.920092
+    ],
+    "label": [
+      22.312738908448754,
+      56.632107500000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317651",
+    "name": "Saulkrasti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.330845,
+      57.182437,
+      24.487874999999974,
+      57.348079
+    ],
+    "label": [
+      24.440346217880663,
+      57.264087
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317665",
+    "name": "Sigulda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.630122,
+      56.984961,
+      25.168851000000018,
+      57.218678
+    ],
+    "label": [
+      25.002267768430045,
+      57.1017775
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317573",
+    "name": "Skrunda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.776738,
+      56.504045,
+      22.189219999999978,
+      56.823711
+    ],
+    "label": [
+      21.959009451068702,
+      56.665623999999994
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317605",
+    "name": "Skrīveri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.014887,
+      56.608121,
+      25.181824000000006,
+      56.737157
+    ],
+    "label": [
+      25.094279753950016,
+      56.676084
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317669",
+    "name": "Stopiņi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.234676,
+      56.896146,
+      24.40564599999999,
+      56.969029
+    ],
+    "label": [
+      24.314430595368606,
+      56.93568500000001
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317659",
+    "name": "Sēja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.372448,
+      57.10595,
+      24.681574000000012,
+      57.316347
+    ],
+    "label": [
+      24.54511348358438,
+      57.216661
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311099",
+    "name": "Talsi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.188134,
+      57.008381,
+      23.08037999999999,
+      57.50273
+    ],
+    "label": [
+      22.657844935975486,
+      57.25074
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311101",
+    "name": "Tukums",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      22.818045,
+      56.692406,
+      23.50676199999998,
+      57.26529
+    ],
+    "label": [
+      22.99858700667449,
+      56.980174500000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317623",
+    "name": "Tērvete",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.118402,
+      56.35463,
+      23.462372000000016,
+      56.545729
+    ],
+    "label": [
+      23.294708704379943,
+      56.4502115
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317575",
+    "name": "Vaiņode",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.66554,
+      56.323732,
+      21.99538100000001,
+      56.573343
+    ],
+    "label": [
+      21.82899630988309,
+      56.455394
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311067",
+    "name": "Valka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.46633,
+      57.499333,
+      26.362866999999994,
+      57.923391
+    ],
+    "label": [
+      25.991088305200982,
+      57.715367
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317685",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.094209,
+      57.778378,
+      25.455370000000016,
+      58.075138
+    ],
+    "label": [
+      25.20897167187625,
+      57.9224205
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317683",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.827417,
+      57.79647,
+      25.250267000000008,
+      58.067309
+    ],
+    "label": [
+      24.982352245280637,
+      57.940426
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317687",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.261226,
+      57.789338,
+      25.66607700000003,
+      58.00825
+    ],
+    "label": [
+      25.501873628427262,
+      57.8981525
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317713",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.276154,
+      57.322548,
+      26.80828200000002,
+      57.580203
+    ],
+    "label": [
+      26.505893783331704,
+      57.452681999999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317709",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.657948,
+      57.26529,
+      26.325969999999984,
+      57.569215
+    ],
+    "label": [
+      26.00805824868015,
+      57.413911999999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317689",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.509895,
+      57.476423,
+      25.989045999999973,
+      57.752358
+    ],
+    "label": [
+      25.82145689267125,
+      57.614827
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317691",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.377086,
+      57.4382,
+      25.82173899999998,
+      57.620245
+    ],
+    "label": [
+      25.637001931614908,
+      57.527268
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311103",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.017469,
+      57.537264,
+      25.68865599999998,
+      57.844137
+    ],
+    "label": [
+      25.344157499999998,
+      57.692564000000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317697",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.880046,
+      57.385076,
+      25.40468199999998,
+      57.673478
+    ],
+    "label": [
+      25.21078870757013,
+      57.5316105
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317717",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.492947,
+      56.96257,
+      25.923564999999996,
+      57.278712
+    ],
+    "label": [
+      25.710379758340437,
+      57.116879499999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317707",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.511735,
+      57.184987,
+      26.058596000000023,
+      57.464606
+    ],
+    "label": [
+      25.87931054803117,
+      57.23245
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317705",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.231478,
+      57.208472,
+      25.657947999999976,
+      57.468637
+    ],
+    "label": [
+      25.382281138427594,
+      57.342337
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317699",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.7995,
+      57.23822,
+      25.386854000000028,
+      57.500211
+    ],
+    "label": [
+      25.114723086981247,
+      57.365039
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317715",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.763809,
+      57.076775,
+      26.168150000000026,
+      57.221055
+    ],
+    "label": [
+      25.97224374301653,
+      57.148555
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317723",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.473061,
+      56.801396,
+      26.98510299999998,
+      56.992956
+    ],
+    "label": [
+      26.60987378873302,
+      56.8976845
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317725",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.375579,
+      56.543112,
+      26.792400999999984,
+      56.723112
+    ],
+    "label": [
+      26.59031011451598,
+      56.633236
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317703",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.090567,
+      56.934303,
+      25.618201,
+      57.29615
+    ],
+    "label": [
+      25.359569781180127,
+      57.1153135
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317719",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.483644,
+      56.770489,
+      25.95325600000001,
+      56.998692
+    ],
+    "label": [
+      25.654633219799493,
+      56.882315500000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317721",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.170885,
+      56.928215,
+      26.40573599999999,
+      57.09791
+    ],
+    "label": [
+      26.27806242529875,
+      57.0190245
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317695",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.372389,
+      57.50595,
+      25.456935999999985,
+      57.556052
+    ],
+    "label": [
+      25.414830311224723,
+      57.532567
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317701",
+    "name": "Valmiera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.900372,
+      57.109834,
+      25.21269000000001,
+      57.247614
+    ],
+    "label": [
+      25.075476393409723,
+      57.179803
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317613",
+    "name": "Vecumnieki",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.309103,
+      56.309735,
+      25.01351199999999,
+      56.713645
+    ],
+    "label": [
+      24.6980880439664,
+      56.519805500000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311053",
+    "name": "Ventspils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.328237,
+      56.942416,
+      22.308851000000004,
+      57.65762
+    ],
+    "label": [
+      21.866314728474045,
+      57.297659499999995
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315927",
+    "name": "Ventspils",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      21.511534,
+      57.340964,
+      21.674788999999976,
+      57.473236
+    ],
+    "label": [
+      21.61325570516525,
+      57.4198345
+    ],
+    "classification": "Republican City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317609",
+    "name": "Viesīte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      25.293578,
+      56.141122,
+      25.736141999999973,
+      56.467148
+    ],
+    "label": [
+      25.526551599414162,
+      56.304568
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317731",
+    "name": "Viļaka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      27.402946,
+      57.018417,
+      27.846134000000006,
+      57.356375
+    ],
+    "label": [
+      27.628114975664566,
+      57.195851000000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317755",
+    "name": "Viļāni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.729253,
+      56.447614,
+      27.04129599999999,
+      56.681011
+    ],
+    "label": [
+      26.867116629082922,
+      56.570224
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317751",
+    "name": "Vārkava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      26.29311,
+      56.121123,
+      26.67358200000001,
+      56.313339
+    ],
+    "label": [
+      26.49849084935707,
+      56.2075635
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317739",
+    "name": "Zilupe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      27.841223,
+      56.140666,
+      28.217274999999972,
+      56.437884
+    ],
+    "label": [
+      28.155424813886512,
+      56.291618
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317647",
+    "name": "Ādaži",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.247287,
+      57.028072,
+      24.508735,
+      57.183828
+    ],
+    "label": [
+      24.406962970033298,
+      57.1094265
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317681",
+    "name": "Ķegums",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      24.512695,
+      56.543577,
+      25.056797000000017,
+      56.834091
+    ],
+    "label": [
+      24.746966696759337,
+      56.688971
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317627",
+    "name": "Ķekava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321033",
+    "countryId": "ne:adm0:1159321033",
+    "bounds": [
+      23.996344,
+      56.709975,
+      24.53760299999999,
+      56.902393
+    ],
+    "label": [
+      24.317099441301735,
+      56.8092455
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

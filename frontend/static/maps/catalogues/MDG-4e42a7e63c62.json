@@ -1,0 +1,442 @@
+[
+  {
+    "id": "ne:adm1:1159317859",
+    "name": "Amoron'i Mania",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      45.767315,
+      -21.047367,
+      47.78114599999998,
+      -19.882714
+    ],
+    "label": [
+      46.80799921559408,
+      -20.4585955
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309825",
+    "name": "Androy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      44.727794,
+      -25.598565,
+      46.237640999999996,
+      -23.884468
+    ],
+    "label": [
+      45.529373807608266,
+      -24.770979
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317847",
+    "name": "Anosy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      45.275374,
+      -25.198175,
+      47.42806200000001,
+      -22.673086
+    ],
+    "label": [
+      46.03122868907367,
+      -23.9294175
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317851",
+    "name": "Antananarivo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      46.590831,
+      -19.594308,
+      48.033637,
+      -17.722122
+    ],
+    "label": [
+      47.5023313500415,
+      -18.6578695
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317849",
+    "name": "Antananarivo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      45.498856,
+      -19.468901,
+      47.13062600000001,
+      -17.734059
+    ],
+    "label": [
+      46.32257757952943,
+      -18.603231
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317853",
+    "name": "Antananarivo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      45.783903,
+      -20.279899,
+      47.87535200000002,
+      -19.155713
+    ],
+    "label": [
+      46.85621631994363,
+      -19.7167805
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309819",
+    "name": "Antananarivo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      46.161278,
+      -19.443846,
+      47.47666700000002,
+      -18.704722
+    ],
+    "label": [
+      46.95275957643008,
+      -19.0617565
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317843",
+    "name": "Atsimo-Andrefana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      43.222911,
+      -25.303643,
+      45.79046599999998,
+      -20.92911
+    ],
+    "label": [
+      44.42550811687016,
+      -23.116474
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317863",
+    "name": "Atsimo-Atsinanana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      46.411927,
+      -24.287613,
+      47.882498999999996,
+      -22.174843
+    ],
+    "label": [
+      47.29081596318956,
+      -23.235045999999997
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317867",
+    "name": "Betsiboka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      45.484792,
+      -17.949912,
+      48.20416899999998,
+      -16.299441
+    ],
+    "label": [
+      47.264137161394544,
+      -17.1222105
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309823",
+    "name": "Boeny",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      44.877778,
+      -17.239004,
+      47.35139099999998,
+      -15.195082
+    ],
+    "label": [
+      46.1223926911699,
+      -16.2493305
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309817",
+    "name": "Diana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      47.875824,
+      -14.245435,
+      49.63550900000001,
+      -11.943617
+    ],
+    "label": [
+      49.139849341843956,
+      -13.099138499999999
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309821",
+    "name": "Haute Matsiatra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      45.515031,
+      -22.275063,
+      47.451611000000014,
+      -20.746707
+    ],
+    "label": [
+      46.482336631569446,
+      -21.511064
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317857",
+    "name": "Ihorombe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      45.005605,
+      -23.703199,
+      47.20106099999998,
+      -21.666791
+    ],
+    "label": [
+      46.57722978047828,
+      -22.6867025
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317865",
+    "name": "Melaky",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      43.923595,
+      -19.308434,
+      45.969989999999996,
+      -16.176528
+    ],
+    "label": [
+      44.979715335070566,
+      -17.743828999999998
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317845",
+    "name": "Menabe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      43.542247,
+      -21.902683,
+      45.85857599999997,
+      -18.190414
+    ],
+    "label": [
+      45.1264220828896,
+      -20.0473805
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317877",
+    "name": "Sava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      49.09688,
+      -15.984633,
+      50.503917,
+      -12.674574
+    ],
+    "label": [
+      49.7100428846294,
+      -14.333749999999998
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317869",
+    "name": "Sofia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      47.055919,
+      -16.764196,
+      49.58594499999998,
+      -13.864993
+    ],
+    "label": [
+      48.171756086796584,
+      -15.312940999999999
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309803",
+    "name": "Toamasina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      48.729418,
+      -17.752632,
+      50.130870000000016,
+      -14.940483
+    ],
+    "label": [
+      49.49534614472498,
+      -16.351974
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317875",
+    "name": "Toamasina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      47.679033,
+      -20.452808,
+      49.509613,
+      -17.513685
+    ],
+    "label": [
+      48.89522465868163,
+      -18.9901325
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317871",
+    "name": "Toamasina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      47.849876,
+      -19.795587,
+      48.91683899999998,
+      -16.239887
+    ],
+    "label": [
+      48.363405200271906,
+      -17.995774500000003
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317861",
+    "name": "Vatovavy-Fitovinany",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321051",
+    "countryId": "ne:adm0:1159321051",
+    "bounds": [
+      47.063259,
+      -22.595605,
+      48.61622199999999,
+      -20.221556
+    ],
+    "label": [
+      47.87096546781348,
+      -21.4022355
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

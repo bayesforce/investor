@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315797",
+    "name": "Coral Sea Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320359",
+    "countryId": "ne:adm0:1159320359",
+    "bounds": [
+      154.38852,
+      -21.030043,
+      154.39128700000003,
+      -21.028741
+    ],
+    "label": [
+      154.39059525,
+      -21.029555000000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

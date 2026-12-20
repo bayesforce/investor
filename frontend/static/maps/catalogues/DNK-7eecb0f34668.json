@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159315813",
+    "name": "Central Denmark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320547",
+    "countryId": "ne:adm0:1159320547",
+    "bounds": [
+      8.103363,
+      55.674465,
+      11.649425000000008,
+      56.812567
+    ],
+    "label": [
+      9.23927348602713,
+      56.2438415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315811",
+    "name": "Denmark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320547",
+    "countryId": "ne:adm0:1159320547",
+    "bounds": [
+      11.841807,
+      54.991638,
+      15.151378000000022,
+      56.12873
+    ],
+    "label": [
+      12.3081565,
+      55.860541
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315459",
+    "name": "North Denmark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320547",
+    "countryId": "ne:adm0:1159320547",
+    "bounds": [
+      8.236176,
+      56.555256,
+      11.197275999999988,
+      57.751166
+    ],
+    "label": [
+      9.88144556749442,
+      57.151801
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315455",
+    "name": "Southern Denmark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320547",
+    "countryId": "ne:adm0:1159320547",
+    "bounds": [
+      8.094005,
+      54.735297,
+      10.956715999999972,
+      55.942994
+    ],
+    "label": [
+      9.12252081169529,
+      55.369635
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315453",
+    "name": "Zealand",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320547",
+    "countryId": "ne:adm0:1159320547",
+    "bounds": [
+      10.875499,
+      54.56859,
+      12.553721999999993,
+      55.996568
+    ],
+    "label": [
+      11.845433573156122,
+      55.2818465
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ne:adm1:1159316099",
+    "name": "Andjazîdja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320521",
+    "countryId": "ne:adm0:1159320521",
+    "bounds": [
+      43.213227,
+      -11.932875,
+      43.498789999999985,
+      -11.361261
+    ],
+    "label": [
+      43.314743349109165,
+      -11.6485735
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316101",
+    "name": "Anjouan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320521",
+    "countryId": "ne:adm0:1159320521",
+    "bounds": [
+      44.206391,
+      -12.380304,
+      44.52906300000001,
+      -12.064142
+    ],
+    "label": [
+      44.418786085072,
+      -12.225844
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315627",
+    "name": "Mohéli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320521",
+    "countryId": "ne:adm0:1159320521",
+    "bounds": [
+      43.629893,
+      -12.373468,
+      43.861582999999996,
+      -12.236912
+    ],
+    "label": [
+      43.71119082238168,
+      -12.3037245
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159311545",
+    "name": "Banjul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320797",
+    "countryId": "ne:adm0:1159320797",
+    "bounds": [
+      -16.762928999999986,
+      13.334641,
+      -16.585316999999975,
+      13.496161
+    ],
+    "label": [
+      -16.683272166112957,
+      13.4204775
+    ],
+    "classification": "Independent City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311541",
+    "name": "Central River",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320797",
+    "countryId": "ne:adm0:1159320797",
+    "bounds": [
+      -15.498029999999972,
+      13.323094,
+      -14.46213499999999,
+      13.819984
+    ],
+    "label": [
+      -14.800260867031135,
+      13.5692755
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311547",
+    "name": "Lower River",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320797",
+    "countryId": "ne:adm0:1159320797",
+    "bounds": [
+      -16.227610000000027,
+      13.248512,
+      -15.181331,
+      13.562687
+    ],
+    "label": [
+      -15.706432244179378,
+      13.409226499999999
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317177",
+    "name": "North Bank",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320797",
+    "countryId": "ne:adm0:1159320797",
+    "bounds": [
+      -16.561398999999994,
+      13.336859,
+      -15.301910000000078,
+      13.641522
+    ],
+    "label": [
+      -16.132885013191874,
+      13.488918
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311543",
+    "name": "Upper River",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320797",
+    "countryId": "ne:adm0:1159320797",
+    "bounds": [
+      -14.552108999999973,
+      13.228574,
+      -13.818713000000002,
+      13.579146
+    ],
+    "label": [
+      -14.16032090558667,
+      13.415873999999999
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317175",
+    "name": "West Coast",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320797",
+    "countryId": "ne:adm0:1159320797",
+    "bounds": [
+      -16.829701,
+      13.065009,
+      -15.824366999999995,
+      13.404975
+    ],
+    "label": [
+      -16.10882344307634,
+      13.2344105
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

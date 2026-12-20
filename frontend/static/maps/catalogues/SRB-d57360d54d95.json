@@ -1,0 +1,502 @@
+[
+  {
+    "id": "ne:adm1:1159309515",
+    "name": "Belgrade",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      19.96119,
+      44.240452,
+      20.839068999999995,
+      45.082066
+    ],
+    "label": [
+      20.388938786351197,
+      44.6514445
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308505",
+    "name": "Bor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      21.772449,
+      43.875643,
+      22.765152999999998,
+      44.733653
+    ],
+    "label": [
+      22.247186164128223,
+      44.304325
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309531",
+    "name": "Braničevo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      21.036836,
+      44.065476,
+      22.036174000000017,
+      44.826657
+    ],
+    "label": [
+      21.545243256976004,
+      44.446538000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310653",
+    "name": "Central Banat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      20.062941,
+      45.065154,
+      21.01666799999998,
+      45.795141
+    ],
+    "label": [
+      20.537013310235764,
+      45.4308715
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309527",
+    "name": "Jablanica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      21.378674,
+      42.672203,
+      22.54478499999999,
+      43.163412
+    ],
+    "label": [
+      21.918549033604883,
+      42.918207499999994
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309517",
+    "name": "Kolubara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      19.425719,
+      44.052247,
+      20.424056000000007,
+      44.564825
+    ],
+    "label": [
+      19.82655302866262,
+      44.308769
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309519",
+    "name": "Mačva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      19.107185,
+      44.091194,
+      20.010111999999992,
+      44.941894
+    ],
+    "label": [
+      19.493288045476177,
+      44.516456500000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309499",
+    "name": "Moravica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      19.893649,
+      43.25984,
+      20.636910999999998,
+      44.241796
+    ],
+    "label": [
+      20.326191710858026,
+      43.7505855
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309501",
+    "name": "Nišava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      21.465905,
+      43.054685,
+      22.351535000000013,
+      43.802934
+    ],
+    "label": [
+      21.95755397550151,
+      43.4289515
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309543",
+    "name": "North Banat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      19.764923,
+      45.598406,
+      20.644507999999973,
+      46.16354
+    ],
+    "label": [
+      20.17866731466811,
+      45.884254
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309541",
+    "name": "North Bačka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      19.298315,
+      45.618921,
+      19.880367999999976,
+      46.173875
+    ],
+    "label": [
+      19.559070915655063,
+      45.8978575
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308503",
+    "name": "Pirot",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      22.113617,
+      42.871706,
+      22.984571000000017,
+      43.401295
+    ],
+    "label": [
+      22.62340104345647,
+      43.136463000000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309505",
+    "name": "Podunavlje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      20.730962,
+      44.183324,
+      21.17450100000002,
+      44.722009
+    ],
+    "label": [
+      20.99069064969988,
+      44.45376
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309507",
+    "name": "Pomoravski",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      20.908368,
+      43.687049,
+      21.817769,
+      44.288563
+    ],
+    "label": [
+      21.41508620680446,
+      43.9882975
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309525",
+    "name": "Pčinja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      21.514893,
+      42.234945,
+      22.536536000000012,
+      42.820952
+    ],
+    "label": [
+      22.097546943625524,
+      42.5274055
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309509",
+    "name": "Rasina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      20.760315,
+      43.138805,
+      21.56724200000002,
+      43.840942
+    ],
+    "label": [
+      21.161569434967745,
+      43.490795000000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309511",
+    "name": "Raška",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      20.054388,
+      42.827439,
+      20.956995000000006,
+      43.859184
+    ],
+    "label": [
+      20.623609322918178,
+      43.344021
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310651",
+    "name": "South Banat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      20.391768,
+      44.660929,
+      21.539078000000018,
+      45.321482
+    ],
+    "label": [
+      20.90030730215843,
+      44.990877499999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310649",
+    "name": "South Bačka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      18.975527,
+      45.138175,
+      20.318583999999987,
+      45.775191
+    ],
+    "label": [
+      19.791399643531857,
+      45.456514999999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309545",
+    "name": "Srem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      18.991429,
+      44.631783,
+      20.356938000000014,
+      45.199516
+    ],
+    "label": [
+      20.008298280171594,
+      44.9159135
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309513",
+    "name": "Toplica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      20.912494,
+      42.841743,
+      21.814876000000027,
+      43.386654
+    ],
+    "label": [
+      21.38631772600774,
+      43.114797499999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309537",
+    "name": "West Bačka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      18.844978,
+      45.434075,
+      19.612063999999975,
+      46.022123
+    ],
+    "label": [
+      19.237487040532073,
+      45.731950499999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309529",
+    "name": "Zaječar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      21.645997,
+      43.325237,
+      22.658926000000008,
+      44.168596
+    ],
+    "label": [
+      22.035273792595255,
+      43.746904
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310647",
+    "name": "Zlatibor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      19.175191,
+      43.022221,
+      20.28210100000001,
+      44.145006
+    ],
+    "label": [
+      19.74161206451079,
+      43.583644500000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309523",
+    "name": "Šumadija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321267",
+    "countryId": "ne:adm0:1159321267",
+    "bounds": [
+      20.389071,
+      43.775106,
+      21.143340000000023,
+      44.418891
+    ],
+    "label": [
+      20.83862051865981,
+      44.095022
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ne:adm1:1159309921",
+    "name": "Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      146.389751,
+      -10.364923,
+      149.678286,
+      -7.771153
+    ],
+    "label": [
+      147.33745566482503,
+      -9.066677
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309909",
+    "name": "Chimbu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      144.445426,
+      -6.875239,
+      145.34232299999996,
+      -5.781662
+    ],
+    "label": [
+      144.94035961845663,
+      -6.323567000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309891",
+    "name": "East New Britain",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      150.596627,
+      -6.129787,
+      152.506196,
+      -4.122166
+    ],
+    "label": [
+      151.6429513312985,
+      -5.1359189999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309893",
+    "name": "East Sepik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      141.33559,
+      -5.074005,
+      144.619802,
+      -3.188539
+    ],
+    "label": [
+      143.03007063934555,
+      -4.176799
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309911",
+    "name": "Eastern Highlands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      144.98622,
+      -7.236819,
+      146.128735,
+      -5.858247
+    ],
+    "label": [
+      145.56429192779063,
+      -6.548747499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309905",
+    "name": "Enga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      142.763204,
+      -5.96253,
+      144.24724700000002,
+      -4.980729
+    ],
+    "label": [
+      143.42517081289037,
+      -5.474755999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309913",
+    "name": "Gulf",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      142.998745,
+      -8.584397,
+      146.625603,
+      -6.729511
+    ],
+    "label": [
+      145.6617969561733,
+      -7.6575255
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309693",
+    "name": "Madang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      143.968556,
+      -5.998755,
+      147.243826,
+      -3.995777
+    ],
+    "label": [
+      144.8803143160856,
+      -4.990367
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309925",
+    "name": "Manus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      146.520193,
+      -2.347426,
+      147.881196,
+      -1.947035
+    ],
+    "label": [
+      146.9497531621372,
+      -2.0884745000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309831",
+    "name": "Milne Bay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      148.955487,
+      -11.636326,
+      154.302257,
+      -8.419122
+    ],
+    "label": [
+      149.96874136692787,
+      -10.146534500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309887",
+    "name": "Morobe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      145.846323,
+      -8.00902,
+      148.148123,
+      -5.287205
+    ],
+    "label": [
+      146.46660178733885,
+      -6.9197690000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308863",
+    "name": "New Ireland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      149.539806,
+      -4.848321,
+      153.74708099999998,
+      -1.346368
+    ],
+    "label": [
+      150.2543451236517,
+      -2.5243875
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308859",
+    "name": "Oro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      146.991783,
+      -9.960529,
+      149.46135499999997,
+      -8.000183
+    ],
+    "label": [
+      148.0745236875745,
+      -8.977591
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309923",
+    "name": "Port Moresby",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      147.061753,
+      -9.537774,
+      147.28677799999997,
+      -9.381029
+    ],
+    "label": [
+      147.211468991179,
+      -9.462129000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309907",
+    "name": "Sandaun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      140.972356,
+      -5.406853,
+      143.085148,
+      -1.692641
+    ],
+    "label": [
+      141.7566256695527,
+      -3.998024
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309915",
+    "name": "Southern Highlands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      142.178175,
+      -6.83705,
+      144.714609,
+      -4.96781
+    ],
+    "label": [
+      142.9838827177744,
+      -5.892224
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308781",
+    "name": "West New Britain",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      148.324718,
+      -6.321222,
+      151.68979000000002,
+      -4.643487
+    ],
+    "label": [
+      149.65532360154089,
+      -5.6155745
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309867",
+    "name": "Western",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      140.849211,
+      -9.334649,
+      143.942877,
+      -4.988486
+    ],
+    "label": [
+      142.07926326105834,
+      -7.2199195
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309919",
+    "name": "Western Highlands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      143.769964,
+      -6.401263,
+      145.038,
+      -5.242832
+    ],
+    "label": [
+      144.33562171865412,
+      -5.820187
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309695",
+    "name": "of Bougainville",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321173",
+    "countryId": "ne:adm0:1159321173",
+    "bounds": [
+      154.134532,
+      -6.876642,
+      155.96753999999999,
+      -3.206315
+    ],
+    "label": [
+      155.2185345930112,
+      -6.1543515
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

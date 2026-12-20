@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159316393",
+    "name": "Anse la Raye Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -61.066884000000016,
+      13.866477,
+      -60.98062699999997,
+      13.987372
+    ],
+    "label": [
+      -61.02085152165442,
+      13.927674
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316395",
+    "name": "Castries Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -61.02660100000003,
+      13.87901,
+      -60.935587999999996,
+      14.043524
+    ],
+    "label": [
+      -60.964530439065925,
+      13.959846500000001
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316389",
+    "name": "Choiseul Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -61.068105,
+      13.756246,
+      -60.98094299999997,
+      13.835766
+    ],
+    "label": [
+      -61.028346102759954,
+      13.799251
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316375",
+    "name": "Dauphin Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -60.94052199999999,
+      13.979272,
+      -60.88296500000001,
+      14.073391
+    ],
+    "label": [
+      -60.911246576616065,
+      14.027443
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316377",
+    "name": "Dennery Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -60.960575000000006,
+      13.897809,
+      -60.882964999999956,
+      13.983032
+    ],
+    "label": [
+      -60.91846835243698,
+      13.9410475
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315539",
+    "name": "Gros Islet Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -60.97996999999998,
+      14.017963,
+      -60.90103099999999,
+      14.111884
+    ],
+    "label": [
+      -60.942824362931105,
+      14.066298
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316387",
+    "name": "Laborie Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -61.01892299999997,
+      13.730641,
+      -60.96244999999999,
+      13.8308
+    ],
+    "label": [
+      -60.986301366527634,
+      13.783351
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316383",
+    "name": "Micoud Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -60.97522300000003,
+      13.774001,
+      -60.892201,
+      13.845172
+    ],
+    "label": [
+      -60.924534915975485,
+      13.813213000000001
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316381",
+    "name": "Praslin Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -60.964335000000005,
+      13.832639,
+      -60.89022499999999,
+      13.908475
+    ],
+    "label": [
+      -60.92769570291513,
+      13.873165
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316391",
+    "name": "Soufrière Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -61.07852100000002,
+      13.792182,
+      -60.960575000000006,
+      13.909089
+    ],
+    "label": [
+      -61.01739184491409,
+      13.8484825
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316385",
+    "name": "Vieux Fort Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321019",
+    "countryId": "ne:adm0:1159321019",
+    "bounds": [
+      -60.98157800000001,
+      13.714667,
+      -60.91803900000002,
+      13.839233
+    ],
+    "label": [
+      -60.94544700989724,
+      13.7822825
+    ],
+    "classification": "Quarter",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

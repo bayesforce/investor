@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159309707",
+    "name": "Berea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      27.510686,
+      -29.373401,
+      28.285747000000015,
+      -28.937355
+    ],
+    "label": [
+      27.919143227600735,
+      -29.1606745
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309715",
+    "name": "Butha-Buthe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      28.218116,
+      -29.072644,
+      28.830880999999977,
+      -28.570761
+    ],
+    "label": [
+      28.58972484812894,
+      -28.8254755
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309717",
+    "name": "Leribe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      27.630747,
+      -29.346064,
+      28.791296999999986,
+      -28.700652
+    ],
+    "label": [
+      28.294710573204483,
+      -29.022931
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314937",
+    "name": "Mafeteng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      27.002155,
+      -30.040802,
+      28.309620999999993,
+      -29.52012
+    ],
+    "label": [
+      27.389142375854853,
+      -29.7785175
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309709",
+    "name": "Maseru",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      27.300307,
+      -29.926959,
+      28.203373999999997,
+      -29.264622
+    ],
+    "label": [
+      27.774657217570237,
+      -29.598865
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309711",
+    "name": "Mohale's Hoek",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      27.17135,
+      -30.393425,
+      28.554670999999985,
+      -29.776218
+    ],
+    "label": [
+      27.60219058079932,
+      -30.092452
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309721",
+    "name": "Mokhotlong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      28.562112,
+      -29.576024,
+      29.435907999999984,
+      -28.759534
+    ],
+    "label": [
+      28.977314096759844,
+      -29.168554999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309723",
+    "name": "Qacha's Nek",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      28.203374,
+      -30.17324,
+      29.150653999999975,
+      -29.738805
+    ],
+    "label": [
+      28.77114280343981,
+      -29.953055
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309713",
+    "name": "Quthing",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      27.533364,
+      -30.658799,
+      28.35559599999999,
+      -30.001269
+    ],
+    "label": [
+      27.985635822372572,
+      -30.3321275
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309725",
+    "name": "Thaba-Tseka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321027",
+    "countryId": "ne:adm0:1159321027",
+    "bounds": [
+      28.100022,
+      -29.894402,
+      29.29627899999997,
+      -29.10582
+    ],
+    "label": [
+      28.513032897677252,
+      -29.5003435
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

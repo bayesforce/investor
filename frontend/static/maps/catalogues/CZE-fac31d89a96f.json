@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159312679",
+    "name": "Central Bohemian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      13.405686,
+      49.489494,
+      15.506119000000012,
+      50.603431
+    ],
+    "label": [
+      13.833072060213789,
+      50.045995500000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312683",
+    "name": "Hradec Králové",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      15.116631,
+      50.022331,
+      16.584238000000028,
+      50.782361
+    ],
+    "label": [
+      15.687326100692879,
+      50.401242499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312669",
+    "name": "Karlovy Vary",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      12.076141,
+      49.899185,
+      13.289934000000017,
+      50.44302
+    ],
+    "label": [
+      12.791207684955268,
+      50.171538
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312681",
+    "name": "Liberec",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      14.338843,
+      50.460378,
+      15.62415599999997,
+      51.020685
+    ],
+    "label": [
+      14.977933973065667,
+      50.742577999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312685",
+    "name": "Moravian-Silesian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      17.133501,
+      49.377624,
+      18.837433999999973,
+      50.315069
+    ],
+    "label": [
+      17.86093275,
+      49.8477745
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315781",
+    "name": "Olomouc",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      16.723558,
+      49.26089,
+      17.90627999999998,
+      50.432943
+    ],
+    "label": [
+      16.93425923358395,
+      49.8477745
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315783",
+    "name": "Pardubice",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      15.340247,
+      49.595896,
+      16.86976199999998,
+      50.189729
+    ],
+    "label": [
+      16.118656643470075,
+      49.892686999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315775",
+    "name": "Plzeň-",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      12.383616,
+      48.937634,
+      13.835845000000006,
+      50.108475
+    ],
+    "label": [
+      13.174054167293122,
+      49.522874
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312677",
+    "name": "Prague",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      14.213028,
+      49.9507,
+      14.684473000000025,
+      50.168833
+    ],
+    "label": [
+      14.446260442019948,
+      50.060415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312673",
+    "name": "South Bohemian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      13.521131,
+      48.557916,
+      15.598426000000018,
+      49.613925
+    ],
+    "label": [
+      14.594792691782406,
+      49.0854825
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315777",
+    "name": "South Moravian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      15.544187,
+      48.604166,
+      17.646029,
+      49.634008
+    ],
+    "label": [
+      16.697213784894252,
+      49.119380500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312675",
+    "name": "Vysočina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      14.884952,
+      48.945264,
+      16.409063000000003,
+      49.875564
+    ],
+    "label": [
+      15.636659126847881,
+      49.3932975
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315779",
+    "name": "Zlín",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      17.108321,
+      48.841816,
+      18.387008999999978,
+      49.527331
+    ],
+    "label": [
+      17.643621500982807,
+      49.1809865
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315773",
+    "name": "Ústí nad Labem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320535",
+    "countryId": "ne:adm0:1159320535",
+    "bounds": [
+      12.960631,
+      50.077416,
+      14.634589000000005,
+      51.040012
+    ],
+    "label": [
+      13.806637271068903,
+      50.5618915
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

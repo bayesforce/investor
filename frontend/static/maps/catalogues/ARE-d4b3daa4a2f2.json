@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159307647",
+    "name": "Emirate of Abu Dhabi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      51.569347,
+      22.620946,
+      55.99785300000002,
+      24.969913
+    ],
+    "label": [
+      53.6834840041906,
+      23.7972695
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309259",
+    "name": "Emirate of Ajman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      55.424496,
+      25.282049,
+      56.007000000000005,
+      25.460159
+    ],
+    "label": [
+      55.546606751645314,
+      25.410080999999998
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308407",
+    "name": "Emirate of Dubai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      55.005859,
+      24.595088,
+      56.17136599999998,
+      25.307088
+    ],
+    "label": [
+      55.32913120068344,
+      24.951746
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309255",
+    "name": "Emirate of Fujairah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      55.965711,
+      24.871949,
+      56.38363700000002,
+      25.657961
+    ],
+    "label": [
+      56.238211707407906,
+      25.4406695
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309249",
+    "name": "Emirate of Ras Al Khaimah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      55.745984,
+      24.820372,
+      56.27468299999998,
+      26.074792
+    ],
+    "label": [
+      55.973931532466445,
+      25.7007915
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308403",
+    "name": "Emirate of Sharjah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      55.32482,
+      24.690845,
+      56.38331099999999,
+      25.513254
+    ],
+    "label": [
+      55.80259818052552,
+      25.108403
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309253",
+    "name": "Emirate of Umm Al Quwain",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      55.515163,
+      25.277036,
+      55.92814199999998,
+      25.662297
+    ],
+    "label": [
+      55.727639123493674,
+      25.462658
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309257",
+    "name": "Fujairah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      56.270498,
+      24.908506,
+      56.31605300000001,
+      24.951449
+    ],
+    "label": [
+      56.2923645221189,
+      24.9301325
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309261",
+    "name": "Sayh Mudayrah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320329",
+    "countryId": "ne:adm0:1159320329",
+    "bounds": [
+      55.957649,
+      24.729972,
+      56.10570200000001,
+      24.886105
+    ],
+    "label": [
+      56.05385031325608,
+      24.7959805
+    ],
+    "classification": "Emirate",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

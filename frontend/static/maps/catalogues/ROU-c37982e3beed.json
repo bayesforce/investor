@@ -1,0 +1,842 @@
+[
+  {
+    "id": "ne:adm1:1159308797",
+    "name": "Alba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.686864,
+      45.447304,
+      24.197469000000012,
+      46.566977
+    ],
+    "label": [
+      23.531029106989415,
+      46.0069725
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308787",
+    "name": "Arad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      20.704368,
+      45.892755,
+      22.75528300000002,
+      46.658231
+    ],
+    "label": [
+      21.88522689429314,
+      46.2750315
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308815",
+    "name": "Argeș",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      24.437816,
+      44.387679,
+      25.33393699999999,
+      45.602902
+    ],
+    "label": [
+      24.85914373486994,
+      44.989476499999995
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308839",
+    "name": "Bacău",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      26.00878,
+      46.009233,
+      27.51985000000002,
+      46.813784
+    ],
+    "label": [
+      26.75223978482157,
+      46.407981500000005
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308789",
+    "name": "Bihor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      21.423539,
+      46.366524,
+      22.807889999999986,
+      47.594862
+    ],
+    "label": [
+      22.189419951524506,
+      46.9858665
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308799",
+    "name": "Bistrița-Năsăud",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      23.935986,
+      46.744511,
+      25.09048999999999,
+      47.582832
+    ],
+    "label": [
+      24.508528507473322,
+      47.1616565
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308795",
+    "name": "Botoșani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      26.10253,
+      47.426666,
+      27.431341999999972,
+      48.274832
+    ],
+    "label": [
+      26.72468588074201,
+      47.8510335
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308823",
+    "name": "Brașov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      24.649328,
+      45.388496,
+      26.100454000000013,
+      46.167415
+    ],
+    "label": [
+      25.160431110280403,
+      45.7809265
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308841",
+    "name": "Brăila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      27.062876,
+      44.757914,
+      28.17795000000001,
+      45.493347
+    ],
+    "label": [
+      27.674511942078794,
+      45.1237965
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307701",
+    "name": "Bucharest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      25.975832,
+      44.326389,
+      26.21066300000001,
+      44.59263
+    ],
+    "label": [
+      26.082403250000006,
+      44.447543499999995
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308843",
+    "name": "Buzău",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      26.045987,
+      44.759542,
+      27.423474,
+      45.802941
+    ],
+    "label": [
+      26.761609374917576,
+      45.2796395
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308791",
+    "name": "Caraș-Severin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      21.342811,
+      44.596168,
+      22.706862,
+      45.662898
+    ],
+    "label": [
+      22.063352939182188,
+      45.128589500000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308803",
+    "name": "Cluj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.666193,
+      46.400372,
+      24.238706999999977,
+      47.333235
+    ],
+    "label": [
+      23.496282644827126,
+      46.86745
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307713",
+    "name": "Constanța",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      27.252662,
+      43.735213,
+      28.987558999999976,
+      44.782549
+    ],
+    "label": [
+      28.261787320990116,
+      44.258185499999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308825",
+    "name": "Covasna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      25.448142,
+      45.564403,
+      26.484823000000006,
+      46.292937
+    ],
+    "label": [
+      25.98090545589774,
+      45.9262155
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307705",
+    "name": "Călărași",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      26.280029,
+      44.063789,
+      28.022764999999993,
+      44.563249
+    ],
+    "label": [
+      27.144268302307673,
+      44.3129415
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307691",
+    "name": "Dolj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.850522,
+      43.75472,
+      24.293483999999978,
+      44.734582
+    ],
+    "label": [
+      23.670725699180608,
+      44.243295
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307707",
+    "name": "Dâmbovița",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      25.163095,
+      44.430725,
+      26.028933999999992,
+      45.452316
+    ],
+    "label": [
+      25.496171603141647,
+      44.940849
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308845",
+    "name": "Galați",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      27.250306,
+      45.395421,
+      28.215146000000004,
+      46.127546
+    ],
+    "label": [
+      27.75959634365657,
+      45.7583445
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307709",
+    "name": "Giurgiu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      25.493617,
+      43.718781,
+      26.46234400000003,
+      44.565911
+    ],
+    "label": [
+      26.064319239535976,
+      44.140019
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307693",
+    "name": "Gorj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.56253,
+      44.550304,
+      23.843330999999978,
+      45.352581
+    ],
+    "label": [
+      23.34980431675349,
+      44.9517655
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308827",
+    "name": "Harghita",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      24.870451,
+      46.105868,
+      26.300183000000004,
+      47.140327
+    ],
+    "label": [
+      25.615252842968204,
+      46.625423
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308805",
+    "name": "Hunedoara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.354946,
+      45.240469,
+      23.599882999999977,
+      46.333813
+    ],
+    "label": [
+      22.913471700153366,
+      45.793019
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307711",
+    "name": "Ialomița",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      26.269642,
+      44.354709,
+      28.110253999999998,
+      44.865065
+    ],
+    "label": [
+      27.220976039611095,
+      44.612781
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308829",
+    "name": "Iași",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      26.482343,
+      46.817143,
+      28.124257,
+      47.572638
+    ],
+    "label": [
+      27.181319373632846,
+      47.1906215
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315917",
+    "name": "Ilfov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      25.888839,
+      44.258436,
+      26.46048300000001,
+      44.768017
+    ],
+    "label": [
+      26.299518807078325,
+      44.513202
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308807",
+    "name": "Maramureș",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.96602,
+      47.304865,
+      25.032302000000016,
+      48.005753
+    ],
+    "label": [
+      24.17352228648339,
+      47.6585385
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307695",
+    "name": "Mehedinți",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.034243,
+      44.100446,
+      23.48939899999999,
+      45.09239
+    ],
+    "label": [
+      23.0976530576109,
+      44.5963615
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308809",
+    "name": "Mureș",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      23.967457,
+      46.063597,
+      25.28939200000002,
+      47.102965
+    ],
+    "label": [
+      24.6017473252859,
+      46.583126
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308831",
+    "name": "Neamț",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      25.671281,
+      46.629299,
+      27.239454000000023,
+      47.29701
+    ],
+    "label": [
+      26.477843937759843,
+      46.959085
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307697",
+    "name": "Olt",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      23.904929,
+      43.752938,
+      24.851331000000016,
+      44.914106
+    ],
+    "label": [
+      24.460511220468064,
+      44.335537
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308833",
+    "name": "Prahova",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      25.429797,
+      44.738148,
+      26.60388599999999,
+      45.512519
+    ],
+    "label": [
+      26.039091804263258,
+      45.122698
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308813",
+    "name": "Satu Mare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.167608,
+      47.31427,
+      23.63000999999997,
+      48.098125
+    ],
+    "label": [
+      22.75177172628039,
+      47.7043495
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308817",
+    "name": "Sibiu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      23.609495,
+      45.450508,
+      24.981866000000025,
+      46.266427
+    ],
+    "label": [
+      24.249545663193437,
+      45.859113
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308835",
+    "name": "Suceava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      24.94238,
+      47.047309,
+      26.675561000000016,
+      47.978267
+    ],
+    "label": [
+      25.815002004431676,
+      47.512113
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308811",
+    "name": "Sălaj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      22.494266,
+      46.871971,
+      23.828757999999993,
+      47.416951
+    ],
+    "label": [
+      23.043777089648188,
+      47.144203000000005
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307699",
+    "name": "Teleorman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      24.630673,
+      43.65005,
+      25.73294800000002,
+      44.52953
+    ],
+    "label": [
+      25.20975906081155,
+      44.089764
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308793",
+    "name": "Timiș",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      20.242826,
+      45.152702,
+      22.543616999999983,
+      46.174134
+    ],
+    "label": [
+      21.614026356020485,
+      45.6642415
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315923",
+    "name": "Tulcea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      27.986747,
+      44.679674,
+      29.699554999999975,
+      45.452059
+    ],
+    "label": [
+      28.897413961862867,
+      45.072753
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308847",
+    "name": "Vaslui",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      27.204831,
+      45.996263,
+      28.247349999999983,
+      46.973851
+    ],
+    "label": [
+      27.823186284608163,
+      46.4869185
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308849",
+    "name": "Vrancea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      26.380437,
+      45.385189,
+      27.58005300000002,
+      46.17434
+    ],
+    "label": [
+      26.874781509791465,
+      45.788058
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308821",
+    "name": "Vâlcea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321199",
+    "countryId": "ne:adm0:1159321199",
+    "bounds": [
+      23.580814,
+      44.517025,
+      24.53946400000001,
+      45.563033
+    ],
+    "label": [
+      24.15347282173103,
+      45.02242
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

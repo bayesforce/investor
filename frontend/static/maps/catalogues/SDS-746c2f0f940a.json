@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159308995",
+    "name": "Central Equatoria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      29.776198,
+      3.490202,
+      32.334699,
+      6.194351
+    ],
+    "label": [
+      31.428200977367013,
+      4.847417999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309009",
+    "name": "Eastern Equatoria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      31.801107,
+      3.511776,
+      35.92083500000001,
+      6.008131
+    ],
+    "label": [
+      33.489604435973675,
+      4.7596975
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309001",
+    "name": "Jonglei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      30.191263,
+      5.775462,
+      34.967963999999995,
+      9.540167
+    ],
+    "label": [
+      32.102922496635685,
+      7.6596625
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308991",
+    "name": "Lakes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      28.602317,
+      5.698025,
+      31.671483000000023,
+      7.821177
+    ],
+    "label": [
+      30.12517194976519,
+      6.7583475
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308125",
+    "name": "Northern Bahr el Ghazal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      26.070223,
+      7.807276,
+      28.999708,
+      9.988163
+    ],
+    "label": [
+      26.97480237002575,
+      8.8887605
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309003",
+    "name": "Unity",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      28.827372,
+      7.080757,
+      30.94990999999999,
+      10.270485
+    ],
+    "label": [
+      29.81823412795915,
+      8.677843
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308997",
+    "name": "Upper Nile",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      30.938608,
+      7.944058,
+      34.111850000000004,
+      12.216155
+    ],
+    "label": [
+      32.753710082083074,
+      10.11928
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309005",
+    "name": "Warrap",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      27.700149,
+      6.634582,
+      29.698631999999975,
+      9.04813
+    ],
+    "label": [
+      28.93342378251181,
+      7.837661499999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309007",
+    "name": "Western Bahr el Ghazal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      24.121556,
+      6.631362,
+      28.63957499999998,
+      10.420554
+    ],
+    "label": [
+      25.14540393947334,
+      8.485646
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308993",
+    "name": "Western Equatoria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321235",
+    "countryId": "ne:adm0:1159321235",
+    "bounds": [
+      26.27021,
+      4.275296,
+      30.963878000000022,
+      6.816509
+    ],
+    "label": [
+      29.110900985050666,
+      5.544107
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

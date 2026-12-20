@@ -1,0 +1,682 @@
+[
+  {
+    "id": "ne:adm1:1159317467",
+    "name": "Beyla Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -8.969148000000018,
+      8.015171,
+      -7.662446999999986,
+      9.418651
+    ],
+    "label": [
+      -8.370659916666668,
+      8.722737500000001
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317419",
+    "name": "Boffa Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -14.550892999999974,
+      9.850043,
+      -13.612441999999987,
+      10.740843
+    ],
+    "label": [
+      -14.14341749423037,
+      10.284066500000002
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315147",
+    "name": "Boké",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -15.081124999999986,
+      10.473375,
+      -13.758767000000034,
+      11.66885
+    ],
+    "label": [
+      -14.36110008230262,
+      11.0691955
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315157",
+    "name": "Conakry",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -13.726225999999997,
+      9.505805,
+      -13.64326699999998,
+      9.573835
+    ],
+    "label": [
+      -13.678291389003231,
+      9.5353025
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317435",
+    "name": "Coyah Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -13.528192999999987,
+      9.524482,
+      -13.089548999999977,
+      9.998574
+    ],
+    "label": [
+      -13.355439749999999,
+      9.756719499999999
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317445",
+    "name": "Dabola Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -11.606405999999993,
+      9.994283,
+      -10.598107000000027,
+      11.112552
+    ],
+    "label": [
+      -11.312556053461712,
+      10.5619005
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317439",
+    "name": "Dalaba Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -12.649532000000022,
+      10.491246,
+      -11.779628000000002,
+      11.305977
+    ],
+    "label": [
+      -12.09111165862291,
+      10.898394499999998
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317449",
+    "name": "Dinguiraye Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -11.423078999999973,
+      10.944963,
+      -9.888772000000074,
+      12.219462
+    ],
+    "label": [
+      -10.616532898306636,
+      11.6014835
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317433",
+    "name": "Dubréka Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -13.913434999999993,
+      9.50019,
+      -13.113585000000057,
+      10.404169
+    ],
+    "label": [
+      -13.566220553616006,
+      9.9517185
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315153",
+    "name": "Faranah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -11.449172999999973,
+      9.047617,
+      -10.122426000000019,
+      10.662089
+    ],
+    "label": [
+      -10.738311329136884,
+      9.854760500000001
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317437",
+    "name": "Forécariah Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -13.52086300000002,
+      9.041465,
+      -12.601552000000083,
+      9.698134
+    ],
+    "label": [
+      -13.099724500801095,
+      9.367735499999998
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317421",
+    "name": "Fria Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -13.828634000000022,
+      10.239199,
+      -13.196290000000033,
+      10.714778
+    ],
+    "label": [
+      -13.475767740388187,
+      10.483778000000001
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317415",
+    "name": "Gaoual Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -14.047955000000002,
+      11.129476,
+      -12.704154000000017,
+      12.310858
+    ],
+    "label": [
+      -13.2673533071938,
+      11.719711499999999
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317463",
+    "name": "Guéckédou Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -10.735282999999981,
+      8.2696,
+      -9.769992000000002,
+      9.185176
+    ],
+    "label": [
+      -10.21340386583465,
+      8.7106015
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315143",
+    "name": "Kankan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -9.955200999999988,
+      9.335173,
+      -8.07043299999998,
+      10.749676
+    ],
+    "label": [
+      -9.032714487839618,
+      10.025614000000001
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315149",
+    "name": "Kindia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -13.281831000000011,
+      9.562935,
+      -12.10980699999999,
+      10.619042
+    ],
+    "label": [
+      -12.664120655233763,
+      10.09069
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317447",
+    "name": "Kissidougou Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -10.478244000000018,
+      8.860002,
+      -9.221203000000003,
+      9.716565
+    ],
+    "label": [
+      -9.823670898389945,
+      9.277517
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317427",
+    "name": "Koubia Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -12.317470000000014,
+      11.285668,
+      -11.343989000000079,
+      12.134609
+    ],
+    "label": [
+      -11.581369500450904,
+      11.7080825
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317417",
+    "name": "Koundara Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -13.736313999999993,
+      12.015428,
+      -12.578129999999987,
+      12.673388
+    ],
+    "label": [
+      -13.142168587169916,
+      12.3446735
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317451",
+    "name": "Kouroussa Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -10.89785599999999,
+      9.595823,
+      -9.34305299999994,
+      11.466543
+    ],
+    "label": [
+      -9.941253614360546,
+      10.5311405
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317457",
+    "name": "Kérouané Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -9.336099999999988,
+      8.910652,
+      -8.465765999999974,
+      9.740195
+    ],
+    "label": [
+      -8.889125325857226,
+      9.320927000000001
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315141",
+    "name": "Labé Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -12.525666999999999,
+      11.148415,
+      -12.055485999999974,
+      11.727772
+    ],
+    "label": [
+      -12.3196719079064,
+      11.451308000000001
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317469",
+    "name": "Lola Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -8.572780000000023,
+      7.544295,
+      -8.067229000000054,
+      8.219965
+    ],
+    "label": [
+      -8.33954539940353,
+      7.8770115
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317431",
+    "name": "Lélouma Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -12.989717999999982,
+      10.985867,
+      -12.461627999999962,
+      11.725678
+    ],
+    "label": [
+      -12.735378589721474,
+      11.3440755
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317465",
+    "name": "Macenta Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -9.919898999999987,
+      7.754584,
+      -8.856338999999991,
+      9.089725
+    ],
+    "label": [
+      -9.269914374822202,
+      8.416632
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317425",
+    "name": "Mali Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -12.862955999999997,
+      11.65294,
+      -11.388422000000048,
+      12.431645
+    ],
+    "label": [
+      -12.153837769066534,
+      12.0243
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315145",
+    "name": "Mamou Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -12.426005999999973,
+      9.881676,
+      -11.249235000000056,
+      11.326182
+    ],
+    "label": [
+      -11.871163529566918,
+      10.614478
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317455",
+    "name": "Mandiana Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -9.373096999999973,
+      9.949988,
+      -7.962584000000049,
+      11.649471
+    ],
+    "label": [
+      -8.848868017828588,
+      10.808262
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315151",
+    "name": "Nzérékoré Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -9.06940400000002,
+      7.622017,
+      -8.429712999999936,
+      8.364177
+    ],
+    "label": [
+      -8.764692449288185,
+      7.979571
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317443",
+    "name": "Pita Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -12.964035000000024,
+      10.469938,
+      -12.12183900000008,
+      11.321661
+    ],
+    "label": [
+      -12.676352103192905,
+      10.893767
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317453",
+    "name": "Siguiri Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -10.207718,
+      10.863844,
+      -8.726517000000001,
+      12.497533
+    ],
+    "label": [
+      -9.470997122242611,
+      11.67682
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317429",
+    "name": "Tougué Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -12.005489000000011,
+      10.99951,
+      -11.119312999999977,
+      12.040403
+    ],
+    "label": [
+      -11.404059151802883,
+      11.520899499999999
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317471",
+    "name": "Télimélé Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -14.144532000000027,
+      10.397239,
+      -12.874867999999992,
+      11.366102
+    ],
+    "label": [
+      -13.415271020272366,
+      10.882127
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317461",
+    "name": "Yomou Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320795",
+    "countryId": "ne:adm0:1159320795",
+    "bounds": [
+      -9.490707999999984,
+      7.190208,
+      -8.725741999999968,
+      8.053227
+    ],
+    "label": [
+      -9.043543005604342,
+      7.618141
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

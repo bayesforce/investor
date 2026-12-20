@@ -1,0 +1,442 @@
+[
+  {
+    "id": "ne:adm1:1159314143",
+    "name": "Ajdabiya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      18.499264,
+      27.007628,
+      24.981245,
+      31.262821
+    ],
+    "label": [
+      20.783590895523524,
+      29.020348
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314151",
+    "name": "Al Qubbah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      21.917763,
+      30.791558,
+      23.251355999999987,
+      32.947943
+    ],
+    "label": [
+      22.56213532270902,
+      31.868959500000003
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314117",
+    "name": "Ash Shati",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      9.776953,
+      26.21747,
+      15.894047999999998,
+      29.56755
+    ],
+    "label": [
+      12.893084426142305,
+      27.891037500000003
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314145",
+    "name": "Benghazi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      19.917247,
+      31.006997,
+      21.319039999999973,
+      32.562712
+    ],
+    "label": [
+      20.177396794586713,
+      31.7819485
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314153",
+    "name": "Butnan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      22.955633,
+      28.096701,
+      25.15626100000003,
+      32.224189
+    ],
+    "label": [
+      23.873379699978408,
+      30.163457
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314107",
+    "name": "Ghadames",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      9.286544,
+      28.529008,
+      11.963022000000024,
+      32.417863
+    ],
+    "label": [
+      10.78371054831739,
+      30.45393
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314119",
+    "name": "Ghat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      9.377804,
+      24.326339,
+      11.480983999999978,
+      27.818642
+    ],
+    "label": [
+      10.40660356015629,
+      26.015614499999998
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314141",
+    "name": "Jabal al Akhdar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      21.331856,
+      31.065623,
+      22.112480000000005,
+      32.950385
+    ],
+    "label": [
+      21.798301518678702,
+      32.02519
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314127",
+    "name": "Jafara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      12.819611,
+      32.260202,
+      13.250799000000029,
+      32.721207
+    ],
+    "label": [
+      13.027939227409174,
+      32.5101215
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314109",
+    "name": "Jufra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      14.408144,
+      26.003762,
+      19.17219399999999,
+      29.86195
+    ],
+    "label": [
+      17.526933001094193,
+      27.9558135
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314113",
+    "name": "Kufra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      19.16806,
+      19.496124,
+      24.981245,
+      27.049239
+    ],
+    "label": [
+      22.080587845065054,
+      23.308552499999998
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314139",
+    "name": "Marj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      20.309283,
+      31.032783,
+      21.71715499999999,
+      32.781073
+    ],
+    "label": [
+      21.007440431797818,
+      31.9175095
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314123",
+    "name": "Misrata",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      13.397663,
+      29.37676,
+      16.53121900000002,
+      32.449675
+    ],
+    "label": [
+      15.118360137695644,
+      30.9667665
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314135",
+    "name": "Mizdah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      11.589918,
+      28.426973,
+      14.982372999999995,
+      32.317382
+    ],
+    "label": [
+      13.287435988397789,
+      30.333807999999998
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314115",
+    "name": "Murqub",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      13.236433,
+      31.945596,
+      14.758406999999977,
+      32.758236
+    ],
+    "label": [
+      14.019661275638612,
+      32.354511
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314121",
+    "name": "Murzuq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      11.33257,
+      21.864177,
+      19.185836999999992,
+      27.075169
+    ],
+    "label": [
+      15.32547720325955,
+      24.4876785
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314131",
+    "name": "Nuqat al Khams",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      11.449203,
+      32.305729,
+      12.573215000000005,
+      33.181225
+    ],
+    "label": [
+      11.99562401638088,
+      32.745741
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314125",
+    "name": "Sabha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      13.932308,
+      26.245013,
+      16.28069099999999,
+      27.741149
+    ],
+    "label": [
+      15.068652552333658,
+      27.0314895
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314149",
+    "name": "Sirte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      16.114603,
+      28.484618,
+      18.780528000000004,
+      31.261235
+    ],
+    "label": [
+      17.595997792999302,
+      29.87704
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314137",
+    "name": "Tripoli District",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      13.076339,
+      32.333737,
+      13.954435999999987,
+      32.918647
+    ],
+    "label": [
+      13.488256166096804,
+      32.6301275
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317121",
+    "name": "Wadi al Hayaa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      11.303666,
+      25.547795,
+      14.146248000000014,
+      27.292185
+    ],
+    "label": [
+      12.808567361159952,
+      26.3921615
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314133",
+    "name": "Zawiya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321017",
+    "countryId": "ne:adm0:1159321017",
+    "bounds": [
+      11.862666,
+      32.232607,
+      13.110961999999972,
+      32.877419
+    ],
+    "label": [
+      12.626979571969247,
+      32.5455975
+    ],
+    "classification": "Municipality|Governarate",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

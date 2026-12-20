@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159315513",
+    "name": "Central Singapore Community Development Council",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321247",
+    "countryId": "ne:adm0:1159321247",
+    "bounds": [
+      103.806351,
+      1.271918,
+      103.90943900000002,
+      1.426579
+    ],
+    "label": [
+      103.84903036328086,
+      1.346892
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315973",
+    "name": "North East Community Development Council",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321247",
+    "countryId": "ne:adm0:1159321247",
+    "bounds": [
+      103.897617,
+      1.354012,
+      103.96580699999998,
+      1.41261
+    ],
+    "label": [
+      103.9309489773982,
+      1.3847575
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315971",
+    "name": "North West",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321247",
+    "countryId": "ne:adm0:1159321247",
+    "bounds": [
+      103.758453,
+      1.324884,
+      103.88146999999998,
+      1.448635
+    ],
+    "label": [
+      103.80013591425562,
+      1.3879934999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315975",
+    "name": "South East Community Development Council",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321247",
+    "countryId": "ne:adm0:1159321247",
+    "bounds": [
+      103.87302,
+      1.305241,
+      104.00342899999998,
+      1.389958
+    ],
+    "label": [
+      103.93013158578444,
+      1.3481865
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315969",
+    "name": "South West Community Development Council",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321247",
+    "countryId": "ne:adm0:1159321247",
+    "bounds": [
+      103.640391,
+      1.264309,
+      103.84693400000003,
+      1.430976
+    ],
+    "label": [
+      103.71759502106346,
+      1.349481
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

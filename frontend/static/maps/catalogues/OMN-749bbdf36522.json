@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159311777",
+    "name": "Ad Dakhiliyah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      56.325586,
+      21.09556,
+      58.58767,
+      23.503966
+    ],
+    "label": [
+      57.22370732137087,
+      22.388427
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311783",
+    "name": "Ad Dhahirah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      55.186843,
+      21.86606,
+      56.87469900000002,
+      24.14031
+    ],
+    "label": [
+      55.97574988389855,
+      23.010275999999998
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311785",
+    "name": "Al Batinah North",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      56.07537,
+      23.490711,
+      57.53268300000002,
+      24.978217
+    ],
+    "label": [
+      56.56917556926476,
+      24.239753
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317141",
+    "name": "Al Batinah South",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      57.163674,
+      23.195742,
+      58.13160199999999,
+      23.829591
+    ],
+    "label": [
+      57.66400128338064,
+      23.522474
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315899",
+    "name": "Al Buraimi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      55.445328,
+      23.539571,
+      56.31266599999998,
+      24.977727
+    ],
+    "label": [
+      56.02781564512331,
+      24.2542185
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311779",
+    "name": "Al Wusta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      55.344624,
+      18.943996,
+      58.39682699999997,
+      22.015272
+    ],
+    "label": [
+      56.90673227451128,
+      20.476264
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311781",
+    "name": "Ash Sharqiyah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      58.082348,
+      20.170478,
+      59.84457400000002,
+      22.618842
+    ],
+    "label": [
+      58.765775650852945,
+      21.555284
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317139",
+    "name": "Ash Sharqiyah North",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      57.834331,
+      21.710618,
+      59.48389700000001,
+      23.02229
+    ],
+    "label": [
+      58.658965772951504,
+      22.396698
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311631",
+    "name": "Dhofar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      51.978615,
+      16.642401,
+      57.44529299999999,
+      21.096909
+    ],
+    "label": [
+      54.52774791665729,
+      18.847999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311791",
+    "name": "Musandam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      56.077397,
+      25.211175,
+      56.511078,
+      26.385972
+    ],
+    "label": [
+      56.29917990765111,
+      26.0004345
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311787",
+    "name": "Muscat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321151",
+    "countryId": "ne:adm0:1159321151",
+    "bounds": [
+      58.092816,
+      22.79388,
+      59.25912699999998,
+      23.713324
+    ],
+    "label": [
+      58.77211751239093,
+      23.25443
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159308903",
+    "name": "Barima-Waini",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -60.73057799999998,
+      6.95061,
+      -58.78066600000005,
+      8.55801
+    ],
+    "label": [
+      -59.70957044636023,
+      7.7506705
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308907",
+    "name": "Cuyuni-Mazaruni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -59.177183000000014,
+      6.713957,
+      -58.464223000000004,
+      7.665077
+    ],
+    "label": [
+      -58.81079832866814,
+      7.180284
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308895",
+    "name": "Demerara-Mahaica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -58.83356100000003,
+      6.105855,
+      -58.173497999999995,
+      6.977647
+    ],
+    "label": [
+      -58.42489548411825,
+      6.5114374999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308893",
+    "name": "East Berbice-Corentyne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -58.30597,
+      6.079862,
+      -57.882379000000014,
+      6.832221
+    ],
+    "label": [
+      -58.117969273366334,
+      6.4551359999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308871",
+    "name": "Mahaica-Berbice",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -58.50216,
+      1.453781,
+      -56.48181899999997,
+      6.339505
+    ],
+    "label": [
+      -58.12882250543339,
+      3.8959260000000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308897",
+    "name": "Mahaica-Berbice",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -58.13634300000001,
+      5.839489,
+      -57.519093,
+      6.712827
+    ],
+    "label": [
+      -57.81965196622401,
+      6.275824500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308905",
+    "name": "Pomeroon-Supenaam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -61.39671299999998,
+      5.155394,
+      -58.570244,
+      7.193153
+    ],
+    "label": [
+      -59.87056241498135,
+      6.17726
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308899",
+    "name": "Potaro-Siparuni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -60.16485,
+      3.999549,
+      -58.282173,
+      5.709083
+    ],
+    "label": [
+      -59.415336877668516,
+      4.8622625
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308901",
+    "name": "Upper Demerara-Berbice",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -60.000080000000025,
+      1.18582,
+      -57.92891300000002,
+      4.508976
+    ],
+    "label": [
+      -58.98735140885794,
+      2.815061
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308889",
+    "name": "Upper Takutu-Upper Essequibo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320817",
+    "countryId": "ne:adm0:1159320817",
+    "bounds": [
+      -58.884927000000005,
+      4.613776,
+      -57.60601299999996,
+      6.464877
+    ],
+    "label": [
+      -58.15700961662884,
+      5.519883
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

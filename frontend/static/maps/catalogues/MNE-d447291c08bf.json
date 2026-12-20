@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ne:adm1:1159310615",
+    "name": "Andrijevica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      19.628136,
+      42.58893,
+      19.90940999999998,
+      42.82643
+    ],
+    "label": [
+      19.77591305425225,
+      42.708892500000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312435",
+    "name": "Bar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.922546,
+      42.011467,
+      19.36999800000001,
+      42.321939
+    ],
+    "label": [
+      19.132549829369516,
+      42.1658915
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310617",
+    "name": "Berane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      19.67113,
+      42.689281,
+      20.129463999999984,
+      43.020796
+    ],
+    "label": [
+      19.869355309272855,
+      42.8472685
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310621",
+    "name": "Bijelo Polje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      19.459464,
+      42.90751,
+      20.056344000000024,
+      43.218815
+    ],
+    "label": [
+      19.727908921889014,
+      43.059723500000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310603",
+    "name": "Budva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.784931,
+      42.18327,
+      19.000886999999977,
+      42.360025
+    ],
+    "label": [
+      18.916496419853225,
+      42.273259499999995
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310605",
+    "name": "Cetinje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.648299,
+      42.283621,
+      19.142584,
+      42.718116
+    ],
+    "label": [
+      18.860671128344507,
+      42.499435
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310623",
+    "name": "Danilovgrad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.93717,
+      42.487174,
+      19.300972,
+      42.759509
+    ],
+    "label": [
+      19.124725232710652,
+      42.628574
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310611",
+    "name": "Herceg Novi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.436425,
+      42.366278,
+      18.659978000000024,
+      42.59849
+    ],
+    "label": [
+      18.531637309252325,
+      42.5033105
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310625",
+    "name": "Kolašin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      19.199893,
+      42.661918,
+      19.67898500000001,
+      42.934486
+    ],
+    "label": [
+      19.422387233949493,
+      42.797982000000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310613",
+    "name": "Kotor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.506798,
+      42.27147,
+      18.79356100000001,
+      42.629336
+    ],
+    "label": [
+      18.746454461318564,
+      42.445514
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310627",
+    "name": "Mojkovac",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      19.331255,
+      42.881646,
+      19.698777000000007,
+      43.051352
+    ],
+    "label": [
+      19.500821792672703,
+      42.966228
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310629",
+    "name": "Nikšić",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.433531,
+      42.620215,
+      19.21865200000002,
+      43.124578
+    ],
+    "label": [
+      18.794428832604964,
+      42.8733655
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310609",
+    "name": "Plav",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      19.730299,
+      42.466479,
+      20.103920000000016,
+      42.707363
+    ],
+    "label": [
+      19.9117291588269,
+      42.583448000000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310633",
+    "name": "Pljevlja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.90513,
+      43.045177,
+      19.547844999999995,
+      43.547886
+    ],
+    "label": [
+      19.24707314080711,
+      43.294911
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310631",
+    "name": "Plužine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.621128,
+      42.9334,
+      19.02517499999999,
+      43.351903
+    ],
+    "label": [
+      18.813664462739386,
+      43.146513999999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309489",
+    "name": "Podgorica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.95598,
+      42.198047,
+      19.65803699999998,
+      42.739071
+    ],
+    "label": [
+      19.266945850307422,
+      42.4648765
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310607",
+    "name": "Rožaje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      20.047593,
+      42.742508,
+      20.355170999999984,
+      42.973605
+    ],
+    "label": [
+      20.214917207170203,
+      42.861324999999994
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309491",
+    "name": "Tivat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.644949,
+      42.357577,
+      18.734649999999988,
+      42.476746
+    ],
+    "label": [
+      18.718674784491256,
+      42.4169375
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310599",
+    "name": "Ulcinj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      19.13795,
+      41.852362,
+      19.37486899999999,
+      42.106507
+    ],
+    "label": [
+      19.255529418026946,
+      41.981452000000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309493",
+    "name": "Šavnik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.930917,
+      42.858935,
+      19.372285999999974,
+      43.097886
+    ],
+    "label": [
+      19.161499586160705,
+      42.966499
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309495",
+    "name": "Žabljak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321069",
+    "countryId": "ne:adm0:1159321069",
+    "bounds": [
+      18.989506,
+      42.990115,
+      19.411145999999974,
+      43.296546
+    ],
+    "label": [
+      19.140901633926116,
+      43.142289000000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

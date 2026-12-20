@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ne:adm1:1159310053",
+    "name": "Acre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -74.01847499999997,
+      -11.141128,
+      -66.64892500000002,
+      -7.117879
+    ],
+    "label": [
+      -70.6661158425674,
+      -9.124971500000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307923",
+    "name": "Alagoas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -38.23519599999997,
+      -10.50213,
+      -35.14833900000002,
+      -8.832587
+    ],
+    "label": [
+      -36.78312832879917,
+      -9.6644835
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308867",
+    "name": "Amapá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -54.79791599999999,
+      -1.219202,
+      -49.87304599999999,
+      4.441122
+    ],
+    "label": [
+      -52.002592171963585,
+      1.6108060000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307981",
+    "name": "Amazonas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -73.81233700000001,
+      -9.837952,
+      -56.311931999999956,
+      2.235889
+    ],
+    "label": [
+      -63.457405540386716,
+      -3.7982164999999997
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307841",
+    "name": "Bahia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -46.57185500000003,
+      -18.32322,
+      -37.360829000000024,
+      -8.528626
+    ],
+    "label": [
+      -42.633649234860265,
+      -13.429583000000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307917",
+    "name": "Ceará",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -41.44937700000003,
+      -7.853991,
+      -37.23639200000002,
+      -2.78631
+    ],
+    "label": [
+      -39.45465449526222,
+      -5.3154375
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307929",
+    "name": "Espírito Santo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -41.88185699999997,
+      -21.274029,
+      -28.877065000000016,
+      -17.874258
+    ],
+    "label": [
+      -40.41394064188259,
+      -19.578262000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307927",
+    "name": "Federal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -48.27789999999999,
+      -16.04207,
+      -47.30248199999994,
+      -15.489855
+    ],
+    "label": [
+      -47.76460971743107,
+      -15.7626295
+    ],
+    "classification": "Federal District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309897",
+    "name": "Goiás",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -53.24478099999999,
+      -19.485942,
+      -45.912463,
+      -12.399863
+    ],
+    "label": [
+      -50.25582685165287,
+      -15.941843500000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307935",
+    "name": "Maranhão",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -48.743195000000014,
+      -10.317716,
+      -41.81253300000003,
+      -1.055084
+    ],
+    "label": [
+      -45.28707045658974,
+      -5.6886445
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307909",
+    "name": "Mato Grosso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -61.61129799999998,
+      -18.031612,
+      -50.23571899999996,
+      -7.339138
+    ],
+    "label": [
+      -55.296832778749454,
+      -12.684729
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307905",
+    "name": "Mato Grosso do Sul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -58.162671999999986,
+      -24.050393,
+      -50.937092000000064,
+      -17.187271
+    ],
+    "label": [
+      -54.790209580132405,
+      -20.618715
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307907",
+    "name": "Minas Gerais",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -51.027603,
+      -22.892918,
+      -39.86074000000002,
+      -14.238924
+    ],
+    "label": [
+      -45.152757547396355,
+      -18.558763499999998
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307913",
+    "name": "Paraná",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -54.612450000000024,
+      -26.704778,
+      -48.03248899999994,
+      -22.521726
+    ],
+    "label": [
+      -51.811242184650666,
+      -24.6157835
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307931",
+    "name": "Paraíba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -38.74437399999999,
+      -8.283525,
+      -34.793609000000004,
+      -6.022423
+    ],
+    "label": [
+      -36.74351113865673,
+      -7.1491435
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307941",
+    "name": "Pará",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -58.97202500000003,
+      -9.843983,
+      -46.06468699999999,
+      2.608989
+    ],
+    "label": [
+      -51.99738313636686,
+      -3.6191069999999996
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309901",
+    "name": "Pernambuco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -41.37080300000002,
+      -9.487896,
+      -34.80530399999998,
+      -7.26984
+    ],
+    "label": [
+      -37.92531335643806,
+      -8.377974
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307921",
+    "name": "Piauí",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -45.981426,
+      -10.896285,
+      -40.41328999999996,
+      -2.744806
+    ],
+    "label": [
+      -41.90051181454497,
+      -6.8226065
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307975",
+    "name": "Rio Grande do Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -38.609110999999984,
+      -6.977817,
+      -29.345326,
+      0.891343
+    ],
+    "label": [
+      -36.64936669747196,
+      -5.9079025000000005
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307911",
+    "name": "Rio Grande do Sul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -57.61169799999999,
+      -33.74228,
+      -49.69967400000007,
+      -27.071991
+    ],
+    "label": [
+      -53.8263289606071,
+      -30.407403000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307777",
+    "name": "Rio de Janeiro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -44.86555099999998,
+      -23.353204,
+      -40.95921800000002,
+      -20.776871
+    ],
+    "label": [
+      -42.069773211322484,
+      -22.0648545
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307983",
+    "name": "Rondônia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -66.83051499999999,
+      -13.662845,
+      -59.82226000000003,
+      -8.000493
+    ],
+    "label": [
+      -63.431950764145455,
+      -10.8287435
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308883",
+    "name": "Roraima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -64.81554800000004,
+      -1.418311,
+      -58.870510000000024,
+      5.267225
+    ],
+    "label": [
+      -61.22849262340853,
+      1.9225835
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307915",
+    "name": "Santa Catarina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -53.84200599999997,
+      -29.355365,
+      -48.37730899999997,
+      -25.971541
+    ],
+    "label": [
+      -49.98609230265619,
+      -27.665211
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307933",
+    "name": "Sergipe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -38.244844,
+      -11.568906,
+      -36.40806999999995,
+      -9.526808
+    ],
+    "label": [
+      -37.18990869953136,
+      -10.5467145
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309727",
+    "name": "São Paulo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -53.167963999999984,
+      -25.307309,
+      -44.16200200000003,
+      -19.780756
+    ],
+    "label": [
+      -49.19559212094935,
+      -22.5428615
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307925",
+    "name": "Tocantins",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320441",
+    "countryId": "ne:adm0:1159320441",
+    "bounds": [
+      -50.742659,
+      -13.385178,
+      -45.75769200000002,
+      -5.163767
+    ],
+    "label": [
+      -48.421123821089495,
+      -9.271527
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

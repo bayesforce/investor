@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ne:adm1:1159309931",
+    "name": "Annobón",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320801",
+    "countryId": "ne:adm0:1159320801",
+    "bounds": [
+      5.61199,
+      -1.475681,
+      5.646251000000007,
+      -1.415785
+    ],
+    "label": [
+      5.633814086917342,
+      -1.4504125
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310029",
+    "name": "Bioko Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320801",
+    "countryId": "ne:adm0:1159320801",
+    "bounds": [
+      8.626814,
+      3.515123,
+      8.963144999999997,
+      3.772406
+    ],
+    "label": [
+      8.79294711634751,
+      3.645677
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310031",
+    "name": "Bioko Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320801",
+    "countryId": "ne:adm0:1159320801",
+    "bounds": [
+      8.422048,
+      3.197333,
+      8.86353600000001,
+      3.633887
+    ],
+    "label": [
+      8.629185634795714,
+      3.418199
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310011",
+    "name": "Centro Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320801",
+    "countryId": "ne:adm0:1159320801",
+    "bounds": [
+      9.917876,
+      0.999742,
+      10.980962999999974,
+      2.165654
+    ],
+    "label": [
+      10.252689193395078,
+      1.5823844999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310013",
+    "name": "Kié-Ntem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320801",
+    "countryId": "ne:adm0:1159320801",
+    "bounds": [
+      10.409686,
+      1.732013,
+      11.332000999999991,
+      2.16576
+    ],
+    "label": [
+      11.14508464083338,
+      1.9470390000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310015",
+    "name": "Litoral",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320801",
+    "countryId": "ne:adm0:1159320801",
+    "bounds": [
+      9.34669,
+      0.924854,
+      10.276302999999984,
+      2.341742
+    ],
+    "label": [
+      9.803699713473119,
+      1.6287985
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310017",
+    "name": "Wele-Nzas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320801",
+    "countryId": "ne:adm0:1159320801",
+    "bounds": [
+      10.517374,
+      0.999165,
+      11.336341000000004,
+      1.995563
+    ],
+    "label": [
+      11.112939043226428,
+      1.501808
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

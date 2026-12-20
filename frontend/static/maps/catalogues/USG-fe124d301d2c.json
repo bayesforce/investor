@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315565",
+    "name": "USNB, Guantanamo Bay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320529",
+    "countryId": "ne:adm0:1159320529",
+    "bounds": [
+      -75.23285900000002,
+      19.891142,
+      -75.09495000000004,
+      19.971584
+    ],
+    "label": [
+      -75.20366404087432,
+      19.9346855
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

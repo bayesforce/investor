@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159311117",
+    "name": "Austurland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -17.387538000000006,
+      63.772992,
+      -13.502919000000077,
+      65.986274
+    ],
+    "label": [
+      -15.21522489863802,
+      64.883288
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311127",
+    "name": "Capital",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -21.93029999999999,
+      63.999401,
+      -21.143433000000016,
+      64.398989
+    ],
+    "label": [
+      -21.508098115932473,
+      64.20057750000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311121",
+    "name": "Northeastern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -19.078764999999976,
+      64.471956,
+      -14.563628999999992,
+      66.564154
+    ],
+    "label": [
+      -17.398125931306062,
+      65.50279800000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311119",
+    "name": "Northwestern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -21.119943999999975,
+      64.750053,
+      -18.351173999999958,
+      66.157993
+    ],
+    "label": [
+      -19.873140930420522,
+      65.455179
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316485",
+    "name": "Reykjavík",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -22.124175999999977,
+      64.00145,
+      -21.60605199999992,
+      64.275673
+    ],
+    "label": [
+      -21.710317691498588,
+      64.1403665
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311111",
+    "name": "Southern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -21.93197600000002,
+      63.396715,
+      -16.876612999999963,
+      64.880614
+    ],
+    "label": [
+      -19.35532956029611,
+      64.125014
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311125",
+    "name": "Southern Peninsula",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -22.736806,
+      63.809149,
+      -21.652394000000015,
+      64.089748
+    ],
+    "label": [
+      -22.19352627606311,
+      63.950873
+    ],
+    "classification": "Independent Town",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311129",
+    "name": "Western",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -24.060047999999995,
+      64.297309,
+      -19.79268799999994,
+      65.501842
+    ],
+    "label": [
+      -21.717491012372562,
+      64.89980700000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311115",
+    "name": "Westfjords",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320917",
+    "countryId": "ne:adm0:1159320917",
+    "bounds": [
+      -24.539905999999974,
+      64.972365,
+      -20.984217,
+      66.466986
+    ],
+    "label": [
+      -22.602132910092003,
+      65.7210555
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159309281",
+    "name": "Bagmati Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      84.644167,
+      27.355927,
+      86.0546,
+      28.335222
+    ],
+    "label": [
+      85.39400705131881,
+      27.8457945
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309267",
+    "name": "Bheri Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      80.992349,
+      27.849051,
+      82.56811800000003,
+      29.125664
+    ],
+    "label": [
+      81.56825277429866,
+      28.485858
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309291",
+    "name": "Bhojpur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      86.906148,
+      26.343768,
+      87.73973999999998,
+      27.952481
+    ],
+    "label": [
+      87.30844718733317,
+      27.146444000000002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309271",
+    "name": "Dhaulagiri Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      82.889184,
+      28.003795,
+      84.231427,
+      29.291831
+    ],
+    "label": [
+      83.46501651920511,
+      28.6445825
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310445",
+    "name": "Gandaki Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      83.438969,
+      27.756575,
+      85.16800999999998,
+      28.914115
+    ],
+    "label": [
+      84.40211556158455,
+      28.3465875
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309283",
+    "name": "Janakpur Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      85.353943,
+      26.566131,
+      86.58973299999997,
+      28.156525
+    ],
+    "label": [
+      85.96710718111409,
+      27.359803
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309273",
+    "name": "Karnali Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      81.266336,
+      28.720108,
+      83.661178,
+      30.416904
+    ],
+    "label": [
+      82.51563825997687,
+      29.56348
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309275",
+    "name": "Lumbini Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      82.673891,
+      27.330943,
+      84.42598900000002,
+      28.258508
+    ],
+    "label": [
+      83.56147778412912,
+      27.793446
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309277",
+    "name": "Mahakali Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      80.030288,
+      28.562444,
+      81.084454,
+      30.210405
+    ],
+    "label": [
+      80.53386086129284,
+      29.386798499999998
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309293",
+    "name": "Mechi Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      87.446167,
+      26.366557,
+      88.16906699999998,
+      27.908323
+    ],
+    "label": [
+      87.82021134752625,
+      27.132194
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309285",
+    "name": "Narayani Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      83.922043,
+      26.736974,
+      85.51749899999999,
+      27.884577
+    ],
+    "label": [
+      85.02424053835921,
+      27.311809
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308411",
+    "name": "Rapti Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      81.955649,
+      27.666426,
+      83.147876,
+      28.985156
+    ],
+    "label": [
+      82.51051214535853,
+      28.334085
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309289",
+    "name": "Sagarmatha Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      86.145936,
+      26.414565,
+      87.17538200000001,
+      28.106838
+    ],
+    "label": [
+      86.56784082275539,
+      27.2594735
+    ],
+    "classification": "Administrative Zone",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309279",
+    "name": "Seti Zone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321121",
+    "countryId": "ne:adm0:1159321121",
+    "bounds": [
+      80.492689,
+      28.389088,
+      81.788476,
+      30.072053
+    ],
+    "label": [
+      81.09738658153944,
+      29.2320275
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

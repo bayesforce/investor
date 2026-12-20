@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159308983",
+    "name": "Centre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321303",
+    "countryId": "ne:adm0:1159321303",
+    "bounds": [
+      0.365874,
+      7.893132,
+      1.6441679999999792,
+      9.292317
+    ],
+    "label": [
+      1.0320420725881718,
+      8.5977415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308979",
+    "name": "Kara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321303",
+    "countryId": "ne:adm0:1159321303",
+    "bounds": [
+      0.223066,
+      8.834973,
+      1.4201459999999884,
+      10.216553
+    ],
+    "label": [
+      0.7774253083836741,
+      9.5287605
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308977",
+    "name": "Maritime",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321303",
+    "countryId": "ne:adm0:1159321303",
+    "bounds": [
+      0.711718,
+      6.100491,
+      1.7823510000000056,
+      6.903089
+    ],
+    "label": [
+      1.1969796990199792,
+      6.5059735
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308975",
+    "name": "Plateaux",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321303",
+    "countryId": "ne:adm0:1159321303",
+    "bounds": [
+      0.494574,
+      6.533936,
+      1.6256680000000188,
+      8.371996
+    ],
+    "label": [
+      1.063668332758096,
+      7.446575
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308985",
+    "name": "Savanes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321303",
+    "countryId": "ne:adm0:1159321303",
+    "bounds": [
+      -0.16610900000000584,
+      9.874979,
+      0.9971059999999738,
+      11.13498
+    ],
+    "label": [
+      0.44543047311489825,
+      10.499877000000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

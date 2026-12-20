@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159308483",
+    "name": "Ahal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321309",
+    "countryId": "ne:adm0:1159321309",
+    "bounds": [
+      56.571049,
+      35.545891,
+      61.59647799999999,
+      40.214187
+    ],
+    "label": [
+      59.34263157587332,
+      37.880143000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308463",
+    "name": "Balkan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321309",
+    "countryId": "ne:adm0:1159321309",
+    "bounds": [
+      52.437671,
+      37.323744,
+      57.16522400000002,
+      42.345401
+    ],
+    "label": [
+      55.250167713580225,
+      39.8358215
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308485",
+    "name": "Daşoguz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321309",
+    "countryId": "ne:adm0:1159321309",
+    "bounds": [
+      56.533721,
+      39.473612,
+      61.00431800000001,
+      42.791188
+    ],
+    "label": [
+      58.79243122668532,
+      41.1511965
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308487",
+    "name": "Lebap",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321309",
+    "countryId": "ne:adm0:1159321309",
+    "bounds": [
+      60.247517,
+      36.849586,
+      66.645782,
+      41.300323
+    ],
+    "label": [
+      62.81074589305179,
+      39.090250499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308489",
+    "name": "Mary",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321309",
+    "countryId": "ne:adm0:1159321309",
+    "bounds": [
+      60.459493,
+      35.140647,
+      64.72854899999999,
+      39.513971
+    ],
+    "label": [
+      62.350091260722124,
+      37.3333805
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

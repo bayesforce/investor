@@ -1,0 +1,662 @@
+[
+  {
+    "id": "ne:adm1:1159308869",
+    "name": "Aceh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      95.012706,
+      2.014716,
+      98.28248100000002,
+      5.910102
+    ],
+    "label": [
+      97.1487406950868,
+      3.9249799999999997
+    ],
+    "classification": "Autonomous Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309865",
+    "name": "Bali",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      114.447927,
+      -8.851821,
+      115.714203,
+      -8.055108
+    ],
+    "label": [
+      115.27452922789138,
+      -8.442478
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309895",
+    "name": "Bangka Belitung Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      105.125499,
+      -3.242446,
+      108.29371200000003,
+      -1.48919
+    ],
+    "label": [
+      107.92649105928149,
+      -2.884169
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309877",
+    "name": "Banten",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      105.117686,
+      -7.002699,
+      106.76617600000003,
+      -5.881036
+    ],
+    "label": [
+      106.12338583614635,
+      -6.4513375
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309889",
+    "name": "Bengkulu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      101.026596,
+      -5.499282,
+      103.76527400000003,
+      -2.236246
+    ],
+    "label": [
+      102.49590137379826,
+      -3.5766805
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309873",
+    "name": "Central Java",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      108.546894,
+      -8.226372,
+      111.67269900000002,
+      -5.831638
+    ],
+    "label": [
+      109.88284991889839,
+      -7.314127
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311333",
+    "name": "Central Kalimantan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      110.754242,
+      -3.572035,
+      115.81657999999999,
+      0.740058
+    ],
+    "label": [
+      113.36297883083539,
+      -1.416554
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308861",
+    "name": "Central Sulawesi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      119.48695,
+      -3.245864,
+      123.889659,
+      1.353664
+    ],
+    "label": [
+      120.00407086837225,
+      -0.9471575
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309869",
+    "name": "East Java",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      110.94435,
+      -8.777927,
+      115.896007,
+      -5.726007
+    ],
+    "label": [
+      112.27645987991528,
+      -7.7561990000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310009",
+    "name": "East Kalimantan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      113.776394,
+      -2.362976,
+      119.011729,
+      4.396787
+    ],
+    "label": [
+      115.9328020791848,
+      1.020474
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309833",
+    "name": "East Nusa Tenggara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      118.935395,
+      -10.922621,
+      125.16236500000002,
+      -8.069594
+    ],
+    "label": [
+      120.58467284861624,
+      -8.508396000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311291",
+    "name": "Gorontalo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      121.160439,
+      0.297838,
+      123.50107200000002,
+      1.027665
+    ],
+    "label": [
+      122.28155966942882,
+      0.645878
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309883",
+    "name": "Jakarta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      106.684114,
+      -6.381522,
+      106.98931500000003,
+      -6.058852
+    ],
+    "label": [
+      106.8489240958568,
+      -6.2227725
+    ],
+    "classification": "Special district",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311353",
+    "name": "Jambi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      101.113911,
+      -2.782362,
+      104.531586,
+      -0.74618
+    ],
+    "label": [
+      102.73684746931697,
+      -1.7609515
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309885",
+    "name": "Lampung",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      103.608153,
+      -5.930434,
+      105.90967899999998,
+      -3.751657
+    ],
+    "label": [
+      105.10354173787371,
+      -4.8401440000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307875",
+    "name": "Maluku",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      125.774181,
+      -8.351332,
+      134.888194,
+      -2.780043
+    ],
+    "label": [
+      126.65301468054159,
+      -3.458672
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307939",
+    "name": "North Maluku",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      124.300629,
+      -2.474216,
+      129.57154399999996,
+      2.633612
+    ],
+    "label": [
+      124.82762426413765,
+      -1.817356
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307977",
+    "name": "North Sulawesi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      123.097191,
+      0.266506,
+      127.14576299999999,
+      5.565375
+    ],
+    "label": [
+      124.58128812349776,
+      1.005866
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308865",
+    "name": "North Sumatra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      97.06365,
+      -0.586602,
+      100.44397800000002,
+      4.294777
+    ],
+    "label": [
+      99.20383630091077,
+      2.2644875
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308857",
+    "name": "Papua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      134.233802,
+      -9.106134,
+      140.97762699999998,
+      -0.627618
+    ],
+    "label": [
+      139.38329569464946,
+      -5.2876525
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307945",
+    "name": "Riau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      100.065706,
+      -1.084946,
+      103.81397500000003,
+      2.554551
+    ],
+    "label": [
+      101.4837170632965,
+      0.7334655000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311289",
+    "name": "Riau Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      103.314789,
+      -0.661716,
+      109.113943,
+      4.772366
+    ],
+    "label": [
+      108.21008759889794,
+      3.9442405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309697",
+    "name": "South Kalimantan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      114.310683,
+      -4.827813,
+      116.57288999999997,
+      -1.360744
+    ],
+    "label": [
+      115.51472598990836,
+      -2.7776595000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309875",
+    "name": "South Sulawesi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      119.352794,
+      -7.416925,
+      121.837087,
+      -1.837665
+    ],
+    "label": [
+      119.9570470332948,
+      -3.780328
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310063",
+    "name": "South Sumatra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      102.066825,
+      -4.946726,
+      106.07976300000001,
+      -1.688941
+    ],
+    "label": [
+      104.38565114153636,
+      -3.312459
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308779",
+    "name": "Southeast Sulawesi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      120.867686,
+      -6.027439,
+      124.073985,
+      -2.865561
+    ],
+    "label": [
+      121.89115315051379,
+      -3.8583309999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309879",
+    "name": "West Java",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      106.375365,
+      -7.818501,
+      108.89512000000002,
+      -5.914321
+    ],
+    "label": [
+      107.6416670755105,
+      -6.8659110000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309929",
+    "name": "West Kalimantan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      108.677257,
+      -3.080743,
+      114.20892600000002,
+      2.083238
+    ],
+    "label": [
+      111.11139987648151,
+      -0.495617
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308853",
+    "name": "West Nusa Tenggara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      115.828638,
+      -9.107293,
+      119.20362399999999,
+      -8.083266
+    ],
+    "label": [
+      117.2737966117462,
+      -8.5948625
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311287",
+    "name": "West Papua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      129.714854,
+      -4.300714,
+      135.265108,
+      1.075914
+    ],
+    "label": [
+      130.07170187194376,
+      -1.8724505
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310005",
+    "name": "West Sulawesi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      118.757335,
+      -3.573989,
+      119.87349,
+      -0.833692
+    ],
+    "label": [
+      119.38455528389547,
+      -2.2083205
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307903",
+    "name": "West Sumatra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      98.593761,
+      -3.334405,
+      101.84254900000002,
+      0.88806
+    ],
+    "label": [
+      100.82168942650793,
+      -0.8017885
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307899",
+    "name": "Yogyakarta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320845",
+    "countryId": "ne:adm0:1159320845",
+    "bounds": [
+      110.04274,
+      -8.200842,
+      110.84356000000002,
+      -7.560055
+    ],
+    "label": [
+      110.41530169905093,
+      -7.88125
+    ],
+    "classification": "Special region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

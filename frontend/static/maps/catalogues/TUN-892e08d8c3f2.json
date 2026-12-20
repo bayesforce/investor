@@ -1,0 +1,462 @@
+[
+  {
+    "id": "ne:adm1:1159309367",
+    "name": "Beja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      8.895998,
+      36.354991,
+      9.85612199999997,
+      37.166812
+    ],
+    "label": [
+      9.174683766879326,
+      36.760262999999995
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309369",
+    "name": "Ben Arous",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.971412,
+      36.443306,
+      10.416750999999977,
+      36.816067
+    ],
+    "label": [
+      10.174765564856504,
+      36.620401
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309371",
+    "name": "Bizerte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.074361,
+      36.724374,
+      10.27214600000002,
+      37.345201
+    ],
+    "label": [
+      9.617264675279669,
+      37.033192
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309385",
+    "name": "Gabès",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.259311,
+      33.287452,
+      10.460216000000003,
+      34.292662
+    ],
+    "label": [
+      9.806266859459207,
+      33.7587405
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309387",
+    "name": "Gafsa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      8.027552,
+      34.090943,
+      9.562859000000003,
+      34.750644
+    ],
+    "label": [
+      8.798857048019386,
+      34.421065
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309373",
+    "name": "Jendouba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      8.167852,
+      36.35313,
+      9.073740999999984,
+      37.018863
+    ],
+    "label": [
+      8.733071378397653,
+      36.690603499999995
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308455",
+    "name": "Kairouan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.272179,
+      35.013987,
+      10.305655999999999,
+      36.133144
+    ],
+    "label": [
+      9.843689738469894,
+      35.570271
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309383",
+    "name": "Kasserine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      8.248881,
+      34.637421,
+      9.326955999999996,
+      35.784741
+    ],
+    "label": [
+      8.829433516394033,
+      35.210125000000005
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309357",
+    "name": "Kebili",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      7.708286,
+      32.526355,
+      9.987844999999993,
+      34.204786
+    ],
+    "label": [
+      8.68773796088357,
+      33.374384500000005
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309381",
+    "name": "Kef",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      8.24144,
+      35.621405,
+      9.150221999999985,
+      36.438138
+    ],
+    "label": [
+      8.71239995006464,
+      36.0321555
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309393",
+    "name": "Mahdia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      10.174242,
+      35.092841,
+      11.160781999999983,
+      35.576201
+    ],
+    "label": [
+      10.61205966631972,
+      35.341152
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309365",
+    "name": "Manouba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.55304,
+      36.570352,
+      10.337001999999984,
+      37.128933
+    ],
+    "label": [
+      9.867651952569673,
+      36.8411885
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309355",
+    "name": "Medenine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.740677,
+      32.262223,
+      11.564130999999975,
+      33.896308
+    ],
+    "label": [
+      11.259053659203802,
+      32.9825995
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308453",
+    "name": "Monastir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      10.479753,
+      35.458094,
+      11.055022000000008,
+      35.789618
+    ],
+    "label": [
+      10.839459430098048,
+      35.624556999999996
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309375",
+    "name": "Nabeul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      10.339297,
+      36.350332,
+      11.13622700000002,
+      37.08747
+    ],
+    "label": [
+      10.686444760553115,
+      36.709061
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309343",
+    "name": "Sfax",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.71365,
+      34.155409,
+      11.30479600000001,
+      35.272111
+    ],
+    "label": [
+      10.3198665426646,
+      34.7265725
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309389",
+    "name": "Sidi Bouzid",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      8.805902,
+      34.23729,
+      10.06065799999999,
+      35.493338
+    ],
+    "label": [
+      9.428664508047522,
+      34.8088315
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309391",
+    "name": "Siliana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      8.917317,
+      35.480677,
+      9.757574999999974,
+      36.454209
+    ],
+    "label": [
+      9.36090543319726,
+      35.9726755
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308457",
+    "name": "Sousse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      10.159463,
+      35.417658,
+      10.691334999999981,
+      36.374576
+    ],
+    "label": [
+      10.405323995861002,
+      35.8978605
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309361",
+    "name": "Tataouine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      8.332627,
+      30.228905,
+      11.437628000000018,
+      33.260761
+    ],
+    "label": [
+      9.816908008020516,
+      31.750673
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309363",
+    "name": "Tozeur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      7.479832,
+      33.410704,
+      8.669218,
+      34.536355
+    ],
+    "label": [
+      8.04736173509036,
+      33.982448500000004
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309379",
+    "name": "Tunis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.997302,
+      36.685384,
+      10.347178999999983,
+      36.891836
+    ],
+    "label": [
+      10.139413505172001,
+      36.789086499999996
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308461",
+    "name": "Zaghouan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321327",
+    "countryId": "ne:adm0:1159321327",
+    "bounds": [
+      9.57216,
+      36.009069,
+      10.366169000000014,
+      36.651432
+    ],
+    "label": [
+      10.036162399232914,
+      36.326969
+    ],
+    "classification": "Governorate",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

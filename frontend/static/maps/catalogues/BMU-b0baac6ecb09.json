@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159315579",
+    "name": "Devonshire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.78014100000001,
+      32.286175,
+      -64.73793000000006,
+      32.316527
+    ],
+    "label": [
+      -64.75960408158045,
+      32.301292000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316503",
+    "name": "Hamilton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.74267099999997,
+      32.316959,
+      -64.69491600000003,
+      32.352512
+    ],
+    "label": [
+      -64.72739931682615,
+      32.341291
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316493",
+    "name": "Hamilton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.79452500000002,
+      32.289549,
+      -64.784425,
+      32.29734
+    ],
+    "label": [
+      -64.78927529596436,
+      32.293464
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316495",
+    "name": "Paget Parish",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.81119100000001,
+      32.265284,
+      -64.76081899999997,
+      32.296369
+    ],
+    "label": [
+      -64.77994880142268,
+      32.2808335
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316491",
+    "name": "Pembroke Parish",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.81396699999999,
+      32.289549,
+      -64.77902099999994,
+      32.307559
+    ],
+    "label": [
+      -64.79544993178038,
+      32.300376
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316507",
+    "name": "Saint George",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.72201999999999,
+      32.326369,
+      -64.64763100000005,
+      32.388658
+    ],
+    "label": [
+      -64.6768945759394,
+      32.369003
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315681",
+    "name": "Sandys Parish",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.88599399999998,
+      32.265932,
+      -64.84878600000002,
+      32.308928
+    ],
+    "label": [
+      -64.87235245229654,
+      32.2885865
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316501",
+    "name": "Smith's Parish",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.74816099999998,
+      32.302142,
+      -64.707289,
+      32.32947
+    ],
+    "label": [
+      -64.73197202623194,
+      32.316022000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316499",
+    "name": "Southampton",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.88015999999999,
+      32.248077,
+      -64.81515200000007,
+      32.269008
+    ],
+    "label": [
+      -64.82698141452371,
+      32.258736
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316509",
+    "name": "St. George",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.68102399999998,
+      32.369778,
+      -64.66849100000002,
+      32.380969
+    ],
+    "label": [
+      -64.67470855753012,
+      32.37515
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316497",
+    "name": "Warwick",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320705",
+    "countryId": "ne:adm0:1159320705",
+    "bounds": [
+      -64.83289500000001,
+      32.254281,
+      -64.78830600000003,
+      32.289936
+    ],
+    "label": [
+      -64.80690487816798,
+      32.267069
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

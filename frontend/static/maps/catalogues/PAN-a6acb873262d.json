@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ne:adm1:1159310095",
+    "name": "Chiriquí",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -83.053246,
+      7.997294,
+      -81.51047100000005,
+      8.920238
+    ],
+    "label": [
+      -82.51623442859471,
+      8.459807
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310099",
+    "name": "Coclé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -80.82209,
+      8.091376,
+      -80.04080199999999,
+      9.047484
+    ],
+    "label": [
+      -80.43546835698604,
+      8.568185
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310101",
+    "name": "Colón",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -80.862597,
+      8.613841,
+      -79.07453299999992,
+      9.629292
+    ],
+    "label": [
+      -80.210072066322,
+      9.12111
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310091",
+    "name": "Darién",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -78.458461,
+      7.235098,
+      -77.16327000000007,
+      9.073245
+    ],
+    "label": [
+      -78.01674601715126,
+      8.155523500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315095",
+    "name": "Emberá-Wounaan Comarca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -78.33449000000002,
+      7.589899,
+      -77.26943400000005,
+      8.776622
+    ],
+    "label": [
+      -77.6088590204094,
+      8.431721
+    ],
+    "classification": "Indigenous Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310093",
+    "name": "Guna Yala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -79.281047,
+      8.537812,
+      -77.37352500000003,
+      9.573313
+    ],
+    "label": [
+      -77.92503832809768,
+      9.056165499999999
+    ],
+    "classification": "Indigenous Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310103",
+    "name": "Herrera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -80.94699200000002,
+      7.529592,
+      -80.37550899999997,
+      8.138547
+    ],
+    "label": [
+      -80.7494794844925,
+      7.835426
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310105",
+    "name": "Los Santos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -80.72207000000003,
+      7.236721,
+      -79.99351999999999,
+      7.997223
+    ],
+    "label": [
+      -80.3425429895162,
+      7.6101465
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311389",
+    "name": "Ngöbe-Buglé Comarca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -82.439639,
+      8.262157,
+      -81.15607400000005,
+      9.179511
+    ],
+    "label": [
+      -81.68220109342187,
+      8.730746499999999
+    ],
+    "classification": "Indigenous Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310085",
+    "name": "Panamá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -80.16450700000001,
+      8.208982,
+      -78.04254400000008,
+      9.479008
+    ],
+    "label": [
+      -78.52712040004606,
+      8.918192000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310081",
+    "name": "Veraguas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -81.88280199999997,
+      7.205715,
+      -80.60407499999997,
+      8.885698
+    ],
+    "label": [
+      -81.23885080809073,
+      8.047468
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311391",
+    "name": "comarca Ngäbe-Buglé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321161",
+    "countryId": "ne:adm0:1159321161",
+    "bounds": [
+      -82.94428600000003,
+      8.808791,
+      -82.00674700000002,
+      9.602722
+    ],
+    "label": [
+      -82.64428617829935,
+      9.205268
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

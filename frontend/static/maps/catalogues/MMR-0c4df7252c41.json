@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159315793",
+    "name": "Ayeyarwady",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      93.374848,
+      14.064683,
+      96.06755600000002,
+      18.471275
+    ],
+    "label": [
+      95.14400899196116,
+      17.099328
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314045",
+    "name": "Bago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      95.063066,
+      16.890353,
+      97.233993,
+      19.48509
+    ],
+    "label": [
+      96.27828147779705,
+      18.187469
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314049",
+    "name": "Chin State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      92.575568,
+      20.651556,
+      94.170097,
+      24.088893
+    ],
+    "label": [
+      93.60813614257435,
+      22.367213999999997
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315217",
+    "name": "Kachin State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      95.840383,
+      23.644371,
+      98.75555300000002,
+      28.538466
+    ],
+    "label": [
+      97.35554841572159,
+      26.0925945
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311841",
+    "name": "Kayah State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      96.836239,
+      18.488123,
+      97.869123,
+      19.989374
+    ],
+    "label": [
+      97.31494348867396,
+      19.2426635
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314041",
+    "name": "Kayin State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      96.398902,
+      15.218865,
+      98.903348,
+      19.495787
+    ],
+    "label": [
+      97.79209195280674,
+      17.352482000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314051",
+    "name": "Magway",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      93.903964,
+      18.35762,
+      95.857436,
+      22.711818
+    ],
+    "label": [
+      94.54772703534594,
+      20.5360205
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314043",
+    "name": "Mandalay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      94.79993,
+      19.415637,
+      96.888691,
+      23.631529
+    ],
+    "label": [
+      95.82928194369251,
+      21.524746
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313965",
+    "name": "Mon State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      96.882902,
+      14.880158,
+      98.20933400000001,
+      17.710237
+    ],
+    "label": [
+      97.37173991955206,
+      17.096322
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313975",
+    "name": "Rakhine State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      92.174973,
+      17.366666,
+      94.90297199999998,
+      21.461895
+    ],
+    "label": [
+      94.22104628224616,
+      19.41118
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315219",
+    "name": "Sagaing",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      93.992537,
+      21.608862,
+      97.05882700000001,
+      27.361742
+    ],
+    "label": [
+      95.2957150926086,
+      24.483067
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314053",
+    "name": "Shan State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      96.158193,
+      19.288449,
+      101.173855,
+      24.145685
+    ],
+    "label": [
+      98.35301322872675,
+      21.717525000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313765",
+    "name": "Tanintharyi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      97.444347,
+      9.790717,
+      99.630022,
+      15.09913
+    ],
+    "label": [
+      99.01771986850778,
+      12.5443705
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314047",
+    "name": "Yangon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321067",
+    "countryId": "ne:adm0:1159321067",
+    "bounds": [
+      95.690728,
+      16.321763,
+      96.84888799999999,
+      17.760647
+    ],
+    "label": [
+      96.12020077447846,
+      17.039658
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

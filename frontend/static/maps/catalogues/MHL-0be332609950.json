@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ne:adm1:1159315519",
+    "name": "Ralik Chain",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321057",
+    "countryId": "ne:adm0:1159321057",
+    "bounds": [
+      165.282237,
+      4.573798,
+      169.73454800000002,
+      11.710883
+    ],
+    "label": [
+      166.8668623743175,
+      11.1572125
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315523",
+    "name": "Ratak Chain",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321057",
+    "countryId": "ne:adm0:1159321057",
+    "bounds": [
+      168.987315,
+      6.051703,
+      172.02979600000003,
+      14.6105
+    ],
+    "label": [
+      171.98215203179598,
+      6.0586005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

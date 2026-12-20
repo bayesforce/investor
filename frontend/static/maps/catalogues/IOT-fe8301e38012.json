@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315473",
+    "name": "British Indian Ocean Territory",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320723",
+    "countryId": "ne:adm0:1159320723",
+    "bounds": [
+      71.260997,
+      -7.432224,
+      72.49464,
+      -5.226983
+    ],
+    "label": [
+      71.34757025188213,
+      -6.1923155
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

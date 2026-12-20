@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159313105",
+    "name": "Eysturoy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320549",
+    "countryId": "ne:adm0:1159320549",
+    "bounds": [
+      -7.6441540000000145,
+      61.39411,
+      -6.275786999999923,
+      62.398912
+    ],
+    "label": [
+      -6.788307008699515,
+      62.1991845
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

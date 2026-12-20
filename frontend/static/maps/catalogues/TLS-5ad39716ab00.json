@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ne:adm1:1159307853",
+    "name": "Aileu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      125.433615,
+      -8.855635,
+      125.80522100000002,
+      -8.565007
+    ],
+    "label": [
+      125.64220917028715,
+      -8.7092875
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307855",
+    "name": "Ainaro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      125.410619,
+      -9.240818,
+      125.69137699999999,
+      -8.767992
+    ],
+    "label": [
+      125.4959053928544,
+      -9.004152999999999
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307857",
+    "name": "Baucau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      126.140032,
+      -8.706393,
+      126.81172200000003,
+      -8.419122
+    ],
+    "label": [
+      126.47160795833335,
+      -8.568417
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307859",
+    "name": "Bobonaro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      124.90791,
+      -9.21737,
+      125.41309999999999,
+      -8.740268
+    ],
+    "label": [
+      125.12012226231917,
+      -8.9749295
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307861",
+    "name": "Cova Lima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      124.954109,
+      -9.485772,
+      125.51112999999998,
+      -9.033815
+    ],
+    "label": [
+      125.1981758328939,
+      -9.258762
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307849",
+    "name": "Dili",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      125.489831,
+      -8.627018,
+      125.84599300000002,
+      -8.135024
+    ],
+    "label": [
+      125.65908246474729,
+      -8.5572905
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307863",
+    "name": "Ermera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      125.179212,
+      -8.991441,
+      125.509476,
+      -8.648516
+    ],
+    "label": [
+      125.35876339079897,
+      -8.815534
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307873",
+    "name": "Lautém",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      126.688197,
+      -8.763442,
+      127.313243,
+      -8.309015
+    ],
+    "label": [
+      126.95591072774182,
+      -8.538329000000001
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307851",
+    "name": "Liquiçá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      125.102942,
+      -8.756209,
+      125.51185299999997,
+      -8.568212
+    ],
+    "label": [
+      125.2728226067575,
+      -8.6633295
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307867",
+    "name": "Manatuto",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      125.757523,
+      -9.057306,
+      126.17920300000003,
+      -8.481134
+    ],
+    "label": [
+      125.92392487390435,
+      -8.766131000000001
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307869",
+    "name": "Manufahi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      125.578929,
+      -9.193273,
+      126.04753700000003,
+      -8.751042
+    ],
+    "label": [
+      125.77040269557926,
+      -8.9735605
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307845",
+    "name": "Oe-Cusse Ambeno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      124.03004,
+      -9.501228,
+      124.451504,
+      -9.18019
+    ],
+    "label": [
+      124.21591331950393,
+      -9.339491500000001
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307871",
+    "name": "Viqueque",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321313",
+    "countryId": "ne:adm0:1159321313",
+    "bounds": [
+      126.033682,
+      -8.999933,
+      126.73896200000001,
+      -8.607175
+    ],
+    "label": [
+      126.31427621596092,
+      -8.8039285
+    ],
+    "classification": "District|Regencies",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

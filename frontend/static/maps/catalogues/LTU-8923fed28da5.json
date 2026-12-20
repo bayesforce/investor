@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159311029",
+    "name": "Alytus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      23.33599,
+      53.886841,
+      24.997989000000018,
+      54.560804
+    ],
+    "label": [
+      24.057289694371,
+      54.221239
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311031",
+    "name": "Kaunas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      22.645729,
+      54.459002,
+      24.799964999999986,
+      55.578623
+    ],
+    "label": [
+      24.076525662386523,
+      55.0198335
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311025",
+    "name": "Klaipėda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      20.924569,
+      55.02858,
+      22.298928999999987,
+      56.383677
+    ],
+    "label": [
+      21.43689846127913,
+      55.710372
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311035",
+    "name": "Marijampolė",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      22.571165,
+      54.226294,
+      23.778787000000023,
+      55.105371
+    ],
+    "label": [
+      23.191573432308612,
+      54.6654755
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311037",
+    "name": "Panevėžys",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      23.867102,
+      55.393208,
+      25.961251000000004,
+      56.442602
+    ],
+    "label": [
+      24.999366826147906,
+      55.914804000000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311041",
+    "name": "Tauragė",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      21.814152,
+      55.057105,
+      23.477461000000005,
+      55.686885
+    ],
+    "label": [
+      22.41493837242432,
+      55.372602
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311027",
+    "name": "Telšiai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      21.515152,
+      55.601774,
+      22.702057000000025,
+      56.41741
+    ],
+    "label": [
+      22.122693979817292,
+      56.0121885
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311043",
+    "name": "Utena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      24.630518,
+      55.026719,
+      26.800720000000013,
+      55.958459
+    ],
+    "label": [
+      25.601548609687327,
+      55.50421
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311045",
+    "name": "Vilnius",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      24.38862,
+      54.12786,
+      26.739900999999975,
+      55.522606
+    ],
+    "label": [
+      25.22502299698923,
+      54.8246645
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311039",
+    "name": "Šiauliai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321029",
+    "countryId": "ne:adm0:1159321029",
+    "bounds": [
+      22.374635,
+      55.474263,
+      24.16083100000003,
+      56.412113
+    ],
+    "label": [
+      23.37944656859461,
+      55.943097
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

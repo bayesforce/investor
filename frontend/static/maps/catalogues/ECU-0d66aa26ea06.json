@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ne:adm1:1159309969",
+    "name": "Azuay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.76047499999999,
+      -3.636005,
+      -78.42135799999994,
+      -2.497057
+    ],
+    "label": [
+      -79.20676661702063,
+      -3.0688565
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309979",
+    "name": "Bolívar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.38837899999999,
+      -2.203689,
+      -78.85264899999999,
+      -1.152281
+    ],
+    "label": [
+      -79.07636312038053,
+      -1.679923
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309963",
+    "name": "Carchi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -78.534787,
+      0.345664,
+      -77.51413799999995,
+      1.18712
+    ],
+    "label": [
+      -77.95743664442439,
+      0.761556
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309981",
+    "name": "Cañar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.51431400000001,
+      -2.826235,
+      -78.481225,
+      -2.203689
+    ],
+    "label": [
+      -78.93830886501155,
+      -2.514523
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309991",
+    "name": "Chimborazo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.13007399999998,
+      -2.40037,
+      -78.35337700000008,
+      -1.424357
+    ],
+    "label": [
+      -78.7301168250892,
+      -1.9149474999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309983",
+    "name": "Cotopaxi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.32298200000002,
+      -1.20928,
+      -78.38779399999999,
+      -0.345147
+    ],
+    "label": [
+      -78.78256649736315,
+      -0.7722005000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309973",
+    "name": "El Oro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -80.34410600000001,
+      -3.880696,
+      -79.36633899999998,
+      -3.045438
+    ],
+    "label": [
+      -79.85115987803287,
+      -3.4628625
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309961",
+    "name": "Esmeraldas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -80.108632,
+      -0.050126,
+      -78.42339900000007,
+      1.434312
+    ],
+    "label": [
+      -79.29303234145473,
+      0.690762
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309933",
+    "name": "Galápagos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -92.01158599999997,
+      -1.401625,
+      -89.25479100000001,
+      1.664374
+    ],
+    "label": [
+      -90.36870405555726,
+      -0.6330295
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309903",
+    "name": "Guayas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -80.54274700000002,
+      -3.064671,
+      -79.12728300000009,
+      -0.837313
+    ],
+    "label": [
+      -79.91598185734446,
+      -1.9545615
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309965",
+    "name": "Imbabura",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.01070099999998,
+      0.133274,
+      -77.81408200000004,
+      0.871937
+    ],
+    "label": [
+      -78.33093019224697,
+      0.502063
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309975",
+    "name": "Loja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -80.514073,
+      -4.770456,
+      -79.10100599999993,
+      -3.328014
+    ],
+    "label": [
+      -79.8244453506304,
+      -4.0554105
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309985",
+    "name": "Los Ríos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.87054599999999,
+      -2.154338,
+      -79.08682099999999,
+      -0.543739
+    ],
+    "label": [
+      -79.55284072434426,
+      -1.3471785
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309987",
+    "name": "Manabí",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -80.91618,
+      -1.841851,
+      -79.40693100000004,
+      0.375326
+    ],
+    "label": [
+      -80.04736182769074,
+      -0.7316864999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309993",
+    "name": "Morona-Santiago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -78.94378,
+      -3.579316,
+      -76.66966199999996,
+      -1.446991
+    ],
+    "label": [
+      -77.73970212239632,
+      -2.5096654999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310001",
+    "name": "Napo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -78.92755399999999,
+      -1.526366,
+      -78.11416700000001,
+      -0.963558
+    ],
+    "label": [
+      -78.50365594967072,
+      -1.251241
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309995",
+    "name": "Orellana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -77.62171599999999,
+      -1.54664,
+      -75.22726399999999,
+      -0.047335
+    ],
+    "label": [
+      -76.23330055715812,
+      -0.7992535000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309999",
+    "name": "Pastaza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -78.17256099999997,
+      -2.577052,
+      -75.58073999999999,
+      -1.010377
+    ],
+    "label": [
+      -76.83460397973809,
+      -1.78958
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309997",
+    "name": "Pichincha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.363832,
+      -0.684351,
+      -77.83268599999997,
+      0.318896
+    ],
+    "label": [
+      -78.47655153024891,
+      -0.1832445
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317163",
+    "name": "Santa Elena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -81.01301000000001,
+      -2.529762,
+      -80.21344599999998,
+      -1.655558
+    ],
+    "label": [
+      -80.48849596946019,
+      -2.0767534999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317165",
+    "name": "Santo Domingo de los Tsáchilas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.607306,
+      -0.695875,
+      -78.74536999999998,
+      0.046923
+    ],
+    "label": [
+      -79.15770175202354,
+      -0.32138849999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309967",
+    "name": "Sucumbíos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -77.97081700000001,
+      -0.643526,
+      -75.255583,
+      0.661201
+    ],
+    "label": [
+      -76.65830193576178,
+      0.008475
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310003",
+    "name": "Tungurahua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -78.44153699999998,
+      -1.237133,
+      -77.03490500000004,
+      0.031936
+    ],
+    "label": [
+      -77.93348010812439,
+      -0.6051565
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309977",
+    "name": "Zamora Chinchipe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320567",
+    "countryId": "ne:adm0:1159320567",
+    "bounds": [
+      -79.460823,
+      -5.011373,
+      -78.37587200000002,
+      -3.322743
+    ],
+    "label": [
+      -78.8662128810787,
+      -4.1693575
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

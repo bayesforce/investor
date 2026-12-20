@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159315283",
+    "name": "Chagang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      125.41516,
+      39.991125,
+      127.392876,
+      41.801041
+    ],
+    "label": [
+      126.64973078988547,
+      40.8958255
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315279",
+    "name": "Kangwon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      126.67788,
+      38.174173,
+      128.364919,
+      39.413899
+    ],
+    "label": [
+      127.50832551572535,
+      38.790785
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315277",
+    "name": "North Hamgyong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      128.70494,
+      40.564601,
+      130.452154,
+      43.01027
+    ],
+    "label": [
+      129.3222930960402,
+      41.7866245
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315273",
+    "name": "North Hwanghae",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      125.573865,
+      37.7744,
+      127.01915200000002,
+      39.167584
+    ],
+    "label": [
+      126.206392534699,
+      38.4700165
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315269",
+    "name": "North Pyongan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      124.211316,
+      39.427395,
+      126.37050899999997,
+      40.652685
+    ],
+    "label": [
+      125.24885529128017,
+      40.0914505
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315275",
+    "name": "Pyongyang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      125.522189,
+      38.704692,
+      126.38725199999999,
+      39.283184
+    ],
+    "label": [
+      125.9774111602505,
+      38.9957985
+    ],
+    "classification": "Special City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317137",
+    "name": "Rason",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      130.191739,
+      42.173551,
+      130.69996200000003,
+      42.610785
+    ],
+    "label": [
+      130.45382693325547,
+      42.3956565
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315289",
+    "name": "Ryanggang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      126.812033,
+      40.401617,
+      128.938621,
+      42.04759
+    ],
+    "label": [
+      127.97010116679229,
+      41.222497000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315285",
+    "name": "South Hamgyong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      126.672609,
+      39.204403,
+      129.16060500000003,
+      41.173559
+    ],
+    "label": [
+      127.87746300163829,
+      40.188952
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315261",
+    "name": "South Hwanghae",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      124.667247,
+      37.675605,
+      126.43944499999998,
+      38.707261
+    ],
+    "label": [
+      125.42258934636916,
+      38.1920485
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315287",
+    "name": "South Pyongan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321181",
+    "countryId": "ne:adm0:1159321181",
+    "bounds": [
+      125.137218,
+      38.659009,
+      127.17821199999997,
+      40.336582
+    ],
+    "label": [
+      126.04888411115377,
+      39.4963365
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

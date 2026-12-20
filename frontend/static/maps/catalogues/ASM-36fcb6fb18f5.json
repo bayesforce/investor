@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159316219",
+    "name": "Eastern District",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321357",
+    "countryId": "ne:adm0:1159321357",
+    "bounds": [
+      -170.721506,
+      -14.31482,
+      -170.56725000000003,
+      -14.252374
+    ],
+    "label": [
+      -170.68364482143977,
+      -14.282973
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316221",
+    "name": "Manu'a Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321357",
+    "countryId": "ne:adm0:1159321357",
+    "bounds": [
+      -169.676218,
+      -14.271742,
+      -169.44013399999994,
+      -14.168878
+    ],
+    "label": [
+      -169.4859304971842,
+      -14.2470435
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315493",
+    "name": "Rose Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321357",
+    "countryId": "ne:adm0:1159321357",
+    "bounds": [
+      -168.173085,
+      -14.532892,
+      -168.160471,
+      -14.519789
+    ],
+    "label": [
+      -168.16423754871272,
+      -14.528293999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316213",
+    "name": "Swains Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321357",
+    "countryId": "ne:adm0:1159321357",
+    "bounds": [
+      -171.086537,
+      -11.066095,
+      -171.07282499999994,
+      -11.051365
+    ],
+    "label": [
+      -171.07961813202473,
+      -11.0564105
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316215",
+    "name": "Western District",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321357",
+    "countryId": "ne:adm0:1159321357",
+    "bounds": [
+      -170.831248,
+      -14.374688,
+      -170.69263300000003,
+      -14.289239
+    ],
+    "label": [
+      -170.75812947004763,
+      -14.333347
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

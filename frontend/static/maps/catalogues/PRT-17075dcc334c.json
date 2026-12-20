@@ -1,0 +1,402 @@
+[
+  {
+    "id": "ne:adm1:1159310559",
+    "name": "Aveiro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.787903000000028,
+      40.285655,
+      -8.087071999999978,
+      41.083384
+    ],
+    "label": [
+      -8.473860676037248,
+      40.6824525
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310543",
+    "name": "Azores",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -31.28490099999999,
+      36.934312,
+      -25.012196000000017,
+      39.728339
+    ],
+    "label": [
+      -25.466900790648978,
+      37.800808
+    ],
+    "classification": "Autonomous region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310567",
+    "name": "Beja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.826526999999999,
+      37.326585,
+      -6.947504000000038,
+      38.331872
+    ],
+    "label": [
+      -7.937478983704527,
+      37.8295375
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310575",
+    "name": "Braga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.819799999999987,
+      41.325023,
+      -7.813549000000023,
+      41.815986
+    ],
+    "label": [
+      -8.31489262220572,
+      41.556752
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310577",
+    "name": "Bragança",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -7.432279999999992,
+      41.048098,
+      -6.205946999999981,
+      41.98749
+    ],
+    "label": [
+      -6.760674577997985,
+      41.51872
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310579",
+    "name": "Castelo Branco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.284373000000016,
+      39.557121,
+      -6.879705000000058,
+      40.414433
+    ],
+    "label": [
+      -7.430597457828031,
+      39.985673500000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310581",
+    "name": "Coimbra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.908436999999992,
+      39.921233,
+      -7.735568999999941,
+      40.522958
+    ],
+    "label": [
+      -8.346902250848279,
+      40.214708
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308421",
+    "name": "Faro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.997874000000024,
+      36.965888,
+      -7.400216999999998,
+      37.528334
+    ],
+    "label": [
+      -8.154080550457678,
+      37.248037499999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310585",
+    "name": "Guarda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -7.837603999999999,
+      40.232041,
+      -6.794437999999957,
+      41.192241
+    ],
+    "label": [
+      -7.200411334537506,
+      40.712399
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310561",
+    "name": "Leiria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -9.409290999999996,
+      39.221198,
+      -8.107975000000067,
+      40.086339
+    ],
+    "label": [
+      -8.88004230718932,
+      39.648750500000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310551",
+    "name": "Lisbon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -9.497467000000029,
+      38.670325,
+      -8.788579000000027,
+      39.317032
+    ],
+    "label": [
+      -9.196318628356941,
+      39.001919
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310443",
+    "name": "Madeira",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -17.25210500000003,
+      30.029242,
+      -15.85496999999998,
+      33.110785
+    ],
+    "label": [
+      -16.950709250000003,
+      32.7567405
+    ],
+    "classification": "Autonomous region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310571",
+    "name": "Portalegre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.334085000000016,
+      38.766134,
+      -6.973291000000074,
+      39.680421
+    ],
+    "label": [
+      -7.730306841824813,
+      39.221328
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310587",
+    "name": "Porto",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.785564000000022,
+      41.011864,
+      -7.875456999999983,
+      41.467563
+    ],
+    "label": [
+      -8.303331368830179,
+      41.234144
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310573",
+    "name": "Santarém",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -9.002856000000008,
+      38.733863,
+      -7.804711999999938,
+      39.83731
+    ],
+    "label": [
+      -8.535116039602464,
+      39.287757
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317143",
+    "name": "Setúbal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -9.25267500000001,
+      37.754362,
+      -8.130093000000045,
+      38.836389
+    ],
+    "label": [
+      -8.464853562562467,
+      38.2899075
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310563",
+    "name": "Viana do Castelo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.880316999999991,
+      41.615083,
+      -8.095082999999988,
+      42.15363
+    ],
+    "label": [
+      -8.532338660599923,
+      41.877122
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310591",
+    "name": "Vila Real",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.117999999999995,
+      41.152579,
+      -7.172657000000072,
+      41.913851
+    ],
+    "label": [
+      -7.54293660503089,
+      41.5334085
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310589",
+    "name": "Viseu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.354239000000007,
+      40.320562,
+      -7.3006599999999935,
+      41.215986
+    ],
+    "label": [
+      -7.932910504460434,
+      40.7696695
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310569",
+    "name": "Évora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321187",
+    "countryId": "ne:adm0:1159321187",
+    "bounds": [
+      -8.65220499999998,
+      38.175577,
+      -7.1170680000000175,
+      39.02674
+    ],
+    "label": [
+      -7.965132718244703,
+      38.601068
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

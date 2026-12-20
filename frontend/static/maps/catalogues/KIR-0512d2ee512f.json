@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ne:adm1:1159307943",
+    "name": "Kiribati",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320981",
+    "countryId": "ne:adm0:1159320981",
+    "bounds": [
+      169.522146,
+      -11.461114,
+      208.219045,
+      4.72309
+    ],
+    "label": [
+      -157.37789270867847,
+      1.8705715
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315611",
+    "name": "Unnamed administrative area",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320981",
+    "countryId": "ne:adm0:1159320981",
+    "bounds": [
+      -174.543406,
+      -5.635349,
+      -155.85981200000003,
+      -3.111261
+    ],
+    "label": [
+      -155.89462228139735,
+      -5.620945
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

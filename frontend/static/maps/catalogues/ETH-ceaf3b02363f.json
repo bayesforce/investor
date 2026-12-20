@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159313863",
+    "name": "Addis Ababa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      38.655036,
+      8.832588,
+      38.907940999999994,
+      9.096887
+    ],
+    "label": [
+      38.78573231852699,
+      8.9654735
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313851",
+    "name": "Afar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      39.668204,
+      8.842923,
+      42.379459,
+      14.465966
+    ],
+    "label": [
+      40.884892467708745,
+      11.657066499999999
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313847",
+    "name": "Amhara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      35.248379,
+      8.756107,
+      40.19664799999998,
+      13.776176
+    ],
+    "label": [
+      38.311001448272286,
+      11.264752000000001
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313861",
+    "name": "Benishangul-Gumuz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      34.066892,
+      8.787113,
+      37.046141999999975,
+      12.03787
+    ],
+    "label": [
+      35.31655730390474,
+      10.5965495
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313867",
+    "name": "Dire Dawa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      41.731748,
+      9.473763,
+      42.341012999999975,
+      9.780566
+    ],
+    "label": [
+      41.886557891447055,
+      9.627901000000001
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313855",
+    "name": "Gambela",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      32.9898,
+      7.012053,
+      35.36562500000002,
+      8.607692
+    ],
+    "label": [
+      33.9632127985184,
+      7.81185
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313869",
+    "name": "Harari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      42.061133,
+      9.188664,
+      42.27414399999998,
+      9.384828
+    ],
+    "label": [
+      42.16566490566741,
+      9.295557
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313857",
+    "name": "Oromia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      34.083096,
+      3.513585,
+      42.914311,
+      10.382235
+    ],
+    "label": [
+      40.390008493050715,
+      6.942638499999999
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313865",
+    "name": "Somali",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      39.090441,
+      3.403333,
+      47.97916900000001,
+      11.08966
+    ],
+    "label": [
+      44.70683184323863,
+      7.2346755
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313853",
+    "name": "Southern Nations",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      34.195773,
+      4.43118,
+      39.13500699999997,
+      8.457288
+    ],
+    "label": [
+      36.29329965021929,
+      6.4485220000000005
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313849",
+    "name": "Tigray",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320617",
+    "countryId": "ne:adm0:1159320617",
+    "bounds": [
+      36.432122,
+      12.251061,
+      39.99983900000001,
+      14.879532
+    ],
+    "label": [
+      39.11513721388101,
+      13.56217
+    ],
+    "classification": "Administrative State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

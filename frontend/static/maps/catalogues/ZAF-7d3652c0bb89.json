@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159311157",
+    "name": "Eastern Cape",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      22.736628,
+      -34.205662,
+      30.19597399999998,
+      -29.978587
+    ],
+    "label": [
+      26.577065519183815,
+      -32.091736
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309739",
+    "name": "Free State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      24.34082,
+      -30.680556,
+      29.774958000000026,
+      -26.666537
+    ],
+    "label": [
+      26.60609397140687,
+      -28.668094
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309741",
+    "name": "Gauteng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      27.157317,
+      -26.904042,
+      29.088953000000004,
+      -25.114901
+    ],
+    "label": [
+      28.020037408057178,
+      -26.0096415
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309747",
+    "name": "KwaZulu-Natal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      28.859014,
+      -31.077895,
+      32.893077000000005,
+      -26.808285
+    ],
+    "label": [
+      30.41460460781942,
+      -28.94199
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309745",
+    "name": "Limpopo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      26.404001,
+      -25.411034,
+      31.856491000000005,
+      -22.126452
+    ],
+    "label": [
+      29.333422833992813,
+      -23.7790385
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309743",
+    "name": "Mpumalanga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      28.255826,
+      -27.510879,
+      31.99575199999998,
+      -23.962958
+    ],
+    "label": [
+      30.160393177152223,
+      -25.7400295
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309735",
+    "name": "North West",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      22.620863,
+      -28.099577,
+      28.29370499999999,
+      -24.622372
+    ],
+    "label": [
+      25.24337437776912,
+      -26.370904
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309731",
+    "name": "Northern Cape",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      16.469981,
+      -32.936852,
+      25.52198800000002,
+      -24.752493
+    ],
+    "label": [
+      22.022372572953948,
+      -28.8487045
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309733",
+    "name": "Western Cape",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321431",
+    "countryId": "ne:adm0:1159321431",
+    "bounds": [
+      17.767113,
+      -46.965753,
+      37.97779400000002,
+      -30.47075
+    ],
+    "label": [
+      22.149666234251317,
+      -32.6426785
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

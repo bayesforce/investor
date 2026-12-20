@@ -204,3 +204,18 @@ test('an indices directory can remain kept while detail previews are reused and 
   assert.equal(restored.tabs[0].entityId, 'sp-500');
   assert.equal(restored.tabs[0].pinned, true);
 });
+
+test('the standalone map participates in Atlas tabs and survives pin restoration', () => {
+  const storage = memoryStorage();
+  const tabs = new WorkspaceTabs('/map');
+  tabs.restorePins(() => storage);
+  assert.equal(tabs.activeTab?.section, 'economic-atlas');
+  assert.equal(tabs.activeTab?.viewId, 'map');
+  assert.equal(tabs.activeTab?.title, 'Map');
+  tabs.togglePin('/map');
+  tabs.openRoute('/markets/indices');
+  assert.equal(tabs.sectionHref('economic-atlas'), '/map');
+  const restored = new WorkspaceTabs('/markets/indices');
+  restored.restorePins(() => storage);
+  assert.equal(restored.tabs.find(tab => tab.id === '/map')?.pinned, true);
+});

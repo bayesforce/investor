@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ne:adm1:1159315599",
+    "name": "Antarctica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320335",
+    "countryId": "ne:adm0:1159320335",
+    "bounds": [
+      -132.093129,
+      -90.0,
+      227.434119,
+      -60.516209
+    ],
+    "label": [
+      66.27535158251804,
+      -76.60564550000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315601",
+    "name": "Unnamed administrative area",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320335",
+    "countryId": "ne:adm0:1159320335",
+    "bounds": [
+      161.81186,
+      -83.226821,
+      481.19516000000004,
+      -61.127048
+    ],
+    "label": [
+      -150.1549995882149,
+      -76.9984675
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

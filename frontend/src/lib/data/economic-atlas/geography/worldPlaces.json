@@ -1,0 +1,6452 @@
+[
+  {
+    "id": "ne:adm0:1159320319",
+    "name": "Afghanistan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Afghanistan",
+    "sourceCode": "AFG",
+    "iso3": "AFG",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Afghanistan",
+    "bounds": [
+      60.486778,
+      29.386605,
+      74.89230700000002,
+      38.473673
+    ],
+    "label": [
+      66.496586,
+      34.164262
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320741",
+    "name": "Akrotiri Sovereign Base Area",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Akrotiri",
+    "sourceCode": "WSB",
+    "iso3": null,
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      32.760102,
+      34.568549,
+      33.030283999999995,
+      34.700948
+    ],
+    "label": [
+      32.979025,
+      34.60083
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320325",
+    "name": "Albania",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Albania",
+    "sourceCode": "ALB",
+    "iso3": "ALB",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Albania",
+    "bounds": [
+      19.272033,
+      39.637013,
+      21.036678999999992,
+      42.654814
+    ],
+    "label": [
+      20.11384,
+      40.654855
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320565",
+    "name": "Algeria",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Algeria",
+    "sourceCode": "DZA",
+    "iso3": "DZA",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Algeria",
+    "bounds": [
+      -8.68238500000001,
+      18.975561,
+      11.968861000000004,
+      37.09394
+    ],
+    "label": [
+      2.808241,
+      27.397406
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321357",
+    "name": "American Samoa",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "American Samoa",
+    "sourceCode": "ASM",
+    "iso3": "ASM",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Dependency",
+    "sovereign": "United States of America",
+    "bounds": [
+      -171.086537,
+      -14.532892,
+      -168.160471,
+      -11.051365
+    ],
+    "label": [
+      -170.747153,
+      -14.32671
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320327",
+    "name": "Andorra",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Andorra",
+    "sourceCode": "AND",
+    "iso3": "AND",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Andorra",
+    "bounds": [
+      1.406456,
+      42.428677,
+      1.765090999999984,
+      42.649362
+    ],
+    "label": [
+      1.539409,
+      42.547643
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320323",
+    "name": "Angola",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Angola",
+    "sourceCode": "AGO",
+    "iso3": "AGO",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Angola",
+    "bounds": [
+      11.669394,
+      -18.031405,
+      24.061713999999995,
+      -4.391204
+    ],
+    "label": [
+      17.984249,
+      -12.182762
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320703",
+    "name": "Anguilla",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Anguilla",
+    "sourceCode": "AIA",
+    "iso3": "AIA",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -63.42882199999997,
+      18.169094,
+      -62.925681999999995,
+      18.601264
+    ],
+    "label": [
+      -63.026361,
+      18.242979
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320335",
+    "name": "Antarctica",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Antarctica",
+    "sourceCode": "ATA",
+    "iso3": "ATA",
+    "region": "Antarctica",
+    "subregion": "Antarctica",
+    "classification": "Indeterminate",
+    "sovereign": "Antarctica",
+    "bounds": [
+      55.17337,
+      -90.0,
+      414.71225,
+      -60.516209
+    ],
+    "label": [
+      35.885455,
+      -79.843222
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320345",
+    "name": "Antigua and Barbuda",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Antigua and Barb.",
+    "sourceCode": "ATG",
+    "iso3": "ATG",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Antigua and Barbuda",
+    "bounds": [
+      -62.34825999999998,
+      16.93197,
+      -61.66759200000001,
+      17.727688
+    ],
+    "label": [
+      -61.790612,
+      17.352249
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320331",
+    "name": "Argentina",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Argentina",
+    "sourceCode": "ARG",
+    "iso3": "ARG",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Argentina",
+    "bounds": [
+      -73.57274000000001,
+      -55.052016,
+      -53.66155199999997,
+      -21.786938
+    ],
+    "label": [
+      -64.173331,
+      -33.501159
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320333",
+    "name": "Armenia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Armenia",
+    "sourceCode": "ARM",
+    "iso3": "ARM",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Armenia",
+    "bounds": [
+      43.436294,
+      38.863701,
+      46.60261200000002,
+      41.290452
+    ],
+    "label": [
+      44.800564,
+      40.459077
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321097",
+    "name": "Aruba",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Aruba",
+    "sourceCode": "ABW",
+    "iso3": "ABW",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Country",
+    "sovereign": "Netherlands",
+    "bounds": [
+      -70.062408,
+      12.41767,
+      -69.87682000000001,
+      12.632148
+    ],
+    "label": [
+      -69.972795,
+      12.5174
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320353",
+    "name": "Ashmore and Cartier Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Ashmore and Cartier Is.",
+    "sourceCode": "ATC",
+    "iso3": "AUS",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "classification": "Dependency",
+    "sovereign": "Australia",
+    "bounds": [
+      123.575043,
+      -12.438572,
+      123.59774799999997,
+      -12.426609
+    ],
+    "label": [
+      123.586368,
+      -12.432571
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320355",
+    "name": "Australia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Australia",
+    "sourceCode": "AUS",
+    "iso3": "AUS",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "classification": "Country",
+    "sovereign": "Australia",
+    "bounds": [
+      112.919444,
+      -54.750421,
+      159.10645599999998,
+      -9.240167
+    ],
+    "label": [
+      134.04972,
+      -24.129522
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320363",
+    "name": "Australian Indian Ocean Territories",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Indian Ocean Ter.",
+    "sourceCode": "IOA",
+    "iso3": "AUS",
+    "region": "Asia",
+    "subregion": "Seven seas (open ocean)",
+    "classification": "Dependency",
+    "sovereign": "Australia",
+    "bounds": [
+      96.821544,
+      -12.199965,
+      105.71469200000001,
+      -10.430841
+    ],
+    "label": [
+      105.67259,
+      -10.490789
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320379",
+    "name": "Austria",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Austria",
+    "sourceCode": "AUT",
+    "iso3": "AUT",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Austria",
+    "bounds": [
+      9.521155,
+      46.378643,
+      17.148338000000024,
+      49.009774
+    ],
+    "label": [
+      14.130515,
+      47.518859
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320381",
+    "name": "Azerbaijan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Azerbaijan",
+    "sourceCode": "AZE",
+    "iso3": "AZE",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Azerbaijan",
+    "bounds": [
+      44.774559,
+      38.392645,
+      50.625743,
+      41.890442
+    ],
+    "label": [
+      47.210994,
+      40.402387
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320413",
+    "name": "Bahrain",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bahrain",
+    "sourceCode": "BHR",
+    "iso3": "BHR",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Bahrain",
+    "bounds": [
+      50.38053,
+      25.579891,
+      50.819875000000025,
+      26.287439
+    ],
+    "label": [
+      50.554816,
+      26.055972
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320965",
+    "name": "Baikonur",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Baikonur",
+    "sourceCode": "KAB",
+    "iso3": "KAZ",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "classification": "Lease",
+    "sovereign": "Kazakhstan",
+    "bounds": [
+      62.800642,
+      45.565824,
+      63.96713399999999,
+      46.390839
+    ],
+    "label": [
+      63.383897,
+      45.978332
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320425",
+    "name": "Bajo Nuevo Bank",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bajo Nuevo Bank",
+    "sourceCode": "BJN",
+    "iso3": null,
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Indeterminate",
+    "sovereign": "Bajo Nuevo Bank (Petrel Is.)",
+    "bounds": [
+      -79.98928799999999,
+      15.794176,
+      -79.986399,
+      15.79621
+    ],
+    "label": [
+      -79.845836,
+      15.791588
+    ],
+    "labelRank": 8
+  },
+  {
+    "id": "ne:adm0:1159320407",
+    "name": "Bangladesh",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bangladesh",
+    "sourceCode": "BGD",
+    "iso3": "BGD",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Bangladesh",
+    "bounds": [
+      88.02179,
+      20.738715,
+      92.64285100000001,
+      26.623544
+    ],
+    "label": [
+      89.684963,
+      24.214956
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320449",
+    "name": "Barbados",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Barbados",
+    "sourceCode": "BRB",
+    "iso3": "BRB",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Barbados",
+    "bounds": [
+      -59.65420499999999,
+      13.051174,
+      -59.426909999999964,
+      13.34455
+    ],
+    "label": [
+      -59.568966,
+      13.163709
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320427",
+    "name": "Belarus",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Belarus",
+    "sourceCode": "BLR",
+    "iso3": "BLR",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Belarus",
+    "bounds": [
+      23.165645,
+      51.235168,
+      32.719532000000015,
+      56.156806
+    ],
+    "label": [
+      28.417701,
+      53.821888
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320389",
+    "name": "Belgium",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Belgium",
+    "sourceCode": "BEL",
+    "iso3": "BEL",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Belgium",
+    "bounds": [
+      2.5218,
+      49.495223,
+      6.3745250000000055,
+      51.496238
+    ],
+    "label": [
+      4.800448,
+      50.785392
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320431",
+    "name": "Belize",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Belize",
+    "sourceCode": "BLZ",
+    "iso3": "BLZ",
+    "region": "North America",
+    "subregion": "Central America",
+    "classification": "Sovereign country",
+    "sovereign": "Belize",
+    "bounds": [
+      -89.236512,
+      15.879652,
+      -87.78307000000007,
+      18.490759
+    ],
+    "label": [
+      -88.712962,
+      17.202068
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320399",
+    "name": "Benin",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Benin",
+    "sourceCode": "BEN",
+    "iso3": "BEN",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Benin",
+    "bounds": [
+      0.759881,
+      6.213894,
+      3.8374190000000112,
+      12.399244
+    ],
+    "label": [
+      2.352018,
+      10.324775
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320705",
+    "name": "Bermuda",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bermuda",
+    "sourceCode": "BMU",
+    "iso3": "BMU",
+    "region": "North America",
+    "subregion": "Northern America",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -64.88599399999998,
+      32.248077,
+      -64.64763099999999,
+      32.388658
+    ],
+    "label": [
+      -64.763573,
+      32.296592
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320453",
+    "name": "Bhutan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bhutan",
+    "sourceCode": "BTN",
+    "iso3": "BTN",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Bhutan",
+    "bounds": [
+      88.730067,
+      26.696149,
+      92.088776,
+      28.358399
+    ],
+    "label": [
+      90.040294,
+      27.536685
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1729635091",
+    "name": "Bir Tawil",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bir Tawil",
+    "sourceCode": "BRT",
+    "iso3": null,
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "classification": "Indeterminate",
+    "sovereign": "Bir Tawil",
+    "bounds": [
+      33.181136,
+      21.710957,
+      34.084179000000006,
+      21.995454
+    ],
+    "label": [
+      33.673428,
+      21.860442
+    ],
+    "labelRank": 8
+  },
+  {
+    "id": "ne:adm0:1159320439",
+    "name": "Bolivia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bolivia",
+    "sourceCode": "BOL",
+    "iso3": "BOL",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Bolivia",
+    "bounds": [
+      -69.666492,
+      -22.897258,
+      -57.465660999999955,
+      -9.679821
+    ],
+    "label": [
+      -64.593433,
+      -16.666015
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320417",
+    "name": "Bosnia and Herzegovina",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bosnia and Herz.",
+    "sourceCode": "BIH",
+    "iso3": "BIH",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Bosnia and Herzegovina",
+    "bounds": [
+      15.716074,
+      42.559212,
+      19.618884999999977,
+      45.284524
+    ],
+    "label": [
+      18.06841,
+      44.091051
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320461",
+    "name": "Botswana",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Botswana",
+    "sourceCode": "BWA",
+    "iso3": "BWA",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Botswana",
+    "bounds": [
+      19.978346,
+      -26.891794,
+      29.350074000000006,
+      -17.781808
+    ],
+    "label": [
+      24.179216,
+      -22.102634
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320441",
+    "name": "Brazil",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Brazil",
+    "sourceCode": "BRA",
+    "iso3": "BRA",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Brazil",
+    "bounds": [
+      -74.01847499999997,
+      -33.74228,
+      -28.877065000000016,
+      5.267225
+    ],
+    "label": [
+      -49.55945,
+      -12.098687
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1729632181",
+    "name": "Brazilian Island",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Brazilian I.",
+    "sourceCode": "BRI",
+    "iso3": "BRA",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Indeterminate",
+    "sovereign": "Brazilian Island",
+    "bounds": [
+      -57.64246600000001,
+      -30.193092,
+      -57.60279300000002,
+      -30.182963
+    ],
+    "label": [
+      -57.623042,
+      -30.187555
+    ],
+    "labelRank": 9
+  },
+  {
+    "id": "ne:adm0:1159320723",
+    "name": "British Indian Ocean Territory",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Br. Indian Ocean Ter.",
+    "sourceCode": "IOT",
+    "iso3": "IOT",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Seven seas (open ocean)",
+    "classification": "Disputed",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      71.260997,
+      -7.432224,
+      72.49464,
+      -5.226983
+    ],
+    "label": [
+      71.348349,
+      -6.190826
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320739",
+    "name": "British Virgin Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "British Virgin Is.",
+    "sourceCode": "VGB",
+    "iso3": "VGB",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -64.77399700000001,
+      18.334662,
+      -64.27074099999999,
+      18.746243
+    ],
+    "label": [
+      -64.63661,
+      18.426606
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320451",
+    "name": "Brunei",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Brunei",
+    "sourceCode": "BRN",
+    "iso3": "BRN",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Brunei",
+    "bounds": [
+      113.99879,
+      4.016681,
+      115.36074100000002,
+      5.057196
+    ],
+    "label": [
+      114.551943,
+      4.448298
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320409",
+    "name": "Bulgaria",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bulgaria",
+    "sourceCode": "BGR",
+    "iso3": "BGR",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Bulgaria",
+    "bounds": [
+      22.345023,
+      41.238104,
+      28.603525999999988,
+      44.228435
+    ],
+    "label": [
+      25.15709,
+      42.508785
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320405",
+    "name": "Burkina Faso",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Burkina Faso",
+    "sourceCode": "BFA",
+    "iso3": "BFA",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Burkina Faso",
+    "bounds": [
+      -5.52257800000001,
+      9.391883,
+      2.3901690000000144,
+      15.079908
+    ],
+    "label": [
+      -1.36388,
+      12.673048
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320387",
+    "name": "Burundi",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Burundi",
+    "sourceCode": "BDI",
+    "iso3": "BDI",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Burundi",
+    "bounds": [
+      28.986892,
+      -4.463344,
+      30.833961999999985,
+      -2.303062
+    ],
+    "label": [
+      29.917086,
+      -3.332836
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320979",
+    "name": "Cambodia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Cambodia",
+    "sourceCode": "KHM",
+    "iso3": "KHM",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Cambodia",
+    "bounds": [
+      102.313424,
+      10.415774,
+      107.61051600000002,
+      14.704582
+    ],
+    "label": [
+      104.50487,
+      12.647584
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320509",
+    "name": "Cameroon",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Cameroon",
+    "sourceCode": "CMR",
+    "iso3": "CMR",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Cameroon",
+    "bounds": [
+      8.505056,
+      1.654551,
+      16.207722999999987,
+      13.081141
+    ],
+    "label": [
+      12.473488,
+      4.585041
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320467",
+    "name": "Canada",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Canada",
+    "sourceCode": "CAN",
+    "iso3": "CAN",
+    "region": "North America",
+    "subregion": "Northern America",
+    "classification": "Sovereign country",
+    "sovereign": "Canada",
+    "bounds": [
+      -141.005564,
+      41.669086,
+      -52.61660699999993,
+      83.116523
+    ],
+    "label": [
+      -101.9107,
+      60.324287
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320523",
+    "name": "Cape Verde",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Cabo Verde",
+    "sourceCode": "CPV",
+    "iso3": "CPV",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Cabo Verde",
+    "bounds": [
+      -25.36042199999997,
+      14.803941,
+      -22.666575000000023,
+      17.196601
+    ],
+    "label": [
+      -23.639434,
+      15.074761
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320707",
+    "name": "Cayman Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Cayman Is.",
+    "sourceCode": "CYM",
+    "iso3": "CYM",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -81.41654199999999,
+      19.263864,
+      -79.72664300000002,
+      19.757631
+    ],
+    "label": [
+      -81.24055,
+      19.319862
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320463",
+    "name": "Central African Republic",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Central African Rep.",
+    "sourceCode": "CAF",
+    "iso3": "CAF",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Central African Republic",
+    "bounds": [
+      14.387266,
+      2.236454,
+      27.44130100000001,
+      11.000828
+    ],
+    "label": [
+      20.906897,
+      6.989681
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321301",
+    "name": "Chad",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Chad",
+    "sourceCode": "TCD",
+    "iso3": "TCD",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Chad",
+    "bounds": [
+      13.449184,
+      7.455567,
+      23.98440599999998,
+      23.44472
+    ],
+    "label": [
+      18.645041,
+      15.142959
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320493",
+    "name": "Chile",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Chile",
+    "sourceCode": "CHL",
+    "iso3": "CHL",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Chile",
+    "bounds": [
+      -109.45372500000002,
+      -55.918504,
+      -66.42080599999991,
+      -17.506588
+    ],
+    "label": [
+      -72.318871,
+      -38.151771
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320635",
+    "name": "Clipperton Island",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Clipperton I.",
+    "sourceCode": "CLP",
+    "iso3": "FRA",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Central America",
+    "classification": "Dependency",
+    "sovereign": "France",
+    "bounds": [
+      -109.234242,
+      10.281562,
+      -109.21035699999999,
+      10.311021
+    ],
+    "label": [
+      -109.22045,
+      10.297324
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320517",
+    "name": "Colombia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Colombia",
+    "sourceCode": "COL",
+    "iso3": "COL",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Colombia",
+    "bounds": [
+      -81.723704,
+      -4.236484,
+      -66.87506100000002,
+      13.578355
+    ],
+    "label": [
+      -73.174347,
+      3.373111
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320521",
+    "name": "Comoros",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Comoros",
+    "sourceCode": "COM",
+    "iso3": "COM",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Comoros",
+    "bounds": [
+      43.213227,
+      -12.380304,
+      44.52906300000001,
+      -11.361261
+    ],
+    "label": [
+      43.318094,
+      -11.727683
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321129",
+    "name": "Cook Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Cook Is.",
+    "sourceCode": "COK",
+    "iso3": "COK",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Dependency",
+    "sovereign": "New Zealand",
+    "bounds": [
+      -165.824534,
+      -21.938897,
+      -157.31281500000003,
+      -8.94671
+    ],
+    "label": [
+      -159.785675,
+      -21.215993
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320359",
+    "name": "Coral Sea Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Coral Sea Is.",
+    "sourceCode": "CSI",
+    "iso3": "AUS",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "classification": "Dependency",
+    "sovereign": "Australia",
+    "bounds": [
+      154.38852,
+      -21.030043,
+      154.39128700000003,
+      -21.028741
+    ],
+    "label": [
+      154.390595,
+      -21.029311
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320525",
+    "name": "Costa Rica",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Costa Rica",
+    "sourceCode": "CRI",
+    "iso3": "CRI",
+    "region": "North America",
+    "subregion": "Central America",
+    "classification": "Sovereign country",
+    "sovereign": "Costa Rica",
+    "bounds": [
+      -87.11766499999999,
+      5.515082,
+      -82.562837,
+      11.209937
+    ],
+    "label": [
+      -84.077922,
+      10.0651
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320833",
+    "name": "Croatia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Croatia",
+    "sourceCode": "HRV",
+    "iso3": "HRV",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Croatia",
+    "bounds": [
+      13.501475,
+      42.416327,
+      19.407838000000027,
+      46.546979
+    ],
+    "label": [
+      16.37241,
+      45.805799
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320527",
+    "name": "Cuba",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Cuba",
+    "sourceCode": "CUB",
+    "iso3": "CUB",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereignty",
+    "sovereign": "Cuba",
+    "bounds": [
+      -84.949615,
+      19.827826,
+      -74.13288299999999,
+      23.26557
+    ],
+    "label": [
+      -77.975855,
+      21.334024
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321099",
+    "name": "Curaçao",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Curaçao",
+    "sourceCode": "CUW",
+    "iso3": "CUW",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Country",
+    "sovereign": "Netherlands",
+    "bounds": [
+      -69.171742,
+      12.041327,
+      -68.739735,
+      12.391506
+    ],
+    "label": [
+      -68.920578,
+      12.145039
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320533",
+    "name": "Cyprus",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Cyprus",
+    "sourceCode": "CYP",
+    "iso3": "CYP",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Cyprus",
+    "bounds": [
+      32.271739,
+      34.625019,
+      34.099132,
+      35.187082
+    ],
+    "label": [
+      33.084182,
+      34.913329
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320535",
+    "name": "Czech Republic",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Czechia",
+    "sourceCode": "CZE",
+    "iso3": "CZE",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Czechia",
+    "bounds": [
+      12.076141,
+      48.557916,
+      18.837433999999973,
+      51.040012
+    ],
+    "label": [
+      15.377555,
+      49.882364
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320513",
+    "name": "Democratic Republic of the Congo",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Dem. Rep. Congo",
+    "sourceCode": "COD",
+    "iso3": "COD",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Democratic Republic of the Congo",
+    "bounds": [
+      12.210541,
+      -13.458351,
+      31.28044699999998,
+      5.37528
+    ],
+    "label": [
+      23.458829,
+      -1.858167
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320547",
+    "name": "Denmark",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Denmark",
+    "sourceCode": "DNK",
+    "iso3": "DNK",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Country",
+    "sovereign": "Denmark",
+    "bounds": [
+      8.094005,
+      54.56859,
+      15.151378000000022,
+      57.751166
+    ],
+    "label": [
+      9.018163,
+      55.966965
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320709",
+    "name": "Dhekelia Cantonment",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Dhekelia",
+    "sourceCode": "ESB",
+    "iso3": null,
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      33.674099,
+      34.937893,
+      33.92147399999999,
+      35.118994
+    ],
+    "label": [
+      33.790583,
+      35.011042
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320541",
+    "name": "Djibouti",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Djibouti",
+    "sourceCode": "DJI",
+    "iso3": "DJI",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Djibouti",
+    "bounds": [
+      41.74911,
+      10.929825,
+      43.41871200000003,
+      12.707913
+    ],
+    "label": [
+      42.498825,
+      11.976343
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320543",
+    "name": "Dominica",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Dominica",
+    "sourceCode": "DMA",
+    "iso3": "DMA",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Dominica",
+    "bounds": [
+      -61.488922,
+      15.201809,
+      -61.249257,
+      15.633857
+    ],
+    "label": [
+      -61.344958,
+      15.458829
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320563",
+    "name": "Dominican Republic",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Dominican Rep.",
+    "sourceCode": "DOM",
+    "iso3": "DOM",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Dominican Republic",
+    "bounds": [
+      -72.009838,
+      17.545559,
+      -68.32860300000004,
+      19.93769
+    ],
+    "label": [
+      -70.653998,
+      19.104137
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321313",
+    "name": "East Timor",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Timor-Leste",
+    "sourceCode": "TLS",
+    "iso3": "TLS",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "East Timor",
+    "bounds": [
+      124.03004,
+      -9.501228,
+      127.313243,
+      -8.135024
+    ],
+    "label": [
+      125.854679,
+      -8.803705
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320567",
+    "name": "Ecuador",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Ecuador",
+    "sourceCode": "ECU",
+    "iso3": "ECU",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Ecuador",
+    "bounds": [
+      -92.01158599999997,
+      -5.011373,
+      -75.22726399999999,
+      1.664374
+    ],
+    "label": [
+      -78.188375,
+      -1.259076
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320575",
+    "name": "Egypt",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Egypt",
+    "sourceCode": "EGY",
+    "iso3": "EGY",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Egypt",
+    "bounds": [
+      24.688343,
+      21.994369,
+      36.899181,
+      31.65648
+    ],
+    "label": [
+      29.445837,
+      26.186173
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321253",
+    "name": "El Salvador",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "El Salvador",
+    "sourceCode": "SLV",
+    "iso3": "SLV",
+    "region": "North America",
+    "subregion": "Central America",
+    "classification": "Sovereign country",
+    "sovereign": "El Salvador",
+    "bounds": [
+      -90.114779,
+      13.158637,
+      -87.693194,
+      14.445373
+    ],
+    "label": [
+      -88.890124,
+      13.685371
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320801",
+    "name": "Equatorial Guinea",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Eq. Guinea",
+    "sourceCode": "GNQ",
+    "iso3": "GNQ",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Equatorial Guinea",
+    "bounds": [
+      5.61199,
+      -1.475681,
+      11.336341000000004,
+      3.772406
+    ],
+    "label": [
+      8.9902,
+      2.333
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320581",
+    "name": "Eritrea",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Eritrea",
+    "sourceCode": "ERI",
+    "iso3": "ERI",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Eritrea",
+    "bounds": [
+      36.423647,
+      12.360022,
+      43.12387100000001,
+      18.004828
+    ],
+    "label": [
+      38.285566,
+      15.787401
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320615",
+    "name": "Estonia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Estonia",
+    "sourceCode": "EST",
+    "iso3": "EST",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Estonia",
+    "bounds": [
+      21.832367,
+      57.515819,
+      28.186474999999973,
+      59.670885
+    ],
+    "label": [
+      25.867126,
+      58.724865
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321289",
+    "name": "Eswatini",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "eSwatini",
+    "sourceCode": "SWZ",
+    "iso3": "SWZ",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "eSwatini",
+    "bounds": [
+      30.782906,
+      -27.316264,
+      32.11739799999998,
+      -25.735999
+    ],
+    "label": [
+      31.467264,
+      -26.533676
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320617",
+    "name": "Ethiopia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Ethiopia",
+    "sourceCode": "ETH",
+    "iso3": "ETH",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Ethiopia",
+    "bounds": [
+      32.9898,
+      3.403333,
+      47.97916900000001,
+      14.879532
+    ],
+    "label": [
+      39.0886,
+      8.032795
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320711",
+    "name": "Falkland Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Falkland Is.",
+    "sourceCode": "FLK",
+    "iso3": "FLK",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Disputed",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -61.31818599999997,
+      -52.406523,
+      -57.734283000000005,
+      -51.027765
+    ],
+    "label": [
+      -58.738602,
+      -51.608913
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320549",
+    "name": "Faroe Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Faeroe Is.",
+    "sourceCode": "FRO",
+    "iso3": "FRO",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Dependency",
+    "sovereign": "Denmark",
+    "bounds": [
+      -7.6441540000000145,
+      61.39411,
+      -6.275786999999923,
+      62.398912
+    ],
+    "label": [
+      -7.058429,
+      62.185604
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320691",
+    "name": "Federated States of Micronesia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Micronesia",
+    "sourceCode": "FSM",
+    "iso3": "FSM",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "classification": "Sovereign country",
+    "sovereign": "Federated States of Micronesia",
+    "bounds": [
+      138.063813,
+      0.918158,
+      163.04656,
+      9.77558
+    ],
+    "label": [
+      158.234019,
+      6.887553
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320625",
+    "name": "Fiji",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Fiji",
+    "sourceCode": "FJI",
+    "iso3": "FJI",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "classification": "Sovereign country",
+    "sovereign": "Fiji",
+    "bounds": [
+      174.588878,
+      -21.711114,
+      181.783865,
+      -12.475274
+    ],
+    "label": [
+      177.975427,
+      -17.826099
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320623",
+    "name": "Finland",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Finland",
+    "sourceCode": "FIN",
+    "iso3": "FIN",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Country",
+    "sovereign": "Finland",
+    "bounds": [
+      20.623165,
+      59.811225,
+      31.569525,
+      70.07531
+    ],
+    "label": [
+      27.276449,
+      63.252361
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320637",
+    "name": "France",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "France",
+    "sourceCode": "FRA",
+    "iso3": "FRA",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Country",
+    "sovereign": "France",
+    "bounds": [
+      -61.797841000000005,
+      -21.370782,
+      55.854502999999994,
+      51.087541
+    ],
+    "label": [
+      2.552275,
+      46.696113
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320643",
+    "name": "French Polynesia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Fr. Polynesia",
+    "sourceCode": "PYF",
+    "iso3": "PYF",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Dependency",
+    "sovereign": "France",
+    "bounds": [
+      -154.536977,
+      -27.641209,
+      -134.94298300000005,
+      -7.950128
+    ],
+    "label": [
+      -149.46157,
+      -17.628081
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320631",
+    "name": "French Southern and Antarctic Lands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Fr. S. Antarctic Lands",
+    "sourceCode": "ATF",
+    "iso3": "ATF",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Seven seas (open ocean)",
+    "classification": "Dependency",
+    "sovereign": "France",
+    "bounds": [
+      39.728282,
+      -49.721612,
+      77.585216,
+      -11.550632
+    ],
+    "label": [
+      69.122136,
+      -49.303721
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320693",
+    "name": "Gabon",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Gabon",
+    "sourceCode": "GAB",
+    "iso3": "GAB",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Gabon",
+    "bounds": [
+      8.695567,
+      -3.936856,
+      14.49899099999999,
+      2.322495
+    ],
+    "label": [
+      11.835939,
+      -0.437739
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320779",
+    "name": "Georgia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Georgia",
+    "sourceCode": "GEO",
+    "iso3": "GEO",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Georgia",
+    "bounds": [
+      39.985976,
+      41.044111,
+      46.69480299999998,
+      43.575843
+    ],
+    "label": [
+      43.735724,
+      41.870087
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320539",
+    "name": "Germany",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Germany",
+    "sourceCode": "DEU",
+    "iso3": "DEU",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Germany",
+    "bounds": [
+      5.85249,
+      47.271121,
+      15.022059000000013,
+      55.065334
+    ],
+    "label": [
+      9.678348,
+      50.961733
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320793",
+    "name": "Ghana",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Ghana",
+    "sourceCode": "GHA",
+    "iso3": "GHA",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Ghana",
+    "bounds": [
+      -3.2625090000000228,
+      4.737128,
+      1.1879680000000121,
+      11.162937
+    ],
+    "label": [
+      -1.036941,
+      7.717639
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320719",
+    "name": "Gibraltar",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Gibraltar",
+    "sourceCode": "GIB",
+    "iso3": "GIB",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Disputed",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -5.358386999999993,
+      36.1105,
+      -5.338773000000003,
+      36.14112
+    ],
+    "label": [
+      -5.3467,
+      36.129426
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320811",
+    "name": "Greece",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Greece",
+    "sourceCode": "GRC",
+    "iso3": "GRC",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Greece",
+    "bounds": [
+      19.626475,
+      34.815009,
+      28.239756999999997,
+      41.750476
+    ],
+    "label": [
+      21.72568,
+      39.492763
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320551",
+    "name": "Greenland",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Greenland",
+    "sourceCode": "GRL",
+    "iso3": "GRL",
+    "region": "North America",
+    "subregion": "Northern America",
+    "classification": "Country",
+    "sovereign": "Denmark",
+    "bounds": [
+      -73.05723999999998,
+      59.792629,
+      -11.37682000000001,
+      83.634101
+    ],
+    "label": [
+      -39.335251,
+      74.319387
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320813",
+    "name": "Grenada",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Grenada",
+    "sourceCode": "GRD",
+    "iso3": "GRD",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Grenada",
+    "bounds": [
+      -61.79051700000002,
+      12.002834,
+      -61.42162000000002,
+      12.529731
+    ],
+    "label": [
+      -61.680461,
+      12.113156
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321359",
+    "name": "Guam",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Guam",
+    "sourceCode": "GUM",
+    "iso3": "GUM",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "classification": "Dependency",
+    "sovereign": "United States of America",
+    "bounds": [
+      144.624197,
+      13.241034,
+      144.952159,
+      13.65412
+    ],
+    "label": [
+      144.703614,
+      13.354173
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320529",
+    "name": "Guantanamo Bay Naval Base",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "USNB Guantanamo Bay",
+    "sourceCode": "USG",
+    "iso3": null,
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Lease",
+    "sovereign": "Cuba",
+    "bounds": [
+      -75.23285900000002,
+      19.891142,
+      -75.09495000000004,
+      19.971584
+    ],
+    "label": [
+      -75.117277,
+      19.918398
+    ],
+    "labelRank": 10
+  },
+  {
+    "id": "ne:adm0:1159320815",
+    "name": "Guatemala",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Guatemala",
+    "sourceCode": "GTM",
+    "iso3": "GTM",
+    "region": "North America",
+    "subregion": "Central America",
+    "classification": "Sovereign country",
+    "sovereign": "Guatemala",
+    "bounds": [
+      -92.24625700000001,
+      13.731404,
+      -88.22093699999999,
+      17.81602
+    ],
+    "label": [
+      -90.497134,
+      14.982133
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320715",
+    "name": "Guernsey",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Guernsey",
+    "sourceCode": "GGY",
+    "iso3": "GGY",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Country",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -2.673451,
+      49.411566,
+      -2.170318000000009,
+      49.731391
+    ],
+    "label": [
+      -2.561736,
+      49.463533
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320795",
+    "name": "Guinea",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Guinea",
+    "sourceCode": "GIN",
+    "iso3": "GIN",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Guinea",
+    "bounds": [
+      -15.081124999999986,
+      7.190208,
+      -7.662447000000043,
+      12.673388
+    ],
+    "label": [
+      -10.016402,
+      10.618516
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320799",
+    "name": "Guinea-Bissau",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Guinea-Bissau",
+    "sourceCode": "GNB",
+    "iso3": "GNB",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Guinea-Bissau",
+    "bounds": [
+      -16.728436999999985,
+      10.927639,
+      -13.66071199999999,
+      12.679434
+    ],
+    "label": [
+      -14.52413,
+      12.163712
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320817",
+    "name": "Guyana",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Guyana",
+    "sourceCode": "GUY",
+    "iso3": "GUY",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Guyana",
+    "bounds": [
+      -61.39671299999998,
+      1.18582,
+      -56.48181899999997,
+      8.55801
+    ],
+    "label": [
+      -58.942643,
+      5.124317
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320839",
+    "name": "Haiti",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Haiti",
+    "sourceCode": "HTI",
+    "iso3": "HTI",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Haiti",
+    "bounds": [
+      -74.48916600000001,
+      18.025946,
+      -71.63911099999996,
+      20.089789
+    ],
+    "label": [
+      -72.224051,
+      19.263784
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320361",
+    "name": "Heard Island and McDonald Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Heard I. and McDonald Is.",
+    "sourceCode": "HMD",
+    "iso3": "HMD",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Seven seas (open ocean)",
+    "classification": "Dependency",
+    "sovereign": "Australia",
+    "bounds": [
+      73.236013,
+      -53.19256,
+      73.812185,
+      -52.961602
+    ],
+    "label": [
+      73.50521,
+      -53.103462
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320827",
+    "name": "Honduras",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Honduras",
+    "sourceCode": "HND",
+    "iso3": "HND",
+    "region": "North America",
+    "subregion": "Central America",
+    "classification": "Sovereign country",
+    "sovereign": "Honduras",
+    "bounds": [
+      -89.36379099999999,
+      12.979777,
+      -83.13044400000001,
+      17.418647
+    ],
+    "label": [
+      -86.887604,
+      14.794801
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320473",
+    "name": "Hong Kong",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Hong Kong",
+    "sourceCode": "HKG",
+    "iso3": "HKG",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "classification": "Country",
+    "sovereign": "China",
+    "bounds": [
+      113.837332,
+      22.177069,
+      114.401296,
+      22.563946
+    ],
+    "label": [
+      114.097769,
+      22.448829
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320841",
+    "name": "Hungary",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Hungary",
+    "sourceCode": "HUN",
+    "iso3": "HUN",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Hungary",
+    "bounds": [
+      16.094035,
+      45.741343,
+      22.87760099999997,
+      48.569233
+    ],
+    "label": [
+      19.447867,
+      47.086841
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320917",
+    "name": "Iceland",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Iceland",
+    "sourceCode": "ISL",
+    "iso3": "ISL",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Iceland",
+    "bounds": [
+      -24.539905999999974,
+      63.396715,
+      -13.50291900000002,
+      66.564154
+    ],
+    "label": [
+      -18.673711,
+      64.779286
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320847",
+    "name": "India",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "India",
+    "sourceCode": "IND",
+    "iso3": "IND",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "India",
+    "bounds": [
+      68.143403,
+      6.745551,
+      97.36225300000001,
+      35.495406
+    ],
+    "label": [
+      79.358105,
+      22.686852
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320845",
+    "name": "Indonesia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Indonesia",
+    "sourceCode": "IDN",
+    "iso3": "IDN",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Indonesia",
+    "bounds": [
+      95.012706,
+      -10.922621,
+      140.97762699999998,
+      5.910102
+    ],
+    "label": [
+      101.892949,
+      -0.954404
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320881",
+    "name": "Iran",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Iran",
+    "sourceCode": "IRN",
+    "iso3": "IRN",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Iran",
+    "bounds": [
+      44.014863,
+      25.059408,
+      63.31962800000002,
+      39.771527
+    ],
+    "label": [
+      54.931495,
+      32.166225
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320887",
+    "name": "Iraq",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Iraq",
+    "sourceCode": "IRQ",
+    "iso3": "IRQ",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Iraq",
+    "bounds": [
+      38.774511,
+      29.063137,
+      48.55925500000001,
+      37.375498
+    ],
+    "label": [
+      43.26181,
+      33.09403
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320877",
+    "name": "Ireland",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Ireland",
+    "sourceCode": "IRL",
+    "iso3": "IRL",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Ireland",
+    "bounds": [
+      -10.478179000000011,
+      51.445705,
+      -5.993520000000046,
+      55.386379
+    ],
+    "label": [
+      -7.798588,
+      53.078726
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320721",
+    "name": "Isle of Man",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Isle of Man",
+    "sourceCode": "IMN",
+    "iso3": "IMN",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Country",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -4.79015099999998,
+      54.056952,
+      -4.311920000000043,
+      54.419013
+    ],
+    "label": [
+      -4.530069,
+      54.220833
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320895",
+    "name": "Israel",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Israel",
+    "sourceCode": "ISR",
+    "iso3": "ISR",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Disputed",
+    "sovereign": "Israel",
+    "bounds": [
+      34.248351,
+      29.489691,
+      35.88807300000002,
+      33.406722
+    ],
+    "label": [
+      34.847915,
+      30.911148
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320919",
+    "name": "Italy",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Italy",
+    "sourceCode": "ITA",
+    "iso3": "ITA",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Italy",
+    "bounds": [
+      6.602728,
+      35.489244,
+      18.517426,
+      47.085215
+    ],
+    "label": [
+      11.076907,
+      44.732482
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320507",
+    "name": "Ivory Coast",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Côte d'Ivoire",
+    "sourceCode": "CIV",
+    "iso3": "CIV",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Ivory Coast",
+    "bounds": [
+      -8.618719999999996,
+      4.344062,
+      -2.506328000000053,
+      10.726478
+    ],
+    "label": [
+      -5.568618,
+      7.49139
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320931",
+    "name": "Jamaica",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Jamaica",
+    "sourceCode": "JAM",
+    "iso3": "JAM",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Jamaica",
+    "bounds": [
+      -78.374664,
+      17.703192,
+      -76.18797800000004,
+      18.525092
+    ],
+    "label": [
+      -77.318767,
+      18.137124
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320937",
+    "name": "Japan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Japan",
+    "sourceCode": "JPN",
+    "iso3": "JPN",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Japan",
+    "bounds": [
+      122.938162,
+      24.212104,
+      153.98560599999996,
+      45.520413
+    ],
+    "label": [
+      138.44217,
+      36.142538
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320725",
+    "name": "Jersey",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Jersey",
+    "sourceCode": "JEY",
+    "iso3": "JEY",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Country",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -2.2420139999999833,
+      49.171332,
+      -2.008290000000045,
+      49.267035
+    ],
+    "label": [
+      -2.090146,
+      49.220808
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320935",
+    "name": "Jordan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Jordan",
+    "sourceCode": "JOR",
+    "iso3": "JOR",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Jordan",
+    "bounds": [
+      34.949385,
+      29.189951,
+      39.291998999999976,
+      33.371685
+    ],
+    "label": [
+      36.375991,
+      30.805025
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320967",
+    "name": "Kazakhstan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Kazakhstan",
+    "sourceCode": "KAZ",
+    "iso3": "KAZ",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "classification": "Sovereignty",
+    "sovereign": "Kazakhstan",
+    "bounds": [
+      46.478279,
+      40.584656,
+      87.32379600000002,
+      55.43455
+    ],
+    "label": [
+      68.685548,
+      49.054149
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320971",
+    "name": "Kenya",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Kenya",
+    "sourceCode": "KEN",
+    "iso3": "KEN",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Kenya",
+    "bounds": [
+      33.890468,
+      -4.677504,
+      41.885019,
+      5.030376
+    ],
+    "label": [
+      37.907632,
+      0.549043
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320981",
+    "name": "Kiribati",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Kiribati",
+    "sourceCode": "KIR",
+    "iso3": "KIR",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "classification": "Sovereign country",
+    "sovereign": "Kiribati",
+    "bounds": [
+      169.522146,
+      -11.461114,
+      208.219045,
+      4.72309
+    ],
+    "label": [
+      -157.384577,
+      1.820437
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321007",
+    "name": "Kosovo",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Kosovo",
+    "sourceCode": "KOS",
+    "iso3": null,
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Disputed",
+    "sovereign": "Kosovo",
+    "bounds": [
+      20.024751,
+      41.84401,
+      21.77275800000001,
+      43.263071
+    ],
+    "label": [
+      20.860719,
+      42.593587
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321009",
+    "name": "Kuwait",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Kuwait",
+    "sourceCode": "KWT",
+    "iso3": "KWT",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Kuwait",
+    "bounds": [
+      46.532436,
+      28.533505,
+      48.43278099999998,
+      30.098216
+    ],
+    "label": [
+      47.313999,
+      29.413628
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320977",
+    "name": "Kyrgyzstan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Kyrgyzstan",
+    "sourceCode": "KGZ",
+    "iso3": "KGZ",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Kyrgyzstan",
+    "bounds": [
+      69.226296,
+      39.189237,
+      80.25756100000001,
+      43.261702
+    ],
+    "label": [
+      74.532637,
+      41.66854
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321011",
+    "name": "Laos",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Laos",
+    "sourceCode": "LAO",
+    "iso3": "LAO",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Laos",
+    "bounds": [
+      100.097073,
+      13.915457,
+      107.66436299999998,
+      22.496044
+    ],
+    "label": [
+      102.533912,
+      19.431821
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321033",
+    "name": "Latvia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Latvia",
+    "sourceCode": "LVA",
+    "iso3": "LVA",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Latvia",
+    "bounds": [
+      20.968598,
+      55.666991,
+      28.21727500000003,
+      58.075138
+    ],
+    "label": [
+      25.458723,
+      57.066872
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321013",
+    "name": "Lebanon",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Lebanon",
+    "sourceCode": "LBN",
+    "iso3": "LBN",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Lebanon",
+    "bounds": [
+      35.09962,
+      33.05558,
+      36.604101000000014,
+      34.687548
+    ],
+    "label": [
+      35.992892,
+      34.133368
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321027",
+    "name": "Lesotho",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Lesotho",
+    "sourceCode": "LSO",
+    "iso3": "LSO",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Lesotho",
+    "bounds": [
+      27.002155,
+      -30.658799,
+      29.435907999999984,
+      -28.570761
+    ],
+    "label": [
+      28.246639,
+      -29.480158
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321015",
+    "name": "Liberia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Liberia",
+    "sourceCode": "LBR",
+    "iso3": "LBR",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Liberia",
+    "bounds": [
+      -11.476185999999984,
+      4.347235,
+      -7.384118000000001,
+      8.565396
+    ],
+    "label": [
+      -9.460379,
+      6.447177
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321017",
+    "name": "Libya",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Libya",
+    "sourceCode": "LBY",
+    "iso3": "LBY",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Libya",
+    "bounds": [
+      9.286544,
+      19.496124,
+      25.15626100000003,
+      33.181225
+    ],
+    "label": [
+      18.011015,
+      26.638944
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321021",
+    "name": "Liechtenstein",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Liechtenstein",
+    "sourceCode": "LIE",
+    "iso3": "LIE",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Liechtenstein",
+    "bounds": [
+      9.475886,
+      47.0524,
+      9.615723000000003,
+      47.262801
+    ],
+    "label": [
+      9.559439,
+      47.111405
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321029",
+    "name": "Lithuania",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Lithuania",
+    "sourceCode": "LTU",
+    "iso3": "LTU",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Lithuania",
+    "bounds": [
+      20.924569,
+      53.886841,
+      26.800720000000013,
+      56.442602
+    ],
+    "label": [
+      24.089932,
+      55.103703
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321031",
+    "name": "Luxembourg",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Luxembourg",
+    "sourceCode": "LUX",
+    "iso3": "LUX",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Luxembourg",
+    "bounds": [
+      5.714927,
+      49.441324,
+      6.502579000000026,
+      50.174975
+    ],
+    "label": [
+      6.07762,
+      49.733732
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320475",
+    "name": "Macau",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Macao",
+    "sourceCode": "MAC",
+    "iso3": "MAC",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "classification": "Country",
+    "sovereign": "China",
+    "bounds": [
+      113.519867,
+      22.105373,
+      113.58749399999999,
+      22.220771
+    ],
+    "label": [
+      113.556038,
+      22.129735
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321051",
+    "name": "Madagascar",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Madagascar",
+    "sourceCode": "MDG",
+    "iso3": "MDG",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Madagascar",
+    "bounds": [
+      43.222911,
+      -25.598565,
+      50.503917,
+      -11.943617
+    ],
+    "label": [
+      46.704241,
+      -18.628288
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321081",
+    "name": "Malawi",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Malawi",
+    "sourceCode": "MWI",
+    "iso3": "MWI",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Malawi",
+    "bounds": [
+      32.663308,
+      -17.135335,
+      35.90429899999998,
+      -9.381235
+    ],
+    "label": [
+      33.608082,
+      -13.386737
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321083",
+    "name": "Malaysia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Malaysia",
+    "sourceCode": "MYS",
+    "iso3": "MYS",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Malaysia",
+    "bounds": [
+      99.645228,
+      0.85137,
+      119.27808700000003,
+      7.35578
+    ],
+    "label": [
+      113.83708,
+      2.528667
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321053",
+    "name": "Maldives",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Maldives",
+    "sourceCode": "MDV",
+    "iso3": "MDV",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Maldives",
+    "bounds": [
+      72.684825,
+      -0.688572,
+      73.75318399999998,
+      7.107245
+    ],
+    "label": [
+      73.507554,
+      4.174441
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321063",
+    "name": "Mali",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Mali",
+    "sourceCode": "MLI",
+    "iso3": "MLI",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Mali",
+    "bounds": [
+      -12.264130000000023,
+      10.140054,
+      4.2356379999999945,
+      24.995065
+    ],
+    "label": [
+      -2.038455,
+      18.692713
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321065",
+    "name": "Malta",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Malta",
+    "sourceCode": "MLT",
+    "iso3": "MLT",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Malta",
+    "bounds": [
+      14.183604,
+      35.801215,
+      14.567149000000029,
+      36.075588
+    ],
+    "label": [
+      14.433005,
+      35.892886
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321057",
+    "name": "Marshall Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Marshall Is.",
+    "sourceCode": "MHL",
+    "iso3": "MHL",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "classification": "Sovereign country",
+    "sovereign": "Marshall Islands",
+    "bounds": [
+      165.282237,
+      4.573798,
+      172.02979600000003,
+      14.6105
+    ],
+    "label": [
+      171.193609,
+      7.082568
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321075",
+    "name": "Mauritania",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Mauritania",
+    "sourceCode": "MRT",
+    "iso3": "MRT",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Mauritania",
+    "bounds": [
+      -17.08117500000003,
+      14.734399,
+      -4.8216130000000135,
+      27.285416
+    ],
+    "label": [
+      -9.740299,
+      19.587062
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321079",
+    "name": "Mauritius",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Mauritius",
+    "sourceCode": "MUS",
+    "iso3": "MUS",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Mauritius",
+    "bounds": [
+      56.524181,
+      -20.517348,
+      63.49390699999998,
+      -10.323907
+    ],
+    "label": [
+      57.565848,
+      -20.299506
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321055",
+    "name": "Mexico",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Mexico",
+    "sourceCode": "MEX",
+    "iso3": "MEX",
+    "region": "North America",
+    "subregion": "Central America",
+    "classification": "Sovereign country",
+    "sovereign": "Mexico",
+    "bounds": [
+      -118.36880400000001,
+      14.546279,
+      -86.70059200000009,
+      32.712836
+    ],
+    "label": [
+      -102.289448,
+      23.919988
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321045",
+    "name": "Moldova",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Moldova",
+    "sourceCode": "MDA",
+    "iso3": "MDA",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Moldova",
+    "bounds": [
+      26.617889,
+      45.461774,
+      30.131575999999995,
+      48.486034
+    ],
+    "label": [
+      28.487904,
+      47.434999
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321043",
+    "name": "Monaco",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Monaco",
+    "sourceCode": "MCO",
+    "iso3": "MCO",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Monaco",
+    "bounds": [
+      7.36575,
+      43.717969,
+      7.4374540000000025,
+      43.763506
+    ],
+    "label": [
+      7.398291,
+      43.739652
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321071",
+    "name": "Mongolia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Mongolia",
+    "sourceCode": "MNG",
+    "iso3": "MNG",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Mongolia",
+    "bounds": [
+      87.735709,
+      41.586145,
+      119.90702700000003,
+      52.129584
+    ],
+    "label": [
+      104.150405,
+      45.997488
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321069",
+    "name": "Montenegro",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Montenegro",
+    "sourceCode": "MNE",
+    "iso3": "MNE",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Montenegro",
+    "bounds": [
+      18.433531,
+      41.852362,
+      20.355170999999984,
+      43.547886
+    ],
+    "label": [
+      19.143727,
+      42.803101
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320727",
+    "name": "Montserrat",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Montserrat",
+    "sourceCode": "MSR",
+    "iso3": "MSR",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -62.23013300000002,
+      16.67536,
+      -62.140533000000005,
+      16.819322
+    ],
+    "label": [
+      -62.188252,
+      16.73717
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321035",
+    "name": "Morocco",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Morocco",
+    "sourceCode": "MAR",
+    "iso3": "MAR",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Morocco",
+    "bounds": [
+      -17.013742999999977,
+      21.419971,
+      -1.0319989999999848,
+      35.926519
+    ],
+    "label": [
+      -7.187296,
+      31.650723
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321073",
+    "name": "Mozambique",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Mozambique",
+    "sourceCode": "MOZ",
+    "iso3": "MOZ",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Mozambique",
+    "bounds": [
+      30.213845,
+      -26.860272,
+      40.84799199999998,
+      -10.469008
+    ],
+    "label": [
+      37.83789,
+      -13.94323
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321067",
+    "name": "Myanmar",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Myanmar",
+    "sourceCode": "MMR",
+    "iso3": "MMR",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Myanmar",
+    "bounds": [
+      92.174973,
+      9.790717,
+      101.173855,
+      28.538466
+    ],
+    "label": [
+      95.804497,
+      21.573855
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321085",
+    "name": "Namibia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Namibia",
+    "sourceCode": "NAM",
+    "iso3": "NAM",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Namibia",
+    "bounds": [
+      11.717621,
+      -28.959368,
+      25.259780999999975,
+      -16.951057
+    ],
+    "label": [
+      17.108166,
+      -20.575298
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321123",
+    "name": "Nauru",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Nauru",
+    "sourceCode": "NRU",
+    "iso3": "NRU",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "classification": "Sovereign country",
+    "sovereign": "Nauru",
+    "bounds": [
+      166.906993,
+      -0.551853,
+      166.958263,
+      -0.490411
+    ],
+    "label": [
+      166.932644,
+      -0.520261
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321121",
+    "name": "Nepal",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Nepal",
+    "sourceCode": "NPL",
+    "iso3": "NPL",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Nepal",
+    "bounds": [
+      80.030288,
+      26.343768,
+      88.16906699999998,
+      30.416904
+    ],
+    "label": [
+      83.639914,
+      28.297925
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321101",
+    "name": "Netherlands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Netherlands",
+    "sourceCode": "NLD",
+    "iso3": "NLD",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Country",
+    "sovereign": "Netherlands",
+    "bounds": [
+      -68.41738800000002,
+      12.02204,
+      7.198506000000009,
+      53.558092
+    ],
+    "label": [
+      5.61144,
+      52.422211
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320641",
+    "name": "New Caledonia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "New Caledonia",
+    "sourceCode": "NCL",
+    "iso3": "NCL",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "classification": "Dependency",
+    "sovereign": "France",
+    "bounds": [
+      163.615733,
+      -22.670668,
+      171.34376499999996,
+      -19.623712
+    ],
+    "label": [
+      165.084004,
+      -21.064697
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321135",
+    "name": "New Zealand",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "New Zealand",
+    "sourceCode": "NZL",
+    "iso3": "NZL",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "classification": "Country",
+    "sovereign": "New Zealand",
+    "bounds": [
+      165.886485,
+      -52.600313,
+      188.814342,
+      -8.543227
+    ],
+    "label": [
+      172.787,
+      -39.759
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321091",
+    "name": "Nicaragua",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Nicaragua",
+    "sourceCode": "NIC",
+    "iso3": "NIC",
+    "region": "North America",
+    "subregion": "Central America",
+    "classification": "Sovereign country",
+    "sovereign": "Nicaragua",
+    "bounds": [
+      -87.68582100000003,
+      10.713482,
+      -82.72569699999997,
+      15.03097
+    ],
+    "label": [
+      -85.069347,
+      12.670697
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321087",
+    "name": "Niger",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Niger",
+    "sourceCode": "NER",
+    "iso3": "NER",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Niger",
+    "bounds": [
+      0.152941,
+      11.695773,
+      15.97032200000001,
+      23.517351
+    ],
+    "label": [
+      9.504356,
+      17.446195
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321089",
+    "name": "Nigeria",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Nigeria",
+    "sourceCode": "NGA",
+    "iso3": "NGA",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Nigeria",
+    "bounds": [
+      2.671082,
+      4.272162,
+      14.669936000000007,
+      13.880291
+    ],
+    "label": [
+      7.50322,
+      9.439799
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321133",
+    "name": "Niue",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Niue",
+    "sourceCode": "NIU",
+    "iso3": "NIU",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Dependency",
+    "sovereign": "New Zealand",
+    "bounds": [
+      -169.950429,
+      -19.142755,
+      -169.78290800000005,
+      -18.964044
+    ],
+    "label": [
+      -169.862565,
+      -19.045956
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320365",
+    "name": "Norfolk Island",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Norfolk Island",
+    "sourceCode": "NFK",
+    "iso3": "NFK",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand",
+    "classification": "Dependency",
+    "sovereign": "Australia",
+    "bounds": [
+      167.91212,
+      -29.080011,
+      167.996349,
+      -28.997491
+    ],
+    "label": [
+      167.954531,
+      -29.033042
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321181",
+    "name": "North Korea",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "North Korea",
+    "sourceCode": "PRK",
+    "iso3": "PRK",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "North Korea",
+    "bounds": [
+      124.211316,
+      37.675605,
+      130.69996200000003,
+      43.01027
+    ],
+    "label": [
+      126.444516,
+      39.885252
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321061",
+    "name": "North Macedonia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "North Macedonia",
+    "sourceCode": "MKD",
+    "iso3": "MKD",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "North Macedonia",
+    "bounds": [
+      20.444157,
+      40.849394,
+      23.009582000000023,
+      42.370335
+    ],
+    "label": [
+      21.555839,
+      41.558223
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321361",
+    "name": "Northern Mariana Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "N. Mariana Is.",
+    "sourceCode": "MNP",
+    "iso3": "MNP",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "classification": "Dependency",
+    "sovereign": "United States of America",
+    "bounds": [
+      144.90211,
+      14.110663,
+      145.86890700000004,
+      20.555406
+    ],
+    "label": [
+      145.734397,
+      15.188188
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321109",
+    "name": "Norway",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Norway",
+    "sourceCode": "NOR",
+    "iso3": "NOR",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Norway",
+    "bounds": [
+      -9.117420999999979,
+      -54.462498,
+      33.64039100000002,
+      80.770087
+    ],
+    "label": [
+      9.679975,
+      61.357092
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321151",
+    "name": "Oman",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Oman",
+    "sourceCode": "OMN",
+    "iso3": "OMN",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Oman",
+    "bounds": [
+      51.978615,
+      16.642401,
+      59.84457400000002,
+      26.385972
+    ],
+    "label": [
+      57.336553,
+      22.120427
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321153",
+    "name": "Pakistan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Pakistan",
+    "sourceCode": "PAK",
+    "iso3": "PAK",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Pakistan",
+    "bounds": [
+      60.844379,
+      23.694525,
+      77.048971,
+      37.054484
+    ],
+    "label": [
+      68.545632,
+      29.328389
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321171",
+    "name": "Palau",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Palau",
+    "sourceCode": "PLW",
+    "iso3": "PLW",
+    "region": "Oceania",
+    "subregion": "Micronesia",
+    "classification": "Sovereign country",
+    "sovereign": "Palau",
+    "bounds": [
+      131.131114,
+      2.949042,
+      134.72734300000002,
+      8.096618
+    ],
+    "label": [
+      134.580157,
+      7.518252
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320899",
+    "name": "Palestine",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Palestine",
+    "sourceCode": "PSX",
+    "iso3": "PSE",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Indeterminate",
+    "sovereign": "Israel",
+    "bounds": [
+      34.200269,
+      31.211449,
+      35.572536000000014,
+      32.54264
+    ],
+    "label": [
+      35.291341,
+      32.047431
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321161",
+    "name": "Panama",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Panama",
+    "sourceCode": "PAN",
+    "iso3": "PAN",
+    "region": "North America",
+    "subregion": "Central America",
+    "classification": "Sovereign country",
+    "sovereign": "Panama",
+    "bounds": [
+      -83.053246,
+      7.205715,
+      -77.16327000000007,
+      9.629292
+    ],
+    "label": [
+      -80.352106,
+      8.72198
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321173",
+    "name": "Papua New Guinea",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Papua New Guinea",
+    "sourceCode": "PNG",
+    "iso3": "PNG",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "classification": "Sovereign country",
+    "sovereign": "Papua New Guinea",
+    "bounds": [
+      140.849211,
+      -11.636326,
+      155.96753999999999,
+      -1.346368
+    ],
+    "label": [
+      143.910216,
+      -5.695285
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321195",
+    "name": "Paraguay",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Paraguay",
+    "sourceCode": "PRY",
+    "iso3": "PRY",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Paraguay",
+    "bounds": [
+      -62.650356999999985,
+      -27.586842,
+      -54.245289000000014,
+      -19.286729
+    ],
+    "label": [
+      -60.146394,
+      -21.674509
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320471",
+    "name": "People's Republic of China",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "China",
+    "sourceCode": "CHN",
+    "iso3": "CHN",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "classification": "Country",
+    "sovereign": "China",
+    "bounds": [
+      73.602256,
+      15.775377,
+      134.772579,
+      53.569444
+    ],
+    "label": [
+      106.337289,
+      32.498178
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321163",
+    "name": "Peru",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Peru",
+    "sourceCode": "PER",
+    "iso3": "PER",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Peru",
+    "bounds": [
+      -81.337558,
+      -18.337746,
+      -68.68425200000007,
+      -0.029093
+    ],
+    "label": [
+      -72.90016,
+      -12.976679
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321169",
+    "name": "Philippines",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Philippines",
+    "sourceCode": "PHL",
+    "iso3": "PHL",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Philippines",
+    "bounds": [
+      116.954926,
+      4.655707,
+      126.61768599999999,
+      21.122382
+    ],
+    "label": [
+      122.465,
+      11.198
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320729",
+    "name": "Pitcairn Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Pitcairn Is.",
+    "sourceCode": "PCN",
+    "iso3": "PCN",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -130.753082,
+      -25.077081,
+      -124.77806600000002,
+      -23.924412
+    ],
+    "label": [
+      -128.317536,
+      -24.364576
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321179",
+    "name": "Poland",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Poland",
+    "sourceCode": "POL",
+    "iso3": "POL",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Poland",
+    "bounds": [
+      14.123923,
+      48.994013,
+      24.143155999999976,
+      54.838324
+    ],
+    "label": [
+      19.490468,
+      51.990316
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321187",
+    "name": "Portugal",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Portugal",
+    "sourceCode": "PRT",
+    "iso3": "PRT",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Portugal",
+    "bounds": [
+      -31.28490099999999,
+      30.029242,
+      -6.205946999999981,
+      42.15363
+    ],
+    "label": [
+      -8.271754,
+      39.606675
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321363",
+    "name": "Puerto Rico",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Puerto Rico",
+    "sourceCode": "PRI",
+    "iso3": "PRI",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "United States of America",
+    "bounds": [
+      -67.937815,
+      17.922919,
+      -65.244618,
+      18.522773
+    ],
+    "label": [
+      -66.481065,
+      18.234668
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321197",
+    "name": "Qatar",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Qatar",
+    "sourceCode": "QAT",
+    "iso3": "QAT",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Qatar",
+    "bounds": [
+      50.750987,
+      24.559872,
+      51.61654699999997,
+      26.160102
+    ],
+    "label": [
+      51.143509,
+      25.237383
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159320515",
+    "name": "Republic of the Congo",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Congo",
+    "sourceCode": "COG",
+    "iso3": "COG",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Republic of the Congo",
+    "bounds": [
+      11.114016,
+      -5.019631,
+      18.64240699999999,
+      3.708276
+    ],
+    "label": [
+      15.9005,
+      0.142331
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321199",
+    "name": "Romania",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Romania",
+    "sourceCode": "ROU",
+    "iso3": "ROU",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Romania",
+    "bounds": [
+      20.242826,
+      43.65005,
+      29.699554999999975,
+      48.274832
+    ],
+    "label": [
+      24.972624,
+      45.733237
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321201",
+    "name": "Russia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Russia",
+    "sourceCode": "RUS",
+    "iso3": "RUS",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Russia",
+    "bounds": [
+      19.609548,
+      41.192681,
+      191.005382,
+      81.85871
+    ],
+    "label": [
+      44.686469,
+      58.249357
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321219",
+    "name": "Rwanda",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Rwanda",
+    "sourceCode": "RWA",
+    "iso3": "RWA",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Rwanda",
+    "bounds": [
+      28.857236,
+      -2.826855,
+      30.887809000000004,
+      -1.058694
+    ],
+    "label": [
+      30.103894,
+      -1.897196
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320633",
+    "name": "Saint Barthélemy",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "St-Barthélemy",
+    "sourceCode": "BLM",
+    "iso3": "BLM",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "France",
+    "bounds": [
+      -62.86734000000001,
+      17.881985,
+      -62.79165599999999,
+      17.929145
+    ],
+    "label": [
+      -62.833193,
+      17.901987
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320733",
+    "name": "Saint Helena",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Saint Helena",
+    "sourceCode": "SHN",
+    "iso3": "SHN",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Western Africa",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -14.41771399999999,
+      -40.397882,
+      -5.650380000000041,
+      -7.877862
+    ],
+    "label": [
+      -5.71262,
+      -15.950487
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320983",
+    "name": "Saint Kitts and Nevis",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "St. Kitts and Nevis",
+    "sourceCode": "KNA",
+    "iso3": "KNA",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Saint Kitts and Nevis",
+    "bounds": [
+      -62.861072999999976,
+      17.100531,
+      -62.536772999999926,
+      17.415839
+    ],
+    "label": [
+      -62.757975,
+      17.336558
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321019",
+    "name": "Saint Lucia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Saint Lucia",
+    "sourceCode": "LCA",
+    "iso3": "LCA",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Saint Lucia",
+    "bounds": [
+      -61.07852100000002,
+      13.714667,
+      -60.88296500000001,
+      14.111884
+    ],
+    "label": [
+      -60.980094,
+      13.892371
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320639",
+    "name": "Saint Martin",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "St-Martin",
+    "sourceCode": "MAF",
+    "iso3": "MAF",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "France",
+    "bounds": [
+      -63.14684,
+      18.033391,
+      -63.01073200000002,
+      18.122138
+    ],
+    "label": [
+      -63.049399,
+      18.081302
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320647",
+    "name": "Saint Pierre and Miquelon",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "St. Pierre and Miquelon",
+    "sourceCode": "SPM",
+    "iso3": "SPM",
+    "region": "North America",
+    "subregion": "Northern America",
+    "classification": "Dependency",
+    "sovereign": "France",
+    "bounds": [
+      -56.39659599999999,
+      46.752753,
+      -56.14476499999995,
+      47.141262
+    ],
+    "label": [
+      -56.332352,
+      47.040344
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321409",
+    "name": "Saint Vincent and the Grenadines",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "St. Vin. and Gren.",
+    "sourceCode": "VCT",
+    "iso3": "VCT",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Saint Vincent and the Grenadines",
+    "bounds": [
+      -61.459828000000016,
+      12.58515,
+      -61.12393099999997,
+      13.380764
+    ],
+    "label": [
+      -61.3359,
+      13.0879
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321423",
+    "name": "Samoa",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Samoa",
+    "sourceCode": "WSM",
+    "iso3": "WSM",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Sovereign country",
+    "sovereign": "Samoa",
+    "bounds": [
+      -172.782582,
+      -14.05283,
+      -171.4376929999999,
+      -13.462823
+    ],
+    "label": [
+      -172.438241,
+      -13.639139
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321255",
+    "name": "San Marino",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "San Marino",
+    "sourceCode": "SMR",
+    "iso3": "SMR",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "San Marino",
+    "bounds": [
+      12.385629,
+      43.892056,
+      12.492391999999995,
+      43.982567
+    ],
+    "label": [
+      12.441206,
+      43.933916
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321225",
+    "name": "Saudi Arabia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Saudi Arabia",
+    "sourceCode": "SAU",
+    "iso3": "SAU",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Saudi Arabia",
+    "bounds": [
+      34.572765,
+      16.370958,
+      55.637564999999995,
+      32.121348
+    ],
+    "label": [
+      44.6996,
+      23.806908
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321227",
+    "name": "Scarborough Shoal",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Scarborough Reef",
+    "sourceCode": "SCR",
+    "iso3": null,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Indeterminate",
+    "sovereign": "Scarborough Reef",
+    "bounds": [
+      117.751856,
+      15.150082,
+      117.75569200000001,
+      15.154369
+    ],
+    "label": [
+      117.753812,
+      15.152039
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321243",
+    "name": "Senegal",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Senegal",
+    "sourceCode": "SEN",
+    "iso3": "SEN",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Senegal",
+    "bounds": [
+      -17.53604100000001,
+      12.305607,
+      -11.377775999999926,
+      16.691385
+    ],
+    "label": [
+      -14.778586,
+      15.138125
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321267",
+    "name": "Serbia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Serbia",
+    "sourceCode": "SRB",
+    "iso3": "SRB",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Republic of Serbia",
+    "bounds": [
+      18.844978,
+      42.234945,
+      22.984571000000017,
+      46.173875
+    ],
+    "label": [
+      20.787989,
+      44.189919
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321245",
+    "name": "Serranilla Bank",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Serranilla Bank",
+    "sourceCode": "SER",
+    "iso3": null,
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Indeterminate",
+    "sovereign": "Serranilla Bank",
+    "bounds": [
+      -78.64041099999997,
+      15.862087,
+      -78.63687099999999,
+      15.867296
+    ],
+    "label": [
+      -78.638239,
+      15.864308
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321291",
+    "name": "Seychelles",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Seychelles",
+    "sourceCode": "SYC",
+    "iso3": "SYC",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Seychelles",
+    "bounds": [
+      46.207367,
+      -9.755548,
+      56.28744599999999,
+      -3.791111
+    ],
+    "label": [
+      55.480175,
+      -4.676659
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320963",
+    "name": "Siachen Glacier",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Siachen Glacier",
+    "sourceCode": "KAS",
+    "iso3": null,
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Indeterminate",
+    "sovereign": "Kashmir",
+    "bounds": [
+      76.777351,
+      35.110442,
+      77.80034599999999,
+      35.647799
+    ],
+    "label": [
+      77.129553,
+      35.340606
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321251",
+    "name": "Sierra Leone",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Sierra Leone",
+    "sourceCode": "SLE",
+    "iso3": "SLE",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Sierra Leone",
+    "bounds": [
+      -13.301095999999973,
+      6.91942,
+      -10.282236000000069,
+      9.996006
+    ],
+    "label": [
+      -11.763677,
+      8.617449
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321247",
+    "name": "Singapore",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Singapore",
+    "sourceCode": "SGP",
+    "iso3": "SGP",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Singapore",
+    "bounds": [
+      103.640391,
+      1.264309,
+      104.00342899999998,
+      1.448635
+    ],
+    "label": [
+      103.816925,
+      1.366587
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321103",
+    "name": "Sint Maarten",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Sint Maarten",
+    "sourceCode": "SXM",
+    "iso3": "SXM",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Country",
+    "sovereign": "Netherlands",
+    "bounds": [
+      -63.118885999999975,
+      18.01911,
+      -63.01756899999998,
+      18.06212
+    ],
+    "label": [
+      -63.070133,
+      18.04088
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321283",
+    "name": "Slovakia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Slovakia",
+    "sourceCode": "SVK",
+    "iso3": "SVK",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Slovakia",
+    "bounds": [
+      16.84448,
+      47.750006,
+      22.53963699999997,
+      49.60178
+    ],
+    "label": [
+      19.049868,
+      48.734044
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321285",
+    "name": "Slovenia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Slovenia",
+    "sourceCode": "SVN",
+    "iso3": "SVN",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Slovenia",
+    "bounds": [
+      13.365261,
+      45.423637,
+      16.51530200000002,
+      46.863962
+    ],
+    "label": [
+      14.915312,
+      46.06076
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321249",
+    "name": "Solomon Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Solomon Is.",
+    "sourceCode": "SLB",
+    "iso3": "SLB",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "classification": "Sovereign country",
+    "sovereign": "Solomon Islands",
+    "bounds": [
+      155.507986,
+      -12.290623,
+      168.82585700000004,
+      -6.599867
+    ],
+    "label": [
+      159.170468,
+      -8.029548
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321261",
+    "name": "Somalia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Somalia",
+    "sourceCode": "SOM",
+    "iso3": "SOM",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Somalia",
+    "bounds": [
+      40.965385,
+      -1.696303,
+      51.41703799999999,
+      11.989119
+    ],
+    "label": [
+      45.19238,
+      3.568925
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321259",
+    "name": "Somaliland",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Somaliland",
+    "sourceCode": "SOL",
+    "iso3": null,
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Somaliland",
+    "bounds": [
+      42.647247,
+      7.996516,
+      48.93911200000002,
+      11.498928
+    ],
+    "label": [
+      46.731595,
+      9.443889
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321431",
+    "name": "South Africa",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "South Africa",
+    "sourceCode": "ZAF",
+    "iso3": "ZAF",
+    "region": "Africa",
+    "subregion": "Southern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "South Africa",
+    "bounds": [
+      16.469981,
+      -46.965753,
+      37.97779400000002,
+      -22.126452
+    ],
+    "label": [
+      23.665734,
+      -29.708776
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320731",
+    "name": "South Georgia and the South Sandwich Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "S. Geo. and the Is.",
+    "sourceCode": "SGS",
+    "iso3": "SGS",
+    "region": "Seven seas (open ocean)",
+    "subregion": "Seven seas (open ocean)",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -38.08702599999998,
+      -59.472752,
+      -26.239329000000055,
+      -53.972426
+    ],
+    "label": [
+      -31.063179,
+      -55.683402
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320985",
+    "name": "South Korea",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "South Korea",
+    "sourceCode": "KOR",
+    "iso3": "KOR",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "South Korea",
+    "bounds": [
+      124.613617,
+      33.197577,
+      131.862522,
+      38.624335
+    ],
+    "label": [
+      128.129504,
+      36.384924
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321235",
+    "name": "South Sudan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "S. Sudan",
+    "sourceCode": "SDS",
+    "iso3": "SSD",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "South Sudan",
+    "bounds": [
+      24.121556,
+      3.490202,
+      35.92083500000001,
+      12.216155
+    ],
+    "label": [
+      30.390151,
+      7.230477
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1729635141",
+    "name": "Southern Patagonian Ice Field",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Southern Patagonian Ice Field",
+    "sourceCode": "SPI",
+    "iso3": null,
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Indeterminate",
+    "sovereign": "Southern Patagonian Ice Field",
+    "bounds": [
+      -73.58803599999999,
+      -49.759959,
+      -73.05742399999997,
+      -49.272754
+    ],
+    "label": [
+      -73.31378,
+      -49.511034
+    ],
+    "labelRank": 9
+  },
+  {
+    "id": "ne:adm0:1159320587",
+    "name": "Spain",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Spain",
+    "sourceCode": "ESP",
+    "iso3": "ESP",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Spain",
+    "bounds": [
+      -18.167226000000028,
+      27.642239,
+      4.337086999999997,
+      43.793443
+    ],
+    "label": [
+      -3.464718,
+      40.090953
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321025",
+    "name": "Sri Lanka",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Sri Lanka",
+    "sourceCode": "LKA",
+    "iso3": "LKA",
+    "region": "Asia",
+    "subregion": "Southern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Sri Lanka",
+    "bounds": [
+      79.655772,
+      5.923733,
+      81.89031,
+      9.829576
+    ],
+    "label": [
+      80.704823,
+      7.581097
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321229",
+    "name": "Sudan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Sudan",
+    "sourceCode": "SDN",
+    "iso3": "SDN",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Sudan",
+    "bounds": [
+      21.809449,
+      8.681642,
+      38.60385200000002,
+      22.226965
+    ],
+    "label": [
+      29.260657,
+      16.330746
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321281",
+    "name": "Suriname",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Suriname",
+    "sourceCode": "SUR",
+    "iso3": "SUR",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Suriname",
+    "bounds": [
+      -58.067691000000025,
+      1.833507,
+      -53.986357000000055,
+      6.011574
+    ],
+    "label": [
+      -55.91094,
+      4.143987
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321287",
+    "name": "Sweden",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Sweden",
+    "sourceCode": "SWE",
+    "iso3": "SWE",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Sweden",
+    "bounds": [
+      11.108165,
+      55.342678,
+      24.16341399999999,
+      69.036356
+    ],
+    "label": [
+      19.01705,
+      65.85918
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320491",
+    "name": "Switzerland",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Switzerland",
+    "sourceCode": "CHE",
+    "iso3": "CHE",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Switzerland",
+    "bounds": [
+      5.954809,
+      45.820718,
+      10.466627000000017,
+      47.801166
+    ],
+    "label": [
+      7.463965,
+      46.719114
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321295",
+    "name": "Syria",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Syria",
+    "sourceCode": "SYR",
+    "iso3": "SYR",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Syria",
+    "bounds": [
+      35.723399,
+      32.313042,
+      42.377185999999995,
+      37.324906
+    ],
+    "label": [
+      38.277783,
+      35.006636
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321273",
+    "name": "São Tomé and Príncipe",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "São Tomé and Principe",
+    "sourceCode": "STP",
+    "iso3": "STP",
+    "region": "Africa",
+    "subregion": "Middle Africa",
+    "classification": "Sovereign country",
+    "sovereign": "São Tomé and Principe",
+    "bounds": [
+      6.461681,
+      0.024115,
+      7.462738000000002,
+      1.699774
+    ],
+    "label": [
+      7.021,
+      0.9709
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321335",
+    "name": "Taiwan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Taiwan",
+    "sourceCode": "TWN",
+    "iso3": "TWN",
+    "region": "Asia",
+    "subregion": "Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Taiwan",
+    "bounds": [
+      118.279552,
+      21.904608,
+      122.005382,
+      25.287421
+    ],
+    "label": [
+      120.868204,
+      23.652408
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321307",
+    "name": "Tajikistan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Tajikistan",
+    "sourceCode": "TJK",
+    "iso3": "TJK",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Tajikistan",
+    "bounds": [
+      67.34269,
+      36.678641,
+      75.16412500000001,
+      41.039977
+    ],
+    "label": [
+      72.587276,
+      38.199835
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321337",
+    "name": "Tanzania",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Tanzania",
+    "sourceCode": "TZA",
+    "iso3": "TZA",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "United Republic of Tanzania",
+    "bounds": [
+      29.321032,
+      -11.731272,
+      40.44939199999999,
+      -0.98583
+    ],
+    "label": [
+      34.959183,
+      -6.051866
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321305",
+    "name": "Thailand",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Thailand",
+    "sourceCode": "THA",
+    "iso3": "THA",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Thailand",
+    "bounds": [
+      97.351401,
+      5.62989,
+      105.65099800000002,
+      20.445006
+    ],
+    "label": [
+      101.073198,
+      15.45974
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320415",
+    "name": "The Bahamas",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Bahamas",
+    "sourceCode": "BHS",
+    "iso3": "BHS",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "The Bahamas",
+    "bounds": [
+      -79.59435000000002,
+      20.912399,
+      -72.74616499999996,
+      26.928412
+    ],
+    "label": [
+      -77.146688,
+      26.401789
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320797",
+    "name": "The Gambia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Gambia",
+    "sourceCode": "GMB",
+    "iso3": "GMB",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Gambia",
+    "bounds": [
+      -16.829701,
+      13.065009,
+      -13.818713000000002,
+      13.819984
+    ],
+    "label": [
+      -14.998318,
+      13.641721
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321303",
+    "name": "Togo",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Togo",
+    "sourceCode": "TGO",
+    "iso3": "TGO",
+    "region": "Africa",
+    "subregion": "Western Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Togo",
+    "bounds": [
+      -0.16610900000000584,
+      6.100491,
+      1.7823510000000056,
+      11.13498
+    ],
+    "label": [
+      1.058113,
+      8.80722
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321319",
+    "name": "Tonga",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Tonga",
+    "sourceCode": "TON",
+    "iso3": "TON",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Sovereign country",
+    "sovereign": "Tonga",
+    "bounds": [
+      -176.219309,
+      -22.3388,
+      -173.91425499999997,
+      -15.559503
+    ],
+    "label": [
+      -175.163014,
+      -21.210026
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321321",
+    "name": "Trinidad and Tobago",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Trinidad and Tobago",
+    "sourceCode": "TTO",
+    "iso3": "TTO",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Sovereign country",
+    "sovereign": "Trinidad and Tobago",
+    "bounds": [
+      -61.92869999999999,
+      10.04206,
+      -60.52208400000006,
+      11.35106
+    ],
+    "label": [
+      -60.9184,
+      10.9989
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321327",
+    "name": "Tunisia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Tunisia",
+    "sourceCode": "TUN",
+    "iso3": "TUN",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Tunisia",
+    "bounds": [
+      7.479832,
+      30.228905,
+      11.564130999999975,
+      37.345201
+    ],
+    "label": [
+      9.007881,
+      33.687263
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321331",
+    "name": "Turkey",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Turkey",
+    "sourceCode": "TUR",
+    "iso3": "TUR",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Turkey",
+    "bounds": [
+      25.663259,
+      35.819779,
+      44.80699299999998,
+      42.098782
+    ],
+    "label": [
+      34.508268,
+      39.345388
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320531",
+    "name": "Turkish Republic of Northern Cyprus",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "N. Cyprus",
+    "sourceCode": "CYN",
+    "iso3": null,
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Northern Cyprus",
+    "bounds": [
+      32.601899,
+      35.002722,
+      34.592539999999985,
+      35.691962
+    ],
+    "label": [
+      33.692434,
+      35.216071
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321309",
+    "name": "Turkmenistan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Turkmenistan",
+    "sourceCode": "TKM",
+    "iso3": "TKM",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Turkmenistan",
+    "bounds": [
+      52.437671,
+      35.140647,
+      66.645782,
+      42.791188
+    ],
+    "label": [
+      58.676647,
+      39.855246
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320737",
+    "name": "Turks and Caicos Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Turks and Caicos Is.",
+    "sourceCode": "TCA",
+    "iso3": "TCA",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -72.481313,
+      21.290107,
+      -71.128896,
+      21.959215
+    ],
+    "label": [
+      -71.752704,
+      21.81663
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321333",
+    "name": "Tuvalu",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Tuvalu",
+    "sourceCode": "TUV",
+    "iso3": "TUV",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Sovereign country",
+    "sovereign": "Tuvalu",
+    "bounds": [
+      176.125255,
+      -9.420668,
+      179.906749,
+      -5.677504
+    ],
+    "label": [
+      179.209587,
+      -8.513717
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321343",
+    "name": "Uganda",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Uganda",
+    "sourceCode": "UGA",
+    "iso3": "UGA",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Uganda",
+    "bounds": [
+      29.54846,
+      -1.475206,
+      35.00647300000003,
+      4.219692
+    ],
+    "label": [
+      32.948555,
+      1.972589
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321345",
+    "name": "Ukraine",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Ukraine",
+    "sourceCode": "UKR",
+    "iso3": "UKR",
+    "region": "Europe",
+    "subregion": "Eastern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Ukraine",
+    "bounds": [
+      22.13284,
+      45.213568,
+      40.159542999999985,
+      52.368949
+    ],
+    "label": [
+      32.140865,
+      49.724739
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320329",
+    "name": "United Arab Emirates",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "United Arab Emirates",
+    "sourceCode": "ARE",
+    "iso3": "ARE",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "United Arab Emirates",
+    "bounds": [
+      51.569347,
+      22.620946,
+      56.38363700000002,
+      26.074792
+    ],
+    "label": [
+      54.547256,
+      23.466285
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159320713",
+    "name": "United Kingdom",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "United Kingdom",
+    "sourceCode": "GBR",
+    "iso3": "GBR",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Country",
+    "sovereign": "United Kingdom",
+    "bounds": [
+      -13.691313999999977,
+      49.909613,
+      1.7711689999999862,
+      60.847886
+    ],
+    "label": [
+      -2.116346,
+      54.402739
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159320511",
+    "name": "United Nations Buffer Zone in Cyprus",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Cyprus U.N. Buffer Zone",
+    "sourceCode": "CNM",
+    "iso3": null,
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Indeterminate",
+    "sovereign": "Cyprus No Mans Area",
+    "bounds": [
+      32.584809,
+      34.977763,
+      34.021960999999976,
+      35.199403
+    ],
+    "label": [
+      33.288134,
+      35.140713
+    ],
+    "labelRank": 9
+  },
+  {
+    "id": "ne:adm0:1159321367",
+    "name": "United States Minor Outlying Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "U.S. Minor Outlying Is.",
+    "sourceCode": "UMI",
+    "iso3": "UMI",
+    "region": "North America",
+    "subregion": "Seven seas (open ocean)",
+    "classification": "Dependency",
+    "sovereign": "United States of America",
+    "bounds": [
+      166.619395,
+      -0.388767,
+      284.997366,
+      28.215318
+    ],
+    "label": [
+      166.644535,
+      19.285663
+    ],
+    "labelRank": 5
+  },
+  {
+    "id": "ne:adm0:1159321371",
+    "name": "United States Virgin Islands",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "U.S. Virgin Is.",
+    "sourceCode": "VIR",
+    "iso3": "VIR",
+    "region": "North America",
+    "subregion": "Caribbean",
+    "classification": "Dependency",
+    "sovereign": "United States of America",
+    "bounds": [
+      -65.041493,
+      17.682766,
+      -64.55939700000005,
+      18.386599
+    ],
+    "label": [
+      -64.779172,
+      17.746706
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321369",
+    "name": "United States of America",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "United States of America",
+    "sourceCode": "USA",
+    "iso3": "USA",
+    "region": "North America",
+    "subregion": "Northern America",
+    "classification": "Country",
+    "sovereign": "United States of America",
+    "bounds": [
+      172.476085,
+      18.906117,
+      293.022675,
+      71.412502
+    ],
+    "label": [
+      -97.482602,
+      39.538479
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321353",
+    "name": "Uruguay",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Uruguay",
+    "sourceCode": "URY",
+    "iso3": "URY",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Uruguay",
+    "bounds": [
+      -58.43936100000002,
+      -34.973403,
+      -53.11083600000006,
+      -30.09687
+    ],
+    "label": [
+      -55.966942,
+      -32.961127
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321405",
+    "name": "Uzbekistan",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Uzbekistan",
+    "sourceCode": "UZB",
+    "iso3": "UZB",
+    "region": "Asia",
+    "subregion": "Central Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Uzbekistan",
+    "bounds": [
+      55.975839,
+      37.185147,
+      73.148641,
+      45.558719
+    ],
+    "label": [
+      64.005429,
+      41.693603
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321421",
+    "name": "Vanuatu",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Vanuatu",
+    "sourceCode": "VUT",
+    "iso3": "VUT",
+    "region": "Oceania",
+    "subregion": "Melanesia",
+    "classification": "Sovereign country",
+    "sovereign": "Vanuatu",
+    "bounds": [
+      166.520518,
+      -20.253106,
+      169.898936,
+      -13.064874
+    ],
+    "label": [
+      166.908762,
+      -15.37153
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321407",
+    "name": "Vatican City",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Vatican",
+    "sourceCode": "VAT",
+    "iso3": "VAT",
+    "region": "Europe",
+    "subregion": "Southern Europe",
+    "classification": "Sovereign country",
+    "sovereign": "Vatican",
+    "bounds": [
+      12.452714,
+      41.902752,
+      12.454034999999976,
+      41.903915
+    ],
+    "label": [
+      12.453418,
+      41.903323
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159321411",
+    "name": "Venezuela",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Venezuela",
+    "sourceCode": "VEN",
+    "iso3": "VEN",
+    "region": "South America",
+    "subregion": "South America",
+    "classification": "Sovereign country",
+    "sovereign": "Venezuela",
+    "bounds": [
+      -73.39114899999998,
+      0.649315,
+      -59.81559499999997,
+      15.702948
+    ],
+    "label": [
+      -64.599381,
+      7.182476
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321417",
+    "name": "Vietnam",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Vietnam",
+    "sourceCode": "VNM",
+    "iso3": "VNM",
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Vietnam",
+    "bounds": [
+      102.118655,
+      8.565579,
+      109.47242299999999,
+      23.366275
+    ],
+    "label": [
+      105.387292,
+      21.715416
+    ],
+    "labelRank": 2
+  },
+  {
+    "id": "ne:adm0:1159321165",
+    "name": "Wake Island",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Spratly Is.",
+    "sourceCode": "PGA",
+    "iso3": null,
+    "region": "Asia",
+    "subregion": "South-Eastern Asia",
+    "classification": "Indeterminate",
+    "sovereign": "Spratly Islands",
+    "bounds": [
+      114.02768,
+      9.679511,
+      115.84880599999997,
+      11.117987
+    ],
+    "label": [
+      115.81956,
+      10.72954
+    ],
+    "labelRank": 6
+  },
+  {
+    "id": "ne:adm0:1159320649",
+    "name": "Wallis and Futuna",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Wallis and Futuna Is.",
+    "sourceCode": "WLF",
+    "iso3": "WLF",
+    "region": "Oceania",
+    "subregion": "Polynesia",
+    "classification": "Dependency",
+    "sovereign": "France",
+    "bounds": [
+      -178.18574,
+      -14.319431,
+      -176.12559999999996,
+      -13.208917
+    ],
+    "label": [
+      -178.137436,
+      -14.286415
+    ],
+    "labelRank": 4
+  },
+  {
+    "id": "ne:adm0:1159321223",
+    "name": "Western Sahara",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "W. Sahara",
+    "sourceCode": "SAH",
+    "iso3": "ESH",
+    "region": "Africa",
+    "subregion": "Northern Africa",
+    "classification": "Indeterminate",
+    "sovereign": "Western Sahara",
+    "bounds": [
+      -17.104644000000008,
+      20.766913,
+      -8.68080900000001,
+      27.661465
+    ],
+    "label": [
+      -12.630304,
+      23.967592
+    ],
+    "labelRank": 7
+  },
+  {
+    "id": "ne:adm0:1159321425",
+    "name": "Yemen",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Yemen",
+    "sourceCode": "YEM",
+    "iso3": "YEM",
+    "region": "Asia",
+    "subregion": "Western Asia",
+    "classification": "Sovereign country",
+    "sovereign": "Yemen",
+    "bounds": [
+      42.545746,
+      12.111444,
+      54.54029400000002,
+      18.995638
+    ],
+    "label": [
+      45.874383,
+      15.328226
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321439",
+    "name": "Zambia",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Zambia",
+    "sourceCode": "ZMB",
+    "iso3": "ZMB",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Zambia",
+    "bounds": [
+      21.979878,
+      -18.069232,
+      33.67420299999998,
+      -8.194124
+    ],
+    "label": [
+      26.395298,
+      -14.660804
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159321441",
+    "name": "Zimbabwe",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Zimbabwe",
+    "sourceCode": "ZWE",
+    "iso3": "ZWE",
+    "region": "Africa",
+    "subregion": "Eastern Africa",
+    "classification": "Sovereign country",
+    "sovereign": "Zimbabwe",
+    "bounds": [
+      25.21937,
+      -22.39734,
+      33.042768000000024,
+      -15.614808
+    ],
+    "label": [
+      29.925444,
+      -18.91164
+    ],
+    "labelRank": 3
+  },
+  {
+    "id": "ne:adm0:1159320621",
+    "name": "Åland",
+    "level": "country",
+    "sourceId": "countries",
+    "parentId": null,
+    "sourceName": "Åland",
+    "sourceCode": "ALD",
+    "iso3": "ALA",
+    "region": "Europe",
+    "subregion": "Northern Europe",
+    "classification": "Country",
+    "sovereign": "Finland",
+    "bounds": [
+      19.513194,
+      59.904486,
+      21.096690000000024,
+      60.48078
+    ],
+    "label": [
+      19.869671,
+      60.156467
+    ],
+    "labelRank": 6
+  }
+]

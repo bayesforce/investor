@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315653",
+    "name": "Macau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320475",
+    "countryId": "ne:adm0:1159320475",
+    "bounds": [
+      113.519867,
+      22.105373,
+      113.58749399999999,
+      22.220771
+    ],
+    "label": [
+      113.55943336905761,
+      22.136176
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

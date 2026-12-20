@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ne:adm1:1159316111",
+    "name": "Chuuk State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320691",
+    "countryId": "ne:adm0:1159320691",
+    "bounds": [
+      149.180837,
+      5.286038,
+      153.71070399999996,
+      8.987494
+    ],
+    "label": [
+      151.8782444862871,
+      7.4419415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316115",
+    "name": "Kosrae",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320691",
+    "countryId": "ne:adm0:1159320691",
+    "bounds": [
+      162.91212,
+      5.269761,
+      163.04656,
+      5.379706
+    ],
+    "label": [
+      162.98822908160247,
+      5.3272565
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315521",
+    "name": "Pohnpei State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320691",
+    "countryId": "ne:adm0:1159320691",
+    "bounds": [
+      154.714854,
+      0.918158,
+      158.338634,
+      6.978949
+    ],
+    "label": [
+      158.24746316214305,
+      6.8850365
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316113",
+    "name": "Yap State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320691",
+    "countryId": "ne:adm0:1159320691",
+    "bounds": [
+      138.063813,
+      9.412055,
+      140.532888,
+      9.77558
+    ],
+    "label": [
+      138.1081236399566,
+      9.500678
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

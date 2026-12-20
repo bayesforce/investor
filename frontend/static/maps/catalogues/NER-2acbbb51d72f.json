@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ne:adm1:1159309231",
+    "name": "Agadez",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321087",
+    "countryId": "ne:adm0:1159321087",
+    "bounds": [
+      4.22861,
+      15.334517,
+      15.97032200000001,
+      23.517351
+    ],
+    "label": [
+      10.689176136032238,
+      19.421348000000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309229",
+    "name": "Diffa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321087",
+    "countryId": "ne:adm0:1159321087",
+    "bounds": [
+      10.612562,
+      13.064165,
+      15.567698000000007,
+      18.000039
+    ],
+    "label": [
+      13.102740213523106,
+      15.5273865
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309239",
+    "name": "Dosso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321087",
+    "countryId": "ne:adm0:1159321087",
+    "bounds": [
+      2.474712,
+      11.695773,
+      4.625845000000027,
+      14.657865
+    ],
+    "label": [
+      3.3044222271705257,
+      13.178369
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309235",
+    "name": "Maradi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321087",
+    "countryId": "ne:adm0:1159321087",
+    "bounds": [
+      6.282645,
+      12.991844,
+      8.541318999999987,
+      15.443295
+    ],
+    "label": [
+      7.451493399610548,
+      14.217608
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309241",
+    "name": "Niamey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321087",
+    "countryId": "ne:adm0:1159321087",
+    "bounds": [
+      1.972452,
+      13.365831,
+      2.2782189999999787,
+      13.626881
+    ],
+    "label": [
+      2.1299088119084306,
+      13.504218
+    ],
+    "classification": "Capital District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309243",
+    "name": "Tahoua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321087",
+    "countryId": "ne:adm0:1159321087",
+    "bounds": [
+      3.873849,
+      13.640822,
+      6.673680999999988,
+      18.645374
+    ],
+    "label": [
+      5.309065242352757,
+      16.124107000000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315951",
+    "name": "Tillabéri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321087",
+    "countryId": "ne:adm0:1159321087",
+    "bounds": [
+      0.152941,
+      11.896536,
+      4.253622000000007,
+      15.720882
+    ],
+    "label": [
+      2.0132695517538037,
+      13.8039515
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309237",
+    "name": "Zinder",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321087",
+    "countryId": "ne:adm0:1159321087",
+    "bounds": [
+      7.324494,
+      12.80139,
+      12.000126000000023,
+      17.500379
+    ],
+    "label": [
+      9.7024536570458,
+      15.194551
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

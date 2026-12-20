@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159312637",
+    "name": "Burgenland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      16.002982,
+      46.836947,
+      17.148338000000024,
+      48.112724
+    ],
+    "label": [
+      16.465518813039907,
+      47.478304
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312641",
+    "name": "Carinthia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      12.633834,
+      46.378643,
+      15.105591000000004,
+      47.136477
+    ],
+    "label": [
+      13.983462143208307,
+      46.7583605
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312649",
+    "name": "Lower Austria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      14.427161,
+      47.442324,
+      17.062455,
+      49.009774
+    ],
+    "label": [
+      15.579947940054442,
+      48.225997
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312645",
+    "name": "Salzburg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      12.081775,
+      46.954189,
+      13.939336000000026,
+      48.033244
+    ],
+    "label": [
+      13.300782508180152,
+      47.493949
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312639",
+    "name": "Styria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      13.565198,
+      46.614649,
+      16.14788299999998,
+      47.82535
+    ],
+    "label": [
+      14.96996187596894,
+      47.217402
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312647",
+    "name": "Tyrol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      10.081121,
+      46.65121,
+      12.951179000000025,
+      47.732023
+    ],
+    "label": [
+      11.141098698649264,
+      47.251664000000005
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312643",
+    "name": "Upper Austria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      12.736979,
+      47.474208,
+      14.97539599999999,
+      48.76643
+    ],
+    "label": [
+      13.61150059880752,
+      48.119286
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312651",
+    "name": "Vienna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      16.188242,
+      48.135253,
+      16.571371,
+      48.330125
+    ],
+    "label": [
+      16.369825340217133,
+      48.2345885
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312633",
+    "name": "Vorarlberg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320379",
+    "countryId": "ne:adm0:1159320379",
+    "bounds": [
+      9.521155,
+      46.846751,
+      10.209277999999983,
+      47.588414
+    ],
+    "label": [
+      9.874190102645468,
+      47.215969
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

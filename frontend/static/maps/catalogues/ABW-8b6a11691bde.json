@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315531",
+    "name": "Aruba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321097",
+    "countryId": "ne:adm0:1159321097",
+    "bounds": [
+      -70.062408,
+      12.41767,
+      -69.87682000000001,
+      12.632148
+    ],
+    "label": [
+      -69.9849367673311,
+      12.527045000000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

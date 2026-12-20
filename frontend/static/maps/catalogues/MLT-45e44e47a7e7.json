@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "ne:adm1:1159315585",
+    "name": "Attard",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.411025,
+      35.878605,
+      14.457769999999982,
+      35.899611
+    ],
+    "label": [
+      14.43321423075923,
+      35.8894035
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318001",
+    "name": "Balzan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.445936,
+      35.88896,
+      14.458362000000022,
+      35.90109
+    ],
+    "label": [
+      14.451659062192064,
+      35.8954685
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318047",
+    "name": "Birgu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.515371,
+      35.881563,
+      14.52936699999998,
+      35.894254
+    ],
+    "label": [
+      14.524479029711511,
+      35.888033
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318021",
+    "name": "Birkirkara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.454516,
+      35.884226,
+      14.476801000000023,
+      35.90109
+    ],
+    "label": [
+      14.466965874920064,
+      35.8933085
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318085",
+    "name": "Birżebbuġa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.497619,
+      35.801215,
+      14.54025999999999,
+      35.839848
+    ],
+    "label": [
+      14.521852425707477,
+      35.820173
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318057",
+    "name": "Cospicua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.510728,
+      35.873871,
+      14.52936699999998,
+      35.887107
+    ],
+    "label": [
+      14.521677750464487,
+      35.8809715
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318039",
+    "name": "Dingli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.36481,
+      35.839525,
+      14.39859899999999,
+      35.867954
+    ],
+    "label": [
+      14.38441213412787,
+      35.854048500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318065",
+    "name": "Fgura",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.508361,
+      35.860262,
+      14.529070999999988,
+      35.874463
+    ],
+    "label": [
+      14.520040997926266,
+      35.8667705
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318055",
+    "name": "Floriana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.496161,
+      35.879788,
+      14.510727999999972,
+      35.895173
+    ],
+    "label": [
+      14.503335499859157,
+      35.887182
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317969",
+    "name": "Fontana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.235451,
+      36.028474,
+      14.244680000000017,
+      36.037941
+    ],
+    "label": [
+      14.240005845124784,
+      36.032853
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318081",
+    "name": "Gudja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.494456,
+      35.836593,
+      14.509840999999994,
+      35.850794
+    ],
+    "label": [
+      14.501326253993088,
+      35.8441375
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317977",
+    "name": "Għajnsielem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.27166,
+      36.015953,
+      14.300119999999993,
+      36.033444
+    ],
+    "label": [
+      14.287323057781453,
+      36.024367999999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317951",
+    "name": "Għarb",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.183604,
+      36.051431,
+      14.218884000000003,
+      36.070237
+    ],
+    "label": [
+      14.202884978088836,
+      36.0611335
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318005",
+    "name": "Għargħur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.447119,
+      35.909374,
+      14.463686999999993,
+      35.9289
+    ],
+    "label": [
+      14.45444176924077,
+      35.9181015
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317953",
+    "name": "Għasri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.212495,
+      36.047644,
+      14.239473999999973,
+      36.072761
+    ],
+    "label": [
+      14.223907757379987,
+      36.0603055
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318083",
+    "name": "Għaxaq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.503332,
+      35.829789,
+      14.525224999999978,
+      35.856711
+    ],
+    "label": [
+      14.515415939467568,
+      35.841771
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318019",
+    "name": "Gżira",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.485885,
+      35.895173,
+      14.507477999999992,
+      35.906616
+    ],
+    "label": [
+      14.496898195299838,
+      35.90118
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318003",
+    "name": "Iklin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.446528,
+      35.899019,
+      14.462504000000024,
+      35.912924
+    ],
+    "label": [
+      14.455730961733462,
+      35.907599000000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318045",
+    "name": "Kalkara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.519453,
+      35.881563,
+      14.548024999999996,
+      35.898035
+    ],
+    "label": [
+      14.537289343336905,
+      35.8895
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317965",
+    "name": "Kerċem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.194844,
+      36.023105,
+      14.235686999999984,
+      36.051904
+    ],
+    "label": [
+      14.21867192052213,
+      36.0366395
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318091",
+    "name": "Kirkop",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.476409,
+      35.834226,
+      14.490314000000012,
+      35.848428
+    ],
+    "label": [
+      14.48380535416667,
+      35.840735499999994
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317997",
+    "name": "Lija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.433214,
+      35.894581,
+      14.448599000000002,
+      35.905824
+    ],
+    "label": [
+      14.4407585,
+      35.897983499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318077",
+    "name": "Luqa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.457178,
+      35.829197,
+      14.50895300000002,
+      35.872096
+    ],
+    "label": [
+      14.478676263199922,
+      35.850350500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318061",
+    "name": "Marsa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.480255,
+      35.862924,
+      14.500669000000016,
+      35.884427
+    ],
+    "label": [
+      14.490565053085675,
+      35.874019000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318073",
+    "name": "Marsaskala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.542977,
+      35.841697,
+      14.567149000000029,
+      35.873031
+    ],
+    "label": [
+      14.554849088934628,
+      35.8581905
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318075",
+    "name": "Marsaxlokk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.524634,
+      35.828992,
+      14.565818999999976,
+      35.846061
+    ],
+    "label": [
+      14.549230972631106,
+      35.8371865
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317979",
+    "name": "Mdina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.402445,
+      35.879492,
+      14.412800000000004,
+      35.884226
+    ],
+    "label": [
+      14.407437515631603,
+      35.882451
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317989",
+    "name": "Mellieħa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.322032,
+      35.92557,
+      14.4058,
+      35.993638
+    ],
+    "label": [
+      14.367745264788528,
+      35.959034
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317993",
+    "name": "Mosta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.394457,
+      35.895173,
+      14.435285000000022,
+      35.925646
+    ],
+    "label": [
+      14.420442855523945,
+      35.9107055
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318087",
+    "name": "Mqabba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.45067,
+      35.836889,
+      14.479663000000016,
+      35.849315
+    ],
+    "label": [
+      14.46628540057014,
+      35.843398
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318023",
+    "name": "Msida",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.472184,
+      35.886363,
+      14.489426999999978,
+      35.900361
+    ],
+    "label": [
+      14.482471678539028,
+      35.8930125
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317983",
+    "name": "Mtarfa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.39564,
+      35.881563,
+      14.411616999999978,
+      35.891327
+    ],
+    "label": [
+      14.403522806132305,
+      35.885853499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317971",
+    "name": "Munxar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.209669,
+      36.016508,
+      14.241130999999996,
+      36.033444
+    ],
+    "label": [
+      14.22551749016084,
+      36.024843000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317987",
+    "name": "Mġarr",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.340892,
+      35.895173,
+      14.40422000000001,
+      35.936297
+    ],
+    "label": [
+      14.367047659984873,
+      35.914255499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317959",
+    "name": "Nadur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.280653,
+      36.030368,
+      14.32042899999999,
+      36.064467
+    ],
+    "label": [
+      14.301789400391833,
+      36.048777
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317995",
+    "name": "Naxxar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.420196,
+      35.903457,
+      14.46489600000001,
+      35.962574
+    ],
+    "label": [
+      14.441995365685973,
+      35.932007
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318063",
+    "name": "Paola",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.493273,
+      35.858487,
+      14.513687000000004,
+      35.88541
+    ],
+    "label": [
+      14.505139873647229,
+      35.871356000000006
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318009",
+    "name": "Pembroke",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.462504,
+      35.919433,
+      14.501432000000023,
+      35.946559
+    ],
+    "label": [
+      14.477539591986849,
+      35.9330435
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318027",
+    "name": "Pietà",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.48663,
+      35.885916,
+      14.498005999999975,
+      35.89251
+    ],
+    "label": [
+      14.4931501471169,
+      35.890258
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317961",
+    "name": "Qala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.296982,
+      36.024995,
+      14.334239000000025,
+      36.046244
+    ],
+    "label": [
+      14.31975546067984,
+      36.03651
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318033",
+    "name": "Qormi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.451557,
+      35.860262,
+      14.48410100000001,
+      35.88896
+    ],
+    "label": [
+      14.467316770400773,
+      35.8752025
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318095",
+    "name": "Qrendi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.428818,
+      35.81628,
+      14.468124999999986,
+      35.839256
+    ],
+    "label": [
+      14.447393940825048,
+      35.8272735
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317985",
+    "name": "Rabat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.342621,
+      35.859078,
+      14.416350000000023,
+      35.905232
+    ],
+    "label": [
+      14.370979749999993,
+      35.882451
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318093",
+    "name": "Safi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.479368,
+      35.825055,
+      14.504218999999978,
+      35.839552
+    ],
+    "label": [
+      14.490783050006888,
+      35.8321555
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317949",
+    "name": "Saint Lawrence",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.183604,
+      36.029396,
+      14.21178500000002,
+      36.064765
+    ],
+    "label": [
+      14.19825479069885,
+      36.0464015
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318015",
+    "name": "San Ġwann",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.462208,
+      35.898872,
+      14.488565999999992,
+      35.914108
+    ],
+    "label": [
+      14.474702171776919,
+      35.90602
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317973",
+    "name": "Sannat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.233002,
+      36.013495,
+      14.273635000000013,
+      36.026581
+    ],
+    "label": [
+      14.25056806215872,
+      36.020191499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318079",
+    "name": "Santa Luċija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.494456,
+      35.850203,
+      14.51043199999998,
+      35.858487
+    ],
+    "label": [
+      14.502415589951656,
+      35.8530135
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318029",
+    "name": "Santa Venera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.470196,
+      35.881859,
+      14.486629999999991,
+      35.891724
+    ],
+    "label": [
+      14.478333633361196,
+      35.887331
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318051",
+    "name": "Senglea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.508361,
+      35.88038,
+      14.521255999999994,
+      35.891128
+    ],
+    "label": [
+      14.51461402096892,
+      35.8862585
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318041",
+    "name": "Siġġiewi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.38918,
+      35.822576,
+      14.470491999999979,
+      35.865291
+    ],
+    "label": [
+      14.421726314248009,
+      35.844581500000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318013",
+    "name": "Sliema",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.492884,
+      35.898723,
+      14.51400799999999,
+      35.924599
+    ],
+    "label": [
+      14.504629697622342,
+      35.9128205
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318011",
+    "name": "St. Julian's",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.48203,
+      35.90468,
+      14.510391000000027,
+      35.930382
+    ],
+    "label": [
+      14.49225884857547,
+      35.9165285
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317991",
+    "name": "St. Paul's Bay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.371676,
+      35.90819,
+      14.438217000000009,
+      35.967848
+    ],
+    "label": [
+      14.397126194875677,
+      35.9371845
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318007",
+    "name": "Swieqi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.455107,
+      35.910557,
+      14.485876000000019,
+      35.929196
+    ],
+    "label": [
+      14.467149619138148,
+      35.919877
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318025",
+    "name": "Ta' Xbiex",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.489161,
+      35.891622,
+      14.501556999999991,
+      35.897383
+    ],
+    "label": [
+      14.494557438380603,
+      35.8938415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318067",
+    "name": "Tarxien",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.494752,
+      35.854936,
+      14.516349999999989,
+      35.869137
+    ],
+    "label": [
+      14.508546300033803,
+      35.8621845
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318043",
+    "name": "Valletta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.501557,
+      35.88896,
+      14.524896000000012,
+      35.900824
+    ],
+    "label": [
+      14.511174873977566,
+      35.894713499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317967",
+    "name": "Victoria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.228588,
+      36.030604,
+      14.255566999999985,
+      36.049537
+    ],
+    "label": [
+      14.24536779060006,
+      36.0399525
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317957",
+    "name": "Xagħra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.250597,
+      36.033444,
+      14.289079000000015,
+      36.071004
+    ],
+    "label": [
+      14.26964825,
+      36.052850500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317975",
+    "name": "Xewkija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.240421,
+      36.019008,
+      14.280652999999973,
+      36.038178
+    ],
+    "label": [
+      14.260169608870896,
+      36.0293025
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318049",
+    "name": "Xgħajra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.540018,
+      35.876534,
+      14.556175999999994,
+      35.890041
+    ],
+    "label": [
+      14.546459722959181,
+      35.884374
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318031",
+    "name": "Ħamrun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.479072,
+      35.875646,
+      14.498095999999975,
+      35.888299
+    ],
+    "label": [
+      14.485603089797426,
+      35.882007
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318059",
+    "name": "Żabbar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.525225,
+      35.860853,
+      14.560885999999982,
+      35.882747
+    ],
+    "label": [
+      14.543787322912102,
+      35.8721195
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317955",
+    "name": "Żebbuġ",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.230244,
+      36.045751,
+      14.271996999999999,
+      36.075588
+    ],
+    "label": [
+      14.249327679758018,
+      36.060897
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318037",
+    "name": "Żebbuġ Gozo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.412504,
+      35.857895,
+      14.463391000000001,
+      35.883043
+    ],
+    "label": [
+      14.4381992,
+      35.8701725
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318069",
+    "name": "Żejtun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.511024,
+      35.842806,
+      14.548301999999978,
+      35.865587
+    ],
+    "label": [
+      14.532123492226228,
+      35.853901
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318097",
+    "name": "Żurrieq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321065",
+    "countryId": "ne:adm0:1159321065",
+    "bounds": [
+      14.453583,
+      35.809422,
+      14.512502999999981,
+      35.838368
+    ],
+    "label": [
+      14.48481211188696,
+      35.822835999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

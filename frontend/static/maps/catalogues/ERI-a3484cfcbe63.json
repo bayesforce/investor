@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159310247",
+    "name": "Anseba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320581",
+    "countryId": "ne:adm0:1159320581",
+    "bounds": [
+      38.786294,
+      15.153778,
+      39.32626099999999,
+      15.57569
+    ],
+    "label": [
+      38.91645273393467,
+      15.4181935
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310225",
+    "name": "Debub",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320581",
+    "countryId": "ne:adm0:1159320581",
+    "bounds": [
+      37.98593,
+      14.335241,
+      40.59543500000001,
+      18.004828
+    ],
+    "label": [
+      38.87380226000393,
+      16.175798
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310245",
+    "name": "Gash-Barka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320581",
+    "countryId": "ne:adm0:1159320581",
+    "bounds": [
+      36.423647,
+      14.105497,
+      38.78815500000002,
+      16.435393
+    ],
+    "label": [
+      37.668821929696655,
+      15.320668000000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310251",
+    "name": "Maekel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320581",
+    "countryId": "ne:adm0:1159320581",
+    "bounds": [
+      38.212893,
+      14.416305,
+      39.722984999999994,
+      15.176025
+    ],
+    "label": [
+      38.88214101391743,
+      14.798308500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310249",
+    "name": "Northern Red Sea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320581",
+    "countryId": "ne:adm0:1159320581",
+    "bounds": [
+      36.876539,
+      15.544865,
+      38.958687,
+      17.539344
+    ],
+    "label": [
+      37.610025771921215,
+      16.5349345
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310253",
+    "name": "Southern Red Sea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320581",
+    "countryId": "ne:adm0:1159320581",
+    "bounds": [
+      40.353687,
+      12.360022,
+      43.12387100000001,
+      14.95539
+    ],
+    "label": [
+      41.63254876605595,
+      13.6594305
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

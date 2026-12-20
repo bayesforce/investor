@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315761",
+    "name": "Spratly Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321165",
+    "countryId": "ne:adm0:1159321165",
+    "bounds": [
+      114.02768,
+      9.679511,
+      115.84880599999997,
+      11.117987
+    ],
+    "label": [
+      115.82321084929131,
+      10.7285835
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

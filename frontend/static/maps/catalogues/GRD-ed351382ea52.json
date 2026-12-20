@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ne:adm1:1159316373",
+    "name": "Carriacou and Petite Martinique",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320813",
+    "countryId": "ne:adm0:1159320813",
+    "bounds": [
+      -61.496245999999985,
+      12.440375,
+      -61.421620000000075,
+      12.529731
+    ],
+    "label": [
+      -61.441661101002644,
+      12.487413
+    ],
+    "classification": "Dependency",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316371",
+    "name": "Saint Andrew",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320813",
+    "countryId": "ne:adm0:1159320813",
+    "bounds": [
+      -61.68802800000003,
+      12.069037,
+      -61.60322200000002,
+      12.179165
+    ],
+    "label": [
+      -61.648126493410665,
+      12.1241825
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316369",
+    "name": "Saint David",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320813",
+    "countryId": "ne:adm0:1159320813",
+    "bounds": [
+      -61.69625300000001,
+      12.02204,
+      -61.62450099999995,
+      12.089511
+    ],
+    "label": [
+      -61.661098253912456,
+      12.0556505
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316367",
+    "name": "Saint George",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320813",
+    "countryId": "ne:adm0:1159320813",
+    "bounds": [
+      -61.79051700000002,
+      12.002834,
+      -61.676513,
+      12.110896
+    ],
+    "label": [
+      -61.72155844476917,
+      12.0545925
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316365",
+    "name": "Saint John",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320813",
+    "countryId": "ne:adm0:1159320813",
+    "bounds": [
+      -61.75104699999997,
+      12.110073,
+      -61.662530000000004,
+      12.183947
+    ],
+    "label": [
+      -61.7031355656885,
+      12.142445
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316363",
+    "name": "Saint Mark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320813",
+    "countryId": "ne:adm0:1159320813",
+    "bounds": [
+      -61.715148,
+      12.158602,
+      -61.65595000000002,
+      12.223333
+    ],
+    "label": [
+      -61.68325580120837,
+      12.1918375
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315637",
+    "name": "Saint Patrick",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320813",
+    "countryId": "ne:adm0:1159320813",
+    "bounds": [
+      -61.68213400000002,
+      12.176691,
+      -61.60277300000001,
+      12.239732
+    ],
+    "label": [
+      -61.63665727908416,
+      12.2067195
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

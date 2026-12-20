@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159316135",
+    "name": "Aitutaki",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -158.955556,
+      -19.26922,
+      -158.91808000000003,
+      -19.24212
+    ],
+    "label": [
+      -158.94341141500442,
+      -19.255792
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316129",
+    "name": "Atiu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -158.297353,
+      -20.019708,
+      -158.07831800000002,
+      -19.810642
+    ],
+    "label": [
+      -158.10479157253272,
+      -19.997491
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315489",
+    "name": "Mangaia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -157.968699,
+      -21.938897,
+      -157.88707399999996,
+      -21.877537
+    ],
+    "label": [
+      -157.93199476349577,
+      -21.906386
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316143",
+    "name": "Manihiki",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -160.996409,
+      -10.422784,
+      -160.9381,
+      -10.371515
+    ],
+    "label": [
+      -160.9603065,
+      -10.402439000000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316133",
+    "name": "Mauke",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -157.349355,
+      -20.179132,
+      -157.31281499999994,
+      -20.137384
+    ],
+    "label": [
+      -157.33148651275644,
+      -20.157973
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316131",
+    "name": "Mitiaro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -157.742136,
+      -19.85589,
+      -157.70722400000002,
+      -19.767185
+    ],
+    "label": [
+      -157.72444622245627,
+      -19.810235499999997
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316137",
+    "name": "Palmerston Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -159.802317,
+      -18.887953,
+      -159.761383,
+      -18.828953
+    ],
+    "label": [
+      -159.79008281028916,
+      -18.861098
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316147",
+    "name": "Penrhyn Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -158.00829,
+      -8.980727,
+      -157.940745,
+      -8.94671
+    ],
+    "label": [
+      -157.98935249664953,
+      -8.9587545
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316139",
+    "name": "Pukapuka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -165.824534,
+      -10.891534,
+      -165.807688,
+      -10.880141
+    ],
+    "label": [
+      -165.81718662402406,
+      -10.8854305
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316141",
+    "name": "Rakahanga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -161.088002,
+      -10.04461,
+      -161.07005800000005,
+      -10.027439
+    ],
+    "label": [
+      -161.0815517459677,
+      -10.03574
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316125",
+    "name": "Rarotonga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321129",
+    "countryId": "ne:adm0:1159321129",
+    "bounds": [
+      -159.846262,
+      -21.254327,
+      -159.736033,
+      -21.18613
+    ],
+    "label": [
+      -159.78679685294208,
+      -21.2215305
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

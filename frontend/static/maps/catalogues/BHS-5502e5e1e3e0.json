@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ne:adm1:1159316293",
+    "name": "Acklins",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -74.27822800000001,
+      22.171536,
+      -73.46873600000004,
+      22.733303
+    ],
+    "label": [
+      -73.94481277158295,
+      22.450446
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316251",
+    "name": "Berry Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -77.90672799999999,
+      25.407864,
+      -77.81920300000007,
+      25.789537
+    ],
+    "label": [
+      -77.85856602936425,
+      25.758754500000002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316299",
+    "name": "Bimini",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -79.59435000000002,
+      23.494045,
+      -79.24323499999997,
+      25.774726
+    ],
+    "label": [
+      -79.26414420824102,
+      25.734198499999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316263",
+    "name": "Black Point",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -76.795074,
+      23.974026,
+      -76.318959,
+      24.552965
+    ],
+    "label": [
+      -76.35598567399835,
+      24.035122
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316279",
+    "name": "Cat Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -75.75755800000002,
+      24.125718,
+      -75.290435,
+      24.70185
+    ],
+    "label": [
+      -75.51938593496635,
+      24.4033475
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316245",
+    "name": "Central Abaco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -77.37535600000001,
+      26.285102,
+      -77.017201,
+      26.709133
+    ],
+    "label": [
+      -77.1154529766371,
+      26.4899355
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316257",
+    "name": "Central Andros",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -78.14085899999998,
+      24.152167,
+      -77.68244400000003,
+      24.648993
+    ],
+    "label": [
+      -77.93862535625257,
+      24.4663355
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316275",
+    "name": "Central Eleuthera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -76.33255300000002,
+      24.981391,
+      -76.11290400000007,
+      25.299597
+    ],
+    "label": [
+      -76.15193903644449,
+      25.1408555
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316291",
+    "name": "Crooked Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -74.38556900000003,
+      22.541449,
+      -73.66616799999997,
+      23.103827
+    ],
+    "label": [
+      -74.23515788383544,
+      22.75257
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316239",
+    "name": "East Grand Bahama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -78.50340699999998,
+      26.56387,
+      -77.83462500000007,
+      26.776435
+    ],
+    "label": [
+      -78.17719383817796,
+      26.6720035
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316265",
+    "name": "Exuma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -76.03718000000003,
+      23.404853,
+      -75.52383399999997,
+      23.685981
+    ],
+    "label": [
+      -75.5868170601812,
+      23.431586
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316233",
+    "name": "Freeport",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -78.65669400000002,
+      26.504853,
+      -78.59812999999997,
+      26.546215
+    ],
+    "label": [
+      -78.63393753076176,
+      26.523196499999997
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316269",
+    "name": "Harbour Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -76.78742399999999,
+      25.539551,
+      -76.74589500000002,
+      25.551304
+    ],
+    "label": [
+      -76.76681595503526,
+      25.546602999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316297",
+    "name": "Inagua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -73.70320900000002,
+      20.912399,
+      -72.910438,
+      21.561998
+    ],
+    "label": [
+      -73.31429287827056,
+      21.1257725
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316285",
+    "name": "Long Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -75.35261000000003,
+      22.859931,
+      -74.832021,
+      23.685981
+    ],
+    "label": [
+      -75.10092034213918,
+      23.273220000000002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316259",
+    "name": "Mangrove Cay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -77.942047,
+      23.980211,
+      -77.631215,
+      24.302965
+    ],
+    "label": [
+      -77.83041673092245,
+      24.1427475
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316295",
+    "name": "Mayaguana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -73.16600499999998,
+      22.288235,
+      -72.74616499999996,
+      22.45954
+    ],
+    "label": [
+      -72.98359398855492,
+      22.372199000000002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316249",
+    "name": "Moore's Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -77.57957899999997,
+      26.268704,
+      -77.53799400000003,
+      26.337592
+    ],
+    "label": [
+      -77.55585939515332,
+      26.301927
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308283",
+    "name": "New Providence",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -77.56187899999998,
+      24.987006,
+      -77.263824,
+      25.084052
+    ],
+    "label": [
+      -77.43632834800589,
+      25.0284485
+    ],
+    "classification": "Capital",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316243",
+    "name": "North Abaco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -77.96255400000001,
+      26.68769,
+      -77.32795200000004,
+      26.928412
+    ],
+    "label": [
+      -77.44346080651616,
+      26.789191
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316255",
+    "name": "North Andros",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -78.44298300000003,
+      24.460639,
+      -77.736155,
+      25.206732
+    ],
+    "label": [
+      -78.05476130757553,
+      24.8324645
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316273",
+    "name": "North Eleuthera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -76.78449499999999,
+      25.285283,
+      -76.31399999999996,
+      25.563951
+    ],
+    "label": [
+      -76.5862728004293,
+      25.425238
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316287",
+    "name": "Ragged Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -75.82363800000002,
+      22.175035,
+      -75.71471099999991,
+      22.388414
+    ],
+    "label": [
+      -75.74215485142354,
+      22.201178
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316283",
+    "name": "Rum Cay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -75.123647,
+      23.650824,
+      -74.77721099999997,
+      23.84691
+    ],
+    "label": [
+      -74.862651598374,
+      23.689194999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316281",
+    "name": "San Salvador Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -74.55809499999998,
+      23.953559,
+      -74.42711300000002,
+      24.143948
+    ],
+    "label": [
+      -74.47999467942873,
+      24.0500755
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316247",
+    "name": "South Abaco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -77.408274,
+      25.885077,
+      -77.01476000000002,
+      26.355292
+    ],
+    "label": [
+      -77.2250545443604,
+      26.1218125
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316261",
+    "name": "South Andros",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -77.82876499999998,
+      23.72016,
+      -77.51650999999998,
+      24.221096
+    ],
+    "label": [
+      -77.67600701806928,
+      23.9751245
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316277",
+    "name": "South Eleuthera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -76.33633399999997,
+      24.645006,
+      -76.13695200000001,
+      24.988852
+    ],
+    "label": [
+      -76.30010031042869,
+      24.817042999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316267",
+    "name": "Spanish Wells",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -76.87283400000001,
+      25.506641,
+      -76.80936400000002,
+      25.532498
+    ],
+    "label": [
+      -76.84149089583111,
+      25.520353
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316237",
+    "name": "West Grand Bahama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320415",
+    "countryId": "ne:adm0:1159320415",
+    "bounds": [
+      -78.99787400000002,
+      26.491911,
+      -78.41117700000001,
+      26.810533
+    ],
+    "label": [
+      -78.52230999377406,
+      26.656002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

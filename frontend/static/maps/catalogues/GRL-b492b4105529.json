@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159314825",
+    "name": "Kujalleq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320551",
+    "countryId": "ne:adm0:1159320551",
+    "bounds": [
+      -48.24266499999999,
+      59.792629,
+      -42.08238699999998,
+      62.759589
+    ],
+    "label": [
+      -44.72957619035731,
+      61.37169
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314873",
+    "name": "Northeast Greenland National Park",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320551",
+    "countryId": "ne:adm0:1159320551",
+    "bounds": [
+      -61.85064199999999,
+      70.999594,
+      -11.37682000000001,
+      83.634101
+    ],
+    "label": [
+      -31.83063528631026,
+      77.3133
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314875",
+    "name": "Pituffik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320551",
+    "countryId": "ne:adm0:1159320551",
+    "bounds": [
+      -69.079498,
+      76.300821,
+      -67.64281699999992,
+      76.60075
+    ],
+    "label": [
+      -68.5729133854789,
+      76.4550335
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313619",
+    "name": "Qaasuitsup",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320551",
+    "countryId": "ne:adm0:1159320551",
+    "bounds": [
+      -73.05723999999998,
+      67.494818,
+      -43.99997000000002,
+      81.228339
+    ],
+    "label": [
+      -50.26406333446954,
+      74.3616395
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314841",
+    "name": "Qeqqata",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320551",
+    "countryId": "ne:adm0:1159320551",
+    "bounds": [
+      -53.96491500000002,
+      64.571831,
+      -43.99997000000002,
+      67.769232
+    ],
+    "label": [
+      -48.50032104550819,
+      66.171088
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314833",
+    "name": "Sermersooq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320551",
+    "countryId": "ne:adm0:1159320551",
+    "bounds": [
+      -52.19455599999998,
+      60.964545,
+      -21.476796000000036,
+      71.942844
+    ],
+    "label": [
+      -41.00101881339518,
+      66.040493
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

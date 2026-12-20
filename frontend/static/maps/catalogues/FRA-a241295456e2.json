@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "ne:adm1:1159316839",
+    "name": "Ain",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.746738,
+      45.643749,
+      6.1363999999999805,
+      46.511219
+    ],
+    "label": [
+      5.2932389948777345,
+      46.085174499999994
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316743",
+    "name": "Aisne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.96425,
+      48.846945,
+      4.250222000000008,
+      50.060099
+    ],
+    "label": [
+      3.617165902314702,
+      49.4538905
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316881",
+    "name": "Allier",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.253896,
+      45.957035,
+      4.001446999999985,
+      46.793216
+    ],
+    "label": [
+      3.1438670101680026,
+      46.376032
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316855",
+    "name": "Alpes-Maritimes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      6.636387,
+      43.480346,
+      7.691912000000002,
+      44.354623
+    ],
+    "label": [
+      7.226202005708641,
+      43.917977
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316851",
+    "name": "Alpes-de-Haute-Provence",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.502575,
+      43.671582,
+      6.945601000000011,
+      44.660923
+    ],
+    "label": [
+      6.185637203476222,
+      44.167587499999996
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316801",
+    "name": "Ardennes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.033879,
+      49.235015,
+      5.391165999999998,
+      50.161332
+    ],
+    "label": [
+      4.66590539167221,
+      49.6975975
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316833",
+    "name": "Ardèche",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      3.868469,
+      44.281719,
+      4.892570999999975,
+      45.365707
+    ],
+    "label": [
+      4.384456224599354,
+      44.8237515
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316867",
+    "name": "Ariège",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.832485,
+      42.567646,
+      2.1687519999999836,
+      43.30844
+    ],
+    "label": [
+      1.407590035943643,
+      42.9387505
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316803",
+    "name": "Aube",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      3.389487,
+      47.922292,
+      4.862445999999977,
+      48.710736
+    ],
+    "label": [
+      4.183102106157994,
+      48.316662
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316861",
+    "name": "Aude",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.696516,
+      42.652161,
+      3.2443139999999744,
+      43.442254
+    ],
+    "label": [
+      2.512996421356088,
+      43.0485585
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316877",
+    "name": "Aveyron",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.833999,
+      43.690435,
+      3.447517000000005,
+      44.935351
+    ],
+    "label": [
+      2.5085167937715047,
+      44.3138595
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316815",
+    "name": "Bas-Rhin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      6.977073,
+      48.121353,
+      8.200305000000014,
+      49.065683
+    ],
+    "label": [
+      7.5389283796503275,
+      48.590755
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316845",
+    "name": "Bouches-du-Rhône",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.205903,
+      43.160429,
+      5.8132249999999885,
+      43.932826
+    ],
+    "label": [
+      5.384974080203353,
+      43.546414999999996
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313547",
+    "name": "Calvados",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -1.1469109999999887,
+      48.752298,
+      0.43141800000000785,
+      49.434715
+    ],
+    "label": [
+      -0.2343754045673984,
+      49.092352000000005
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316885",
+    "name": "Cantal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.058713,
+      44.622339,
+      3.369733999999994,
+      45.480042
+    ],
+    "label": [
+      2.6994359734926103,
+      45.0517895
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316783",
+    "name": "Charente",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.4592660000000137,
+      45.192024,
+      0.9241109999999821,
+      46.138463
+    ],
+    "label": [
+      0.07915349327210774,
+      45.657146999999995
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313543",
+    "name": "Charente-Maritime",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -1.555815999999993,
+      45.101145,
+      0.00033600000000433283,
+      46.362442
+    ],
+    "label": [
+      -0.7092267184050018,
+      45.7288645
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316771",
+    "name": "Cher",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.774387,
+      46.419801,
+      3.0755639999999858,
+      47.624353
+    ],
+    "label": [
+      2.575392672740178,
+      47.018111000000005
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316891",
+    "name": "Corrèze",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.238913,
+      44.932868,
+      2.5254560000000197,
+      45.760874
+    ],
+    "label": [
+      1.81811374587911,
+      45.3442725
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317105",
+    "name": "Corse-du-Sud",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      8.545258,
+      41.365912,
+      9.403005000000007,
+      42.386705
+    ],
+    "label": [
+      9.011678833358493,
+      41.8803165
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316889",
+    "name": "Creuse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.385119,
+      45.673896,
+      2.5977459999999724,
+      46.452002
+    ],
+    "label": [
+      2.04735076143231,
+      46.065904
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316827",
+    "name": "Côte-d’Or",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.064926,
+      46.902661,
+      5.5217139999999745,
+      48.022026
+    ],
+    "label": [
+      4.762595060608378,
+      47.461212
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316753",
+    "name": "Côtes-d'Armor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -3.63853899999998,
+      48.034451,
+      -1.9088789999999562,
+      48.876654
+    ],
+    "label": [
+      -2.7465545518094285,
+      48.455870000000004
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316779",
+    "name": "Deux-Sèvres",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.9460040000000163,
+      45.969713,
+      0.20470399999999245,
+      47.100635
+    ],
+    "label": [
+      -0.3205266990918531,
+      46.533499
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316897",
+    "name": "Dordogne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.03355599999997594,
+      44.574533,
+      1.4586400000000026,
+      45.710337
+    ],
+    "label": [
+      0.6431322177825154,
+      45.143701
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313577",
+    "name": "Doubs",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.698835,
+      46.557588,
+      7.0443030000000135,
+      47.562863
+    ],
+    "label": [
+      6.227053252108343,
+      47.06034699999999
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316831",
+    "name": "Drôme",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.657529,
+      44.12178,
+      5.830626999999993,
+      45.343932
+    ],
+    "label": [
+      5.206735285753119,
+      44.7351525
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316785",
+    "name": "Essonne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.91934,
+      48.276744,
+      2.5759929999999827,
+      48.776072
+    ],
+    "label": [
+      2.223696216717189,
+      48.5326865
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313563",
+    "name": "Eure",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.294264,
+      48.665088,
+      1.7834399999999846,
+      49.4936
+    ],
+    "label": [
+      1.0117962738120858,
+      49.0783775
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316767",
+    "name": "Eure-et-Loir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.775114,
+      47.950933,
+      1.9997379999999794,
+      48.939549
+    ],
+    "label": [
+      1.418180803536866,
+      48.4468615
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316751",
+    "name": "Finistère",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -5.1328020000000265,
+      47.773749,
+      -3.385847999999953,
+      48.733222
+    ],
+    "label": [
+      -4.041049255152969,
+      48.255849999999995
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311355",
+    "name": "French Guiana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -54.61529200000001,
+      2.110673,
+      -51.64903700000008,
+      5.744765
+    ],
+    "label": [
+      -53.036558734076976,
+      3.926028
+    ],
+    "classification": "Overseas department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316859",
+    "name": "Gard",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      3.28615,
+      43.459906,
+      4.849811999999986,
+      44.457852
+    ],
+    "label": [
+      4.301987799019811,
+      43.960522999999995
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316871",
+    "name": "Gers",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.2679059999999822,
+      43.310934,
+      1.1923310000000242,
+      44.072814
+    ],
+    "label": [
+      0.4154811757726301,
+      43.691544500000006
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316895",
+    "name": "Gironde",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -1.2603649999999789,
+      44.197959,
+      0.32217000000002827,
+      45.57331
+    ],
+    "label": [
+      -0.6087082309549161,
+      44.8881315
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315647",
+    "name": "Guadeloupe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -61.797841000000005,
+      15.846991,
+      -60.98924699999992,
+      16.513088
+    ],
+    "label": [
+      -61.669261115327245,
+      16.153713500000002
+    ],
+    "classification": "Overseas department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313579",
+    "name": "Haut-Rhin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      6.868923,
+      47.416797,
+      7.621115999999972,
+      48.303407
+    ],
+    "label": [
+      7.243072725474384,
+      47.856857000000005
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308481",
+    "name": "Haute-Corse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      8.570486,
+      41.834053,
+      9.55958099999998,
+      43.017401
+    ],
+    "label": [
+      9.098586089962485,
+      42.426581
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313555",
+    "name": "Haute-Garonne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.441635,
+      42.684476,
+      2.053132000000005,
+      43.918324
+    ],
+    "label": [
+      0.9604756311758369,
+      43.301019
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316887",
+    "name": "Haute-Loire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      3.103535,
+      44.750912,
+      4.478165999999987,
+      45.421891
+    ],
+    "label": [
+      3.83582445729514,
+      45.083242999999996
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316805",
+    "name": "Haute-Marne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.63727,
+      47.588307,
+      5.897820000000024,
+      48.693279
+    ],
+    "label": [
+      5.2597438214732595,
+      48.135613000000006
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316841",
+    "name": "Haute-Savoie",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.824211,
+      45.683564,
+      7.022083000000009,
+      46.457372
+    ],
+    "label": [
+      6.338960100091022,
+      46.07088400000001
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316819",
+    "name": "Haute-Saône",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.374892,
+      47.260442,
+      6.836011999999982,
+      48.008699
+    ],
+    "label": [
+      6.088953729579433,
+      47.631753
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313567",
+    "name": "Haute-Vienne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.635896,
+      45.446473,
+      1.909386999999981,
+      46.39706
+    ],
+    "label": [
+      1.1913850335560965,
+      45.9214065
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316853",
+    "name": "Hautes-Alpes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.426726,
+      44.188676,
+      7.055155000000013,
+      45.124788
+    ],
+    "label": [
+      6.3528069170614785,
+      44.6564365
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316869",
+    "name": "Hautes-Pyrénées",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.317058999999972,
+      42.668689,
+      0.6449039999999968,
+      43.611751
+    ],
+    "label": [
+      0.1683286475315861,
+      43.146397
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316797",
+    "name": "Hauts-de-Seine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.151613,
+      48.730105,
+      2.331965000000025,
+      48.958127
+    ],
+    "label": [
+      2.1908774080321787,
+      48.847154
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313551",
+    "name": "Hérault",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.555163,
+      43.219428,
+      4.180700000000002,
+      43.970652
+    ],
+    "label": [
+      3.371966249970076,
+      43.5915305
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316755",
+    "name": "Ille-et-Vilaine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -2.287347000000011,
+      47.632626,
+      -1.039333000000056,
+      48.712144
+    ],
+    "label": [
+      -1.6488432558161004,
+      48.17122
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316773",
+    "name": "Indre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.880751,
+      46.350939,
+      2.1946800000000053,
+      47.289215
+    ],
+    "label": [
+      1.5418887634398302,
+      46.8136555
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316777",
+    "name": "Indre-et-Loire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.06676,
+      46.743228,
+      1.362355999999977,
+      47.706147
+    ],
+    "label": [
+      0.6935770651106701,
+      47.2082355
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310957",
+    "name": "Isère",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.755373,
+      44.708977,
+      6.369726000000014,
+      45.879955
+    ],
+    "label": [
+      5.605706003199089,
+      45.294565
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316821",
+    "name": "Jura",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.250154,
+      46.260686,
+      6.20664499999998,
+      47.292215
+    ],
+    "label": [
+      5.789408806253583,
+      46.7745885
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316893",
+    "name": "Landes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -1.513986999999986,
+      43.489989,
+      0.13549000000000433,
+      44.529768
+    ],
+    "label": [
+      -0.6397091194300947,
+      43.995153
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313561",
+    "name": "Loir-et-Cher",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.60197,
+      47.186274,
+      2.258642000000009,
+      48.130713
+    ],
+    "label": [
+      1.3067395476808352,
+      47.658345
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316835",
+    "name": "Loire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      3.674692,
+      45.236496,
+      4.769826000000023,
+      46.276199
+    ],
+    "label": [
+      4.037384678129863,
+      45.757501500000004
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316759",
+    "name": "Loire-Atlantique",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -2.556385999999975,
+      46.859947,
+      -0.9237790000000246,
+      47.825194
+    ],
+    "label": [
+      -1.8862281700350032,
+      47.3428205
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316769",
+    "name": "Loiret",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.5159,
+      47.484992,
+      3.1179270000000088,
+      48.339069
+    ],
+    "label": [
+      2.2953468978262492,
+      47.912256
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316875",
+    "name": "Lot",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.998269,
+      44.220481,
+      2.2053149999999846,
+      45.045049
+    ],
+    "label": [
+      1.6625546962094249,
+      44.6354405
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316899",
+    "name": "Lot-et-Garonne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.14064000000001897,
+      43.967321,
+      1.077210999999977,
+      44.762338
+    ],
+    "label": [
+      0.43610636769663286,
+      44.36427
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316857",
+    "name": "Lozère",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.980114,
+      44.113441,
+      3.993998999999974,
+      44.956796
+    ],
+    "label": [
+      3.5251363781204943,
+      44.533058499999996
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316761",
+    "name": "Maine-et-Loire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -1.3392600000000243,
+      46.988091,
+      0.24177200000002586,
+      47.809539
+    ],
+    "label": [
+      -0.3777147605564979,
+      47.3996115
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316747",
+    "name": "Manche",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -1.9456270000000018,
+      48.462929,
+      -0.7368129999999269,
+      49.726386
+    ],
+    "label": [
+      -1.2451364813776458,
+      49.0971135
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313569",
+    "name": "Marne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      3.394914,
+      48.525804,
+      5.034139999999979,
+      49.407292
+    ],
+    "label": [
+      4.314884566425944,
+      48.970036
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311599",
+    "name": "Martinique",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -61.228831000000014,
+      14.408108,
+      -60.81041399999998,
+      14.876899
+    ],
+    "label": [
+      -61.018149192233565,
+      14.6443345
+    ],
+    "classification": "Overseas department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316763",
+    "name": "Mayenne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -1.2429639999999722,
+      47.735052,
+      -0.05272799999994504,
+      48.561278
+    ],
+    "label": [
+      -0.6589088430737062,
+      48.1487085
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315621",
+    "name": "Mayotte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      45.042491,
+      -12.98919,
+      45.290863,
+      -12.647231
+    ],
+    "label": [
+      45.14498012014677,
+      -12.82171
+    ],
+    "classification": "Overseas department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313581",
+    "name": "Meurthe-et-Moselle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.464123,
+      48.357493,
+      7.088649999999973,
+      49.549431
+    ],
+    "label": [
+      5.985940890262752,
+      48.950435999999996
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316807",
+    "name": "Meuse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.906919,
+      48.411864,
+      5.849567999999977,
+      49.608817
+    ],
+    "label": [
+      5.427893161869211,
+      49.0092955
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313259",
+    "name": "Morbihan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -3.732477000000017,
+      47.296617,
+      -2.0516680000000065,
+      48.207464
+    ],
+    "label": [
+      -2.7642444494943708,
+      47.8296055
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316809",
+    "name": "Moselle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.924099,
+      48.523442,
+      7.644931999999983,
+      49.499409
+    ],
+    "label": [
+      6.548859953745272,
+      49.0106905
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316823",
+    "name": "Nièvre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.855969,
+      46.649965,
+      4.224051999999972,
+      47.57876
+    ],
+    "label": [
+      3.5448392905549717,
+      47.110616
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316737",
+    "name": "Nord",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.063324,
+      49.969045,
+      4.2103159999999775,
+      51.087541
+    ],
+    "label": [
+      3.0747412897514894,
+      50.5293965
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313575",
+    "name": "Oise",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.679157,
+      49.067803,
+      3.169386999999972,
+      49.765622
+    ],
+    "label": [
+      2.40828409250718,
+      49.414971
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316749",
+    "name": "Orne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.8627060000000029,
+      48.180833,
+      0.9798119999999813,
+      48.970596
+    ],
+    "label": [
+      0.04169590192285677,
+      48.578483000000006
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316799",
+    "name": "Paris",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.226804,
+      48.815832,
+      2.473419999999976,
+      48.901217
+    ],
+    "label": [
+      2.3501839754265923,
+      48.856001
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313573",
+    "name": "Pas-de-Calais",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.555186,
+      50.018033,
+      3.1692990000000236,
+      51.01432
+    ],
+    "label": [
+      2.2365387976797817,
+      50.516521
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313557",
+    "name": "Puy-de-Dôme",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.398234,
+      45.288616,
+      3.969192000000021,
+      46.262664
+    ],
+    "label": [
+      3.070355549258992,
+      45.7767935
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313549",
+    "name": "Pyrenees-Atlantics",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -1.7971719999999891,
+      42.772636,
+      0.023232000000007247,
+      43.592063
+    ],
+    "label": [
+      -0.7387027047473833,
+      43.1926605
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316863",
+    "name": "Pyrénées-Orientales",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.707006,
+      42.325661,
+      3.181570000000022,
+      42.9138
+    ],
+    "label": [
+      2.502216967056933,
+      42.618405499999994
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316837",
+    "name": "Rhône",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.252639,
+      45.444457,
+      5.156902000000002,
+      46.299193
+    ],
+    "label": [
+      4.634931719433294,
+      45.870029
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315617",
+    "name": "Réunion",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      55.225434,
+      -21.370782,
+      55.85450300000002,
+      -20.861423
+    ],
+    "label": [
+      55.54424281180074,
+      -21.119073
+    ],
+    "classification": "Overseas department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316765",
+    "name": "Sarthe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.4443130000000224,
+      47.580221,
+      0.9128830000000221,
+      48.474091
+    ],
+    "label": [
+      0.2487697177774378,
+      48.0269695
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316843",
+    "name": "Savoie",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.600486,
+      45.053585,
+      7.160679000000016,
+      45.938766
+    ],
+    "label": [
+      6.354868354841193,
+      45.5021335
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313559",
+    "name": "Saône-et-Loire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      3.62488,
+      46.171752,
+      5.458827999999983,
+      47.155325
+    ],
+    "label": [
+      4.553489493468077,
+      46.662874
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316745",
+    "name": "Seine-Maritime",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.075369,
+      49.256307,
+      1.7694870000000265,
+      50.06572
+    ],
+    "label": [
+      0.9352283329475566,
+      49.661164
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316791",
+    "name": "Seine-Saint-Denis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.266596,
+      48.807471,
+      2.592384999999979,
+      49.009784
+    ],
+    "label": [
+      2.4320416176493387,
+      48.906617
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313565",
+    "name": "Seine-et-Marne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.390661,
+      48.121661,
+      3.5378019999999992,
+      49.1062
+    ],
+    "label": [
+      3.0261298098307283,
+      48.621566
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316741",
+    "name": "Somme",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.37307,
+      49.575009,
+      3.1930730000000267,
+      50.375678
+    ],
+    "label": [
+      2.3740345224280697,
+      49.972494499999996
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316879",
+    "name": "Tarn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.548442,
+      43.383191,
+      2.9344770000000153,
+      44.19451
+    ],
+    "label": [
+      2.1364649971020144,
+      43.7873015
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316873",
+    "name": "Tarn-et-Garonne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      0.741738,
+      43.773777,
+      1.9774429999999938,
+      44.392747
+    ],
+    "label": [
+      1.2048922701646936,
+      44.082432499999996
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316817",
+    "name": "Territoire de Belfort",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      6.759082,
+      47.426844,
+      7.151492000000019,
+      47.824165
+    ],
+    "label": [
+      6.911524455560041,
+      47.631538500000005
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316789",
+    "name": "Val-d'Oise",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.619875,
+      48.882881,
+      2.5833319999999844,
+      49.230664
+    ],
+    "label": [
+      2.211673839609108,
+      49.0588055
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316795",
+    "name": "Val-de-Marne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.316518,
+      48.689522,
+      2.5989769999999908,
+      48.859201
+    ],
+    "label": [
+      2.4570154975879896,
+      48.772183
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313541",
+    "name": "Var",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.672189,
+      42.987128,
+      6.93318499999998,
+      43.806538
+    ],
+    "label": [
+      6.260489951515714,
+      43.4205705
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316849",
+    "name": "Vaucluse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      4.657529,
+      43.666034,
+      5.753775000000019,
+      44.42887
+    ],
+    "label": [
+      5.172650016589882,
+      43.998112000000006
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313545",
+    "name": "Vendée",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -2.3829240000000027,
+      46.27912,
+      -0.5552860000000237,
+      47.076322
+    ],
+    "label": [
+      -1.282259416702539,
+      46.6781065
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316781",
+    "name": "Vienne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      -0.10904299999998557,
+      46.053517,
+      1.1946820000000002,
+      47.160588
+    ],
+    "label": [
+      0.46891336697149777,
+      46.609030000000004
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316813",
+    "name": "Vosges",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      5.422397,
+      47.818998,
+      7.209038000000021,
+      48.523442
+    ],
+    "label": [
+      6.3909929999982005,
+      48.1705885
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316825",
+    "name": "Yonne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      2.830876,
+      47.312331,
+      4.341144999999983,
+      48.411744
+    ],
+    "label": [
+      3.634551051896831,
+      47.859378500000005
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316787",
+    "name": "Yvelines",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320637",
+    "countryId": "ne:adm0:1159320637",
+    "bounds": [
+      1.443457,
+      48.44412,
+      2.22654,
+      49.082591
+    ],
+    "label": [
+      1.8681442968518496,
+      48.764981500000005
+    ],
+    "classification": "Metropolitan department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

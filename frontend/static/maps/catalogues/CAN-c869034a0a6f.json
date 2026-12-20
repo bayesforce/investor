@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ne:adm1:1159308775",
+    "name": "Alberta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -120.00101599999999,
+      48.992515,
+      -109.99932100000007,
+      60.000059
+    ],
+    "label": [
+      -114.999965,
+      54.477928500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307717",
+    "name": "British Columbia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -139.060207,
+      48.306098,
+      -114.03745200000003,
+      60.000059
+    ],
+    "label": [
+      -124.99690795517105,
+      54.498236500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308777",
+    "name": "Manitoba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -102.001598,
+      48.99267,
+      -88.94699999999995,
+      60.000067
+    ],
+    "label": [
+      -97.22109628711542,
+      54.5052655
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308785",
+    "name": "New Brunswick",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -69.06356,
+      44.602757,
+      -63.77110799999997,
+      48.075141
+    ],
+    "label": [
+      -66.2573895284522,
+      46.5661485
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308713",
+    "name": "Newfoundland and Labrador",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -67.80806799999999,
+      46.618354,
+      -52.61660699999993,
+      60.372746
+    ],
+    "label": [
+      -56.738879433125405,
+      49.123379
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308771",
+    "name": "Northwest Territories",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -136.445387,
+      60.000059,
+      -101.98658600000002,
+      78.766343
+    ],
+    "label": [
+      -121.40878509132402,
+      65.290511
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309585",
+    "name": "Nova Scotia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -66.32774799999999,
+      43.422065,
+      -59.68862900000005,
+      47.034817
+    ],
+    "label": [
+      -64.32758090629375,
+      44.7390405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307715",
+    "name": "Nunavut",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -120.68081899999999,
+      51.918647,
+      -61.08547900000008,
+      83.116523
+    ],
+    "label": [
+      -100.10403287068976,
+      66.0173405
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309687",
+    "name": "Ontario",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -95.16119500000002,
+      41.669086,
+      -74.346181,
+      56.861274
+    ],
+    "label": [
+      -87.17218700000001,
+      49.272446
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310911",
+    "name": "Prince Edward Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -64.41681900000003,
+      45.950751,
+      -61.97695900000002,
+      47.067328
+    ],
+    "label": [
+      -63.615957187385646,
+      46.508795500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308703",
+    "name": "Quebec",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -79.76561400000003,
+      44.99803,
+      -57.10033099999998,
+      62.593817
+    ],
+    "label": [
+      -73.35452563938983,
+      53.9093895
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308773",
+    "name": "Saskatchewan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -109.99997300000001,
+      48.992618,
+      -101.36434000000003,
+      60.000059
+    ],
+    "label": [
+      -105.9348166627297,
+      54.408333
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309667",
+    "name": "Yukon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320467",
+    "countryId": "ne:adm0:1159320467",
+    "bounds": [
+      -141.005564,
+      60.000059,
+      -123.81910299999993,
+      69.654202
+    ],
+    "label": [
+      -136.8090702279931,
+      64.828937
+    ],
+    "classification": "Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

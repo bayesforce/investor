@@ -1,0 +1,442 @@
+[
+  {
+    "id": "ne:adm1:1159315399",
+    "name": "Arkhangai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      98.161275,
+      46.818228,
+      103.67773399999999,
+      49.218056
+    ],
+    "label": [
+      100.50021011138301,
+      48.0286965
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314673",
+    "name": "Bayan-Ölgii",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      87.735709,
+      46.560052,
+      91.89013299999999,
+      50.003664
+    ],
+    "label": [
+      89.67720865264698,
+      48.284533999999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315401",
+    "name": "Bayankhongor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      97.636346,
+      42.564199,
+      101.754751,
+      47.734296
+    ],
+    "label": [
+      99.75755070941747,
+      45.1328395
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315415",
+    "name": "Bulgan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      101.632484,
+      47.250553,
+      104.76045899999997,
+      50.399009
+    ],
+    "label": [
+      103.21423482418412,
+      48.823505999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315427",
+    "name": "Darkhan-Uul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      105.808353,
+      49.087288,
+      106.80384800000002,
+      49.823497
+    ],
+    "label": [
+      106.3486051781529,
+      49.4507155
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315435",
+    "name": "Dornod",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      112.126405,
+      46.298012,
+      119.90702699999997,
+      50.276881
+    ],
+    "label": [
+      114.16537998292029,
+      48.294520500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315393",
+    "name": "Dornogovi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      107.665398,
+      42.398369,
+      111.98463700000002,
+      47.011756
+    ],
+    "label": [
+      109.69245811629797,
+      44.721430999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315419",
+    "name": "Dundgovi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      103.609314,
+      44.197199,
+      108.62203199999999,
+      46.774406
+    ],
+    "label": [
+      106.08163772256995,
+      45.484007
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315405",
+    "name": "Govi-Altai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      93.075941,
+      42.720546,
+      98.47918799999997,
+      47.779048
+    ],
+    "label": [
+      95.75374166615634,
+      45.203494500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315431",
+    "name": "Govisümber",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      108.198595,
+      47.556322,
+      108.492841,
+      47.918212
+    ],
+    "label": [
+      108.3433940510517,
+      47.733779
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315397",
+    "name": "Khentii",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      108.396102,
+      46.074087,
+      112.68834699999996,
+      49.43994
+    ],
+    "label": [
+      110.45147700642514,
+      47.7543465
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315409",
+    "name": "Khovd",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      90.651138,
+      44.997461,
+      94.266009,
+      48.978975
+    ],
+    "label": [
+      92.78604465861784,
+      46.9866415
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315411",
+    "name": "Khövsgöl",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      96.856238,
+      48.260775,
+      102.784765,
+      52.129584
+    ],
+    "label": [
+      100.28626485190512,
+      50.200941
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315417",
+    "name": "Orkhon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      104.000712,
+      48.899134,
+      104.57039299999997,
+      49.131523
+    ],
+    "label": [
+      104.28549911491149,
+      49.018817
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315421",
+    "name": "Selenge",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      104.349321,
+      48.50474,
+      108.569973,
+      50.476455
+    ],
+    "label": [
+      107.53099434132618,
+      49.490881
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315437",
+    "name": "Sükhbaatar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      111.22518,
+      44.739699,
+      116.58195899999998,
+      47.810209
+    ],
+    "label": [
+      113.89858585861441,
+      46.28193
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315429",
+    "name": "Töv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      104.068615,
+      46.380425,
+      109.03875,
+      49.12527
+    ],
+    "label": [
+      105.61432316178094,
+      47.760534500000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315433",
+    "name": "Ulaanbaatar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      106.356689,
+      47.635232,
+      107.578168,
+      48.256297
+    ],
+    "label": [
+      106.96674528007014,
+      47.949735000000004
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315413",
+    "name": "Uvs",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      89.997091,
+      48.397563,
+      95.68969399999997,
+      50.868369
+    ],
+    "label": [
+      92.86140329045739,
+      49.6298005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315403",
+    "name": "Zavkhan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      93.190829,
+      46.585736,
+      99.15470299999998,
+      50.020152
+    ],
+    "label": [
+      96.22863369065448,
+      48.2994295
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315395",
+    "name": "Ömnögovi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      99.470756,
+      41.586145,
+      108.05286699999999,
+      45.188353
+    ],
+    "label": [
+      103.75005060171843,
+      43.391228
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315423",
+    "name": "Övörkhangai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321071",
+    "countryId": "ne:adm0:1159321071",
+    "bounds": [
+      101.110242,
+      44.056588,
+      104.603879,
+      47.432092
+    ],
+    "label": [
+      102.68734349836777,
+      45.758318
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

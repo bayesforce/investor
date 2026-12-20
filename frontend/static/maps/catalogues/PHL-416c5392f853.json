@@ -1,0 +1,2362 @@
+[
+  {
+    "id": "ne:adm1:1159313467",
+    "name": "Abra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.4672,
+      17.155697,
+      121.128038,
+      17.967069
+    ],
+    "label": [
+      120.7943121933077,
+      17.560944
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313397",
+    "name": "Agusan del Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.20362,
+      8.588107,
+      125.76699200000002,
+      9.464229
+    ],
+    "label": [
+      125.63096066201692,
+      9.243862
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313399",
+    "name": "Agusan del Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.304079,
+      7.994965,
+      126.29118599999998,
+      9.212771
+    ],
+    "label": [
+      125.72928322955453,
+      8.6104825
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313439",
+    "name": "Aklan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.853852,
+      11.320601,
+      122.59220199999999,
+      11.933905
+    ],
+    "label": [
+      122.31299065562976,
+      11.626629
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313453",
+    "name": "Albay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.278982,
+      12.9744,
+      124.20964600000002,
+      13.529975
+    ],
+    "label": [
+      123.56085457785004,
+      13.252964
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317267",
+    "name": "Angeles",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.511655,
+      15.103226,
+      120.63695799999999,
+      15.178929
+    ],
+    "label": [
+      120.5847485,
+      15.139772
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313437",
+    "name": "Antique",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.355642,
+      10.430243,
+      122.33085900000003,
+      12.114691
+    ],
+    "label": [
+      122.16005475,
+      11.1322405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313471",
+    "name": "Apayao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.90924,
+      17.682426,
+      121.48677600000002,
+      18.536233
+    ],
+    "label": [
+      121.2042328864367,
+      18.107060500000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313477",
+    "name": "Aurora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.267255,
+      15.028592,
+      122.24464,
+      16.510565
+    ],
+    "label": [
+      121.4249077985468,
+      15.7699035
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317205",
+    "name": "Bacolod",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.919899,
+      10.592609,
+      123.06776400000001,
+      10.742418
+    ],
+    "label": [
+      123.0017703340306,
+      10.669660499999999
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317275",
+    "name": "Baguio",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.563865,
+      16.353641,
+      120.65262100000001,
+      16.434565
+    ],
+    "label": [
+      120.61155520994723,
+      16.3954085
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313361",
+    "name": "Basilan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.58253,
+      6.404853,
+      122.335216,
+      6.740709
+    ],
+    "label": [
+      122.05711491165174,
+      6.5730249999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313491",
+    "name": "Bataan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.242361,
+      14.421047,
+      120.59791100000001,
+      14.941517
+    ],
+    "label": [
+      120.41400037094947,
+      14.679022499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313507",
+    "name": "Batanes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.786388,
+      20.273424,
+      122.03272500000003,
+      21.122382
+    ],
+    "label": [
+      121.84214886493527,
+      20.764654999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311539",
+    "name": "Batangas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.573497,
+      13.530341,
+      121.46412199999997,
+      14.218797
+    ],
+    "label": [
+      121.10359981549502,
+      13.9067235
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313501",
+    "name": "Benguet",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.471954,
+      16.186919,
+      120.90645,
+      16.920983
+    ],
+    "label": [
+      120.70042326361371,
+      16.541342
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313433",
+    "name": "Biliran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.349132,
+      11.473944,
+      124.62501100000003,
+      11.695054
+    ],
+    "label": [
+      124.48819947759054,
+      11.5943055
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313375",
+    "name": "Bohol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.726329,
+      9.549954,
+      124.624034,
+      10.161526
+    ],
+    "label": [
+      124.22740225017104,
+      9.882310499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313401",
+    "name": "Bukidnon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.559767,
+      7.389885,
+      125.44410600000003,
+      8.596375
+    ],
+    "label": [
+      125.01263627187626,
+      7.991631
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311689",
+    "name": "Bulacan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.663829,
+      14.679156,
+      121.342082,
+      15.260051
+    ],
+    "label": [
+      121.1030179074919,
+      14.973453
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317219",
+    "name": "Butuan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.441173,
+      8.79702,
+      125.70962000000003,
+      9.015937
+    ],
+    "label": [
+      125.56570117212226,
+      8.9170185
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313469",
+    "name": "Cagayan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.957093,
+      17.518156,
+      122.32496200000003,
+      19.577379
+    ],
+    "label": [
+      121.81206764960979,
+      18.083767
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317217",
+    "name": "Cagayan de Oro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.436648,
+      8.237224,
+      124.82869099999999,
+      8.561713
+    ],
+    "label": [
+      124.5370756214915,
+      8.376239
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317235",
+    "name": "Caloocan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.968655,
+      14.627418,
+      121.11584900000003,
+      14.766693
+    ],
+    "label": [
+      121.05629935787408,
+      14.731556
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313461",
+    "name": "Camarines Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.309465,
+      13.821967,
+      123.08839,
+      14.350531
+    ],
+    "label": [
+      122.83195956991406,
+      14.086455
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315537",
+    "name": "Camarines Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.558003,
+      13.244725,
+      123.972667,
+      14.099514
+    ],
+    "label": [
+      123.19365702321002,
+      13.6756255
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313369",
+    "name": "Camiguin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.636485,
+      9.077379,
+      124.80836,
+      9.25019
+    ],
+    "label": [
+      124.72357648836896,
+      9.166449499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313441",
+    "name": "Capiz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.17986,
+      11.156787,
+      123.08961,
+      11.613837
+    ],
+    "label": [
+      122.69013232111419,
+      11.382458
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313457",
+    "name": "Catanduanes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.026052,
+      13.522895,
+      124.417979,
+      14.092231
+    ],
+    "label": [
+      124.27109814056418,
+      13.804734499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311687",
+    "name": "Cavite",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.59668,
+      14.076092,
+      121.07470799999999,
+      14.49523
+    ],
+    "label": [
+      120.87617521412014,
+      14.286667999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317197",
+    "name": "Cebu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.837164,
+      10.248196,
+      123.935157,
+      10.435973
+    ],
+    "label": [
+      123.88365555945518,
+      10.328459
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313431",
+    "name": "Cebu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.31422,
+      9.406806,
+      124.07471800000002,
+      11.292467
+    ],
+    "label": [
+      123.72705751498353,
+      10.341844
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317209",
+    "name": "Cotabato",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.183767,
+      7.165261,
+      124.305451,
+      7.32095
+    ],
+    "label": [
+      124.24233869113993,
+      7.240017
+    ],
+    "classification": "Independent Component City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313393",
+    "name": "Cotabato",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.325673,
+      6.728892,
+      125.31501800000001,
+      7.690797
+    ],
+    "label": [
+      124.86106517398245,
+      7.2072865
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317277",
+    "name": "Dagupan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.25766,
+      15.982704,
+      120.40228400000001,
+      16.10871
+    ],
+    "label": [
+      120.36152611896316,
+      16.046617
+    ],
+    "classification": "Independent Component City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317211",
+    "name": "Davao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.222517,
+      7.01557,
+      125.67676799999998,
+      7.595816
+    ],
+    "label": [
+      125.37045990363205,
+      7.3187525
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313411",
+    "name": "Davao Oriental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.954275,
+      6.283189,
+      126.61768599999999,
+      7.995843
+    ],
+    "label": [
+      126.32691377699572,
+      7.161282
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313403",
+    "name": "Davao de Oro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.675441,
+      7.047406,
+      126.29361499999999,
+      7.996716
+    ],
+    "label": [
+      126.04735580089029,
+      7.5148
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313363",
+    "name": "Davao del Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.288921,
+      6.894029,
+      125.94386800000001,
+      7.997755
+    ],
+    "label": [
+      125.61122533882433,
+      7.607314000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313353",
+    "name": "Davao del Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.139783,
+      5.367174,
+      125.710623,
+      7.01735
+    ],
+    "label": [
+      125.55701002707406,
+      6.295401
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313377",
+    "name": "Dinagat Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.397472,
+      9.313282,
+      126.18018599999999,
+      10.4619
+    ],
+    "label": [
+      125.59678550670817,
+      9.5651715
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313423",
+    "name": "Eastern Samar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.1064,
+      10.699164,
+      125.83179799999999,
+      12.376454
+    ],
+    "label": [
+      125.38525840063579,
+      11.688483
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317213",
+    "name": "General Santos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.036049,
+      5.953355,
+      125.27186799999998,
+      6.32071
+    ],
+    "label": [
+      125.135872,
+      6.1462915
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313421",
+    "name": "Guimaras",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.482432,
+      10.41942,
+      122.73796600000003,
+      10.76203
+    ],
+    "label": [
+      122.6253909035174,
+      10.588201999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313483",
+    "name": "Ifugao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.850949,
+      16.597385,
+      121.57648599999999,
+      17.08981
+    ],
+    "label": [
+      121.21666026761733,
+      16.844063
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317215",
+    "name": "Iligan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.23227,
+      8.00747,
+      124.62973699999998,
+      8.375613
+    ],
+    "label": [
+      124.47361060491153,
+      8.191464
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313473",
+    "name": "Ilocos Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.425304,
+      17.703726,
+      120.99511000000001,
+      18.645941
+    ],
+    "label": [
+      120.74635865213392,
+      18.175583500000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313475",
+    "name": "Ilocos Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.333832,
+      16.652627,
+      120.87378999999999,
+      17.898133
+    ],
+    "label": [
+      120.51750395069271,
+      17.2776025
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313443",
+    "name": "Iloilo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.006021,
+      10.460924,
+      123.17481499999997,
+      11.59809
+    ],
+    "label": [
+      122.60276978808298,
+      11.029344
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317203",
+    "name": "Iloilo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.472105,
+      10.687135,
+      122.614757,
+      10.799528
+    ],
+    "label": [
+      122.54532972254682,
+      10.748521499999999
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313479",
+    "name": "Isabela",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.390072,
+      16.395744,
+      122.52914499999997,
+      17.54265
+    ],
+    "label": [
+      122.0197448485269,
+      16.9508525
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316093",
+    "name": "Kalinga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.914821,
+      17.1681,
+      121.67012399999999,
+      17.717627
+    ],
+    "label": [
+      121.31464777911403,
+      17.4408475
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313505",
+    "name": "La Union",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.276134,
+      16.203611,
+      120.59504800000002,
+      16.919186
+    ],
+    "label": [
+      120.40515843059623,
+      16.555736000000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311691",
+    "name": "Laguna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.014247,
+      13.961525,
+      121.60046399999999,
+      14.571514
+    ],
+    "label": [
+      121.32563184544088,
+      14.268896999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313385",
+    "name": "Lanao del Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.614682,
+      7.701856,
+      124.29910999999998,
+      8.215566
+    ],
+    "label": [
+      123.91465659119038,
+      7.957344
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313387",
+    "name": "Lanao del Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.861819,
+      7.431876,
+      124.80864099999997,
+      8.226165
+    ],
+    "label": [
+      124.35858698349938,
+      7.8247165
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317201",
+    "name": "Lapu-Lapu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.933196,
+      10.245997,
+      124.04383999999999,
+      10.329503
+    ],
+    "label": [
+      123.96714566750097,
+      10.2804435
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317257",
+    "name": "Las Pinas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.960804,
+      14.39706,
+      121.03297200000003,
+      14.505999
+    ],
+    "label": [
+      120.99567224291013,
+      14.454970500000002
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313419",
+    "name": "Leyte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.284353,
+      10.185444,
+      125.16778299999999,
+      11.557115
+    ],
+    "label": [
+      124.87671677704728,
+      10.870917
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317271",
+    "name": "Lucena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.498413,
+      13.87816,
+      121.63689199999999,
+      13.996386
+    ],
+    "label": [
+      121.56778018528334,
+      13.933421
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313389",
+    "name": "Maguindanao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.96518,
+      6.636288,
+      124.90858300000002,
+      7.669558
+    ],
+    "label": [
+      124.28544795581169,
+      7.1583665
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317251",
+    "name": "Makati",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.006209,
+      14.527489,
+      121.08045400000003,
+      14.574972
+    ],
+    "label": [
+      121.02987490204849,
+      14.5520935
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317237",
+    "name": "Malabon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.928942,
+      14.636483,
+      121.00836700000002,
+      14.693431
+    ],
+    "label": [
+      120.96592459460203,
+      14.665403999999999
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311695",
+    "name": "Mandaluyong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.026497,
+      14.562453,
+      121.07268399999998,
+      14.594396
+    ],
+    "label": [
+      121.05017627970165,
+      14.5777775
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317199",
+    "name": "Mandaue",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.914407,
+      10.309299,
+      123.97966600000001,
+      10.401066
+    ],
+    "label": [
+      123.94438356352322,
+      10.3542065
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317245",
+    "name": "Marikina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.088656,
+      14.608641,
+      121.15211,
+      14.663462
+    ],
+    "label": [
+      121.1227003836752,
+      14.6330295
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311535",
+    "name": "Marinduque",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.813731,
+      13.201606,
+      122.128917,
+      13.568508
+    ],
+    "label": [
+      121.97264507937302,
+      13.384589
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313451",
+    "name": "Masbate",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.944102,
+      11.725572,
+      124.07252,
+      13.153551
+    ],
+    "label": [
+      123.74070276447861,
+      12.1617295
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317231",
+    "name": "Metro Manila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.947584,
+      14.55744,
+      121.03728799999999,
+      14.63044
+    ],
+    "label": [
+      120.99500965826546,
+      14.594600499999999
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313383",
+    "name": "Misamis Occidental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.549001,
+      8.008039,
+      123.88477599999999,
+      8.670722
+    ],
+    "label": [
+      123.71123676768465,
+      8.303819
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313407",
+    "name": "Misamis Oriental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.261693,
+      8.324176,
+      125.32333,
+      9.081947
+    ],
+    "label": [
+      125.04083966781697,
+      8.800745500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313485",
+    "name": "Mountain",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.773538,
+      16.843417,
+      121.57059500000003,
+      17.298324
+    ],
+    "label": [
+      121.07651473937581,
+      17.0719555
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317259",
+    "name": "Muntinlupa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.014196,
+      14.359142,
+      121.143438,
+      14.47051
+    ],
+    "label": [
+      121.08291195381176,
+      14.4208695
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317229",
+    "name": "Naga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.139619,
+      13.568648,
+      123.36830600000002,
+      13.663277
+    ],
+    "label": [
+      123.24410524999999,
+      13.5942765
+    ],
+    "classification": "Independent Component City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317233",
+    "name": "Navotas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.916214,
+      14.627864,
+      120.976856,
+      14.701879
+    ],
+    "label": [
+      120.94564473517298,
+      14.660468000000002
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313429",
+    "name": "Negros Occidental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.395193,
+      9.437649,
+      123.57553100000001,
+      10.996405
+    ],
+    "label": [
+      123.00199425223931,
+      10.206732500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313425",
+    "name": "Negros Oriental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.597097,
+      9.035305,
+      123.36572799999999,
+      10.445099
+    ],
+    "label": [
+      123.01606713330509,
+      9.7818055
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313449",
+    "name": "Northern Samar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.133556,
+      12.226231,
+      125.34962000000002,
+      12.591254
+    ],
+    "label": [
+      124.83735301454999,
+      12.4060325
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313495",
+    "name": "Nueva Ecija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.627294,
+      15.165069,
+      121.36843699999997,
+      16.136948
+    ],
+    "label": [
+      120.99708386044625,
+      15.640131
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313487",
+    "name": "Nueva Vizcaya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.754521,
+      15.77759,
+      121.44770899999997,
+      16.7643
+    ],
+    "label": [
+      121.04193961141402,
+      16.279472
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311475",
+    "name": "Occidental Mindoro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.079926,
+      12.158108,
+      121.24781300000001,
+      13.866278
+    ],
+    "label": [
+      121.01286665144019,
+      12.8919945
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317269",
+    "name": "Olongapo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.209321,
+      14.802353,
+      120.454901,
+      14.933545
+    ],
+    "label": [
+      120.32514774455313,
+      14.8686805
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313455",
+    "name": "Oriental Mindoro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.779222,
+      12.219916,
+      121.55298900000003,
+      13.530341
+    ],
+    "label": [
+      121.36756226645736,
+      12.892727
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317223",
+    "name": "Ormoc",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.48765,
+      10.983303,
+      124.670121,
+      11.156765
+    ],
+    "label": [
+      124.57319842857143,
+      11.087622
+    ],
+    "classification": "Independent Component City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313367",
+    "name": "Palawan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      116.954926,
+      6.970933,
+      121.25863700000002,
+      12.323676
+    ],
+    "label": [
+      117.85858404630329,
+      9.008022
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313497",
+    "name": "Pampanga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.35992,
+      14.778957,
+      120.94190000000003,
+      15.273745
+    ],
+    "label": [
+      120.66810579837606,
+      15.021874
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311685",
+    "name": "Pangasinan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      119.755707,
+      15.614034,
+      120.92598399999997,
+      16.387356
+    ],
+    "label": [
+      120.63840207274706,
+      16.006567
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317255",
+    "name": "Parañaque",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.973393,
+      14.438567,
+      121.05714499999999,
+      14.534003
+    ],
+    "label": [
+      121.02451451406174,
+      14.487345
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317253",
+    "name": "Pasay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.980154,
+      14.505906,
+      121.04462699999999,
+      14.557705
+    ],
+    "label": [
+      121.01386089356967,
+      14.5307265
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317249",
+    "name": "Pasig",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.064483,
+      14.524899,
+      121.12577799999997,
+      14.615116
+    ],
+    "label": [
+      121.09387893000115,
+      14.568497
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317265",
+    "name": "Pateros",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.076569,
+      14.534827,
+      121.091677,
+      14.549504
+    ],
+    "label": [
+      121.08298148061448,
+      14.5421655
+    ],
+    "classification": "Independent Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317221",
+    "name": "Puerto Princesa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      118.382335,
+      9.521117,
+      119.19630000000001,
+      10.300279
+    ],
+    "label": [
+      118.68574818283723,
+      9.9068055
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313459",
+    "name": "Quezon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.264464,
+      13.174018,
+      122.81589400000001,
+      15.208064
+    ],
+    "label": [
+      121.6532485747027,
+      14.191636
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317241",
+    "name": "Quezon City",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.999302,
+      14.583605,
+      121.154268,
+      14.76123
+    ],
+    "label": [
+      121.07856135004123,
+      14.672958
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313489",
+    "name": "Quirino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.287615,
+      15.9243,
+      122.03754399999997,
+      16.651232
+    ],
+    "label": [
+      121.62786120729727,
+      16.307945500000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311693",
+    "name": "Rizal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.11837,
+      14.290549,
+      121.46052500000002,
+      14.890461
+    ],
+    "label": [
+      121.2884021905935,
+      14.584684
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313447",
+    "name": "Romblon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.681814,
+      12.10456,
+      122.68751099999997,
+      12.950141
+    ],
+    "label": [
+      122.59260704858923,
+      12.3816795
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313435",
+    "name": "Samar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.146251,
+      11.094387,
+      125.349176,
+      12.330927
+    ],
+    "label": [
+      125.14524777466255,
+      11.710272499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317247",
+    "name": "San Juan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.02995,
+      14.5849,
+      121.07138900000001,
+      14.606914
+    ],
+    "label": [
+      121.05101298126417,
+      14.595907
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317273",
+    "name": "Santiago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.335364,
+      16.610614,
+      121.60805299999998,
+      16.832668
+    ],
+    "label": [
+      121.54117442086465,
+      16.718252
+    ],
+    "classification": "Independent Component City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313413",
+    "name": "Sarangani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.370282,
+      5.583576,
+      125.52973400000002,
+      6.434871
+    ],
+    "label": [
+      125.39127081073272,
+      5.9951185
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313371",
+    "name": "Siquijor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.471202,
+      9.098334,
+      123.72242299999999,
+      9.293931
+    ],
+    "label": [
+      123.57844830682481,
+      9.1926945
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313465",
+    "name": "Sorsogon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      123.49616,
+      12.535834,
+      124.188243,
+      13.118511
+    ],
+    "label": [
+      123.97234963748713,
+      12.8250595
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313415",
+    "name": "South Cotabato",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.249295,
+      6.001029,
+      125.17650099999997,
+      6.63944
+    ],
+    "label": [
+      124.88734636528025,
+      6.306597
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313417",
+    "name": "Southern Leyte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.766012,
+      9.916938,
+      125.30616300000003,
+      10.622137
+    ],
+    "label": [
+      125.15994397914841,
+      10.321255
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313395",
+    "name": "Sultan Kudarat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.03297,
+      6.13265,
+      125.193578,
+      6.860305
+    ],
+    "label": [
+      124.32757774883474,
+      6.4968905
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313357",
+    "name": "Sulu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.488617,
+      5.495754,
+      121.94320700000003,
+      6.380764
+    ],
+    "label": [
+      121.15105253151563,
+      5.9742495
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313405",
+    "name": "Surigao del Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      125.727034,
+      7.899563,
+      126.46615600000001,
+      9.492336
+    ],
+    "label": [
+      126.13916808780654,
+      8.6957865
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317227",
+    "name": "Tacloban",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      124.919825,
+      11.192094,
+      125.042735,
+      11.334418
+    ],
+    "label": [
+      124.9596703504138,
+      11.2632715
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317263",
+    "name": "Taguig City",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.032108,
+      14.454146,
+      121.13470799999999,
+      14.557274
+    ],
+    "label": [
+      121.08945860540896,
+      14.504611
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313493",
+    "name": "Tarlac",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.143809,
+      15.168997,
+      120.78222,
+      15.869833
+    ],
+    "label": [
+      120.46601954166854,
+      15.518587499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313351",
+    "name": "Tawi-Tawi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      119.435395,
+      4.655707,
+      120.25293999999997,
+      5.349595
+    ],
+    "label": [
+      120.02916997541574,
+      5.199612
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317239",
+    "name": "Valenzuela City",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      120.931884,
+      14.660224,
+      121.03728799999999,
+      14.739478
+    ],
+    "label": [
+      120.97963716666666,
+      14.700584
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313503",
+    "name": "Zambales",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      119.867198,
+      14.756415,
+      120.46006899999998,
+      15.852521
+    ],
+    "label": [
+      120.11897191817505,
+      15.300413500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316095",
+    "name": "Zamboanga Peninsula",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.897797,
+      6.89643,
+      122.37907999999999,
+      7.472846
+    ],
+    "label": [
+      122.20702038597139,
+      7.199871
+    ],
+    "classification": "Highly Urbanized City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313365",
+    "name": "Zamboanga Sibugay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.260682,
+      7.291327,
+      123.09644600000001,
+      7.945355
+    ],
+    "label": [
+      122.94849565912472,
+      7.702536
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313379",
+    "name": "Zamboanga del Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      121.904276,
+      7.139823,
+      123.556107,
+      8.726955
+    ],
+    "label": [
+      122.4633015694455,
+      7.931937
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313381",
+    "name": "Zamboanga del Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321169",
+    "countryId": "ne:adm0:1159321169",
+    "bounds": [
+      122.913873,
+      7.36872,
+      123.70421199999998,
+      8.231953
+    ],
+    "label": [
+      123.2674260912392,
+      7.783881
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

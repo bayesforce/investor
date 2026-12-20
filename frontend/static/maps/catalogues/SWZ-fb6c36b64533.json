@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ne:adm1:1159307767",
+    "name": "Hhohho",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321289",
+    "countryId": "ne:adm0:1159321289",
+    "bounds": [
+      30.897318,
+      -26.456524,
+      31.746965999999986,
+      -25.735999
+    ],
+    "label": [
+      31.36971555732913,
+      -26.041871999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307769",
+    "name": "Lubombo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321289",
+    "countryId": "ne:adm0:1159321289",
+    "bounds": [
+      31.488239,
+      -27.162338,
+      32.11739799999998,
+      -25.93079
+    ],
+    "label": [
+      31.85140260619029,
+      -26.544477999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307771",
+    "name": "Manzini",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321289",
+    "countryId": "ne:adm0:1159321289",
+    "bounds": [
+      30.782906,
+      -26.877739,
+      31.697682999999984,
+      -26.151892
+    ],
+    "label": [
+      31.185817703698305,
+      -26.5150475
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307773",
+    "name": "Shiselweni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321289",
+    "countryId": "ne:adm0:1159321289",
+    "bounds": [
+      30.885294,
+      -27.316264,
+      31.968259999999987,
+      -26.755783
+    ],
+    "label": [
+      31.33569436603778,
+      -27.036334
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

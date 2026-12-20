@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159317127",
+    "name": "Dushanbe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321307",
+    "countryId": "ne:adm0:1159321307",
+    "bounds": [
+      68.689332,
+      38.469311,
+      68.86123800000001,
+      38.658229
+    ],
+    "label": [
+      68.77726085757713,
+      38.562203499999995
+    ],
+    "classification": "Independent City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308469",
+    "name": "Gorno-Badakhshan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321307",
+    "countryId": "ne:adm0:1159321307",
+    "bounds": [
+      70.27383,
+      36.678641,
+      75.16412500000001,
+      39.467411
+    ],
+    "label": [
+      73.05508123820042,
+      38.0698735
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308471",
+    "name": "Khatlon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321307",
+    "countryId": "ne:adm0:1159321307",
+    "bounds": [
+      67.771966,
+      36.925241,
+      70.43909100000002,
+      38.734794
+    ],
+    "label": [
+      69.15706095765768,
+      37.8315935
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308475",
+    "name": "Khujand",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321307",
+    "countryId": "ne:adm0:1159321307",
+    "bounds": [
+      67.34269,
+      38.899403,
+      70.97952200000003,
+      41.039977
+    ],
+    "label": [
+      69.05918492632861,
+      39.969784000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308473",
+    "name": "districts of Republican Subordination",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321307",
+    "countryId": "ne:adm0:1159321307",
+    "bounds": [
+      68.037635,
+      37.902545,
+      72.22866799999997,
+      39.612105
+    ],
+    "label": [
+      69.34365166761054,
+      38.757273
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

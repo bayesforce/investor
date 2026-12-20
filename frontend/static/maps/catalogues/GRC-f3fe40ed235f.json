@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159314215",
+    "name": "Attica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      22.899669,
+      35.829169,
+      24.087413000000026,
+      38.343573
+    ],
+    "label": [
+      23.801938802231263,
+      37.9964055
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314261",
+    "name": "Central Greece",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      21.362345,
+      37.960028,
+      24.68384900000001,
+      39.243729
+    ],
+    "label": [
+      22.53105994283369,
+      38.684332999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314337",
+    "name": "Centre Macedonia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      21.692661,
+      39.912665,
+      24.12166000000002,
+      41.399903
+    ],
+    "label": [
+      22.789022232343974,
+      40.655796499999994
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314211",
+    "name": "Crete",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      23.51824,
+      34.815009,
+      26.32113700000002,
+      35.686957
+    ],
+    "label": [
+      24.46710718868208,
+      35.30919
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314329",
+    "name": "East Macedonia and Thrace",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      23.619158,
+      40.398139,
+      26.636595999999997,
+      41.750476
+    ],
+    "label": [
+      25.017512019389805,
+      41.233505
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314335",
+    "name": "Epirus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      19.999848,
+      38.9501,
+      21.38508300000001,
+      40.326634
+    ],
+    "label": [
+      20.655552741642417,
+      39.6387905
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314259",
+    "name": "Ionian Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      19.626475,
+      37.651516,
+      20.99634900000001,
+      39.82453
+    ],
+    "label": [
+      20.78915163498735,
+      37.781195499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314339",
+    "name": "Mount Athos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      23.991222,
+      40.124701,
+      24.393808999999976,
+      40.449164
+    ],
+    "label": [
+      24.211221583476625,
+      40.282172
+    ],
+    "classification": "Autonomous Monastic State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314257",
+    "name": "North Aegean",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      24.973643,
+      37.51317,
+      27.067881999999997,
+      40.0362
+    ],
+    "label": [
+      26.813946044716335,
+      37.7281555
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314217",
+    "name": "Peloponnese",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      21.567556,
+      36.390937,
+      23.442115,
+      38.16295
+    ],
+    "label": [
+      22.263327378466382,
+      37.2788965
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314213",
+    "name": "South Aegean",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      24.275157,
+      35.349351,
+      28.239756999999997,
+      38.00023
+    ],
+    "label": [
+      27.90577542767752,
+      36.171169
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314263",
+    "name": "Thessalia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      21.110371,
+      38.957028,
+      24.09473700000001,
+      40.173621
+    ],
+    "label": [
+      22.06092126349568,
+      39.567623999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314331",
+    "name": "West Greece",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      20.72934,
+      37.373068,
+      22.372206000000006,
+      39.153941
+    ],
+    "label": [
+      21.481494666593676,
+      37.8576835
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314333",
+    "name": "West Macedonia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320811",
+    "countryId": "ne:adm0:1159320811",
+    "bounds": [
+      20.739552,
+      39.795194,
+      22.171081000000015,
+      40.927994
+    ],
+    "label": [
+      21.428258480076366,
+      40.358416
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

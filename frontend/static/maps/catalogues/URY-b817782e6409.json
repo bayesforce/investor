@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ne:adm1:1159307729",
+    "name": "Artigas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -57.889769,
+      -31.078723,
+      -55.988954999999976,
+      -30.09687
+    ],
+    "label": [
+      -57.0487197272352,
+      -30.585884
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307753",
+    "name": "Canelones",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -56.471922000000006,
+      -34.901003,
+      -55.37376400000005,
+      -34.207731
+    ],
+    "label": [
+      -55.96088997020145,
+      -34.555280499999995
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307743",
+    "name": "Cerro Largo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -55.344808,
+      -33.024961,
+      -53.11083599999995,
+      -31.664237
+    ],
+    "label": [
+      -54.26924178222714,
+      -32.346061500000005
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307725",
+    "name": "Colonia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -58.415617,
+      -34.475109,
+      -56.94178999999997,
+      -33.77799
+    ],
+    "label": [
+      -57.5861582145221,
+      -34.1187585
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307745",
+    "name": "Durazno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -57.179036999999994,
+      -33.497077,
+      -55.00997000000001,
+      -32.427323
+    ],
+    "label": [
+      -56.05606097009279,
+      -32.961372499999996
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307731",
+    "name": "Flores",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -57.347992999999974,
+      -33.988364,
+      -56.42176999999998,
+      -33.123094
+    ],
+    "label": [
+      -56.87025052460089,
+      -33.564462500000005
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307755",
+    "name": "Florida",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -56.532978000000014,
+      -34.432988,
+      -55.091076000000044,
+      -33.118237
+    ],
+    "label": [
+      -55.86996090286462,
+      -33.7928985
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307759",
+    "name": "Lavalleja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -55.61910599999999,
+      -34.621917,
+      -54.12570900000003,
+      -33.336983
+    ],
+    "label": [
+      -54.98987344479619,
+      -33.9793985
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307761",
+    "name": "Maldonado",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -55.473275,
+      -34.973403,
+      -54.46088199999991,
+      -33.926043
+    ],
+    "label": [
+      -54.767759993350296,
+      -34.450016000000005
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307763",
+    "name": "Montevideo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -56.420766000000015,
+      -34.941188,
+      -56.03587600000009,
+      -34.713436
+    ],
+    "label": [
+      -56.234555577252806,
+      -34.8253725
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307733",
+    "name": "Paysandú",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -58.20261800000003,
+      -32.614288,
+      -56.24485600000003,
+      -31.47043
+    ],
+    "label": [
+      -57.21977110502298,
+      -32.0302925
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307747",
+    "name": "Rivera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -56.188219000000004,
+      -32.122845,
+      -54.467220999999995,
+      -30.843388
+    ],
+    "label": [
+      -55.194472526516606,
+      -31.4836585
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307765",
+    "name": "Rocha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -54.538163999999995,
+      -34.806899,
+      -53.37909499999995,
+      -33.124979
+    ],
+    "label": [
+      -53.99538799869956,
+      -33.9773495
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307735",
+    "name": "Río Negro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -58.418934999999976,
+      -33.429132,
+      -56.55935900000003,
+      -32.363399
+    ],
+    "label": [
+      -57.430991536797116,
+      -32.900007
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307737",
+    "name": "Salto",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -58.07523600000002,
+      -31.871336,
+      -56.009874000000025,
+      -30.752231
+    ],
+    "label": [
+      -57.061502557344845,
+      -31.311266
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307727",
+    "name": "San José",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -57.16747700000002,
+      -34.793535,
+      -56.35422900000003,
+      -33.849716
+    ],
+    "label": [
+      -56.755159721081455,
+      -34.3231245
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307741",
+    "name": "Soriano",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -58.43936100000002,
+      -33.962991,
+      -57.077725000000044,
+      -33.021395
+    ],
+    "label": [
+      -57.83904272872004,
+      -33.490849499999996
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307749",
+    "name": "Tacuarembó",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -56.66679399999998,
+      -32.861095,
+      -54.654514000000006,
+      -31.256076
+    ],
+    "label": [
+      -55.504409048636184,
+      -32.0514285
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307751",
+    "name": "Treinta y Tres",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321353",
+    "countryId": "ne:adm0:1159321353",
+    "bounds": [
+      -55.14838500000002,
+      -33.465347,
+      -53.182836000000066,
+      -32.705084
+    ],
+    "label": [
+      -54.28395987248393,
+      -33.077722
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

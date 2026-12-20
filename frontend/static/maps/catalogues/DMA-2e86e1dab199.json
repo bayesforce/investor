@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159311605",
+    "name": "Saint Andrew",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.44921099999999,
+      15.444872,
+      -61.268624999999986,
+      15.633083
+    ],
+    "label": [
+      -61.35389583759275,
+      15.5398255
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311607",
+    "name": "Saint David",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.33457099999998,
+      15.316662,
+      -61.249257,
+      15.509914
+    ],
+    "label": [
+      -61.29336306397009,
+      15.421922
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311611",
+    "name": "Saint George",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.393598999999995,
+      15.253798,
+      -61.304160000000024,
+      15.345524
+    ],
+    "label": [
+      -61.35121440894642,
+      15.302292999999999
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311613",
+    "name": "Saint John",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.488922,
+      15.503008,
+      -61.407718999999986,
+      15.633857
+    ],
+    "label": [
+      -61.44100450778826,
+      15.5703195
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311615",
+    "name": "Saint Joseph",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.455329000000006,
+      15.389345,
+      -61.317363,
+      15.494455
+    ],
+    "label": [
+      -61.38253547386739,
+      15.4408535
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311617",
+    "name": "Saint Luke",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.373177999999996,
+      15.235918,
+      -61.355654999999956,
+      15.260347
+    ],
+    "label": [
+      -61.36455917099576,
+      15.2487985
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311619",
+    "name": "Saint Mark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.37612899999999,
+      15.201809,
+      -61.346384,
+      15.243799
+    ],
+    "label": [
+      -61.362297419552576,
+      15.224377
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311621",
+    "name": "Saint Patrick",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.35661099999999,
+      15.211697,
+      -61.25373300000007,
+      15.332668
+    ],
+    "label": [
+      -61.30937397596537,
+      15.2640685
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311623",
+    "name": "Saint Paul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.41600699999998,
+      15.312812,
+      -61.32743999999997,
+      15.404951
+    ],
+    "label": [
+      -61.36707646381228,
+      15.3658515
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311625",
+    "name": "Saint Peter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320543",
+    "countryId": "ne:adm0:1159320543",
+    "bounds": [
+      -61.484001999999975,
+      15.46633,
+      -61.40567800000008,
+      15.534168
+    ],
+    "label": [
+      -61.44058700037049,
+      15.4987315
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

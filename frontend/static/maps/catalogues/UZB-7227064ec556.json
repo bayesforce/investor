@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159308525",
+    "name": "Andijan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      71.581812,
+      40.38565,
+      73.148641,
+      41.072843
+    ],
+    "label": [
+      72.28848381646998,
+      40.72604200000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308509",
+    "name": "Bukhara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      62.18037,
+      38.940374,
+      65.36544700000002,
+      41.493282
+    ],
+    "label": [
+      63.649712941578855,
+      40.2075075
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308467",
+    "name": "Fergana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      70.353824,
+      39.874466,
+      72.22832800000003,
+      40.774747
+    ],
+    "label": [
+      71.28071552854891,
+      40.458698
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308529",
+    "name": "Jizzakh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      66.61426,
+      39.484413,
+      68.69654500000001,
+      41.20038
+    ],
+    "label": [
+      67.5058890345853,
+      40.3510515
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308515",
+    "name": "Karakalpakstan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      55.975839,
+      40.985871,
+      62.470999000000006,
+      45.558719
+    ],
+    "label": [
+      59.14879476402304,
+      43.286609
+    ],
+    "classification": "Automonous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308527",
+    "name": "Namangan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      70.397181,
+      40.616901,
+      72.19548600000002,
+      41.54992
+    ],
+    "label": [
+      71.32276327698324,
+      41.0843925
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308517",
+    "name": "Navoiy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      61.743084,
+      39.464258,
+      66.80122499999999,
+      43.722785
+    ],
+    "label": [
+      64.30431833282019,
+      41.555552500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308521",
+    "name": "Qashqadaryo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      64.367566,
+      37.966593,
+      67.678587,
+      39.556759
+    ],
+    "label": [
+      66.08332348494629,
+      38.75886199999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308519",
+    "name": "Samarqand",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      65.121483,
+      39.290431,
+      67.503715,
+      40.626616
+    ],
+    "label": [
+      66.41389348198555,
+      39.9503785
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308533",
+    "name": "Sirdaryo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      68.091792,
+      39.819638,
+      69.12402900000001,
+      40.951691
+    ],
+    "label": [
+      68.62925397111005,
+      40.5636095
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308523",
+    "name": "Surxondaryo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      66.493491,
+      37.185147,
+      68.36066399999999,
+      39.002978
+    ],
+    "label": [
+      67.5326859984952,
+      38.0997165
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308535",
+    "name": "Tashkent",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      68.649524,
+      40.181735,
+      71.25320099999999,
+      42.29096
+    ],
+    "label": [
+      69.84152204152937,
+      41.2322865
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315879",
+    "name": "Tashkent",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      69.136069,
+      41.219172,
+      69.36376999999999,
+      41.403552
+    ],
+    "label": [
+      69.25417871132483,
+      41.311184
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308511",
+    "name": "Xorazm",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321405",
+    "countryId": "ne:adm0:1159321405",
+    "bounds": [
+      60.049182,
+      40.505516,
+      62.44727899999998,
+      42.005576
+    ],
+    "label": [
+      60.886989593563136,
+      41.2619785
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

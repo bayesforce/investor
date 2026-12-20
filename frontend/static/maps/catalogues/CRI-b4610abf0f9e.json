@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ne:adm1:1159310123",
+    "name": "Alajuela",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320525",
+    "countryId": "ne:adm0:1159320525",
+    "bounds": [
+      -85.44118800000001,
+      9.824517,
+      -84.15773000000002,
+      11.070411
+    ],
+    "label": [
+      -84.46842484470949,
+      10.463651
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310113",
+    "name": "Cartago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320525",
+    "countryId": "ne:adm0:1159320525",
+    "bounds": [
+      -84.07928099999998,
+      9.467588,
+      -83.31891399999995,
+      10.136229
+    ],
+    "label": [
+      -83.70790206052263,
+      9.796508
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310125",
+    "name": "Guanacaste",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320525",
+    "countryId": "ne:adm0:1159320525",
+    "bounds": [
+      -85.946441,
+      9.724823,
+      -84.76399399999997,
+      11.209937
+    ],
+    "label": [
+      -85.28584927234614,
+      10.4745955
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310117",
+    "name": "Heredia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320525",
+    "countryId": "ne:adm0:1159320525",
+    "bounds": [
+      -84.20185700000002,
+      9.945646,
+      -83.70356700000002,
+      10.789446
+    ],
+    "label": [
+      -84.01232871082325,
+      10.371512
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310119",
+    "name": "Limón",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320525",
+    "countryId": "ne:adm0:1159320525",
+    "bounds": [
+      -83.942726,
+      9.070642,
+      -82.562837,
+      10.93797
+    ],
+    "label": [
+      -83.36947484267134,
+      10.0035875
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308015",
+    "name": "Puntarenas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320525",
+    "countryId": "ne:adm0:1159320525",
+    "bounds": [
+      -87.11766499999999,
+      5.515082,
+      -82.71936499999998,
+      10.331979
+    ],
+    "label": [
+      -83.26922684820285,
+      9.182876499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310121",
+    "name": "San José",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320525",
+    "countryId": "ne:adm0:1159320525",
+    "bounds": [
+      -84.59162700000002,
+      9.066062,
+      -83.42939799999999,
+      10.198964
+    ],
+    "label": [
+      -84.05984407229923,
+      9.6322545
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

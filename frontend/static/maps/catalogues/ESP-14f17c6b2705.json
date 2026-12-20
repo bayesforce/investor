@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "ne:adm1:1159310639",
+    "name": "A Coruña",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -9.291982000000019,
+      42.530707,
+      -7.668324000000041,
+      43.793443
+    ],
+    "label": [
+      -8.574238616052526,
+      43.172044
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317811",
+    "name": "Albacete",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -2.8821249999999736,
+      38.023623,
+      -0.9034790000000044,
+      39.422042
+    ],
+    "label": [
+      -1.9538086590723034,
+      38.723301000000006
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317803",
+    "name": "Alicante",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -1.084450000000004,
+      37.84291,
+      0.23454800000001796,
+      38.882758
+    ],
+    "label": [
+      -0.7672463483753924,
+      38.3617415
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317829",
+    "name": "Almería",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -3.140225999999984,
+      36.680365,
+      -1.641617999999994,
+      37.91567
+    ],
+    "label": [
+      -2.187341419018432,
+      37.2976715
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310645",
+    "name": "Araba / Álava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -3.280078000000003,
+      42.496683,
+      -2.2391339999999786,
+      43.204982
+    ],
+    "label": [
+      -2.681971429229624,
+      42.8522425
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310635",
+    "name": "Asturias",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -7.171624000000008,
+      42.892834,
+      -4.5123179999999365,
+      43.66295
+    ],
+    "label": [
+      -5.848612346184597,
+      43.2778755
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310641",
+    "name": "Badajoz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -7.359210000000019,
+      37.938977,
+      -4.658391999999935,
+      39.449815
+    ],
+    "label": [
+      -6.227751219150711,
+      38.6972895
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308465",
+    "name": "Balearic Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      1.212169,
+      38.638646,
+      4.337086999999997,
+      40.079413
+    ],
+    "label": [
+      2.8850390763471476,
+      39.61756
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309497",
+    "name": "Barcelona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      1.36998,
+      41.192165,
+      2.7784970000000158,
+      42.318374
+    ],
+    "label": [
+      1.9531668673869844,
+      41.756698
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317785",
+    "name": "Biscay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -3.4450299999999743,
+      43.02062,
+      -2.406784000000016,
+      43.452501
+    ],
+    "label": [
+      -2.859806777146856,
+      43.235447
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317763",
+    "name": "Burgos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -4.330759999999998,
+      41.45765,
+      -2.5129419999999527,
+      43.201188
+    ],
+    "label": [
+      -3.680441358159064,
+      42.328812
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308497",
+    "name": "Cantabria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -4.836029999999994,
+      42.762506,
+      -3.1495440000000485,
+      43.518256
+    ],
+    "label": [
+      -4.265879077330487,
+      43.1397445
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317799",
+    "name": "Castellón",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -0.8390909999999963,
+      39.71544,
+      0.5237599999999816,
+      40.779914
+    ],
+    "label": [
+      -0.05513526455678894,
+      40.2489535
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310507",
+    "name": "Ceuta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -5.398859000000016,
+      35.847357,
+      -5.283070000000009,
+      35.926174
+    ],
+    "label": [
+      -5.339790400919039,
+      35.8861085
+    ],
+    "classification": "Autonomous City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308493",
+    "name": "Ciudad Real",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -5.036586,
+      38.348874,
+      -2.6438420000000633,
+      39.576769
+    ],
+    "label": [
+      -3.89303037851095,
+      38.9619115
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308499",
+    "name": "Community of Madrid",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -4.571886000000006,
+      39.893534,
+      -3.0622360000000413,
+      41.161751
+    ],
+    "label": [
+      -3.770813625589896,
+      40.5269585
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317809",
+    "name": "Cuenca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -3.1700650000000223,
+      39.226733,
+      -1.1454800000000205,
+      40.65979
+    ],
+    "label": [
+      -2.151064036821452,
+      39.941451
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317813",
+    "name": "Cáceres",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -7.557285999999976,
+      39.031473,
+      -4.944369999999992,
+      40.48032
+    ],
+    "label": [
+      -6.147486439267963,
+      39.7556615
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317821",
+    "name": "Cádiz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -6.437896000000023,
+      36.006456,
+      -5.084663999999975,
+      37.045881
+    ],
+    "label": [
+      -5.918723196317538,
+      36.5260885
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308491",
+    "name": "Córdoba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -5.581827999999973,
+      37.186572,
+      -4.000873000000013,
+      38.728412
+    ],
+    "label": [
+      -4.850312651112501,
+      37.9521105
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317787",
+    "name": "Gipuzkoa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -2.602819000000011,
+      42.900069,
+      -1.7497300000000564,
+      43.395087
+    ],
+    "label": [
+      -2.2083205542220004,
+      43.150996500000005
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317795",
+    "name": "Girona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      1.712174,
+      41.645582,
+      3.317719000000011,
+      42.493712
+    ],
+    "label": [
+      2.838314794381674,
+      42.070785
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317827",
+    "name": "Granada",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -4.320300999999972,
+      36.695516,
+      -2.209653000000003,
+      38.080647
+    ],
+    "label": [
+      -3.2344622968600536,
+      37.391242
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317807",
+    "name": "Guadalajara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -3.545772999999997,
+      40.155342,
+      -1.537057999999945,
+      41.322129
+    ],
+    "label": [
+      -2.499529796973945,
+      40.740924
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317817",
+    "name": "Huelva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -7.529691000000014,
+      36.808173,
+      -6.1244100000000685,
+      38.209296
+    ],
+    "label": [
+      -6.924939757645016,
+      37.5060195
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317789",
+    "name": "Huesca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -0.9246899999999982,
+      41.350929,
+      0.7695449999999937,
+      42.918727
+    ],
+    "label": [
+      -0.0213801968703774,
+      42.1309945
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317825",
+    "name": "Jaén",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -4.284320999999977,
+      37.378437,
+      -2.4302599999999757,
+      38.533126
+    ],
+    "label": [
+      -3.508116500389831,
+      37.936966
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310643",
+    "name": "La Rioja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -3.1209670000000074,
+      41.918449,
+      -1.685782999999958,
+      42.644116
+    ],
+    "label": [
+      -2.4745913946722977,
+      42.281166
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317831",
+    "name": "Las Palmas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -15.821767000000023,
+      27.734361,
+      -13.417795000000012,
+      29.289455
+    ],
+    "label": [
+      -15.597561357288559,
+      27.9551865
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317781",
+    "name": "León",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -7.071035999999992,
+      42.030752,
+      -4.726863999999921,
+      43.23855
+    ],
+    "label": [
+      -5.961842897399975,
+      42.633495999999994
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317793",
+    "name": "Lleida",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      0.324198,
+      41.232832,
+      1.842546000000027,
+      42.846585
+    ],
+    "label": [
+      1.1735852456583518,
+      42.037723
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317757",
+    "name": "Lugo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -7.9998090000000275,
+      42.325526,
+      -6.828285999999991,
+      43.752672
+    ],
+    "label": [
+      -7.448601771077344,
+      43.0406035
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310505",
+    "name": "Melilla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -2.966920000000016,
+      35.267874,
+      -2.9129129999999464,
+      35.329779
+    ],
+    "label": [
+      -2.947729516275393,
+      35.3009285
+    ],
+    "classification": "Autonomous City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310549",
+    "name": "Murcia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -2.3385339999999815,
+      37.381036,
+      -0.7012429999999767,
+      38.754095
+    ],
+    "label": [
+      -1.6694175173893937,
+      38.065442
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317823",
+    "name": "Málaga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -5.607844,
+      36.297105,
+      -3.768205000000023,
+      37.27755
+    ],
+    "label": [
+      -4.543619903182278,
+      36.7863075
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315293",
+    "name": "Navarre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -2.4945450000000164,
+      41.908863,
+      -0.7450319999999806,
+      43.304929
+    ],
+    "label": [
+      -1.8259443575220857,
+      42.6073865
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317761",
+    "name": "Ourense",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -8.342286000000001,
+      41.805951,
+      -6.735706999999934,
+      42.578454
+    ],
+    "label": [
+      -7.548792838166882,
+      42.187141
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317779",
+    "name": "Palencia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -5.026952999999992,
+      41.763257,
+      -3.8924599999999714,
+      43.050938
+    ],
+    "label": [
+      -4.619434559034051,
+      42.422129
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317759",
+    "name": "Pontevedra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -8.942615999999987,
+      41.888902,
+      -7.86814899999996,
+      42.853013
+    ],
+    "label": [
+      -8.53012231076725,
+      42.3752835
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317773",
+    "name": "Salamanca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -6.942491000000018,
+      40.244366,
+      -5.095759999999984,
+      41.302992
+    ],
+    "label": [
+      -6.026249562013241,
+      40.774646
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315577",
+    "name": "Santa Cruz de Tenerife",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -18.167226000000028,
+      27.642239,
+      -16.11774700000001,
+      28.855619
+    ],
+    "label": [
+      -16.621185174526886,
+      28.292730499999998
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317769",
+    "name": "Segovia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -4.713852999999972,
+      40.633368,
+      -3.1987910000000284,
+      41.583246
+    ],
+    "label": [
+      -4.183455270024053,
+      41.108692500000004
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317815",
+    "name": "Seville",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -6.531376000000023,
+      36.842074,
+      -4.653231000000005,
+      38.190202
+    ],
+    "label": [
+      -5.643842878122541,
+      37.508164
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317767",
+    "name": "Soria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -3.542962999999986,
+      41.063799,
+      -1.7855440000000158,
+      42.142208
+    ],
+    "label": [
+      -2.713561276115824,
+      41.604102
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317797",
+    "name": "Tarragona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      0.167463,
+      40.526163,
+      1.6278290000000197,
+      41.576116
+    ],
+    "label": [
+      0.6169267938919594,
+      41.0474825
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317791",
+    "name": "Teruel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -1.8082560000000285,
+      39.852245,
+      0.28972900000002255,
+      41.354346
+    ],
+    "label": [
+      -0.923356958828777,
+      40.5996665
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317805",
+    "name": "Toledo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -5.391008999999997,
+      39.25967,
+      -2.9082390000000373,
+      40.309478
+    ],
+    "label": [
+      -4.09881756161877,
+      39.7821195
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315295",
+    "name": "Valencia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -1.5182740000000194,
+      38.693831,
+      -0.030995000000018536,
+      40.203205
+    ],
+    "label": [
+      -0.7917411041241613,
+      39.3296485
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317777",
+    "name": "Valladolid",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -5.520755000000008,
+      41.097507,
+      -3.9806150000000002,
+      42.309398
+    ],
+    "label": [
+      -4.698637722774869,
+      41.7102535
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317775",
+    "name": "Zamora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -7.0281439999999975,
+      41.116151,
+      -5.228726999999992,
+      42.252873
+    ],
+    "label": [
+      -5.9455178345604,
+      41.681535
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315291",
+    "name": "Zaragoza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -2.1733500000000276,
+      40.943787,
+      0.3772690000000125,
+      42.742559
+    ],
+    "label": [
+      -1.1714880491040596,
+      41.842024
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317771",
+    "name": "Ávila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320587",
+    "countryId": "ne:adm0:1159320587",
+    "bounds": [
+      -5.727733000000001,
+      40.088819,
+      -4.1612910000000625,
+      41.160789
+    ],
+    "label": [
+      -4.835381340200474,
+      40.625052999999994
+    ],
+    "classification": "Autonomous Community",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

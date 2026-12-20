@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315471",
+    "name": "Falkland Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320711",
+    "countryId": "ne:adm0:1159320711",
+    "bounds": [
+      -61.31818599999997,
+      -52.406523,
+      -57.734283000000005,
+      -51.027765
+    ],
+    "label": [
+      -58.61388771962197,
+      -51.794244500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ne:adm1:1159315671",
+    "name": "Andorra la Vella",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320327",
+    "countryId": "ne:adm0:1159320327",
+    "bounds": [
+      1.487191,
+      42.489032,
+      1.5563510000000065,
+      42.538114
+    ],
+    "label": [
+      1.509325971308575,
+      42.512829499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315981",
+    "name": "Canillo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320327",
+    "countryId": "ne:adm0:1159320327",
+    "bounds": [
+      1.555607,
+      42.53989,
+      1.765090999999984,
+      42.621921
+    ],
+    "label": [
+      1.6511066527361047,
+      42.57934
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315985",
+    "name": "Encamp",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320327",
+    "countryId": "ne:adm0:1159320327",
+    "bounds": [
+      1.555607,
+      42.490508,
+      1.7170909999999822,
+      42.574553
+    ],
+    "label": [
+      1.6452888592147927,
+      42.531812
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315987",
+    "name": "Escaldes-Engordany",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320327",
+    "countryId": "ne:adm0:1159320327",
+    "bounds": [
+      1.499089,
+      42.453075,
+      1.6569840000000227,
+      42.538857
+    ],
+    "label": [
+      1.5822547894812775,
+      42.494965500000006
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315977",
+    "name": "La Massana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320327",
+    "countryId": "ne:adm0:1159320327",
+    "bounds": [
+      1.406456,
+      42.504073,
+      1.5563510000000065,
+      42.602052
+    ],
+    "label": [
+      1.4892908507814773,
+      42.557019499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315979",
+    "name": "Ordino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320327",
+    "countryId": "ne:adm0:1159320327",
+    "bounds": [
+      1.451415,
+      42.562654,
+      1.5987390000000232,
+      42.649362
+    ],
+    "label": [
+      1.525514509339391,
+      42.604291
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315989",
+    "name": "Sant Julià de Lòria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320327",
+    "countryId": "ne:adm0:1159320327",
+    "bounds": [
+      1.407593,
+      42.428677,
+      1.5749420000000214,
+      42.518035
+    ],
+    "label": [
+      1.495363798617788,
+      42.470441
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

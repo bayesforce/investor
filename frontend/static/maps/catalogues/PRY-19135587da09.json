@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ne:adm1:1159307813",
+    "name": "Alto Paraguay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -61.924739999999986,
+      -22.423024,
+      -57.816027000000076,
+      -19.286729
+    ],
+    "label": [
+      -58.84703598888502,
+      -20.855522
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307801",
+    "name": "Alto Paraná",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -55.526295000000005,
+      -26.238863,
+      -54.358429,
+      -24.467498
+    ],
+    "label": [
+      -54.94704216026399,
+      -25.3521465
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307799",
+    "name": "Amambay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -56.84285599999998,
+      -23.865055,
+      -55.513868,
+      -22.074465
+    ],
+    "label": [
+      -55.90042389413081,
+      -22.9669175
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307787",
+    "name": "Asunción",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -57.67197599999997,
+      -25.403364,
+      -57.539153999999996,
+      -25.234428
+    ],
+    "label": [
+      -57.59739972849623,
+      -25.338532999999998
+    ],
+    "classification": "Capital District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307815",
+    "name": "Boquerón",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -62.650356999999985,
+      -23.874097,
+      -59.30420400000003,
+      -20.065128
+    ],
+    "label": [
+      -61.25390133890805,
+      -21.953724
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307803",
+    "name": "Caaguazú",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -56.81474400000002,
+      -25.710368,
+      -54.94940500000001,
+      -24.502173
+    ],
+    "label": [
+      -55.82365536565757,
+      -25.0946955
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307805",
+    "name": "Caazapá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -56.783428000000015,
+      -26.775988,
+      -55.226391000000035,
+      -25.546347
+    ],
+    "label": [
+      -55.913396591455026,
+      -26.143262
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307807",
+    "name": "Canindeyú",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -56.15850499999999,
+      -24.782673,
+      -54.245289000000014,
+      -23.530444
+    ],
+    "label": [
+      -55.24266874467563,
+      -24.1548555
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315901",
+    "name": "Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -57.820626000000004,
+      -26.011073,
+      -57.16175100000004,
+      -25.106994
+    ],
+    "label": [
+      -57.43149711559892,
+      -25.555545000000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307779",
+    "name": "Concepción",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -57.981209999999976,
+      -23.504767,
+      -56.12737000000004,
+      -22.081048
+    ],
+    "label": [
+      -57.26391805337349,
+      -22.791606
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307781",
+    "name": "Cordillera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -57.45498900000001,
+      -25.662671,
+      -56.49450499999995,
+      -24.915275
+    ],
+    "label": [
+      -56.92240689662482,
+      -25.294010999999998
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307789",
+    "name": "Guairá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -56.67247800000001,
+      -26.178815,
+      -55.62463500000007,
+      -25.577767
+    ],
+    "label": [
+      -56.306278872576655,
+      -25.876869499999998
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307809",
+    "name": "Itapúa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -56.69025499999998,
+      -27.586842,
+      -54.66366099999999,
+      -26.077581
+    ],
+    "label": [
+      -55.82659892905788,
+      -26.8343815
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307791",
+    "name": "Misiones",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -57.70549,
+      -27.506744,
+      -56.531969999999944,
+      -26.402833
+    ],
+    "label": [
+      -57.01128897137563,
+      -26.9840115
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307797",
+    "name": "Paraguarí",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -57.70549,
+      -26.623233,
+      -56.58651499999996,
+      -25.425321
+    ],
+    "label": [
+      -57.083143323475056,
+      -26.024147499999998
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307783",
+    "name": "Presidente Hayes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -60.792666,
+      -25.289831,
+      -57.09066999999993,
+      -22.083045
+    ],
+    "label": [
+      -59.042972216754436,
+      -23.6910345
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307785",
+    "name": "San Pedro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -57.45982099999998,
+      -25.038936,
+      -55.75082900000007,
+      -23.307363
+    ],
+    "label": [
+      -56.674002419932236,
+      -24.167181
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307795",
+    "name": "Ñeembucú",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321195",
+    "countryId": "ne:adm0:1159321195",
+    "bounds": [
+      -58.65840400000002,
+      -27.429208,
+      -57.19590900000003,
+      -25.80659
+    ],
+    "label": [
+      -57.9290514432537,
+      -26.618736
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

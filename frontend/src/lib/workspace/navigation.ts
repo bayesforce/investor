@@ -8,6 +8,7 @@ export const workspaceNavigation = [
 export type WorkspaceSection = (typeof workspaceNavigation)[number]['id'];
 
 export function getWorkspaceSection(pathname: string) {
+  if (pathname === '/map') return 'economic-atlas';
   if (pathname === '/' || pathname.startsWith('/markets/')) return 'markets';
   return workspaceNavigation.find((item) => item.href !== '/' && (pathname === item.href || pathname.startsWith(`${item.href}/`)))?.id;
 }

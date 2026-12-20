@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315485",
+    "name": "Pitcairn Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320729",
+    "countryId": "ne:adm0:1159320729",
+    "bounds": [
+      -130.753082,
+      -25.077081,
+      -124.77806600000002,
+      -23.924412
+    ],
+    "label": [
+      -128.3168881445194,
+      -24.368707
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

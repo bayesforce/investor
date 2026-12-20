@@ -1,0 +1,442 @@
+[
+  {
+    "id": "ne:adm1:1159311649",
+    "name": "Alta Verapaz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -90.81814600000001,
+      15.151065,
+      -89.39634699999993,
+      16.082378
+    ],
+    "label": [
+      -90.129283850234,
+      15.6157655
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311635",
+    "name": "Baja Verapaz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -90.871915,
+      14.881521,
+      -89.91737400000005,
+      15.295708
+    ],
+    "label": [
+      -90.45279649644515,
+      15.089002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311651",
+    "name": "Chimaltenango",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -91.114149,
+      14.382843,
+      -90.65761299999997,
+      14.941879
+    ],
+    "label": [
+      -90.93412389602727,
+      14.662361
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311673",
+    "name": "Chiquimula",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -89.73635200000001,
+      14.415478,
+      -89.142694,
+      14.94932
+    ],
+    "label": [
+      -89.40868589641609,
+      14.677852
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311667",
+    "name": "El Progreso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -90.41760199999999,
+      14.674298,
+      -89.764567,
+      15.15985
+    ],
+    "label": [
+      -90.02902633539132,
+      14.924154000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311653",
+    "name": "Escuintla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -91.55186900000001,
+      13.911135,
+      -90.51571000000001,
+      14.489297
+    ],
+    "label": [
+      -90.98859088568065,
+      14.196214
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311655",
+    "name": "Guatemala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -90.76522899999998,
+      14.256236,
+      -90.20908800000001,
+      14.917023
+    ],
+    "label": [
+      -90.45300600737758,
+      14.587171999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311637",
+    "name": "Huehuetenango",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -92.105931,
+      15.155974,
+      -90.99479799999995,
+      16.069869
+    ],
+    "label": [
+      -91.6560322456551,
+      15.612767999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311671",
+    "name": "Izabal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -89.66136899999998,
+      15.071284,
+      -88.22093700000005,
+      15.969631
+    ],
+    "label": [
+      -89.04582527849698,
+      15.516111
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311675",
+    "name": "Jalapa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -90.28520700000001,
+      14.433486,
+      -89.66023200000001,
+      14.877645
+    ],
+    "label": [
+      -89.94295979701357,
+      14.663136
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311677",
+    "name": "Jutiapa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -90.29285500000003,
+      13.731404,
+      -89.496148,
+      14.577612
+    ],
+    "label": [
+      -89.87925753573631,
+      14.15424
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311639",
+    "name": "Petén",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -91.44250199999999,
+      15.842108,
+      -89.149205,
+      17.81602
+    ],
+    "label": [
+      -90.03619570985143,
+      16.8311705
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311641",
+    "name": "Quetzaltenango",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -92.13796200000002,
+      14.511724,
+      -91.42829,
+      15.22088
+    ],
+    "label": [
+      -91.60674244117332,
+      14.875681499999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315161",
+    "name": "Quiché",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -91.332223,
+      14.807107,
+      -90.43150300000002,
+      16.07926
+    ],
+    "label": [
+      -91.00009414834257,
+      15.444638999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311643",
+    "name": "Retalhuleu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -92.162395,
+      14.11735,
+      -91.51050699999996,
+      14.740134
+    ],
+    "label": [
+      -91.84960235373266,
+      14.438963999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311659",
+    "name": "Sacatepéquez",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -90.89147500000001,
+      14.404909,
+      -90.61759,
+      14.77791
+    ],
+    "label": [
+      -90.73505281248075,
+      14.5926495
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311647",
+    "name": "San Marcos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -92.24625700000001,
+      14.487326,
+      -91.616108,
+      15.454469
+    ],
+    "label": [
+      -91.92193467425969,
+      14.9748225
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311669",
+    "name": "Santa Rosa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -90.627434,
+      13.788716,
+      -90.05033800000001,
+      14.519062
+    ],
+    "label": [
+      -90.3161715072194,
+      14.153555
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311661",
+    "name": "Sololá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -91.476607,
+      14.530431,
+      -91.06882799999994,
+      14.910666
+    ],
+    "label": [
+      -91.2650846399795,
+      14.7111695
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311657",
+    "name": "Suchitepéquez",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -91.66522600000002,
+      14.04829,
+      -91.09538999999995,
+      14.739566
+    ],
+    "label": [
+      -91.36316061618656,
+      14.400646
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311665",
+    "name": "Totonicapán",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -91.593887,
+      14.817649,
+      -91.18298199999998,
+      15.264908
+    ],
+    "label": [
+      -91.42433646769491,
+      15.040115499999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311679",
+    "name": "Zacapa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320815",
+    "countryId": "ne:adm0:1159320815",
+    "bounds": [
+      -89.877997,
+      14.779873,
+      -89.14693999999992,
+      15.302891
+    ],
+    "label": [
+      -89.48545812260399,
+      15.036021000000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

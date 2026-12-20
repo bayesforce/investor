@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315575",
+    "name": "Western Sahara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321223",
+    "countryId": "ne:adm0:1159321223",
+    "bounds": [
+      -17.104644000000008,
+      20.766913,
+      -8.68080900000001,
+      27.661465
+    ],
+    "label": [
+      -12.592972495437401,
+      24.2002555
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

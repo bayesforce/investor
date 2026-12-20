@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315683",
+    "name": "Gibraltar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320719",
+    "countryId": "ne:adm0:1159320719",
+    "bounds": [
+      -5.358386999999993,
+      36.1105,
+      -5.338773000000003,
+      36.14112
+    ],
+    "label": [
+      -5.346276223521999,
+      36.1268375
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

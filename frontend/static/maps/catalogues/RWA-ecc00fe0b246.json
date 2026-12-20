@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159314997",
+    "name": "Eastern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321219",
+    "countryId": "ne:adm0:1159321219",
+    "bounds": [
+      29.956781,
+      -2.43153,
+      30.887809000000004,
+      -1.058694
+    ],
+    "label": [
+      30.544162309642978,
+      -1.7463855
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315001",
+    "name": "Kigali",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321219",
+    "countryId": "ne:adm0:1159321219",
+    "bounds": [
+      29.978056,
+      -2.074668,
+      30.272509000000014,
+      -1.779389
+    ],
+    "label": [
+      30.129634581669805,
+      -1.9263824999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314999",
+    "name": "Northern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321219",
+    "countryId": "ne:adm0:1159321219",
+    "bounds": [
+      29.445065,
+      -1.909407,
+      30.272404999999992,
+      -1.322554
+    ],
+    "label": [
+      29.91258024890731,
+      -1.6137655
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314991",
+    "name": "Southern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321219",
+    "countryId": "ne:adm0:1159321219",
+    "bounds": [
+      29.266885,
+      -2.826855,
+      30.017847000000017,
+      -1.729676
+    ],
+    "label": [
+      29.68589212818636,
+      -2.2784215
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314995",
+    "name": "Western",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321219",
+    "countryId": "ne:adm0:1159321219",
+    "bounds": [
+      28.857236,
+      -2.720711,
+      29.671512000000007,
+      -1.497287
+    ],
+    "label": [
+      29.38354011590773,
+      -2.1151229999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ne:adm1:1159316459",
+    "name": "Blowing Point",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.113872000000015,
+      18.176174,
+      -63.06133399999999,
+      18.212485
+    ],
+    "label": [
+      -63.09224751832253,
+      18.193348999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316449",
+    "name": "East End",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.01352200000002,
+      18.234525,
+      -62.92568200000005,
+      18.297251
+    ],
+    "label": [
+      -62.94774696455386,
+      18.285507
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316461",
+    "name": "George Hill",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.072629000000006,
+      18.20276,
+      -63.061308,
+      18.219152
+    ],
+    "label": [
+      -63.067979599264525,
+      18.208975000000002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316453",
+    "name": "Island Harbour",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.007547999999986,
+      18.267336,
+      -62.99452299999996,
+      18.274897
+    ],
+    "label": [
+      -63.00270133738924,
+      18.270176499999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316463",
+    "name": "North Hill",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.077901999999995,
+      18.216271,
+      -63.04697199999998,
+      18.231349
+    ],
+    "label": [
+      -63.06513799154111,
+      18.223239
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316455",
+    "name": "North Side",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.06116500000002,
+      18.235441,
+      -63.02228199999996,
+      18.27035
+    ],
+    "label": [
+      -63.0443074062062,
+      18.252800999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316477",
+    "name": "Sandy Ground",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.097239,
+      18.21247,
+      -63.075522000000035,
+      18.225967
+    ],
+    "label": [
+      -63.08006275949801,
+      18.219115
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316465",
+    "name": "Sandy Hill Bay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.03422899999998,
+      18.215031,
+      -62.994407000000024,
+      18.256186
+    ],
+    "label": [
+      -63.01109347023984,
+      18.239503499999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316457",
+    "name": "South Hill",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.122792000000004,
+      18.183583,
+      -63.061308,
+      18.21955
+    ],
+    "label": [
+      -63.10874882419773,
+      18.201431499999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316471",
+    "name": "Stoney Ground",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.048114,
+      18.232267,
+      -62.99520400000006,
+      18.271969
+    ],
+    "label": [
+      -63.023157986782046,
+      18.2518055
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316475",
+    "name": "The Farrington",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.06138800000002,
+      18.198851,
+      -63.030434999999954,
+      18.227913
+    ],
+    "label": [
+      -63.047689806622174,
+      18.2139945
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316467",
+    "name": "The Quarter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.04697199999998,
+      18.226718,
+      -63.02929799999998,
+      18.235165
+    ],
+    "label": [
+      -63.038990180486365,
+      18.23009
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316473",
+    "name": "The Valley",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.07271800000001,
+      18.226718,
+      -63.044107999999994,
+      18.245784
+    ],
+    "label": [
+      -63.05852276544649,
+      18.235959
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315561",
+    "name": "Unnamed administrative area",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.42882199999997,
+      18.261495,
+      -63.168316000000004,
+      18.601264
+    ],
+    "label": [
+      -63.25212021078627,
+      18.279137
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315555",
+    "name": "West End",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320703",
+    "countryId": "ne:adm0:1159320703",
+    "bounds": [
+      -63.16783600000002,
+      18.169094,
+      -63.12259899999992,
+      18.208075
+    ],
+    "label": [
+      -63.13562296720967,
+      18.190865
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

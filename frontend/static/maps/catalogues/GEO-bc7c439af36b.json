@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ne:adm1:1159314601",
+    "name": "Abkhazia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      39.985976,
+      42.406457,
+      42.154334000000006,
+      43.575843
+    ],
+    "label": [
+      41.44462823793274,
+      42.995226
+    ],
+    "classification": "Autonomous Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314341",
+    "name": "Adjara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      41.520763,
+      41.421814,
+      42.58664799999997,
+      41.902615
+    ],
+    "label": [
+      42.09287602047577,
+      41.668214500000005
+    ],
+    "classification": "Autonomous Republic",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314581",
+    "name": "Guria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      41.715259,
+      41.793599,
+      42.64962400000002,
+      42.158616
+    ],
+    "label": [
+      42.110857491543726,
+      41.976378499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314585",
+    "name": "Imereti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      42.206034,
+      41.805872,
+      43.772760000000005,
+      42.524097
+    ],
+    "label": [
+      42.943867845828024,
+      42.1630545
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314587",
+    "name": "Kakheti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      45.021366,
+      41.044111,
+      46.69480299999998,
+      42.559842
+    ],
+    "label": [
+      45.73441808623142,
+      41.796868
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314595",
+    "name": "Kvemo Kartli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      43.672714,
+      41.164617,
+      45.33309600000001,
+      41.844165
+    ],
+    "label": [
+      44.58834120161869,
+      41.506136
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314589",
+    "name": "Mtskheta-Mtianeti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      44.185803,
+      41.685621,
+      45.301571000000024,
+      42.75951
+    ],
+    "label": [
+      44.73333691878823,
+      42.2309235
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314591",
+    "name": "Racha-Lechkhumi and Kvemo Svaneti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      42.352588,
+      42.339586,
+      43.90816100000001,
+      42.934471
+    ],
+    "label": [
+      43.134423277736744,
+      42.64526600000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314583",
+    "name": "Samegrelo-Zemo Svaneti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      41.551195,
+      42.059356,
+      43.175228000000004,
+      43.236018
+    ],
+    "label": [
+      42.244978642465945,
+      42.645610000000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314599",
+    "name": "Samtskhe–Javakheti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      42.481159,
+      41.104521,
+      43.978185999999994,
+      41.917958
+    ],
+    "label": [
+      43.31697191270826,
+      41.5088755
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314577",
+    "name": "Shida Kartli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      43.426218,
+      41.71717,
+      44.57322800000003,
+      42.626508
+    ],
+    "label": [
+      43.94978631417405,
+      42.174777500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314593",
+    "name": "Tbilisi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320779",
+    "countryId": "ne:adm0:1159320779",
+    "bounds": [
+      44.680715,
+      41.625031,
+      45.009274000000005,
+      41.79533
+    ],
+    "label": [
+      44.783963646093795,
+      41.711937500000005
+    ],
+    "classification": "Independent City",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

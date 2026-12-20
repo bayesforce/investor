@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ne:adm1:1159313281",
+    "name": "Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      23.879039,
+      -23.947892,
+      29.350074000000006,
+      -18.999925
+    ],
+    "label": [
+      25.89956572764985,
+      -21.4857105
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317151",
+    "name": "Francistown",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      27.442505,
+      -21.215799,
+      27.559312999999975,
+      -21.106897
+    ],
+    "label": [
+      27.499906514872904,
+      -21.161858
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317149",
+    "name": "Gaborone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      25.834928,
+      -24.71617,
+      26.033353999999974,
+      -24.507444
+    ],
+    "label": [
+      25.93635045865277,
+      -24.602393
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309801",
+    "name": "Ghanzi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      19.978346,
+      -23.318525,
+      25.43930499999999,
+      -20.999958
+    ],
+    "label": [
+      22.39370645951529,
+      -22.162005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317157",
+    "name": "Jwaneng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      24.637647,
+      -24.660326,
+      24.820578000000012,
+      -24.461185
+    ],
+    "label": [
+      24.72776684307601,
+      -24.5819465
+    ],
+    "classification": "Town",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313277",
+    "name": "Kgalagadi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      19.979855,
+      -26.891794,
+      24.50085100000001,
+      -23.308551
+    ],
+    "label": [
+      22.313637033537113,
+      -25.0769695
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313285",
+    "name": "Kgatleng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      25.886203,
+      -24.660846,
+      26.966602000000023,
+      -23.566261
+    ],
+    "label": [
+      26.43243423305577,
+      -24.031866
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313287",
+    "name": "Kweneng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      22.955426,
+      -24.769082,
+      26.020406999999977,
+      -22.95188
+    ],
+    "label": [
+      24.52276164693968,
+      -23.820897000000002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317155",
+    "name": "Lobatse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      25.659341,
+      -25.238966,
+      25.70559700000001,
+      -25.171811
+    ],
+    "label": [
+      25.684267499999997,
+      -25.206245000000003
+    ],
+    "classification": "Town",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315937",
+    "name": "North-East",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      27.215246,
+      -21.551913,
+      27.990414999999985,
+      -20.473013
+    ],
+    "label": [
+      27.479655786590868,
+      -21.0274305
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313279",
+    "name": "North-West",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      20.975081,
+      -20.999958,
+      25.967448999999988,
+      -17.781808
+    ],
+    "label": [
+      22.98392237195635,
+      -19.4383475
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317161",
+    "name": "Selebi-Phikwe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      27.807761,
+      -21.996966,
+      27.882885999999985,
+      -21.920742
+    ],
+    "label": [
+      27.860534255021836,
+      -21.958945999999997
+    ],
+    "classification": "Town",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313289",
+    "name": "South-East",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      25.542348,
+      -25.463319,
+      26.165910999999994,
+      -24.558915
+    ],
+    "label": [
+      25.745381104207468,
+      -25.009507
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313291",
+    "name": "Southern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      23.049322,
+      -25.829223,
+      25.68724900000001,
+      -23.999103
+    ],
+    "label": [
+      24.897850158389627,
+      -24.9425855
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317159",
+    "name": "Sowa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320461",
+    "countryId": "ne:adm0:1159320461",
+    "bounds": [
+      26.120432,
+      -20.598644,
+      26.256001000000026,
+      -20.544585
+    ],
+    "label": [
+      26.194057725806452,
+      -20.5739375
+    ],
+    "classification": "Township",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

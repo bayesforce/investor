@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159311507",
+    "name": "Adamawa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      11.187669,
+      5.992916,
+      15.246563999999978,
+      8.188455
+    ],
+    "label": [
+      13.213121358707816,
+      7.0937025
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310215",
+    "name": "Centre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      10.238631,
+      3.134383,
+      13.237931000000003,
+      6.258585
+    ],
+    "label": [
+      11.861326444127215,
+      4.689558999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311505",
+    "name": "East",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      12.503041,
+      1.654551,
+      16.207722999999987,
+      6.115234
+    ],
+    "label": [
+      13.800392079413067,
+      3.8853575
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310209",
+    "name": "Far North",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      13.392672,
+      9.921747,
+      15.681243999999992,
+      13.081141
+    ],
+    "label": [
+      14.857579584374363,
+      11.499829
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310211",
+    "name": "Littoral",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      9.331581,
+      3.269015,
+      11.121213000000012,
+      5.357089
+    ],
+    "label": [
+      10.240441262594963,
+      4.314698
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311509",
+    "name": "North",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      12.219285,
+      7.024016,
+      15.562905,
+      10.22656
+    ],
+    "label": [
+      13.835985989196697,
+      8.633828000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310213",
+    "name": "Northwest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      9.591849,
+      5.723372,
+      11.208597999999995,
+      7.130832
+    ],
+    "label": [
+      10.479151608811705,
+      6.4258485
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309031",
+    "name": "South",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      9.799571,
+      2.157761,
+      13.662265999999988,
+      3.66572
+    ],
+    "label": [
+      11.354886817440429,
+      2.9127685000000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309029",
+    "name": "Southwest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      8.505056,
+      3.921855,
+      10.112592000000006,
+      6.534305
+    ],
+    "label": [
+      9.290871386757768,
+      5.2208705
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309027",
+    "name": "West",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320509",
+    "countryId": "ne:adm0:1159320509",
+    "bounds": [
+      9.863409,
+      4.89505,
+      11.314431000000013,
+      6.290882
+    ],
+    "label": [
+      10.596355049959847,
+      5.592940499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

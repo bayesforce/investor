@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159315953",
+    "name": "Bamako",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -8.068960000000004,
+      12.542916,
+      -7.931267999999932,
+      12.704045
+    ],
+    "label": [
+      -7.999461330346593,
+      12.620124
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313513",
+    "name": "Gao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -1.7069190000000276,
+      14.910977,
+      4.2356379999999945,
+      18.955277
+    ],
+    "label": [
+      1.7498705490189501,
+      16.940039
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313997",
+    "name": "Kayes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -12.264130000000023,
+      11.890386,
+      -8.132055999999977,
+      15.697854
+    ],
+    "label": [
+      -10.229933058395673,
+      13.7942745
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313511",
+    "name": "Kidal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -2.043384000000003,
+      17.628743,
+      4.232408000000021,
+      21.848899
+    ],
+    "label": [
+      0.7193737592012153,
+      19.6932305
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313995",
+    "name": "Koulikoro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -9.141379000000029,
+      11.456312,
+      -5.945005999999978,
+      15.495581
+    ],
+    "label": [
+      -7.599963333885396,
+      13.4751855
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314001",
+    "name": "Mopti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -5.664041999999995,
+      13.165761,
+      -0.7712720000000104,
+      15.894947
+    ],
+    "label": [
+      -3.651642582208522,
+      14.5140375
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314005",
+    "name": "Ségou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -7.081008999999995,
+      12.554945,
+      -3.958022000000028,
+      15.552953
+    ],
+    "label": [
+      -6.0208554617397105,
+      14.1034415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313509",
+    "name": "Tombouctou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -6.593106999999975,
+      15.056619,
+      0.003735000000006039,
+      24.995065
+    ],
+    "label": [
+      -3.8880098924865254,
+      20.0580275
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313999",
+    "name": "Wassoulou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321063",
+    "countryId": "ne:adm0:1159321063",
+    "bounds": [
+      -8.700730000000021,
+      10.140054,
+      -4.386885000000007,
+      12.816944
+    ],
+    "label": [
+      -6.8657428581047615,
+      11.4924385
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

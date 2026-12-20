@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ne:adm1:1159315955",
+    "name": "Príncipe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321273",
+    "countryId": "ne:adm0:1159321273",
+    "bounds": [
+      7.329356,
+      1.531195,
+      7.462738000000002,
+      1.699774
+    ],
+    "label": [
+      7.392838912871998,
+      1.6176210000000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315511",
+    "name": "São Tomé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321273",
+    "countryId": "ne:adm0:1159321273",
+    "bounds": [
+      6.461681,
+      0.024115,
+      6.760916000000009,
+      0.410793
+    ],
+    "label": [
+      6.6011872865699806,
+      0.21552149999999998
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

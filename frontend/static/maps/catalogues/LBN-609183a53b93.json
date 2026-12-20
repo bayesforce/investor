@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159314203",
+    "name": "Beirut",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321013",
+    "countryId": "ne:adm0:1159321013",
+    "bounds": [
+      35.47047,
+      33.861809,
+      35.548092999999994,
+      33.912991
+    ],
+    "label": [
+      35.50995170693986,
+      33.8890645
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314197",
+    "name": "Beqaa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321013",
+    "countryId": "ne:adm0:1159321013",
+    "bounds": [
+      35.613568,
+      33.418742,
+      36.604101000000014,
+      34.500143
+    ],
+    "label": [
+      36.11378143150526,
+      33.961093
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314205",
+    "name": "Mount Lebanon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321013",
+    "countryId": "ne:adm0:1159321013",
+    "bounds": [
+      35.377055,
+      33.509738,
+      36.01132200000001,
+      34.217664
+    ],
+    "label": [
+      35.67143250013185,
+      33.863153
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314207",
+    "name": "Nabatieh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321013",
+    "countryId": "ne:adm0:1159321013",
+    "bounds": [
+      35.288825,
+      33.05558,
+      35.84511600000002,
+      33.501263
+    ],
+    "label": [
+      35.484339834456335,
+      33.2789
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314199",
+    "name": "North",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321013",
+    "countryId": "ne:adm0:1159321013",
+    "bounds": [
+      35.644958,
+      34.152231,
+      36.44018399999999,
+      34.687548
+    ],
+    "label": [
+      36.01638474509889,
+      34.4188705
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314209",
+    "name": "South",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321013",
+    "countryId": "ne:adm0:1159321013",
+    "bounds": [
+      35.09962,
+      33.083977,
+      35.634859000000006,
+      33.606915
+    ],
+    "label": [
+      35.28856288042608,
+      33.3395675
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

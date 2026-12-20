@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159316153",
+    "name": "Austral Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320643",
+    "countryId": "ne:adm0:1159320643",
+    "bounds": [
+      -151.397043,
+      -27.641209,
+      -144.28376200000008,
+      -22.422459
+    ],
+    "label": [
+      -149.48956887303797,
+      -23.374606999999997
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316149",
+    "name": "Leeward Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320643",
+    "countryId": "ne:adm0:1159320643",
+    "bounds": [
+      -154.536977,
+      -16.902927,
+      -150.97838300000004,
+      -15.789321
+    ],
+    "label": [
+      -151.4371781135133,
+      -16.818047999999997
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316155",
+    "name": "Marquesas Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320643",
+    "countryId": "ne:adm0:1159320643",
+    "bounds": [
+      -140.727773,
+      -10.55047,
+      -138.62022899999994,
+      -7.950128
+    ],
+    "label": [
+      -139.0149287127218,
+      -9.782159
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316151",
+    "name": "Tuamotu Archipelago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320643",
+    "countryId": "ne:adm0:1159320643",
+    "bounds": [
+      -148.690663,
+      -23.138767,
+      -134.94298300000005,
+      -14.164972
+    ],
+    "label": [
+      -140.72870237845828,
+      -17.7660055
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307839",
+    "name": "Windward Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320643",
+    "countryId": "ne:adm0:1159320643",
+    "bounds": [
+      -150.655263,
+      -17.869073,
+      -149.14911900000004,
+      -16.982192
+    ],
+    "label": [
+      -149.46576926233695,
+      -17.6779925
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

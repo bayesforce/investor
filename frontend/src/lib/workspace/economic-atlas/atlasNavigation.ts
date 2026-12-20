@@ -1,5 +1,6 @@
 export const economicAtlasNavigation = [
   { id: 'overview', label: 'Overview', href: '/economic-atlas', description: 'A summary of the selected country or region.' },
+  { id: 'map', label: 'Map', href: '/map', description: 'Interactive administrative map and geographic layers.' },
   { id: 'geography', label: 'Geography', href: '/economic-atlas/geography', description: 'Terrain, settlements, administrative boundaries, and spatial context.' },
   { id: 'demographics', label: 'Demographics', href: '/economic-atlas/demographics', description: 'Population, migration, labour, education, and living conditions.' },
   { id: 'macroeconomy', label: 'Macroeconomy', href: '/economic-atlas/macroeconomy', description: 'Output, growth, inflation, investment, and productivity.' },

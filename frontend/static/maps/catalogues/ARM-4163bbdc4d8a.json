@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159310553",
+    "name": "Aragatsotn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      43.594217,
+      40.18517,
+      44.55328100000003,
+      40.742888
+    ],
+    "label": [
+      44.30404612107532,
+      40.464494
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312161",
+    "name": "Ararat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      44.351226,
+      39.702797,
+      45.10952600000002,
+      40.164991
+    ],
+    "label": [
+      44.80253609501989,
+      39.9359355
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310555",
+    "name": "Armavir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      43.652508,
+      40.008618,
+      44.440471,
+      40.284932
+    ],
+    "label": [
+      44.05116032691717,
+      40.146904
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312163",
+    "name": "Gegharkunik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      44.788047,
+      39.865784,
+      45.98177199999998,
+      40.733793
+    ],
+    "label": [
+      45.31986815616611,
+      40.348262000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312165",
+    "name": "Kotayk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      44.408328,
+      40.08329,
+      45.029788999999994,
+      40.699687
+    ],
+    "label": [
+      44.71495191555327,
+      40.390545
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312169",
+    "name": "Lori",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      43.966082,
+      40.661498,
+      44.93868400000002,
+      41.230043
+    ],
+    "label": [
+      44.49947880589136,
+      40.9446585
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310557",
+    "name": "Shirak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      43.436294,
+      40.409317,
+      44.199607000000015,
+      41.164537
+    ],
+    "label": [
+      43.87106566485106,
+      40.787820499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309405",
+    "name": "Syunik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      45.701221,
+      38.863701,
+      46.60261200000002,
+      39.851262
+    ],
+    "label": [
+      46.089970629687244,
+      39.3567685
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312159",
+    "name": "Tavush",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      44.751873,
+      40.637649,
+      45.60096800000002,
+      41.290452
+    ],
+    "label": [
+      45.10875267756376,
+      40.964658
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309407",
+    "name": "Vayots Dzor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      45.074999,
+      39.487513,
+      45.80917699999998,
+      39.999058
+    ],
+    "label": [
+      45.399517277274185,
+      39.739616
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312171",
+    "name": "Yerevan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320333",
+    "countryId": "ne:adm0:1159320333",
+    "bounds": [
+      44.418405,
+      40.054093,
+      44.64758999999998,
+      40.229173
+    ],
+    "label": [
+      44.524211237706076,
+      40.142808
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

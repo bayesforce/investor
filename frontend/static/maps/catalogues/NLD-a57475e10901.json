@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ne:adm1:1159315527",
+    "name": "Bonaire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      -68.41738800000002,
+      12.02204,
+      -68.19001199999997,
+      12.310207
+    ],
+    "label": [
+      -68.24640980774265,
+      12.1701115
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309641",
+    "name": "Drenthe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      6.129476,
+      52.611466,
+      7.072151000000019,
+      53.204505
+    ],
+    "label": [
+      6.6377043829905755,
+      52.9081405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310967",
+    "name": "Flevoland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      5.09516,
+      52.263927,
+      6.019767000000002,
+      52.838739
+    ],
+    "label": [
+      5.4818880970528365,
+      52.5497445
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309639",
+    "name": "Friesland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      4.878917,
+      52.789316,
+      6.433799000000022,
+      53.514146
+    ],
+    "label": [
+      5.83199222651581,
+      53.103285
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309643",
+    "name": "Gelderland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      5.00448,
+      51.734827,
+      6.811656000000028,
+      52.521791
+    ],
+    "label": [
+      6.08705516168844,
+      52.130022499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309651",
+    "name": "Groningen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      6.16906,
+      52.841317,
+      7.198506000000009,
+      53.558092
+    ],
+    "label": [
+      6.88122346182157,
+      53.1501925
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309645",
+    "name": "Limburg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      5.551407,
+      50.74755,
+      6.207816999999977,
+      51.777925
+    ],
+    "label": [
+      5.865328543213585,
+      51.2657475
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315441",
+    "name": "North Brabant",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      4.186127,
+      51.216767,
+      6.049481000000014,
+      51.835028
+    ],
+    "label": [
+      5.041784015700962,
+      51.529446500000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315439",
+    "name": "North Holland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      4.499033,
+      52.16811,
+      5.370322999999985,
+      53.18773
+    ],
+    "label": [
+      4.8995934957751945,
+      52.615388499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309649",
+    "name": "Overijssel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      5.785156,
+      52.108793,
+      7.048230999999987,
+      52.853415
+    ],
+    "label": [
+      6.383458934324107,
+      52.4823265
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316511",
+    "name": "Saba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      -63.25133199999999,
+      17.614691,
+      -63.22370399999994,
+      17.646918
+    ],
+    "label": [
+      -63.23812272963242,
+      17.634792500000003
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316513",
+    "name": "Sint Eustatius",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      -62.997141,
+      17.464571,
+      -62.94506499999994,
+      17.525621
+    ],
+    "label": [
+      -62.97757176453101,
+      17.495524500000002
+    ],
+    "classification": "Special Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315447",
+    "name": "South Holland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      3.862315,
+      51.637727,
+      5.182556999999974,
+      52.336371
+    ],
+    "label": [
+      4.42513967239549,
+      51.984269
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315445",
+    "name": "Utrecht",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      4.767854,
+      51.941171,
+      5.619739999999979,
+      52.285491
+    ],
+    "label": [
+      5.150162627462228,
+      52.112866
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310959",
+    "name": "Zeeland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321101",
+    "countryId": "ne:adm0:1159321101",
+    "bounds": [
+      3.349415,
+      51.205325,
+      4.281123999999977,
+      51.748236
+    ],
+    "label": [
+      3.7655217113123998,
+      51.304389
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

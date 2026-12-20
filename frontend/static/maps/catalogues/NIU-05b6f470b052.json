@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315491",
+    "name": "Niue",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321133",
+    "countryId": "ne:adm0:1159321133",
+    "bounds": [
+      -169.950429,
+      -19.142755,
+      -169.78290800000005,
+      -18.964044
+    ],
+    "label": [
+      -169.86431428630766,
+      -19.058038
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

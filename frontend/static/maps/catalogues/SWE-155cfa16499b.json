@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ne:adm1:1159308721",
+    "name": "Blekinge",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      14.410573,
+      56.002346,
+      16.066247999999973,
+      56.510246
+    ],
+    "label": [
+      15.24764158634419,
+      56.260132
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308753",
+    "name": "Dalarna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      12.161717,
+      59.883218,
+      16.71937300000002,
+      62.27439
+    ],
+    "label": [
+      14.250315581488948,
+      61.0725775
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308725",
+    "name": "Gotland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      18.099376,
+      56.912014,
+      19.338551999999993,
+      58.394965
+    ],
+    "label": [
+      18.5356498858066,
+      57.4157985
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308749",
+    "name": "Gävleborg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      14.481628,
+      60.206041,
+      17.520273999999972,
+      62.358055
+    ],
+    "label": [
+      16.37095116096443,
+      61.28166349999999
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308763",
+    "name": "Halland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      11.903331,
+      56.338009,
+      13.698007000000018,
+      57.616432
+    ],
+    "label": [
+      13.024479185645934,
+      56.978237
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308769",
+    "name": "Jämtland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      11.992425,
+      61.58203,
+      16.96907299999998,
+      65.115046
+    ],
+    "label": [
+      14.160920258065467,
+      63.33337
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308751",
+    "name": "Jönköping",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      13.089878,
+      56.888492,
+      15.666982000000019,
+      58.224379
+    ],
+    "label": [
+      14.643034707244952,
+      57.556642499999995
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308723",
+    "name": "Kalmar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      15.35496,
+      56.217963,
+      17.124522000000013,
+      58.126659
+    ],
+    "label": [
+      16.006203320359393,
+      57.2197025
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308755",
+    "name": "Kronoberg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      13.308211,
+      56.378264,
+      15.84640300000001,
+      57.241933
+    ],
+    "label": [
+      14.435161781853626,
+      56.811261
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308745",
+    "name": "Norrbotten",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      15.426272,
+      65.067674,
+      24.16341399999999,
+      69.036356
+    ],
+    "label": [
+      20.048323847359445,
+      67.05111500000001
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315465",
+    "name": "Skåne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      12.451427,
+      55.342678,
+      14.586996,
+      56.542234
+    ],
+    "label": [
+      13.558904036797172,
+      55.944891999999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308733",
+    "name": "Stockholm",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      17.282181,
+      58.861029,
+      19.085216000000003,
+      60.216457
+    ],
+    "label": [
+      17.982759676734034,
+      59.5032805
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308759",
+    "name": "Södermanland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      15.639852,
+      58.625434,
+      17.626719999999978,
+      59.532129
+    ],
+    "label": [
+      16.514951182517944,
+      59.0737715
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308737",
+    "name": "Uppsala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      16.787534,
+      59.385316,
+      18.604827999999998,
+      60.649156
+    ],
+    "label": [
+      17.836692640652707,
+      60.015833
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308767",
+    "name": "Värmland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      11.670998,
+      58.742151,
+      14.48209300000002,
+      61.057012
+    ],
+    "label": [
+      13.288421717733133,
+      59.900221
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308741",
+    "name": "Västerbotten",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      14.33285,
+      63.411851,
+      21.60645599999998,
+      66.354937
+    ],
+    "label": [
+      18.039666188697268,
+      64.888836
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308739",
+    "name": "Västernorrland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      14.82476,
+      62.147569,
+      19.315549999999973,
+      64.017462
+    ],
+    "label": [
+      17.661096287389924,
+      63.0800845
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308761",
+    "name": "Västmanland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      15.454747,
+      59.206206,
+      17.394060000000025,
+      60.309575
+    ],
+    "label": [
+      16.201977464886546,
+      59.750888
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315463",
+    "name": "Västra Götaland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      11.108165,
+      57.156977,
+      14.811530000000005,
+      59.254936
+    ],
+    "label": [
+      13.151433230984942,
+      58.2103335
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308757",
+    "name": "Örebro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      14.309856,
+      58.645516,
+      15.808988999999997,
+      60.120413
+    ],
+    "label": [
+      15.005153633952286,
+      59.3855875
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308727",
+    "name": "Östergötland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321287",
+    "countryId": "ne:adm0:1159321287",
+    "bounds": [
+      14.428556,
+      57.71162,
+      16.940196000000014,
+      59.00999
+    ],
+    "label": [
+      15.6337368135097,
+      58.361925
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

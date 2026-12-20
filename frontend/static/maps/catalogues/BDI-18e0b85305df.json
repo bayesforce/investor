@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ne:adm1:1159313313",
+    "name": "Bubanza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.214113,
+      -3.311064,
+      29.55874399999999,
+      -2.911036
+    ],
+    "label": [
+      29.395396499592422,
+      -3.1113855
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314987",
+    "name": "Bujumbura Mairie",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.211937,
+      -3.572459,
+      29.412442999999996,
+      -3.309605
+    ],
+    "label": [
+      29.3034773335596,
+      -3.4369765
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315939",
+    "name": "Bujumbura Rural",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.206672,
+      -3.729488,
+      29.604219,
+      -3.257165
+    ],
+    "label": [
+      29.487580186154204,
+      -3.496281
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313315",
+    "name": "Bururi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.206568,
+      -4.189048,
+      29.928334000000007,
+      -3.546347
+    ],
+    "label": [
+      29.563796211575156,
+      -3.8643115000000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313305",
+    "name": "Cankuzo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      30.288932,
+      -3.383101,
+      30.833961999999985,
+      -2.898995
+    ],
+    "label": [
+      30.587532109171224,
+      -3.142986
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313317",
+    "name": "Cibitoke",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      28.986892,
+      -3.104188,
+      29.494871999999987,
+      -2.594621
+    ],
+    "label": [
+      29.260300927311995,
+      -2.84334
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313321",
+    "name": "Gitega",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.726072,
+      -3.831962,
+      30.10579100000001,
+      -3.058469
+    ],
+    "label": [
+      29.976562199294133,
+      -3.4465595
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313307",
+    "name": "Karuzi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.891127,
+      -3.375298,
+      30.338127999999983,
+      -2.897962
+    ],
+    "label": [
+      30.08527676201144,
+      -3.135674
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313323",
+    "name": "Kayanza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.444675,
+      -3.200321,
+      29.878000999999983,
+      -2.787684
+    ],
+    "label": [
+      29.688214335415704,
+      -2.993719
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313329",
+    "name": "Kirundo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.903726,
+      -2.780967,
+      30.426184999999975,
+      -2.316602
+    ],
+    "label": [
+      30.166098543255778,
+      -2.5466914999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313325",
+    "name": "Makamba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.367224,
+      -4.463344,
+      30.17585200000002,
+      -3.942705
+    ],
+    "label": [
+      29.704627445790727,
+      -4.201603
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314989",
+    "name": "Muramvya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.523087,
+      -3.402066,
+      29.865805000000023,
+      -3.090767
+    ],
+    "label": [
+      29.68674635637531,
+      -3.2500595
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313331",
+    "name": "Muyinga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      30.078092,
+      -3.145079,
+      30.554599999999994,
+      -2.303062
+    ],
+    "label": [
+      30.31172644863132,
+      -2.724691
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317335",
+    "name": "Mwaro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.583962,
+      -3.715897,
+      29.88719900000001,
+      -3.356126
+    ],
+    "label": [
+      29.687585694753814,
+      -3.5342805
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313327",
+    "name": "Ngozi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.605046,
+      -3.086943,
+      30.187026000000003,
+      -2.637947
+    ],
+    "label": [
+      29.852258472298395,
+      -2.8656905
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313309",
+    "name": "Rutana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      29.881618,
+      -4.13551,
+      30.384997999999996,
+      -3.63585
+    ],
+    "label": [
+      30.08563481658883,
+      -3.8830185000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313311",
+    "name": "Ruyigi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320387",
+    "countryId": "ne:adm0:1159320387",
+    "bounds": [
+      30.038095,
+      -3.704339,
+      30.640434000000027,
+      -3.18518
+    ],
+    "label": [
+      30.352042952691633,
+      -3.4348285
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

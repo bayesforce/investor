@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ne:adm1:1159310951",
+    "name": "Diekirch",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321031",
+    "countryId": "ne:adm0:1159321031",
+    "bounds": [
+      5.714927,
+      49.705807,
+      6.295568000000003,
+      50.174975
+    ],
+    "label": [
+      5.973732367391988,
+      49.939950499999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310953",
+    "name": "Grevenmacher",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321031",
+    "countryId": "ne:adm0:1159321031",
+    "bounds": [
+      6.174642,
+      49.455349,
+      6.502579000000026,
+      49.848616
+    ],
+    "label": [
+      6.350823046812749,
+      49.651053
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310955",
+    "name": "Luxembourg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321031",
+    "countryId": "ne:adm0:1159321031",
+    "bounds": [
+      5.790685,
+      49.441324,
+      6.312153000000023,
+      49.829724
+    ],
+    "label": [
+      6.092479294739251,
+      49.639193500000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

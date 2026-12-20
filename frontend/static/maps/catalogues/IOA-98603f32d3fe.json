@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ne:adm1:1159313303",
+    "name": "Christmas Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320363",
+    "countryId": "ne:adm0:1159320363",
+    "bounds": [
+      105.581798,
+      -10.566013,
+      105.71469200000001,
+      -10.430841
+    ],
+    "label": [
+      105.64973529669348,
+      -10.496352000000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311167",
+    "name": "Cocos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320363",
+    "countryId": "ne:adm0:1159320363",
+    "bounds": [
+      96.821544,
+      -12.199965,
+      96.92107199999998,
+      -12.12656
+    ],
+    "label": [
+      96.91626663678753,
+      -12.177789
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

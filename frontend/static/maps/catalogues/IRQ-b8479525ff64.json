@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ne:adm1:1159315255",
+    "name": "Al Anbar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      38.774511,
+      30.551045,
+      44.287251000000026,
+      35.158904
+    ],
+    "label": [
+      41.53920292240938,
+      32.8643255
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314235",
+    "name": "Al Muthanna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      43.824013,
+      29.063137,
+      46.744775000000004,
+      31.72964
+    ],
+    "label": [
+      45.37586527252246,
+      30.4060515
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314239",
+    "name": "Al-Qādisiyyah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      44.429257,
+      31.26264,
+      45.78576399999997,
+      32.395077
+    ],
+    "label": [
+      45.12851522143285,
+      31.8496715
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315257",
+    "name": "Babylon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      43.820349,
+      32.118712,
+      45.19840900000003,
+      33.20557
+    ],
+    "label": [
+      44.609516324320666,
+      32.6497385
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314231",
+    "name": "Baghdad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      44.222242,
+      33.176011,
+      44.543255999999985,
+      33.432507
+    ],
+    "label": [
+      44.38335919932237,
+      33.306223
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314233",
+    "name": "Basra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      46.561468,
+      29.124167,
+      48.55925500000001,
+      31.27915
+    ],
+    "label": [
+      47.56255547434482,
+      30.1969435
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314241",
+    "name": "Dhi Qar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      45.705975,
+      30.50726,
+      47.134725,
+      32.005437
+    ],
+    "label": [
+      46.254864752940925,
+      31.2592425
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314247",
+    "name": "Diyala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      44.244773,
+      33.00026,
+      45.96448700000002,
+      35.110028
+    ],
+    "label": [
+      44.87758949633441,
+      34.0540845
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314249",
+    "name": "Duhok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      42.357238,
+      36.692515,
+      44.09945799999997,
+      37.375498
+    ],
+    "label": [
+      43.01571668362614,
+      37.032675499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314251",
+    "name": "Erbil",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      43.315837,
+      35.426029,
+      45.04591099999999,
+      37.313727
+    ],
+    "label": [
+      44.16362844845084,
+      36.370868
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314229",
+    "name": "Karbala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      43.210727,
+      32.16845,
+      44.31949700000001,
+      32.8258
+    ],
+    "label": [
+      43.77259670151602,
+      32.4883145
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314221",
+    "name": "Kirkuk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      43.267365,
+      34.702197,
+      44.80339500000002,
+      35.907834
+    ],
+    "label": [
+      44.05542646972686,
+      35.2997065
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314243",
+    "name": "Maysan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      46.3109,
+      31.129806,
+      47.837266,
+      32.822541
+    ],
+    "label": [
+      47.017091231602926,
+      31.974832
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314227",
+    "name": "Najaf",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      42.783413,
+      29.81398,
+      44.72691400000002,
+      32.343711
+    ],
+    "label": [
+      43.85187802607599,
+      31.072277
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314223",
+    "name": "Nineveh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      41.191521,
+      34.948436,
+      44.30265000000003,
+      37.062001
+    ],
+    "label": [
+      42.33474370185336,
+      36.021071000000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314225",
+    "name": "Saladin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      42.491288,
+      33.433334,
+      44.967416000000014,
+      35.723453
+    ],
+    "label": [
+      43.625342157406614,
+      34.577967
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314253",
+    "name": "Sulaymaniyah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      44.539535,
+      34.512803,
+      46.32707399999998,
+      36.516196
+    ],
+    "label": [
+      45.364209295589546,
+      35.5149
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314245",
+    "name": "Wasit",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320887",
+    "countryId": "ne:adm0:1159320887",
+    "bounds": [
+      44.523309,
+      31.94234,
+      46.60369800000001,
+      33.495991
+    ],
+    "label": [
+      45.73541907314079,
+      32.720096
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

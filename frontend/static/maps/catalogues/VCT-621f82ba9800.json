@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159316359",
+    "name": "Charlotte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321409",
+    "countryId": "ne:adm0:1159321409",
+    "bounds": [
+      -61.20016199999998,
+      13.197849,
+      -61.12393099999997,
+      13.379952
+    ],
+    "label": [
+      -61.14772544105648,
+      13.282892499999999
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308131",
+    "name": "Grenadines",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321409",
+    "countryId": "ne:adm0:1159321409",
+    "bounds": [
+      -61.459828000000016,
+      12.58515,
+      -61.174957000000006,
+      13.051174
+    ],
+    "label": [
+      -61.23087766034008,
+      13.01378
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316353",
+    "name": "Saint Andrew",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321409",
+    "countryId": "ne:adm0:1159321409",
+    "bounds": [
+      -61.27135199999998,
+      13.163366,
+      -61.19277299999999,
+      13.239298
+    ],
+    "label": [
+      -61.22811628443894,
+      13.2022585
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316357",
+    "name": "Saint David",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321409",
+    "countryId": "ne:adm0:1159321409",
+    "bounds": [
+      -61.270375,
+      13.255334,
+      -61.160827999999924,
+      13.380764
+    ],
+    "label": [
+      -61.20183476984321,
+      13.319758
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316351",
+    "name": "Saint George",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321409",
+    "countryId": "ne:adm0:1159321409",
+    "bounds": [
+      -61.237904000000015,
+      13.132514,
+      -61.135535999999945,
+      13.216687
+    ],
+    "label": [
+      -61.18918231244493,
+      13.171832
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316355",
+    "name": "Saint Patrick",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321409",
+    "countryId": "ne:adm0:1159321409",
+    "bounds": [
+      -61.27936799999998,
+      13.18651,
+      -61.18770599999999,
+      13.276009
+    ],
+    "label": [
+      -61.253478166853164,
+      13.2249705
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

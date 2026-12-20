@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159310519",
+    "name": "Chaouia-Ouardigha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -8.117923000000019,
+      32.346605,
+      -6.037067999999977,
+      33.834866
+    ],
+    "label": [
+      -7.179937788300842,
+      33.117152000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310537",
+    "name": "Doukkala Abda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -9.458767000000023,
+      31.744859,
+      -7.968473999999958,
+      33.466413
+    ],
+    "label": [
+      -8.647069786477061,
+      32.6112525
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310513",
+    "name": "Fès-méknas-boulmane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -5.4205160000000205,
+      32.613152,
+      -2.9261210000000233,
+      34.310723
+    ],
+    "label": [
+      -4.06096921207537,
+      33.4858765
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310517",
+    "name": "Gharb-Chrarda-Béni Hssen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -6.7226459999999975,
+      34.103707,
+      -5.177870000000041,
+      35.010163
+    ],
+    "label": [
+      -5.856641374520308,
+      34.554312499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310521",
+    "name": "Grand Casablanca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -7.886018999999976,
+      33.362486,
+      -7.3409679999999184,
+      33.732489
+    ],
+    "label": [
+      -7.60449374491371,
+      33.5438015
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315253",
+    "name": "Guelmim-Es Semara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -12.577365999999984,
+      25.992613,
+      -6.343909999999994,
+      30.487028
+    ],
+    "label": [
+      -10.199880807993036,
+      28.23541
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315213",
+    "name": "Laâyoune-Boujdour-Sakia El Hamra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -15.012235999999973,
+      24.393989,
+      -11.54365699999994,
+      28.210141
+    ],
+    "label": [
+      -13.423228312182339,
+      26.289089
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310535",
+    "name": "Marrakesh-Tensift-El Haouz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -9.847524000000021,
+      30.829359,
+      -7.027602000000002,
+      32.834043
+    ],
+    "label": [
+      -7.728376917758103,
+      31.83391
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310525",
+    "name": "Meknès-Tafilalet",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -6.419782999999995,
+      30.229088,
+      -3.1522569999999632,
+      34.280647
+    ],
+    "label": [
+      -4.6082995961607,
+      32.253639
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310531",
+    "name": "Oriental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -3.999182000000019,
+      31.732546,
+      -1.0319989999999848,
+      35.446438
+    ],
+    "label": [
+      -2.408401859559623,
+      33.607355
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315215",
+    "name": "Oued Ed-Dahab",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -17.013742999999977,
+      21.419971,
+      -12.946880000000021,
+      24.591541
+    ],
+    "label": [
+      -15.136869020597441,
+      23.0033635
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310523",
+    "name": "Rabat-Salé-Zemmour-Zaër",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -7.117013999999983,
+      33.187949,
+      -5.724529000000075,
+      34.182442
+    ],
+    "label": [
+      -6.385435204441114,
+      33.696083
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310533",
+    "name": "Suss-Massa-Draa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -10.39906400000001,
+      29.075926,
+      -4.770731000000069,
+      31.969729
+    ],
+    "label": [
+      -7.459352353445212,
+      30.52615
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310527",
+    "name": "Tadla-Azilal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -7.284433999999976,
+      31.372013,
+      -5.437311000000079,
+      32.793063
+    ],
+    "label": [
+      -6.467303912233337,
+      32.083791500000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310509",
+    "name": "Tangier-Tetouan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -6.249209000000008,
+      34.714677,
+      -4.46421799999996,
+      35.926519
+    ],
+    "label": [
+      -5.5139865959187375,
+      35.3224145
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310515",
+    "name": "Taza-Al Hoceïma-Taounate",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321035",
+    "countryId": "ne:adm0:1159321035",
+    "bounds": [
+      -5.490693000000022,
+      33.513381,
+      -2.9490910000000667,
+      35.266832
+    ],
+    "label": [
+      -4.33016651369093,
+      34.3890125
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

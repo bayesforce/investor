@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159315815",
+    "name": "Agaléga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      56.524181,
+      -10.406508,
+      56.56934699999999,
+      -10.323907
+    ],
+    "label": [
+      56.54777668532584,
+      -10.3674865
+    ],
+    "classification": "Dependency",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316593",
+    "name": "Beau Bassin-Rose Hill",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.456135,
+      -20.256074,
+      57.494793000000016,
+      -20.21906
+    ],
+    "label": [
+      57.47289088334224,
+      -20.231234
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316597",
+    "name": "Curepipe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.483127,
+      -20.346914,
+      57.554535999999985,
+      -20.296542
+    ],
+    "label": [
+      57.52071803914204,
+      -20.318381000000002
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316573",
+    "name": "Flacq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.607224,
+      -20.328396,
+      57.79574600000001,
+      -20.096124
+    ],
+    "label": [
+      57.7242529732889,
+      -20.217128
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316581",
+    "name": "Grand Port",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.546013,
+      -20.49204,
+      57.78150499999998,
+      -20.302624
+    ],
+    "label": [
+      57.63442367417948,
+      -20.394441999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316575",
+    "name": "Moka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.485877,
+      -20.344504,
+      57.67917299999999,
+      -20.184498
+    ],
+    "label": [
+      57.59060868441372,
+      -20.2639645
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316569",
+    "name": "Pamplemousses",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.493826,
+      -20.204902,
+      57.63514399999997,
+      -19.999933
+    ],
+    "label": [
+      57.563678908210846,
+      -20.096308
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316579",
+    "name": "Plaines Wilhems",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.448291,
+      -20.425045,
+      57.59970700000002,
+      -20.188794
+    ],
+    "label": [
+      57.55529047421105,
+      -20.305844999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316591",
+    "name": "Port Louis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.463878,
+      -20.171508,
+      57.52207499999997,
+      -20.122328
+    ],
+    "label": [
+      57.504013096158324,
+      -20.144723
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307843",
+    "name": "Port Louis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.465407,
+      -20.201959,
+      57.55030899999997,
+      -20.122214
+    ],
+    "label": [
+      57.53018316935222,
+      -20.1615675
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316599",
+    "name": "Quatre Bornes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.456963,
+      -20.290864,
+      57.51119299999999,
+      -20.248513
+    ],
+    "label": [
+      57.4814120808104,
+      -20.2663505
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316585",
+    "name": "Rivière Noire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.303477,
+      -20.507013,
+      57.488023999999996,
+      -20.161554
+    ],
+    "label": [
+      57.41802961218646,
+      -20.3337655
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316571",
+    "name": "Rivière du Rempart",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.580333,
+      -20.155504,
+      57.733653000000004,
+      -19.979425
+    ],
+    "label": [
+      57.65937884774005,
+      -20.0712215
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316587",
+    "name": "Rodrigues",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      63.332286,
+      -19.767185,
+      63.49390699999998,
+      -19.669854
+    ],
+    "label": [
+      63.40329964080519,
+      -19.720391499999998
+    ],
+    "classification": "Dependency",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316583",
+    "name": "Savanne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.391376,
+      -20.517348,
+      57.63097399999998,
+      -20.39605
+    ],
+    "label": [
+      57.507908381635076,
+      -20.4556495
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316601",
+    "name": "Vacoas-Phoenix",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321079",
+    "countryId": "ne:adm0:1159321079",
+    "bounds": [
+      57.459207,
+      -20.328818,
+      57.52876500000002,
+      -20.276627
+    ],
+    "label": [
+      57.49062292450062,
+      -20.3006565
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

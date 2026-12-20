@@ -1,0 +1,1542 @@
+[
+  {
+    "id": "ne:adm1:1159308221",
+    "name": "Amnat Charoen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      104.424613,
+      15.471356,
+      105.10697900000002,
+      16.293963
+    ],
+    "label": [
+      104.74563828142513,
+      15.882196
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308175",
+    "name": "Ang Thong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.196654,
+      14.439532,
+      100.51648,
+      14.796591
+    ],
+    "label": [
+      100.36070454001893,
+      14.621989
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308197",
+    "name": "Bangkok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.326982,
+      13.489325,
+      100.924259,
+      13.949795
+    ],
+    "label": [
+      100.59689825747913,
+      13.7243045
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317145",
+    "name": "Bueng Kan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      103.233678,
+      17.768063,
+      104.203329,
+      18.441459
+    ],
+    "label": [
+      103.71701214602909,
+      18.1049165
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308237",
+    "name": "Buri Ram",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      102.442357,
+      14.132135,
+      103.49996699999997,
+      15.789217
+    ],
+    "label": [
+      103.07976513394775,
+      14.9596945
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308229",
+    "name": "Chachoengsao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.840972,
+      13.171729,
+      101.99633799999998,
+      13.974393
+    ],
+    "label": [
+      101.58941674422606,
+      13.574481500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308177",
+    "name": "Chai Nat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.717614,
+      14.909013,
+      100.30930899999998,
+      15.421617
+    ],
+    "label": [
+      100.02880832949182,
+      15.1658705
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308239",
+    "name": "Chaiyaphum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.300411,
+      15.21411,
+      102.453623,
+      16.704226
+    ],
+    "label": [
+      101.8816226485919,
+      15.9605635
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308231",
+    "name": "Chanthaburi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.687054,
+      12.30622,
+      102.506642,
+      13.336189
+    ],
+    "label": [
+      102.1598292104934,
+      12.8199545
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309171",
+    "name": "Chiang Mai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.083192,
+      17.249387,
+      99.59023200000001,
+      20.152805
+    ],
+    "label": [
+      98.62116140380945,
+      18.7010425
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309169",
+    "name": "Chiang Rai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.261259,
+      18.998427,
+      100.55058600000001,
+      20.445006
+    ],
+    "label": [
+      99.870135570625,
+      19.7213595
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308227",
+    "name": "Chon Buri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.837413,
+      12.598049,
+      101.717647,
+      13.590385
+    ],
+    "label": [
+      101.22806737440465,
+      13.092664
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308157",
+    "name": "Chumphon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.635458,
+      9.601171,
+      99.51531,
+      11.03941
+    ],
+    "label": [
+      99.04719739821184,
+      10.322264
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308245",
+    "name": "Kalasin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      103.113117,
+      16.1894,
+      104.24462399999999,
+      17.100274
+    ],
+    "label": [
+      103.67097305430036,
+      16.64631
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309193",
+    "name": "Kamphaeng Phet",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.987529,
+      15.784644,
+      100.03216800000001,
+      16.887884
+    ],
+    "label": [
+      99.49780289066946,
+      16.330541
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309191",
+    "name": "Kanchanaburi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.160447,
+      13.723674,
+      99.890627,
+      15.675098
+    ],
+    "label": [
+      98.88613243773572,
+      14.6996975
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308241",
+    "name": "Khon Kaen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.751443,
+      15.62114,
+      103.19440400000002,
+      17.074514
+    ],
+    "label": [
+      102.68069529337374,
+      16.352245
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309157",
+    "name": "Krabi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.622081,
+      7.467231,
+      99.34569899999997,
+      8.674639
+    ],
+    "label": [
+      99.02102959597991,
+      8.163585000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309173",
+    "name": "Lampang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.010629,
+      17.204325,
+      100.13087000000002,
+      19.508344
+    ],
+    "label": [
+      99.55868716135717,
+      18.357459
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309175",
+    "name": "Lamphun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.680933,
+      17.482757,
+      99.314796,
+      18.706275
+    ],
+    "label": [
+      98.93952131359912,
+      18.09471
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308255",
+    "name": "Loei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.882659,
+      16.758848,
+      102.15131600000001,
+      18.213799
+    ],
+    "label": [
+      101.64118809342739,
+      17.4848765
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308179",
+    "name": "Lopburi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.433746,
+      14.655927,
+      101.45414899999997,
+      15.497581
+    ],
+    "label": [
+      100.88961479433874,
+      15.0754625
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308155",
+    "name": "Mae Hong Son",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      97.351401,
+      17.554866,
+      98.654991,
+      19.807629
+    ],
+    "label": [
+      97.92889841152142,
+      18.677788
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308247",
+    "name": "Maha Sarakham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      102.850394,
+      15.401722,
+      103.525599,
+      16.643429
+    ],
+    "label": [
+      103.18954995989793,
+      16.027019000000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308269",
+    "name": "Mukdahan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      104.072852,
+      16.19064,
+      104.98802799999999,
+      16.896178
+    ],
+    "label": [
+      104.49196690817654,
+      16.539121
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308181",
+    "name": "Nakhon Nayok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.905293,
+      13.95535,
+      101.51559199999997,
+      14.502836
+    ],
+    "label": [
+      101.15926181836173,
+      14.228886
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308201",
+    "name": "Nakhon Pathom",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.807789,
+      13.657048,
+      100.33566400000001,
+      14.177145
+    ],
+    "label": [
+      100.11668088540742,
+      13.918918000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308267",
+    "name": "Nakhon Phanom",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      103.988413,
+      16.749417,
+      104.81998900000002,
+      18.018644
+    ],
+    "label": [
+      104.61297634343572,
+      17.3838875
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308249",
+    "name": "Nakhon Ratchasima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.187137,
+      14.087047,
+      103.01844599999998,
+      15.806917
+    ],
+    "label": [
+      101.99071651053802,
+      14.946517
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308185",
+    "name": "Nakhon Sawan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.07879,
+      15.060373,
+      100.83253300000001,
+      16.337866
+    ],
+    "label": [
+      100.04916961997924,
+      15.698253999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308159",
+    "name": "Nakhon Si Thammarat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.240796,
+      7.80172,
+      100.34245900000002,
+      9.322659
+    ],
+    "label": [
+      99.70966744203048,
+      8.561519
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309177",
+    "name": "Nan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.348118,
+      18.011175,
+      101.32640400000003,
+      19.613584
+    ],
+    "label": [
+      100.7889669480891,
+      18.809627499999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308271",
+    "name": "Narathiwat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.382008,
+      5.7381,
+      102.07308999999998,
+      6.628846
+    ],
+    "label": [
+      101.73022461086923,
+      6.17452
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308265",
+    "name": "Nong Bua Lam Phu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.946367,
+      16.761251,
+      102.67583100000002,
+      17.639931
+    ],
+    "label": [
+      102.2664655293487,
+      17.200798
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308257",
+    "name": "Nong Khai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      102.058401,
+      17.595981,
+      103.43568199999999,
+      18.295168
+    ],
+    "label": [
+      103.10762297320423,
+      17.945675
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308199",
+    "name": "Nonthaburi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.263369,
+      13.794869,
+      100.55151699999999,
+      14.136218
+    ],
+    "label": [
+      100.37892027909346,
+      13.965246
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308191",
+    "name": "Pathum Thani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.336233,
+      13.91804,
+      100.914492,
+      14.261326
+    ],
+    "label": [
+      100.62786628048133,
+      14.0888045
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308273",
+    "name": "Pattani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.037688,
+      6.543193,
+      101.72348099999999,
+      6.954572
+    ],
+    "label": [
+      101.32018778311652,
+      6.773282
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308007",
+    "name": "Phang Nga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      97.835297,
+      7.903754,
+      98.71328299999999,
+      9.473049
+    ],
+    "label": [
+      98.42171953655782,
+      8.747018
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309159",
+    "name": "Phatthalung",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.744331,
+      7.091738,
+      100.37875400000001,
+      7.903756
+    ],
+    "label": [
+      100.02689195639101,
+      7.4958504999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309181",
+    "name": "Phayao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.687383,
+      18.811746,
+      100.632545,
+      19.724387
+    ],
+    "label": [
+      100.15239495898766,
+      19.2738365
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308165",
+    "name": "Phetchabun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.630065,
+      15.302012,
+      101.79056199999997,
+      17.115984
+    ],
+    "label": [
+      101.01118751334894,
+      16.2075255
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308203",
+    "name": "Phetchaburi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.088349,
+      12.544919,
+      100.10433999999998,
+      13.332985
+    ],
+    "label": [
+      99.60273895247306,
+      12.9403095
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308163",
+    "name": "Phichit",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.977546,
+      15.909365,
+      100.77031499999998,
+      16.593561
+    ],
+    "label": [
+      100.36370609796259,
+      16.25061
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309185",
+    "name": "Phitsanulok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.887371,
+      16.347013,
+      101.09339599999998,
+      17.707808
+    ],
+    "label": [
+      100.53728307492948,
+      17.028018000000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308187",
+    "name": "Phra Nakhon Si Ayutthaya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.220994,
+      14.110922,
+      100.82292100000001,
+      14.6859
+    ],
+    "label": [
+      100.5297850212145,
+      14.396473
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309183",
+    "name": "Phrae",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.31061,
+      17.67657,
+      100.54190499999999,
+      18.830841
+    ],
+    "label": [
+      100.17197564696855,
+      18.257077000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308011",
+    "name": "Phuket",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.254161,
+      7.767727,
+      98.43978900000002,
+      8.191799
+    ],
+    "label": [
+      98.33392183742306,
+      7.977403
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308183",
+    "name": "Prachin Buri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.13484,
+      13.716812,
+      102.05282,
+      14.461288
+    ],
+    "label": [
+      101.66063001480964,
+      14.0868795
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308205",
+    "name": "Prachuap Khiri Khan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.140946,
+      10.955533,
+      100.02003000000002,
+      12.636176
+    ],
+    "label": [
+      99.71932381378761,
+      11.7945215
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308161",
+    "name": "Ranong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.384939,
+      9.306435,
+      98.97574700000001,
+      10.788203
+    ],
+    "label": [
+      98.77397511993556,
+      10.045589
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308209",
+    "name": "Ratchaburi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.146779,
+      13.143152,
+      100.07867700000003,
+      13.944524
+    ],
+    "label": [
+      99.60174191872977,
+      13.5387995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308235",
+    "name": "Rayong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.97361,
+      12.595649,
+      101.83014700000001,
+      13.150929
+    ],
+    "label": [
+      101.4438568548266,
+      12.8732585
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308251",
+    "name": "Roi Et",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      103.297137,
+      15.410248,
+      104.355884,
+      16.472277
+    ],
+    "label": [
+      103.75638197579651,
+      15.939893
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308233",
+    "name": "Sa Kaeo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      101.854951,
+      13.158732,
+      102.91393,
+      14.18562
+    ],
+    "label": [
+      102.2157065680785,
+      13.671401
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308259",
+    "name": "Sakon Nakhon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      103.246546,
+      16.779286,
+      104.444302,
+      18.064169
+    ],
+    "label": [
+      103.6551048943117,
+      17.421611
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308211",
+    "name": "Samut Prakan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.459946,
+      13.478194,
+      100.94751300000001,
+      13.714099
+    ],
+    "label": [
+      100.75917983046847,
+      13.5962605
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308213",
+    "name": "Samut Sakhon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.037904,
+      13.425971,
+      100.41157699999997,
+      13.730092
+    ],
+    "label": [
+      100.22207566499742,
+      13.586238
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308215",
+    "name": "Samut Songkhram",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.858226,
+      13.238262,
+      100.08895899999999,
+      13.511294
+    ],
+    "label": [
+      99.94959361373301,
+      13.375923
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308195",
+    "name": "Saraburi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.574358,
+      14.213913,
+      101.24294700000002,
+      14.883433
+    ],
+    "label": [
+      100.98004875265812,
+      14.548815000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308885",
+    "name": "Satun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.158458,
+      6.442288,
+      100.21417300000002,
+      7.143337
+    ],
+    "label": [
+      100.0040132510808,
+      6.7956710000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308217",
+    "name": "Si Sa Ket",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      103.916893,
+      14.356928,
+      104.91838200000001,
+      15.564528
+    ],
+    "label": [
+      104.3363890267624,
+      14.96441
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308193",
+    "name": "Sing Buri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.193554,
+      14.724786,
+      100.49317400000001,
+      15.16755
+    ],
+    "label": [
+      100.32847390880589,
+      14.9462845
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309163",
+    "name": "Songkhla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.030618,
+      6.297885,
+      101.10564299999999,
+      7.938788
+    ],
+    "label": [
+      100.61957887794902,
+      6.8048305
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309187",
+    "name": "Sukhothai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.269941,
+      16.688129,
+      100.13190400000002,
+      17.816923
+    ],
+    "label": [
+      99.7132828948556,
+      17.252629499999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308167",
+    "name": "Suphan Buri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.279139,
+      14.061778,
+      100.282127,
+      15.072465
+    ],
+    "label": [
+      100.04294066399828,
+      14.5660235
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308019",
+    "name": "Surat Thani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.453918,
+      8.31355,
+      100.090668,
+      9.801825
+    ],
+    "label": [
+      99.11545478978871,
+      9.052613000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308253",
+    "name": "Surin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      103.100198,
+      14.340418,
+      104.076728,
+      15.482285
+    ],
+    "label": [
+      103.68010430860605,
+      14.9117385
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308169",
+    "name": "Tak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      97.907994,
+      15.220622,
+      99.34600899999998,
+      17.756177
+    ],
+    "label": [
+      98.8722815588925,
+      16.484614
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309165",
+    "name": "Trang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.246755,
+      7.055978,
+      100.04643099999998,
+      7.992045
+    ],
+    "label": [
+      99.56681649087565,
+      7.524233499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308075",
+    "name": "Trat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      102.249522,
+      11.563381,
+      102.928787,
+      12.74603
+    ],
+    "label": [
+      102.45188879510653,
+      12.196641
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308219",
+    "name": "Ubon Ratchathani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      104.381929,
+      14.214069,
+      105.65099800000002,
+      16.095853
+    ],
+    "label": [
+      105.08939287287673,
+      15.151543499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308263",
+    "name": "Udon Thani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      102.023623,
+      16.827604,
+      103.65716700000002,
+      18.088405
+    ],
+    "label": [
+      102.84546587556832,
+      17.4565055
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308173",
+    "name": "Uthai Thani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      98.980398,
+      14.94423,
+      100.07459499999999,
+      15.773146
+    ],
+    "label": [
+      99.55020165128906,
+      15.3584425
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309189",
+    "name": "Uttaradit",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      99.896569,
+      17.164172,
+      101.16517299999998,
+      18.371613
+    ],
+    "label": [
+      100.44303369951155,
+      17.767262000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309167",
+    "name": "Yala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      100.821525,
+      5.62989,
+      101.613674,
+      6.675794
+    ],
+    "label": [
+      101.23478274570462,
+      6.145491
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308223",
+    "name": "Yasothon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321305",
+    "countryId": "ne:adm0:1159321305",
+    "bounds": [
+      104.004122,
+      15.284804,
+      104.812859,
+      16.345152
+    ],
+    "label": [
+      104.27844323727811,
+      15.81335
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

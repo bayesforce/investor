@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ne:adm1:1159311359",
+    "name": "Bakool",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      42.870195,
+      3.249957,
+      44.799983999999995,
+      4.953962
+    ],
+    "label": [
+      43.840744714345384,
+      4.179939
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311369",
+    "name": "Banaadir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      45.266205,
+      1.987291,
+      45.60562500000003,
+      2.183041
+    ],
+    "label": [
+      45.368205532337164,
+      2.0691765
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308077",
+    "name": "Bari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      48.939111,
+      8.329957,
+      51.41703799999999,
+      11.989119
+    ],
+    "label": [
+      49.92102796282528,
+      10.1511415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311361",
+    "name": "Bay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      42.400027,
+      1.459963,
+      44.69001700000001,
+      3.919942
+    ],
+    "label": [
+      43.58542305703678,
+      2.6549415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311371",
+    "name": "Galguduud",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      45.518477,
+      3.469265,
+      47.84058699999997,
+      6.538292
+    ],
+    "label": [
+      46.89708840661491,
+      4.9849545
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311363",
+    "name": "Gedo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      40.965385,
+      1.230295,
+      43.13992999999999,
+      4.328171
+    ],
+    "label": [
+      41.7571213944701,
+      2.7873764999999997
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311373",
+    "name": "Hiran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      44.596808,
+      3.19996,
+      46.39999,
+      5.540564
+    ],
+    "label": [
+      45.49299765643918,
+      4.3199565
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313359",
+    "name": "Lower Juba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      40.968486,
+      -1.696303,
+      43.18489599999998,
+      1.31992
+    ],
+    "label": [
+      41.82829134956221,
+      -0.1981825
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311367",
+    "name": "Lower Shebelle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      42.97994,
+      0.672271,
+      45.39002599999998,
+      3.269956
+    ],
+    "label": [
+      44.675035087075926,
+      1.9774845
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311365",
+    "name": "Middle Juba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      41.419932,
+      0.309956,
+      43.52129200000002,
+      1.949959
+    ],
+    "label": [
+      42.84035019135224,
+      1.1449690000000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311377",
+    "name": "Middle Shebelle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      45.069942,
+      2.149947,
+      47.039806,
+      3.889944
+    ],
+    "label": [
+      45.863662143858235,
+      2.9663760000000003
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311379",
+    "name": "Mudug",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      46.466963,
+      4.341376,
+      49.64079399999997,
+      7.709943
+    ],
+    "label": [
+      48.24774894970528,
+      6.071476
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311473",
+    "name": "Nugal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321261",
+    "countryId": "ne:adm0:1159321261",
+    "bounds": [
+      47.532388,
+      7.409119,
+      50.16602599999999,
+      9.569959
+    ],
+    "label": [
+      49.049230303470424,
+      8.494947
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

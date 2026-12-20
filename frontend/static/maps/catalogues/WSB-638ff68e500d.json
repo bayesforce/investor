@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315581",
+    "name": "Akrotiri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320741",
+    "countryId": "ne:adm0:1159320741",
+    "bounds": [
+      32.760102,
+      34.568549,
+      33.030283999999995,
+      34.700948
+    ],
+    "label": [
+      32.93606728003522,
+      34.6369075
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

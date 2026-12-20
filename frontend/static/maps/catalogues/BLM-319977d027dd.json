@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315649",
+    "name": "Saint Barthélemy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320633",
+    "countryId": "ne:adm0:1159320633",
+    "bounds": [
+      -62.86734000000001,
+      17.881985,
+      -62.79165599999999,
+      17.929145
+    ],
+    "label": [
+      -62.82916340307857,
+      17.9104475
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,522 @@
+[
+  {
+    "id": "ne:adm1:1159307959",
+    "name": "Amazonas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -78.77536700000002,
+      -7.013215,
+      -77.16368200000005,
+      -2.967149
+    ],
+    "label": [
+      -78.16506905157107,
+      -4.985277
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309941",
+    "name": "Apurímac",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -73.85005999999998,
+      -14.820335,
+      -72.08236499999998,
+      -13.205602
+    ],
+    "label": [
+      -72.85516590094166,
+      -14.034362999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309943",
+    "name": "Arequipa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -75.07574599999998,
+      -17.317987,
+      -70.83711800000003,
+      -14.659157
+    ],
+    "label": [
+      -72.43901402241994,
+      -15.988513000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307963",
+    "name": "Ayacucho",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -75.131868,
+      -15.608349,
+      -72.83573000000007,
+      -12.147114
+    ],
+    "label": [
+      -74.21378957864194,
+      -13.875845
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309959",
+    "name": "Cajamarca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -79.46387800000002,
+      -7.767898,
+      -77.75442199999998,
+      -4.585108
+    ],
+    "label": [
+      -78.86230738138335,
+      -6.1773229999999995
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314971",
+    "name": "Callao",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -77.25365999999997,
+      -12.115912,
+      -77.10761600000001,
+      -11.999033
+    ],
+    "label": [
+      -77.13212175320741,
+      -12.0405295
+    ],
+    "classification": "Departamento",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309945",
+    "name": "Cusco Departament",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -73.96147500000001,
+      -15.334102,
+      -70.35577799999993,
+      -11.199626
+    ],
+    "label": [
+      -71.86946128345781,
+      -13.2634795
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307967",
+    "name": "Huancavelica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -75.80190500000003,
+      -14.142909,
+      -74.28132600000004,
+      -11.977873
+    ],
+    "label": [
+      -75.03707180640403,
+      -13.057523
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307947",
+    "name": "Huanuco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -77.32253600000001,
+      -10.443755,
+      -74.509684,
+      -8.379747
+    ],
+    "label": [
+      -75.79957055613673,
+      -9.4108205
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314969",
+    "name": "Ica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -76.47024999999996,
+      -15.44964,
+      -74.69049999999999,
+      -12.98205
+    ],
+    "label": [
+      -75.62638156067325,
+      -14.213515000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307969",
+    "name": "Junín",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -76.49325799999997,
+      -12.686564,
+      -73.435202,
+      -10.68126
+    ],
+    "label": [
+      -74.89090344083682,
+      -11.684014999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307949",
+    "name": "La Libertad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -79.69701199999997,
+      -8.963743,
+      -76.856311,
+      -6.960918
+    ],
+    "label": [
+      -78.32705165519965,
+      -7.9647845
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309937",
+    "name": "Lambayeque",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -80.63073600000001,
+      -7.161356,
+      -79.16242299999993,
+      -5.547361
+    ],
+    "label": [
+      -80.02864002992857,
+      -6.3523765
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307971",
+    "name": "Lima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -77.890601,
+      -13.320443,
+      -75.46719699999994,
+      -10.286814
+    ],
+    "label": [
+      -76.54676835786631,
+      -11.7978065
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307965",
+    "name": "Lima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -77.19761,
+      -12.509342,
+      -76.64459300000004,
+      -11.553403
+    ],
+    "label": [
+      -76.92774294404701,
+      -12.03172
+    ],
+    "classification": "Captial District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307961",
+    "name": "Loreto",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -77.81036899999998,
+      -8.645157,
+      -69.96257199999997,
+      -0.029093
+    ],
+    "label": [
+      -74.24988612207284,
+      -4.337151
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309947",
+    "name": "Madre de Dios",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -72.38379299999997,
+      -13.34673,
+      -68.68425200000001,
+      -9.955892
+    ],
+    "label": [
+      -70.74985601122599,
+      -11.6059315
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309951",
+    "name": "Moquegua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -71.48847799999999,
+      -17.793299,
+      -70.020759,
+      -15.985277
+    ],
+    "label": [
+      -70.9575031918873,
+      -16.891759
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307951",
+    "name": "Pasco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -76.74996099999998,
+      -11.103405,
+      -74.167147,
+      -9.64985
+    ],
+    "label": [
+      -75.08430362313739,
+      -10.3710205
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307897",
+    "name": "Piura",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -81.337558,
+      -6.476945,
+      -79.23368900000008,
+      -4.065034
+    ],
+    "label": [
+      -80.28124744289767,
+      -5.223321
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309949",
+    "name": "Puno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -71.12624700000003,
+      -17.300184,
+      -68.83349399999997,
+      -13.011454
+    ],
+    "label": [
+      -70.10465001666188,
+      -15.156232
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307953",
+    "name": "San Martín",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -77.78137099999998,
+      -8.735074,
+      -75.46626699999996,
+      -5.384632
+    ],
+    "label": [
+      -76.89613118773403,
+      -7.0633669999999995
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309955",
+    "name": "Tacna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -71.175814,
+      -18.337746,
+      -69.50833700000004,
+      -16.817164
+    ],
+    "label": [
+      -70.25019307617639,
+      -17.582621500000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309939",
+    "name": "Tumbes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -81.06248900000003,
+      -4.211681,
+      -80.16505000000001,
+      -3.393498
+    ],
+    "label": [
+      -80.52534745895022,
+      -3.8048770000000003
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307957",
+    "name": "Ucayali",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -75.97414300000003,
+      -11.429276,
+      -70.523753,
+      -7.320328
+    ],
+    "label": [
+      -73.95293850158248,
+      -9.36966
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309957",
+    "name": "Áncash",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321163",
+    "countryId": "ne:adm0:1159321163",
+    "bounds": [
+      -78.66196300000001,
+      -10.748284,
+      -76.73815300000001,
+      -8.010725
+    ],
+    "label": [
+      -77.65719364244126,
+      -9.384136000000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

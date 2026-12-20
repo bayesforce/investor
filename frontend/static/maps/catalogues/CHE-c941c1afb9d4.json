@@ -1,0 +1,522 @@
+[
+  {
+    "id": "ne:adm1:1159307657",
+    "name": "Aargau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      7.72732,
+      47.142317,
+      8.445613999999978,
+      47.622004
+    ],
+    "label": [
+      8.200462126013639,
+      47.38143650000001
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307665",
+    "name": "Appenzell Ausserrhoden",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      9.186086,
+      47.250088,
+      9.60843699999998,
+      47.468343
+    ],
+    "label": [
+      9.26328420398612,
+      47.358699
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314905",
+    "name": "Appenzell Innerrhoden",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      9.302771,
+      47.239701,
+      9.60843699999998,
+      47.449766
+    ],
+    "label": [
+      9.390467985310902,
+      47.3152645
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314893",
+    "name": "Basel-Landschaft",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      7.33693,
+      47.338506,
+      7.954946000000007,
+      47.563416
+    ],
+    "label": [
+      7.823969115457004,
+      47.451293
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314897",
+    "name": "Basel-Stadt",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      7.520867,
+      47.529657,
+      7.659666000000016,
+      47.596579
+    ],
+    "label": [
+      7.5701153717389795,
+      47.562310999999994
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314895",
+    "name": "Bern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      6.849794,
+      46.331436,
+      8.450730000000021,
+      47.344036
+    ],
+    "label": [
+      7.610025432650167,
+      46.83063
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314889",
+    "name": "Fribourg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      6.756208,
+      46.444504,
+      7.382681999999988,
+      47.004185
+    ],
+    "label": [
+      7.116922124872691,
+      46.724332000000004
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307651",
+    "name": "Geneva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      5.954809,
+      46.130467,
+      6.281198000000018,
+      46.331771
+    ],
+    "label": [
+      6.138925761776088,
+      46.231391
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307673",
+    "name": "Glarus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.870136,
+      46.800399,
+      9.242878000000019,
+      47.174847
+    ],
+    "label": [
+      9.083754155043813,
+      46.9867445
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307675",
+    "name": "Grisons",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.652733,
+      46.172989,
+      10.466627000000017,
+      47.063898
+    ],
+    "label": [
+      9.557260550929247,
+      46.619170499999996
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307653",
+    "name": "Jura",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      6.838076,
+      47.154306,
+      7.558949999999982,
+      47.499247
+    ],
+    "label": [
+      7.282516006326721,
+      47.326246499999996
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307659",
+    "name": "Lucerne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      7.839346,
+      46.777662,
+      8.505042000000003,
+      47.282282
+    ],
+    "label": [
+      8.192169564908518,
+      47.0298045
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307655",
+    "name": "Neuchâtel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      6.427752,
+      46.84528,
+      7.094223999999997,
+      47.168132
+    ],
+    "label": [
+      6.8239315590901235,
+      46.9986945
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307661",
+    "name": "Nidwalden",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.22232,
+      46.775104,
+      8.563229999999976,
+      47.011291
+    ],
+    "label": [
+      8.400423894926451,
+      46.891647
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314901",
+    "name": "Obwalden",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.043726,
+      46.758774,
+      8.500081000000023,
+      46.979407
+    ],
+    "label": [
+      8.192801312293456,
+      46.8607055
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307677",
+    "name": "Schaffhausen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.390991,
+      47.560508,
+      8.856079000000022,
+      47.801166
+    ],
+    "label": [
+      8.5677929204112,
+      47.7204475
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307679",
+    "name": "Schwyz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.386341,
+      46.890239,
+      8.985116000000005,
+      47.220581
+    ],
+    "label": [
+      8.685515655326544,
+      47.0551385
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314899",
+    "name": "Solothurn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      7.346198,
+      47.075447,
+      8.029102000000023,
+      47.500073
+    ],
+    "label": [
+      7.57664633088035,
+      47.284982
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307669",
+    "name": "St. Gallen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.775361,
+      46.88179,
+      9.650346000000013,
+      47.535445
+    ],
+    "label": [
+      9.220272054373421,
+      47.207184
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307681",
+    "name": "Thurgau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.739033,
+      47.379951,
+      9.553059000000019,
+      47.682258
+    ],
+    "label": [
+      9.096068289425013,
+      47.530755
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307671",
+    "name": "Ticino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.384636,
+      45.820718,
+      9.163788000000011,
+      46.632348
+    ],
+    "label": [
+      8.767054164917909,
+      46.227192
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307683",
+    "name": "Uri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.401689,
+      46.531837,
+      8.948684000000014,
+      46.989225
+    ],
+    "label": [
+      8.626267539299292,
+      46.7590325
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307663",
+    "name": "Valais",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      6.750368,
+      45.876116,
+      8.476929999999982,
+      46.655654
+    ],
+    "label": [
+      7.630161771681523,
+      46.265755999999996
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314891",
+    "name": "Vaud",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      6.054235,
+      46.189868,
+      7.254317000000015,
+      46.989664
+    ],
+    "label": [
+      6.514977656080179,
+      46.563953999999995
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307689",
+    "name": "Zug",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.393007,
+      47.08723,
+      8.701929000000007,
+      47.245514
+    ],
+    "label": [
+      8.521510628990193,
+      47.168775
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307687",
+    "name": "Zürich",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320491",
+    "countryId": "ne:adm0:1159320491",
+    "bounds": [
+      8.352648,
+      47.163375,
+      8.969148000000018,
+      47.696314
+    ],
+    "label": [
+      8.645812332736671,
+      47.4283715
+    ],
+    "classification": "Canton",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

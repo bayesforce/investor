@@ -1,0 +1,942 @@
+[
+  {
+    "id": "ne:adm1:1159312177",
+    "name": "Aichi Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      136.673446,
+      34.578785,
+      137.80557299999998,
+      35.384145
+    ],
+    "label": [
+      137.2594069317406,
+      34.9807865
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312199",
+    "name": "Akita Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      139.697731,
+      38.871529,
+      140.96398499999998,
+      40.499518
+    ],
+    "label": [
+      140.43160287926844,
+      39.685162
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312201",
+    "name": "Aomori Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      139.856781,
+      40.211318,
+      141.680988,
+      41.546857
+    ],
+    "label": [
+      140.4909456901555,
+      40.8802355
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309421",
+    "name": "Chiba Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      139.752439,
+      34.899982,
+      140.87940500000002,
+      36.08002
+    ],
+    "label": [
+      140.21652649374025,
+      35.4820355
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311139",
+    "name": "Ehime Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      132.010539,
+      32.889309,
+      133.668875,
+      34.295315
+    ],
+    "label": [
+      132.70558179326613,
+      33.518174
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309409",
+    "name": "Fukui Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      135.43931,
+      35.33035,
+      136.80305099999998,
+      36.285603
+    ],
+    "label": [
+      136.42951774954682,
+      35.803516
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311899",
+    "name": "Fukuoka Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      130.036275,
+      32.980523,
+      131.200892,
+      33.966055
+    ],
+    "label": [
+      130.48802100778394,
+      33.4734095
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312205",
+    "name": "Fukushima Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      139.155568,
+      36.792225,
+      141.04183999999998,
+      37.964246
+    ],
+    "label": [
+      140.12302213331358,
+      37.378361
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312179",
+    "name": "Gifu Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      136.257296,
+      35.138812,
+      137.62449900000001,
+      36.452246
+    ],
+    "label": [
+      137.04822529397057,
+      35.7963165
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315271",
+    "name": "Gunma Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      138.376805,
+      35.969536,
+      139.674038,
+      37.039238
+    ],
+    "label": [
+      138.89307630540006,
+      36.5054205
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311137",
+    "name": "Hiroshima Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      132.041274,
+      34.071357,
+      133.44914699999998,
+      35.080546
+    ],
+    "label": [
+      132.7600982656112,
+      34.6317625
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309533",
+    "name": "Hokkaidō",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      139.336436,
+      41.401109,
+      145.82496199999997,
+      45.520413
+    ],
+    "label": [
+      143.3376549117628,
+      43.462123500000004
+    ],
+    "classification": "Circuit",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309339",
+    "name": "Hyōgo Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      134.256798,
+      34.190939,
+      135.448508,
+      35.672203
+    ],
+    "label": [
+      134.83814483784596,
+      35.147881
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309423",
+    "name": "Ibaraki Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      139.653729,
+      35.732445,
+      140.859467,
+      36.926739
+    ],
+    "label": [
+      140.26257280969332,
+      36.332182
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312025",
+    "name": "Ishikawa Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      136.226719,
+      36.063432,
+      137.35897899999998,
+      37.53149
+    ],
+    "label": [
+      136.97885200751466,
+      37.132412
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312207",
+    "name": "Iwate Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      140.658112,
+      38.753785,
+      142.07032300000003,
+      40.451006
+    ],
+    "label": [
+      141.37920982060774,
+      39.605361
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311907",
+    "name": "Kagawa Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      133.55836,
+      33.997873,
+      134.44244600000002,
+      34.554389
+    ],
+    "label": [
+      134.0360206843322,
+      34.191474
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315225",
+    "name": "Kagoshima Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      129.428233,
+      29.443345,
+      131.19181700000001,
+      32.163463
+    ],
+    "label": [
+      130.98328029334573,
+      31.5829445
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312191",
+    "name": "Kanagawa Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      138.900339,
+      35.117474,
+      139.786632,
+      35.654
+    ],
+    "label": [
+      139.31444544063618,
+      35.383925500000004
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311901",
+    "name": "Kumamoto Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      129.958018,
+      32.090832,
+      131.32390199999998,
+      33.181153
+    ],
+    "label": [
+      130.89264969592216,
+      32.6406215
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309411",
+    "name": "Kyōto Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      134.86325,
+      34.695919,
+      136.03648199999998,
+      35.772321
+    ],
+    "label": [
+      135.49318759487693,
+      35.234206
+    ],
+    "classification": "Urban Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311863",
+    "name": "Kōchi Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      132.539887,
+      32.704291,
+      134.29566499999999,
+      33.85566
+    ],
+    "label": [
+      133.0514322120119,
+      33.283148499999996
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312181",
+    "name": "Mie Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      135.84652,
+      33.68626,
+      136.925792,
+      35.231907
+    ],
+    "label": [
+      136.5373815578693,
+      34.46309
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312209",
+    "name": "Miyagi Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      140.269557,
+      37.770201,
+      141.67359499999998,
+      38.990153
+    ],
+    "label": [
+      140.8688187097025,
+      38.379914
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311903",
+    "name": "Miyazaki Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      130.700116,
+      31.367662,
+      131.872325,
+      32.823036
+    ],
+    "label": [
+      131.17954289891753,
+      32.0945915
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312183",
+    "name": "Nagano Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      137.323226,
+      35.188163,
+      138.71569899999997,
+      37.01539
+    ],
+    "label": [
+      138.0788927329192,
+      36.102551
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315235",
+    "name": "Nagasaki Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      128.600439,
+      32.568442,
+      130.37578200000002,
+      34.701002
+    ],
+    "label": [
+      128.759059386743,
+      32.6834145
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309415",
+    "name": "Nara Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      135.543024,
+      33.838142,
+      136.21120000000002,
+      34.759532
+    ],
+    "label": [
+      135.884385478566,
+      34.2963695
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312033",
+    "name": "Niigata Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      137.614564,
+      36.730652,
+      139.87118399999997,
+      38.545003
+    ],
+    "label": [
+      139.1564243501494,
+      37.6364965
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312173",
+    "name": "Okayama Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      133.2643,
+      34.423977,
+      134.39709899999997,
+      35.327275
+    ],
+    "label": [
+      133.7873089595148,
+      34.874874500000004
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314883",
+    "name": "Okinawa Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      122.938162,
+      24.256985,
+      131.32789100000002,
+      28.509833
+    ],
+    "label": [
+      129.38579912541257,
+      28.313666
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311895",
+    "name": "Saga Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      129.758209,
+      32.943573,
+      130.53666299999998,
+      33.552502
+    ],
+    "label": [
+      130.08621038034772,
+      33.245697
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312193",
+    "name": "Saitama Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      138.699524,
+      35.751565,
+      139.874801,
+      36.270861
+    ],
+    "label": [
+      139.267736382313,
+      36.006988500000006
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309417",
+    "name": "Shiga Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      135.742857,
+      34.773692,
+      136.443176,
+      35.675006
+    ],
+    "label": [
+      136.10255341390962,
+      35.221933
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311913",
+    "name": "Shimane Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      131.667137,
+      34.299638,
+      133.381847,
+      36.342475
+    ],
+    "label": [
+      132.43090166403056,
+      34.9544315
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312187",
+    "name": "Shizuoka Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      137.463269,
+      34.594589,
+      139.148285,
+      35.627851
+    ],
+    "label": [
+      138.1840790442783,
+      35.1117095
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312195",
+    "name": "Tochigi Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      139.305947,
+      36.200891,
+      140.26676700000002,
+      37.143573
+    ],
+    "label": [
+      139.76579242159016,
+      36.668408
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311909",
+    "name": "Tokushima Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      133.647894,
+      33.530323,
+      134.75123100000002,
+      34.250845
+    ],
+    "label": [
+      134.17590947059617,
+      33.890975499999996
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311135",
+    "name": "Tokyo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      138.922818,
+      24.212104,
+      153.98560599999996,
+      35.87887
+    ],
+    "label": [
+      139.47123673489102,
+      35.6848895
+    ],
+    "classification": "Metropolis",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312175",
+    "name": "Tottori Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      133.127926,
+      35.050626,
+      134.51068399999997,
+      35.599965
+    ],
+    "label": [
+      133.62313538784915,
+      35.325609
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312189",
+    "name": "Toyama Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      136.757575,
+      36.273316,
+      137.73405300000002,
+      36.975108
+    ],
+    "label": [
+      137.25149805551024,
+      36.6330875
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309419",
+    "name": "Wakayama Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      135.057362,
+      33.433336,
+      135.99374,
+      34.371752
+    ],
+    "label": [
+      135.33088343550952,
+      33.903659
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312211",
+    "name": "Yamagata Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      139.548718,
+      37.722607,
+      140.618218,
+      39.115106
+    ],
+    "label": [
+      140.1334815277765,
+      38.422539
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311893",
+    "name": "Yamaguchi Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      130.861583,
+      33.766018,
+      132.469493,
+      34.672143
+    ],
+    "label": [
+      131.53309948223801,
+      34.221468
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312197",
+    "name": "Yamanashi Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      138.168549,
+      35.156976,
+      139.12177199999996,
+      35.957805
+    ],
+    "label": [
+      138.6692877389395,
+      35.556021
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311905",
+    "name": "Ōita Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      130.826258,
+      32.731635,
+      132.084115,
+      33.68301
+    ],
+    "label": [
+      131.35273288683675,
+      33.207530500000004
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308417",
+    "name": "Ōsaka Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320937",
+    "countryId": "ne:adm0:1159320937",
+    "bounds": [
+      135.085271,
+      34.274303,
+      135.71479699999998,
+      34.997451
+    ],
+    "label": [
+      135.53248954917774,
+      34.6465565
+    ],
+    "classification": "Urban Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

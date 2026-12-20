@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ne:adm1:1159311549",
+    "name": "Banteay Meanchey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      102.313424,
+      13.408174,
+      103.433201,
+      14.238872
+    ],
+    "label": [
+      103.06972053451668,
+      13.821276
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311551",
+    "name": "Battambang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      102.327066,
+      12.408597,
+      103.80873400000002,
+      13.484603
+    ],
+    "label": [
+      103.22077368638435,
+      12.9433705
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311569",
+    "name": "Kam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      103.776746,
+      11.087256,
+      104.78743400000002,
+      12.107788
+    ],
+    "label": [
+      104.28235346025912,
+      11.598348999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311563",
+    "name": "Kampong Cham",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      104.81875,
+      11.641474,
+      106.43875300000002,
+      12.507557
+    ],
+    "label": [
+      105.4815857230904,
+      12.0739275
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311565",
+    "name": "Kampong Chhnang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      104.180081,
+      11.736131,
+      104.91497099999998,
+      12.60104
+    ],
+    "label": [
+      104.53926947637329,
+      12.1559765
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311571",
+    "name": "Kampong Thom",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      104.191708,
+      12.192486,
+      105.75197400000002,
+      13.468687
+    ],
+    "label": [
+      104.96218518667314,
+      12.818081
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311589",
+    "name": "Kampot",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      103.916879,
+      10.415774,
+      104.739168,
+      11.160895
+    ],
+    "label": [
+      104.33604353847358,
+      10.782236000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311567",
+    "name": "Kandal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      104.650853,
+      10.891647,
+      105.29500000000002,
+      11.893202
+    ],
+    "label": [
+      105.03010845921389,
+      11.3977155
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311593",
+    "name": "Kep",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      104.268565,
+      10.446112,
+      104.42418600000002,
+      10.57597
+    ],
+    "label": [
+      104.34772020138355,
+      10.516387
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311449",
+    "name": "Koh Kong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      102.765012,
+      10.545152,
+      104.14468199999999,
+      12.142282
+    ],
+    "label": [
+      103.61642803143607,
+      11.442917999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311583",
+    "name": "Kratié",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      105.577721,
+      11.942114,
+      106.79056200000002,
+      13.422178
+    ],
+    "label": [
+      106.05158702045935,
+      12.6565405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311585",
+    "name": "Mondulkiri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      106.347959,
+      12.062727,
+      107.574907,
+      13.424633
+    ],
+    "label": [
+      106.98983009575667,
+      12.742143
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311559",
+    "name": "Oddar Meanchey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      103.01693,
+      13.887163,
+      104.08292899999998,
+      14.443977
+    ],
+    "label": [
+      103.49468544106699,
+      14.160014499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311561",
+    "name": "Pailin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      102.464836,
+      12.654152,
+      102.75820399999998,
+      13.115531
+    ],
+    "label": [
+      102.6173902796418,
+      12.893684499999999
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311575",
+    "name": "Phnom Penh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      104.780922,
+      11.434238,
+      104.967578,
+      11.681044
+    ],
+    "label": [
+      104.87028006344372,
+      11.555445
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311579",
+    "name": "Preah Vihear",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      104.353248,
+      13.115479,
+      105.89558099999999,
+      14.439869
+    ],
+    "label": [
+      104.9696339865115,
+      13.779069
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311577",
+    "name": "Prey Veng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      105.112375,
+      10.838849,
+      105.83310599999999,
+      11.868785
+    ],
+    "label": [
+      105.45849919232217,
+      11.362794999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311553",
+    "name": "Pursat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      102.692212,
+      11.908447,
+      104.40508,
+      13.145244
+    ],
+    "label": [
+      103.78143130125322,
+      12.524080999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311587",
+    "name": "Ratanakiri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      106.554199,
+      13.164313,
+      107.61051600000002,
+      14.704582
+    ],
+    "label": [
+      107.03853889700923,
+      13.941321
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311557",
+    "name": "Siem Reap",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      103.403539,
+      12.749119,
+      104.68206499999997,
+      14.404212
+    ],
+    "label": [
+      103.98027685227537,
+      13.576717
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311445",
+    "name": "Sihanoukville",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      103.501964,
+      10.453559,
+      103.954926,
+      10.98889
+    ],
+    "label": [
+      103.81970841743887,
+      10.7419905
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311581",
+    "name": "Stung Treng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      105.52496,
+      13.115944,
+      106.66452800000002,
+      14.590351
+    ],
+    "label": [
+      106.14403941040581,
+      13.852940499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311595",
+    "name": "Svay Rieng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      105.588728,
+      10.766863,
+      106.18786399999999,
+      11.582884
+    ],
+    "label": [
+      105.8011785546161,
+      11.1712565
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311597",
+    "name": "Takéo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320979",
+    "countryId": "ne:adm0:1159320979",
+    "bounds": [
+      104.435466,
+      10.515328,
+      105.06674399999997,
+      11.355483
+    ],
+    "label": [
+      104.79196386936044,
+      10.934462
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

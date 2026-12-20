@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159307987",
+    "name": "Brokopondo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -55.502989000000014,
+      4.011848,
+      -54.74008999999995,
+      5.322621
+    ],
+    "label": [
+      -55.08832552655975,
+      4.665504
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307997",
+    "name": "Commewijne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -55.159966,
+      5.531446,
+      -54.62800400000003,
+      5.993394
+    ],
+    "label": [
+      -54.93884761986713,
+      5.762982
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307999",
+    "name": "Coronie",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -56.603725999999995,
+      5.316782,
+      -55.89724999999993,
+      5.95033
+    ],
+    "label": [
+      -56.26374942461652,
+      5.6349795
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307989",
+    "name": "Marowijne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -54.74143300000003,
+      5.212454,
+      -53.986357,
+      5.974815
+    ],
+    "label": [
+      -54.34311326104503,
+      5.5773340000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307985",
+    "name": "Nickerie",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -57.33569499999999,
+      5.222861,
+      -56.46130299999999,
+      6.011574
+    ],
+    "label": [
+      -56.849486492425925,
+      5.629579
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307993",
+    "name": "Para",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -56.00055600000002,
+      4.975149,
+      -54.60785000000004,
+      5.683064
+    ],
+    "label": [
+      -55.332224645610125,
+      5.3436535
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308001",
+    "name": "Paramaribo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -55.231326000000024,
+      5.76616,
+      -55.103106999999966,
+      5.908177
+    ],
+    "label": [
+      -55.170342388629955,
+      5.8419515
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308003",
+    "name": "Saramacca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -55.974380999999994,
+      5.405303,
+      -55.25320599999998,
+      5.985907
+    ],
+    "label": [
+      -55.620509275852314,
+      5.7002625
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307995",
+    "name": "Sipaliwini",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -58.067691000000025,
+      1.833507,
+      -53.988819000000035,
+      5.539869
+    ],
+    "label": [
+      -55.96121630327545,
+      3.6915459999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308005",
+    "name": "Wanica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321281",
+    "countryId": "ne:adm0:1159321281",
+    "bounds": [
+      -55.35834699999998,
+      5.661515,
+      -55.02735899999999,
+      5.917794
+    ],
+    "label": [
+      -55.25560166221175,
+      5.785823
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

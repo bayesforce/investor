@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ne:adm1:1159309093",
+    "name": "Atlántida",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -87.79486800000001,
+      15.426552,
+      -86.36167400000005,
+      15.935492
+    ],
+    "label": [
+      -87.0545577716801,
+      15.680025
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309129",
+    "name": "Bay Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -86.99740500000001,
+      16.066388,
+      -83.91234299999996,
+      17.418647
+    ],
+    "label": [
+      -86.92966112549695,
+      16.100012999999997
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309123",
+    "name": "Choluteca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -87.51223700000003,
+      12.979777,
+      -86.70186100000001,
+      13.760607
+    ],
+    "label": [
+      -87.0583052307897,
+      13.3704255
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309095",
+    "name": "Colón",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -86.44725,
+      15.068745,
+      -84.99994800000007,
+      16.033149
+    ],
+    "label": [
+      -85.32134653730071,
+      15.553262499999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309105",
+    "name": "Comayagua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -88.07787400000001,
+      14.051029,
+      -87.20834099999996,
+      15.057634
+    ],
+    "label": [
+      -87.68595647114546,
+      14.5592145
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309117",
+    "name": "Copán",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -89.23243000000002,
+      14.500304,
+      -88.63928699999997,
+      15.299962
+    ],
+    "label": [
+      -88.91754873440172,
+      14.906437
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309109",
+    "name": "Cortés",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -88.46743400000003,
+      14.803541,
+      -87.72515699999997,
+      15.921003
+    ],
+    "label": [
+      -87.99497708705333,
+      15.3621635
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309127",
+    "name": "El Paraíso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -87.22412800000001,
+      13.505791,
+      -85.56314599999996,
+      14.423823
+    ],
+    "label": [
+      -86.56391424826248,
+      13.9647685
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309097",
+    "name": "Francisco Morazán",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -87.64939900000002,
+      13.660045,
+      -86.71356500000002,
+      15.031899
+    ],
+    "label": [
+      -87.10615509886856,
+      14.354189
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309099",
+    "name": "Gracias a Dios",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -84.99994900000002,
+      14.619471,
+      -83.13044400000001,
+      15.987942
+    ],
+    "label": [
+      -84.47262495027456,
+      15.3041445
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309111",
+    "name": "Intibucá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -88.50229300000001,
+      13.851197,
+      -87.84778499999999,
+      14.664842
+    ],
+    "label": [
+      -88.21745249365881,
+      14.2571145
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309113",
+    "name": "La Paz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -88.23223200000001,
+      13.834195,
+      -87.59658599999995,
+      14.429094
+    ],
+    "label": [
+      -87.96457929089155,
+      14.1328065
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309119",
+    "name": "Lempira",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -88.978879,
+      13.969068,
+      -88.3168,
+      14.941672
+    ],
+    "label": [
+      -88.61986036767934,
+      14.455086999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309121",
+    "name": "Ocotepeque",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -89.36379099999999,
+      14.210176,
+      -88.715329,
+      14.72892
+    ],
+    "label": [
+      -89.04741424003151,
+      14.468924000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309101",
+    "name": "Olancho",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -86.98747600000002,
+      14.042012,
+      -84.99994800000002,
+      15.584992
+    ],
+    "label": [
+      -85.95424374999999,
+      14.8153235
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309115",
+    "name": "Santa Bárbara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -88.760899,
+      14.64877,
+      -87.98581300000001,
+      15.540447
+    ],
+    "label": [
+      -88.3637003181112,
+      15.094376
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309033",
+    "name": "Valle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -87.81716900000004,
+      13.249172,
+      -87.34778900000003,
+      13.849904
+    ],
+    "label": [
+      -87.59393594336998,
+      13.6074905
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309103",
+    "name": "Yoro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320827",
+    "countryId": "ne:adm0:1159320827",
+    "bounds": [
+      -87.93511799999999,
+      14.897747,
+      -86.23289599999998,
+      15.721005
+    ],
+    "label": [
+      -87.28110803713173,
+      15.3111845
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

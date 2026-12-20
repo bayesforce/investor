@@ -1,0 +1,662 @@
+[
+  {
+    "id": "ne:adm1:1159314071",
+    "name": "Aguascalientes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -102.85635200000002,
+      21.67015,
+      -101.84543200000002,
+      22.464779
+    ],
+    "label": [
+      -102.31710095544668,
+      22.061548000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309265",
+    "name": "Baja California",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -118.36880400000001,
+      27.996258,
+      -112.54140200000006,
+      32.712836
+    ],
+    "label": [
+      -115.24139796664977,
+      30.352816
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309245",
+    "name": "Baja California Sur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -115.75377400000002,
+      22.872155,
+      -109.41362500000002,
+      28.001263
+    ],
+    "label": [
+      -111.54477124120865,
+      25.437236
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313973",
+    "name": "Campeche",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -92.48614399999997,
+      17.801964,
+      -89.01350200000002,
+      20.824027
+    ],
+    "label": [
+      -89.91205636173814,
+      19.326097
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314103",
+    "name": "Chiapas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -94.12507600000004,
+      14.546279,
+      -90.37985300000003,
+      17.993682
+    ],
+    "label": [
+      -92.24322638400326,
+      16.270016
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314061",
+    "name": "Chihuahua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -109.15359000000001,
+      25.620297,
+      -103.30999400000002,
+      31.777751
+    ],
+    "label": [
+      -106.06883295721303,
+      28.686311500000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314059",
+    "name": "Coahuila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -103.96346800000003,
+      24.564961,
+      -99.806963,
+      29.893939
+    ],
+    "label": [
+      -102.27836841227793,
+      27.226633
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313969",
+    "name": "Colima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -114.798573,
+      18.32453,
+      -103.47781299999994,
+      19.537154
+    ],
+    "label": [
+      -103.93906063684872,
+      19.113673
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314063",
+    "name": "Durango",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -107.126272,
+      22.319103,
+      -102.49025000000003,
+      26.838595
+    ],
+    "label": [
+      -104.58544951216777,
+      24.582957
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314089",
+    "name": "Guanajuato",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -102.09968000000003,
+      19.9054,
+      -99.70747399999999,
+      21.872929
+    ],
+    "label": [
+      -101.27370285550133,
+      20.8899135
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314091",
+    "name": "Guerrero",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -102.17957100000001,
+      16.318275,
+      -98.00173899999999,
+      18.870631
+    ],
+    "label": [
+      -99.91652892013006,
+      17.592131000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314095",
+    "name": "Hidalgo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -99.84410700000001,
+      19.585523,
+      -98.00018799999998,
+      21.398849
+    ],
+    "label": [
+      -99.19483793650087,
+      20.493039
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314073",
+    "name": "Jalisco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -105.698681,
+      18.95383,
+      -101.520542,
+      22.771582
+    ],
+    "label": [
+      -103.1600324277673,
+      20.8641535
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314087",
+    "name": "Mexico",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -99.33473200000003,
+      19.057803,
+      -98.93914899999999,
+      19.571054
+    ],
+    "label": [
+      -99.14948726839705,
+      19.314014999999998
+    ],
+    "classification": "Federal District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314077",
+    "name": "Michoacán",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -103.74202500000001,
+      17.915988,
+      -100.12284899999997,
+      20.403148
+    ],
+    "label": [
+      -101.65425537948109,
+      19.1617245
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314099",
+    "name": "Morelos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -99.51069000000001,
+      18.34994,
+      -98.64640199999991,
+      19.142449
+    ],
+    "label": [
+      -99.08400562561968,
+      18.749398499999998
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313979",
+    "name": "Nayarit",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -106.688941,
+      20.68515,
+      -103.944683,
+      23.037406
+    ],
+    "label": [
+      -104.87226186651068,
+      21.868588
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314067",
+    "name": "Nuevo León",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -101.21565099999998,
+      23.189593,
+      -98.44569100000001,
+      27.793549
+    ],
+    "label": [
+      -99.61648829298228,
+      25.494659
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314079",
+    "name": "Oaxaca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -98.55454800000001,
+      15.658054,
+      -93.86483399999992,
+      18.668887
+    ],
+    "label": [
+      -96.12430765698245,
+      17.165799999999997
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314081",
+    "name": "Puebla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -99.049737,
+      17.89219,
+      -96.72812099999993,
+      20.825344
+    ],
+    "label": [
+      -97.42820578120234,
+      19.3566225
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314101",
+    "name": "Querétaro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -100.56881699999997,
+      19.938008,
+      -99.04229499999997,
+      21.645501
+    ],
+    "label": [
+      -100.02368956100216,
+      20.789920000000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313971",
+    "name": "Quintana Roo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -89.41536400000001,
+      17.88847,
+      -86.70059200000009,
+      21.62344
+    ],
+    "label": [
+      -88.4869556484832,
+      19.7631795
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314069",
+    "name": "San Luis Potosí",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -102.299668,
+      21.174263,
+      -98.347712,
+      24.564961
+    ],
+    "label": [
+      -101.11727922084536,
+      22.873979
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314007",
+    "name": "Sinaloa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -109.440541,
+      22.448966,
+      -105.38862600000004,
+      27.077443
+    ],
+    "label": [
+      -107.40417973386154,
+      24.7624335
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309263",
+    "name": "Sonora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -115.03974299999999,
+      26.236943,
+      -108.46646099999992,
+      32.499363
+    ],
+    "label": [
+      -110.50731872736932,
+      29.413218
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314097",
+    "name": "State of Mexico",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -100.62359400000003,
+      18.389265,
+      -98.59648300000003,
+      20.30889
+    ],
+    "label": [
+      -99.79779399676141,
+      19.350292
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314083",
+    "name": "Tabasco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -94.13707299999999,
+      17.25192,
+      -90.99090100000001,
+      18.648483
+    ],
+    "label": [
+      -92.0675992270972,
+      17.950222500000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313993",
+    "name": "Tamaulipas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -100.125588,
+      22.219781,
+      -97.139272,
+      27.670116
+    ],
+    "label": [
+      -98.33667784197644,
+      24.940286999999998
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314085",
+    "name": "Tlaxcala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -98.70908600000001,
+      19.106483,
+      -97.61282199999994,
+      19.730837
+    ],
+    "label": [
+      -98.09628763343737,
+      19.417885
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315571",
+    "name": "Unnamed administrative area",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -89.770756,
+      22.367576,
+      -89.61015199999997,
+      22.582869
+    ],
+    "label": [
+      -89.64129160353878,
+      22.4822725
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313983",
+    "name": "Veracruz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -98.642268,
+      17.15022,
+      -93.58950199999992,
+      22.48054
+    ],
+    "label": [
+      -96.86905638618174,
+      19.822516
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314105",
+    "name": "Yucatán",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -90.44212800000003,
+      19.651049,
+      -87.52509099999997,
+      21.616034
+    ],
+    "label": [
+      -89.04664591759467,
+      20.6305755
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314065",
+    "name": "Zacatecas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321055",
+    "countryId": "ne:adm0:1159321055",
+    "bounds": [
+      -104.32974999999999,
+      21.041765,
+      -100.82844,
+      25.165544
+    ],
+    "label": [
+      -103.2101226610708,
+      23.109236
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ne:adm1:1159308951",
+    "name": "Bamingui-Bangoran Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      18.86968,
+      7.019959,
+      22.39416799999998,
+      9.773512
+    ],
+    "label": [
+      20.580914461978743,
+      8.397355999999998
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315943",
+    "name": "Bangui",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      18.492577,
+      4.306069,
+      18.59579500000001,
+      4.438224
+    ],
+    "label": [
+      18.53849854875795,
+      4.372008
+    ],
+    "classification": "Autonomous Commune",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308965",
+    "name": "Basse-Kotto Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      20.456713,
+      4.229439,
+      22.147103000000016,
+      5.728229
+    ],
+    "label": [
+      21.364601803511526,
+      4.9780555
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308971",
+    "name": "Haut-Mbomou Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      24.260928,
+      4.917505,
+      27.44130100000001,
+      8.271408
+    ],
+    "label": [
+      25.385397247969998,
+      6.59465
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308969",
+    "name": "Haute-Kotto Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      21.103911,
+      5.474524,
+      24.594396000000017,
+      9.241116
+    ],
+    "label": [
+      22.97167661086053,
+      7.364331
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308955",
+    "name": "Kémo Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      18.613572,
+      4.931518,
+      20.01508899999999,
+      6.543425
+    ],
+    "label": [
+      19.14886146491546,
+      5.7368465
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308967",
+    "name": "Lobaye Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      16.737718,
+      3.476869,
+      18.626387000000022,
+      5.035946
+    ],
+    "label": [
+      17.535012648949692,
+      4.2732145
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308941",
+    "name": "Mambéré-Kadéï",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      14.659498,
+      3.662589,
+      17.118470000000002,
+      5.383677
+    ],
+    "label": [
+      15.864065729832472,
+      4.5295695
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308973",
+    "name": "Mbomou Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      21.736431,
+      4.128716,
+      25.18371400000001,
+      6.753076
+    ],
+    "label": [
+      23.427660283669553,
+      5.4413219999999995
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308953",
+    "name": "Nana-Grébizi Economic Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      18.654552,
+      6.437153,
+      20.155597,
+      8.582861
+    ],
+    "label": [
+      19.242647132119988,
+      7.5133015
+    ],
+    "classification": "Economic Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308947",
+    "name": "Nana-Mambéré Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      14.387266,
+      4.942515,
+      16.525740999999982,
+      6.755324
+    ],
+    "label": [
+      15.277789368935188,
+      5.8527955
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310111",
+    "name": "Ombella-M'Poko Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      16.496544,
+      3.866611,
+      19.107496000000026,
+      5.897599
+    ],
+    "label": [
+      18.188283968565393,
+      4.882713
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308957",
+    "name": "Ouaka Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      19.470574,
+      4.524816,
+      21.942155000000014,
+      7.703432
+    ],
+    "label": [
+      20.821080861019055,
+      6.1127535
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308959",
+    "name": "Ouham Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      16.679323,
+      5.562658,
+      19.075508000000013,
+      8.631872
+    ],
+    "label": [
+      17.7443921381046,
+      7.1001484999999995
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308949",
+    "name": "Ouham-Pendé Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      14.921874,
+      5.56811,
+      17.100175999999976,
+      7.870012
+    ],
+    "label": [
+      15.968380536034868,
+      6.7179495
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308943",
+    "name": "Sangha-Mbaéré",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      15.262306,
+      2.236454,
+      17.414489000000003,
+      4.258681
+    ],
+    "label": [
+      16.08864551886289,
+      3.237969
+    ],
+    "classification": "Economic Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308961",
+    "name": "Vakaga Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320463",
+    "countryId": "ne:adm0:1159320463",
+    "bounds": [
+      20.813884,
+      8.582319,
+      23.674037999999996,
+      11.000828
+    ],
+    "label": [
+      22.382176424284133,
+      9.784972499999999
+    ],
+    "classification": "Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ne:adm1:1159310935",
+    "name": "Banská Bystrica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321283",
+    "countryId": "ne:adm0:1159321283",
+    "bounds": [
+      18.48867,
+      48.060582,
+      20.465967999999975,
+      48.942388
+    ],
+    "label": [
+      19.419760673652053,
+      48.501407
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310933",
+    "name": "Bratislava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321283",
+    "countryId": "ne:adm0:1159321283",
+    "bounds": [
+      16.84448,
+      48.005443,
+      17.53219100000001,
+      48.656229
+    ],
+    "label": [
+      17.1830976783679,
+      48.330126
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310947",
+    "name": "Košice",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321283",
+    "countryId": "ne:adm0:1159321283",
+    "bounds": [
+      20.180505,
+      48.333769,
+      22.370798999999977,
+      49.01458
+    ],
+    "label": [
+      21.286912229596034,
+      48.674653
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310939",
+    "name": "Nitra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321283",
+    "countryId": "ne:adm0:1159321283",
+    "bounds": [
+      17.719245,
+      47.750006,
+      19.073646999999994,
+      48.716303
+    ],
+    "label": [
+      18.344484413240473,
+      48.232198499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310949",
+    "name": "Prešov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321283",
+    "countryId": "ne:adm0:1159321283",
+    "bounds": [
+      19.868292,
+      48.760125,
+      22.53963699999997,
+      49.449438
+    ],
+    "label": [
+      21.199198245034317,
+      49.105349000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310941",
+    "name": "Trenčín",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321283",
+    "countryId": "ne:adm0:1159321283",
+    "bounds": [
+      17.357318,
+      48.491769,
+      18.832989999999995,
+      49.330191
+    ],
+    "label": [
+      18.239180276825376,
+      48.9033975
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310945",
+    "name": "Trnava",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321283",
+    "countryId": "ne:adm0:1159321283",
+    "bounds": [
+      16.945043,
+      47.773669,
+      17.992576999999983,
+      48.866062
+    ],
+    "label": [
+      17.65576923948598,
+      48.318627500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310937",
+    "name": "Žilina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321283",
+    "countryId": "ne:adm0:1159321283",
+    "bounds": [
+      18.361586,
+      48.744157,
+      20.05405300000001,
+      49.60178
+    ],
+    "label": [
+      19.208961023362782,
+      49.1728255
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

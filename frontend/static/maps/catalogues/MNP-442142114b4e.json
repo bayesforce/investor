@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ne:adm1:1159316107",
+    "name": "Northern Mariana Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321361",
+    "countryId": "ne:adm0:1159321361",
+    "bounds": [
+      144.90211,
+      16.339179,
+      145.86890700000004,
+      20.555406
+    ],
+    "label": [
+      145.67265562046737,
+      16.358649
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315541",
+    "name": "Rota",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321361",
+    "countryId": "ne:adm0:1159321361",
+    "bounds": [
+      145.119314,
+      14.110663,
+      145.29053799999997,
+      14.202786
+    ],
+    "label": [
+      145.21334236887094,
+      14.158433500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316105",
+    "name": "Saipan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321361",
+    "countryId": "ne:adm0:1159321361",
+    "bounds": [
+      145.68214,
+      15.096015,
+      145.82374100000004,
+      15.272162
+    ],
+    "label": [
+      145.7364745813497,
+      15.186042
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316103",
+    "name": "Tinian",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321361",
+    "countryId": "ne:adm0:1159321361",
+    "bounds": [
+      145.577159,
+      14.915269,
+      145.667817,
+      15.082099
+    ],
+    "label": [
+      145.6177660849686,
+      15.002224
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

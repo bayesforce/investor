@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159308479",
+    "name": "Vatican City",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321407",
+    "countryId": "ne:adm0:1159321407",
+    "bounds": [
+      12.452714,
+      41.902752,
+      12.454034999999976,
+      41.903915
+    ],
+    "label": [
+      12.453376612162163,
+      41.9032275
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

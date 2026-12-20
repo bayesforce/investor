@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159310975",
+    "name": "Baden-Württemberg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      7.511872,
+      47.532743,
+      10.495100999999977,
+      49.795591
+    ],
+    "label": [
+      9.068580250800405,
+      48.66433
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312767",
+    "name": "Bavaria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      8.976589,
+      47.271121,
+      13.816862000000015,
+      50.562857
+    ],
+    "label": [
+      12.042583616341396,
+      48.916497500000006
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312769",
+    "name": "Berlin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      13.091635,
+      52.342025,
+      13.750923,
+      52.663556
+    ],
+    "label": [
+      13.392445535586496,
+      52.5026095
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315451",
+    "name": "Brandenburg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      11.27409,
+      51.347977,
+      14.761402999999973,
+      53.543811
+    ],
+    "label": [
+      12.68091610838075,
+      52.445662
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310981",
+    "name": "Free Hanseatic Bremen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      8.49605,
+      53.024619,
+      8.989921999999979,
+      53.617097
+    ],
+    "label": [
+      8.801742037657835,
+      53.124677500000004
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310985",
+    "name": "Hamburg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      9.74081,
+      53.404389,
+      10.327980000000025,
+      53.72778
+    ],
+    "label": [
+      9.980508087698885,
+      53.567855
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310977",
+    "name": "Hesse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      7.771392,
+      49.396288,
+      10.232894999999985,
+      51.655013
+    ],
+    "label": [
+      9.03087031545672,
+      50.525482499999995
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315801",
+    "name": "Lower Saxony",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      6.659516,
+      51.290461,
+      11.581340000000012,
+      53.892483
+    ],
+    "label": [
+      8.827915177821685,
+      52.592332999999996
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314907",
+    "name": "Mecklenburg-Western Pomerania",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      10.601245,
+      53.108241,
+      14.391260999999986,
+      54.688422
+    ],
+    "label": [
+      12.35148950806871,
+      53.799029000000004
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310973",
+    "name": "North Rhine-Westphalia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      5.85249,
+      50.32308,
+      9.462140999999974,
+      52.524184
+    ],
+    "label": [
+      7.556267544674348,
+      51.424019
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312763",
+    "name": "Rhineland-Palatinate",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      6.096403,
+      48.95825,
+      8.504576999999983,
+      50.932705
+    ],
+    "label": [
+      7.262248228555478,
+      49.946849
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312765",
+    "name": "Saarland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      6.342279,
+      49.105014,
+      7.39058799999998,
+      49.629477
+    ],
+    "label": [
+      6.978085999072347,
+      49.365734
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312773",
+    "name": "Saxony",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      11.897393,
+      50.160815,
+      15.022059000000013,
+      51.670076
+    ],
+    "label": [
+      13.508442708208822,
+      50.9144645
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312771",
+    "name": "Saxony-Anhalt",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      10.569619,
+      50.927899,
+      13.236846000000014,
+      53.050302
+    ],
+    "label": [
+      11.554057137118981,
+      51.988145
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309703",
+    "name": "Schleswig-Holstein",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      7.879893,
+      53.363875,
+      11.314219999999978,
+      55.065334
+    ],
+    "label": [
+      9.95842944703586,
+      54.1325545
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310983",
+    "name": "Thuringia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320539",
+    "countryId": "ne:adm0:1159320539",
+    "bounds": [
+      9.877671,
+      50.207272,
+      12.647373000000016,
+      51.637365
+    ],
+    "label": [
+      11.300727457584555,
+      50.9229385
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

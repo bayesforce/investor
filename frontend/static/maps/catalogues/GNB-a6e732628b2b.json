@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159309021",
+    "name": "Bafatá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -15.070909000000029,
+      11.597639,
+      -14.34310800000003,
+      12.678109
+    ],
+    "label": [
+      -14.750043649002212,
+      12.137425
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317147",
+    "name": "Biombo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -16.165517000000023,
+      11.734809,
+      -15.624130999999977,
+      12.031462
+    ],
+    "label": [
+      -16.084866154789317,
+      11.8310405
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310193",
+    "name": "Bissau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -15.678288000000009,
+      11.804753,
+      -15.545556999999917,
+      11.965885
+    ],
+    "label": [
+      -15.613881087320852,
+      11.8870535
+    ],
+    "classification": "Autonomous Sector",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308987",
+    "name": "Bolama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -16.426259000000016,
+      11.028957,
+      -15.336292999999955,
+      11.692672
+    ],
+    "label": [
+      -16.336675962204076,
+      11.533291
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309013",
+    "name": "Cacheu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -16.728436999999985,
+      11.885443,
+      -15.397271999999987,
+      12.557122
+    ],
+    "label": [
+      -15.997543567892297,
+      12.2199975
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309023",
+    "name": "Gabú",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -14.558356000000003,
+      11.560575,
+      -13.66071199999999,
+      12.675897
+    ],
+    "label": [
+      -14.1870454924092,
+      12.118511
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309015",
+    "name": "Oio",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -15.752806000000021,
+      11.898084,
+      -14.849708000000078,
+      12.679434
+    ],
+    "label": [
+      -15.332891197940175,
+      12.2863305
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309019",
+    "name": "Quinara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -15.551380999999992,
+      11.333889,
+      -14.82978700000001,
+      11.940131
+    ],
+    "label": [
+      -14.965428669305641,
+      11.637437
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309025",
+    "name": "Tombali",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320799",
+    "countryId": "ne:adm0:1159320799",
+    "bounds": [
+      -15.426339999999982,
+      10.927639,
+      -14.432268000000022,
+      11.698614
+    ],
+    "label": [
+      -15.13036475206815,
+      11.3099835
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

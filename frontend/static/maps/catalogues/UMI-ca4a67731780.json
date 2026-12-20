@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ne:adm1:1159316561",
+    "name": "Baker Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321367",
+    "countryId": "ne:adm0:1159321367",
+    "bounds": [
+      -176.485829,
+      0.190334,
+      -176.45917700000004,
+      0.225898
+    ],
+    "label": [
+      -176.47903177149402,
+      0.19371149999999998
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316563",
+    "name": "Howland Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321367",
+    "countryId": "ne:adm0:1159321367",
+    "bounds": [
+      -176.640492,
+      0.790188,
+      -176.636098,
+      0.806952
+    ],
+    "label": [
+      -176.63723918058076,
+      0.796088
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315509",
+    "name": "Jarvis Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321367",
+    "countryId": "ne:adm0:1159321367",
+    "bounds": [
+      -160.029978,
+      -0.388767,
+      -160.008901,
+      -0.372491
+    ],
+    "label": [
+      -160.0200487631853,
+      -0.3791235
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316565",
+    "name": "Johnston Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321367",
+    "countryId": "ne:adm0:1159321367",
+    "bounds": [
+      -169.549509,
+      16.721015,
+      -169.51276600000006,
+      16.7626
+    ],
+    "label": [
+      -169.54185457255704,
+      16.725409
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316567",
+    "name": "Midway Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321367",
+    "countryId": "ne:adm0:1159321367",
+    "bounds": [
+      -177.389597,
+      28.197659,
+      -177.321156,
+      28.215318
+    ],
+    "label": [
+      -177.37754627358743,
+      28.2046575
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316555",
+    "name": "Navassa Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321367",
+    "countryId": "ne:adm0:1159321367",
+    "bounds": [
+      -75.03083200000003,
+      18.395006,
+      -75.002634,
+      18.417263
+    ],
+    "label": [
+      -75.01283792843137,
+      18.4056055
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316553",
+    "name": "Palmyra Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321367",
+    "countryId": "ne:adm0:1159321367",
+    "bounds": [
+      -162.103627,
+      5.869371,
+      -162.057607,
+      5.890245
+    ],
+    "label": [
+      -162.07100289009801,
+      5.880357
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316557",
+    "name": "Wake Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321367",
+    "countryId": "ne:adm0:1159321367",
+    "bounds": [
+      166.619395,
+      19.27558,
+      166.652354,
+      19.305732
+    ],
+    "label": [
+      166.64500880126212,
+      19.290228499999998
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159315993",
+    "name": "Acquaviva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.385629,
+      43.924534,
+      12.426494999999989,
+      43.963697
+    ],
+    "label": [
+      12.406039514921467,
+      43.9440175
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315591",
+    "name": "Borgo Maggiore",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.41657,
+      43.914485,
+      12.466681999999992,
+      43.96939
+    ],
+    "label": [
+      12.43190024320718,
+      43.9438825
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316007",
+    "name": "Chiesanuova",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.389964,
+      43.892056,
+      12.44126399999999,
+      43.918261
+    ],
+    "label": [
+      12.411317364009115,
+      43.9051795
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315997",
+    "name": "Domagnano",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.444836,
+      43.933364,
+      12.492391999999995,
+      43.965044
+    ],
+    "label": [
+      12.4693633348196,
+      43.950538
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315999",
+    "name": "Faetano",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.457242,
+      43.922576,
+      12.49151599999999,
+      43.949102
+    ],
+    "label": [
+      12.474424258263017,
+      43.934982500000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316005",
+    "name": "Fiorentino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.435126,
+      43.893276,
+      12.468030999999996,
+      43.924464
+    ],
+    "label": [
+      12.451874728866052,
+      43.910709
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316003",
+    "name": "Montegiardino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.463176,
+      43.900073,
+      12.478287000000023,
+      43.923655
+    ],
+    "label": [
+      12.46817703735632,
+      43.910304
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315991",
+    "name": "San Marino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.385629,
+      43.903966,
+      12.441059999999993,
+      43.940646
+    ],
+    "label": [
+      12.413205357456512,
+      43.922611
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315995",
+    "name": "Serravalle",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321255",
+    "countryId": "ne:adm0:1159321255",
+    "bounds": [
+      12.427247,
+      43.951974,
+      12.490736000000027,
+      43.982567
+    ],
+    "label": [
+      12.467283749890484,
+      43.9673475
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ne:adm1:1159309327",
+    "name": "Ajloun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.61672,
+      32.156177,
+      35.905332999999985,
+      32.402002
+    ],
+    "label": [
+      35.720244688518534,
+      32.2735215
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309317",
+    "name": "Amman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.661731,
+      31.247292,
+      37.221722,
+      32.045848
+    ],
+    "label": [
+      36.32743775604263,
+      31.636661
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309313",
+    "name": "Aqaba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      34.949385,
+      29.231731,
+      35.740251,
+      30.719967
+    ],
+    "label": [
+      35.19933208664853,
+      29.9751605
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309331",
+    "name": "Balqa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.502479,
+      31.680806,
+      35.94119699999999,
+      32.190929
+    ],
+    "label": [
+      35.6516584725537,
+      31.9343055
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309325",
+    "name": "Irbid",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.545148,
+      32.183824,
+      36.09421100000003,
+      32.748054
+    ],
+    "label": [
+      35.828124731101475,
+      32.465642
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309329",
+    "name": "Jerash",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.694804,
+      32.095664,
+      36.01721299999997,
+      32.354744
+    ],
+    "label": [
+      35.89121770300973,
+      32.227103
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309335",
+    "name": "Karak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.34711,
+      30.767063,
+      36.19193100000001,
+      31.438469
+    ],
+    "label": [
+      35.81295564595936,
+      31.0992655
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309321",
+    "name": "Ma'an",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.299117,
+      29.189951,
+      37.981381,
+      31.248636
+    ],
+    "label": [
+      36.482501831021146,
+      30.21782
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309333",
+    "name": "Madaba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.457128,
+      31.40382,
+      35.887504999999976,
+      31.790825
+    ],
+    "label": [
+      35.65778670882852,
+      31.588318
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309315",
+    "name": "Mafraq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.947243,
+      31.69612,
+      39.291998999999976,
+      33.371685
+    ],
+    "label": [
+      38.13098006081045,
+      32.540857
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309319",
+    "name": "Tafilah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.263882,
+      30.603274,
+      36.023776,
+      30.998418
+    ],
+    "label": [
+      35.63984958158706,
+      30.8021775
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309337",
+    "name": "Zarqa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320935",
+    "countryId": "ne:adm0:1159320935",
+    "bounds": [
+      35.895876,
+      31.500814,
+      37.76141200000001,
+      32.196666
+    ],
+    "label": [
+      36.859102015208215,
+      31.853004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315651",
+    "name": "Saint Martin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320639",
+    "countryId": "ne:adm0:1159320639",
+    "bounds": [
+      -63.14684,
+      18.033391,
+      -63.01073200000002,
+      18.122138
+    ],
+    "label": [
+      -63.05869991151586,
+      18.0767275
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

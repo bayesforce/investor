@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ne:adm1:1159311479",
+    "name": "Alibori",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      2.015429,
+      10.517834,
+      3.8372459999999933,
+      12.399244
+    ],
+    "label": [
+      2.7648818575047303,
+      11.469378500000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311499",
+    "name": "Atakora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      0.759881,
+      9.946887,
+      2.3561670000000277,
+      11.473771
+    ],
+    "label": [
+      1.5258660704738873,
+      10.709761
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311485",
+    "name": "Atlantique",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      1.957845,
+      6.286521,
+      2.4874249999999734,
+      6.92056
+    ],
+    "label": [
+      2.2148638115942028,
+      6.604778
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311477",
+    "name": "Borgou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      1.970247,
+      8.771218,
+      3.8374190000000112,
+      10.630609
+    ],
+    "label": [
+      2.7389359586662723,
+      9.695778
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311481",
+    "name": "Collines",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      1.60107,
+      7.426033,
+      2.7447730000000092,
+      8.776674
+    ],
+    "label": [
+      2.16369907811686,
+      8.0897915
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311503",
+    "name": "Donga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      1.323154,
+      8.475607,
+      2.2201029999999946,
+      10.040447
+    ],
+    "label": [
+      1.7166095481461632,
+      9.2455475
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311489",
+    "name": "Kouffo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      1.531927,
+      6.68998,
+      2.0931340000000205,
+      7.536385
+    ],
+    "label": [
+      1.7503833737548087,
+      7.1144885
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311487",
+    "name": "Littoral",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      2.359853,
+      6.336401,
+      2.483951999999988,
+      6.395837
+    ],
+    "label": [
+      2.427095086677909,
+      6.366466
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311497",
+    "name": "Mono",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      1.566033,
+      6.213894,
+      2.023629000000028,
+      6.747005
+    ],
+    "label": [
+      1.8439494120553546,
+      6.4786875
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311491",
+    "name": "Ouémé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      2.384899,
+      6.347932,
+      2.71880299999998,
+      6.993553
+    ],
+    "label": [
+      2.510545995553537,
+      6.7129755
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311495",
+    "name": "Plateau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      2.417765,
+      6.504298,
+      2.7923149999999737,
+      7.659714
+    ],
+    "label": [
+      2.646041479932367,
+      7.077605500000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311493",
+    "name": "Zou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320399",
+    "countryId": "ne:adm0:1159320399",
+    "bounds": [
+      1.622855,
+      6.91193,
+      2.5600820000000226,
+      7.632403
+    ],
+    "label": [
+      2.1285260648849644,
+      7.2672954999999995
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

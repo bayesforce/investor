@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159311511",
+    "name": "Christ Church",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.60024299999998,
+      13.051174,
+      -59.47577899999999,
+      13.129431
+    ],
+    "label": [
+      -59.53376480451713,
+      13.089798
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311513",
+    "name": "Saint Andrew",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.60604599999999,
+      13.20984,
+      -59.545818,
+      13.289672
+    ],
+    "label": [
+      -59.580895155169095,
+      13.262501499999999
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311515",
+    "name": "Saint George",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.587107,
+      13.108192,
+      -59.50871399999994,
+      13.182503
+    ],
+    "label": [
+      -59.54529359901363,
+      13.137596
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311517",
+    "name": "Saint James",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.65080599999999,
+      13.136408,
+      -59.60103300000003,
+      13.244928
+    ],
+    "label": [
+      -59.63444588649574,
+      13.1896345
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311521",
+    "name": "Saint John",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.54021,
+      13.145761,
+      -59.46768099999997,
+      13.217515
+    ],
+    "label": [
+      -59.504642208627274,
+      13.1768185
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311523",
+    "name": "Saint Joseph",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.580983,
+      13.180074,
+      -59.518055999999945,
+      13.24381
+    ],
+    "label": [
+      -59.55179920822824,
+      13.213173000000001
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311525",
+    "name": "Saint Lucy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.65420499999999,
+      13.273861,
+      -59.57591899999994,
+      13.34455
+    ],
+    "label": [
+      -59.61500212197838,
+      13.3075035
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311527",
+    "name": "Saint Michael",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.64060699999999,
+      13.084133,
+      -59.56883899999997,
+      13.161316
+    ],
+    "label": [
+      -59.60610187427188,
+      13.126159999999999
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311529",
+    "name": "Saint Peter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.65292099999999,
+      13.237229,
+      -59.56896499999999,
+      13.304393
+    ],
+    "label": [
+      -59.62889441552646,
+      13.259394499999999
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311531",
+    "name": "Saint Philip",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.51310599999999,
+      13.086493,
+      -59.42691000000002,
+      13.186538
+    ],
+    "label": [
+      -59.46994587903319,
+      13.137596
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311533",
+    "name": "Saint Thomas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320449",
+    "countryId": "ne:adm0:1159320449",
+    "bounds": [
+      -59.62529599999999,
+      13.150257,
+      -59.55429200000003,
+      13.217023
+    ],
+    "label": [
+      -59.5905708574564,
+      13.183898500000002
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315635",
+    "name": "Clipperton Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320635",
+    "countryId": "ne:adm0:1159320635",
+    "bounds": [
+      -109.234242,
+      10.281562,
+      -109.21035699999999,
+      10.311021
+    ],
+    "label": [
+      -109.22074527959981,
+      10.297410500000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

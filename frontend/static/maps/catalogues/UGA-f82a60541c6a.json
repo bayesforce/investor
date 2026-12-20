@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "ne:adm1:1159313757",
+    "name": "Abim",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.524703,
+      2.45644,
+      34.01997,
+      3.195722
+    ],
+    "label": [
+      33.721592288407805,
+      2.8251635
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313657",
+    "name": "Adjumani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.402249,
+      2.868637,
+      32.05422599999997,
+      3.58642
+    ],
+    "label": [
+      31.79084356726765,
+      3.2335235
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317353",
+    "name": "Agago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.056017,
+      2.588602,
+      33.603872000000024,
+      3.299489
+    ],
+    "label": [
+      33.346295008032925,
+      2.9419820000000003
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317347",
+    "name": "Alebtong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.889384,
+      2.019309,
+      33.548474999999996,
+      2.459291
+    ],
+    "label": [
+      33.28204926539543,
+      2.247106
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311313",
+    "name": "Amolatar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.302866,
+      1.462719,
+      32.98933599999998,
+      1.808159
+    ],
+    "label": [
+      32.628711934916055,
+      1.634681
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317357",
+    "name": "Amudat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.637275,
+      1.371789,
+      35.00647299999997,
+      2.210719
+    ],
+    "label": [
+      34.89133759633917,
+      1.823676
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313753",
+    "name": "Amuria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.36461,
+      1.70832,
+      33.90710899999999,
+      2.412876
+    ],
+    "label": [
+      33.62898126200578,
+      2.0645379999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317339",
+    "name": "Amuru",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.367626,
+      2.617308,
+      32.357444999999984,
+      3.559572
+    ],
+    "label": [
+      32.07124304477655,
+      3.0963675000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313699",
+    "name": "Apac",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.101534,
+      1.647807,
+      33.02472,
+      2.180344
+    ],
+    "label": [
+      32.64522859178156,
+      1.9141985
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313659",
+    "name": "Arua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.743839,
+      2.588893,
+      31.512423000000013,
+      3.348065
+    ],
+    "label": [
+      31.115624406425113,
+      2.964329
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311317",
+    "name": "Budaka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.84365,
+      0.927231,
+      34.12983400000002,
+      1.170787
+    ],
+    "label": [
+      33.966099521357,
+      1.042521
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317413",
+    "name": "Bududa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.263573,
+      0.986375,
+      34.50748500000003,
+      1.105514
+    ],
+    "label": [
+      34.387113570849436,
+      1.0544069999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313737",
+    "name": "Bugiri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.596978,
+      0.321686,
+      33.957132,
+      0.732927
+    ],
+    "label": [
+      33.76370423756889,
+      0.5225785000000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317371",
+    "name": "Buhweju",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.137809,
+      -0.49201,
+      30.503596000000016,
+      -0.211648
+    ],
+    "label": [
+      30.318727818858513,
+      -0.349746
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317389",
+    "name": "Buikwe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.605022,
+      -0.462103,
+      33.27285499999999,
+      0.586999
+    ],
+    "label": [
+      32.93349119646656,
+      0.06399099999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317403",
+    "name": "Bukedea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.926643,
+      1.163185,
+      34.26812100000001,
+      1.555719
+    ],
+    "label": [
+      34.13100511745835,
+      1.3733895
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317377",
+    "name": "Bukomansimbi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.550354,
+      -0.262178,
+      31.755246,
+      0.049351
+    ],
+    "label": [
+      31.64569575773344,
+      -0.0985125
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313727",
+    "name": "Bukwo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.546036,
+      1.093149,
+      34.81051600000001,
+      1.419449
+    ],
+    "label": [
+      34.69353508902861,
+      1.2605439999999999
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317409",
+    "name": "Bulambuli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.21417,
+      1.162255,
+      34.52443599999998,
+      1.562799
+    ],
+    "label": [
+      34.2912846779041,
+      1.3645815
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313665",
+    "name": "Buliisa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.07554,
+      1.724258,
+      31.64520299999998,
+      2.277794
+    ],
+    "label": [
+      31.394151141925065,
+      1.9990164999999998
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313713",
+    "name": "Bundibugyo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.903909,
+      0.405764,
+      30.252034999999978,
+      0.954602
+    ],
+    "label": [
+      30.036982692822313,
+      0.67523
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315067",
+    "name": "Bushenyi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.914101,
+      -0.633299,
+      30.326194999999984,
+      -0.35072
+    ],
+    "label": [
+      30.13431579219506,
+      -0.49087349999999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313739",
+    "name": "Busia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.877033,
+      0.198677,
+      34.13158800000002,
+      0.576864
+    ],
+    "label": [
+      33.995742524182496,
+      0.394757
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313741",
+    "name": "Butaleja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.742881,
+      0.684558,
+      34.11608799999999,
+      1.034046
+    ],
+    "label": [
+      33.86845636698144,
+      0.8592245000000001
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317381",
+    "name": "Butambala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.793479,
+      -0.007351,
+      32.267589999999984,
+      0.267244
+    ],
+    "label": [
+      32.011036933499696,
+      0.1306195
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317391",
+    "name": "Buvuma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.847225,
+      -1.002573,
+      33.42641500000002,
+      0.350246
+    ],
+    "label": [
+      33.17839535594966,
+      -0.304545
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317397",
+    "name": "Buyende",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.811362,
+      0.943715,
+      33.44253800000001,
+      1.475207
+    ],
+    "label": [
+      33.179065819500764,
+      1.2200289999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313705",
+    "name": "Dokolo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.864279,
+      1.700103,
+      33.29122899999999,
+      2.111499
+    ],
+    "label": [
+      33.09698759335012,
+      1.9124935
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317383",
+    "name": "Gomba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.33476,
+      0.04315,
+      32.14128099999999,
+      0.337551
+    ],
+    "label": [
+      31.704312738770877,
+      0.191746
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313701",
+    "name": "Gulu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.162327,
+      2.468661,
+      32.732399999999984,
+      3.286692
+    ],
+    "label": [
+      32.405146590441205,
+      2.8975105
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313717",
+    "name": "Hoima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.548141,
+      1.042551,
+      31.51376700000003,
+      1.840649
+    ],
+    "label": [
+      31.037094502015165,
+      1.4338994999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315073",
+    "name": "Ibanda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.249658,
+      -0.290266,
+      30.734365000000025,
+      0.163417
+    ],
+    "label": [
+      30.514355617570622,
+      -0.0460785
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311309",
+    "name": "Iganga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.420425,
+      0.442247,
+      33.668570999999986,
+      0.880928
+    ],
+    "label": [
+      33.590367192863745,
+      0.653543
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315075",
+    "name": "Isingiro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.460829,
+      -1.07337,
+      31.28049299999998,
+      -0.604562
+    ],
+    "label": [
+      30.892855301850183,
+      -0.8273055
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313655",
+    "name": "Jinja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.04897,
+      0.302617,
+      33.56573400000002,
+      0.68492
+    ],
+    "label": [
+      33.353118259784,
+      0.488136
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313755",
+    "name": "Kaabong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.527716,
+      3.076169,
+      34.545555999999976,
+      4.219692
+    ],
+    "label": [
+      34.006391600899775,
+      3.6510315
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315087",
+    "name": "Kabale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.727416,
+      -1.475206,
+      30.29095000000001,
+      -1.025002
+    ],
+    "label": [
+      30.01047626526636,
+      -1.238373
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313719",
+    "name": "Kabarole",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.832628,
+      0.227635,
+      30.545349999999985,
+      0.985935
+    ],
+    "label": [
+      30.259296655674422,
+      0.603736
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311305",
+    "name": "Kaberamaido",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.943344,
+      1.368871,
+      33.456593999999996,
+      2.039462
+    ],
+    "label": [
+      33.19978449350057,
+      1.7056195
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313349",
+    "name": "Kalangala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.91984,
+      -1.002573,
+      32.84722499999998,
+      -0.126762
+    ],
+    "label": [
+      32.416709,
+      -0.6180045
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311315",
+    "name": "Kaliro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.338772,
+      0.861188,
+      33.63291399999997,
+      1.28757
+    ],
+    "label": [
+      33.486347040226846,
+      1.07363
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317379",
+    "name": "Kalungu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.648849,
+      -0.265025,
+      31.980507999999986,
+      0.0755
+    ],
+    "label": [
+      31.81838423329905,
+      -0.0985125
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313677",
+    "name": "Kampala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.523524,
+      0.27373,
+      32.686098000000015,
+      0.50369
+    ],
+    "label": [
+      32.61772533744731,
+      0.37496450000000003
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311311",
+    "name": "Kamuli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.936109,
+      0.652002,
+      33.29722400000003,
+      1.181685
+    ],
+    "label": [
+      33.129310335805926,
+      0.9275665
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315071",
+    "name": "Kamwenge",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.197981,
+      -0.172754,
+      30.919795000000022,
+      0.541208
+    ],
+    "label": [
+      30.47793143739446,
+      0.18491849999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315091",
+    "name": "Kanungu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.551518,
+      -1.075645,
+      29.90011800000002,
+      -0.432325
+    ],
+    "label": [
+      29.719274872378847,
+      -0.751334
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313725",
+    "name": "Kapchorwa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.309048,
+      1.089392,
+      34.56946899999997,
+      1.445623
+    ],
+    "label": [
+      34.478735971558066,
+      1.266885
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315069",
+    "name": "Kasese",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.681262,
+      -0.174718,
+      30.26871,
+      0.367501
+    ],
+    "label": [
+      29.968489384576884,
+      0.0860425
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313747",
+    "name": "Katakwi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.80541,
+      1.623286,
+      34.21189700000002,
+      2.304304
+    ],
+    "label": [
+      34.05357424737973,
+      1.9686025
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311307",
+    "name": "Kayunga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.687959,
+      0.544205,
+      33.09857999999997,
+      1.475207
+    ],
+    "label": [
+      32.86138728596127,
+      1.0219535
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313723",
+    "name": "Kibaale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.52716,
+      0.622391,
+      31.521311000000026,
+      1.220133
+    ],
+    "label": [
+      31.010738888040336,
+      0.9100225
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313681",
+    "name": "Kiboga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.674665,
+      0.634425,
+      32.22204899999997,
+      1.103925
+    ],
+    "label": [
+      31.883379580083716,
+      0.887809
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317407",
+    "name": "Kibuku",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.632914,
+      0.936119,
+      33.91535299999998,
+      1.167893
+    ],
+    "label": [
+      33.77449442204481,
+      1.0446075000000001
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317343",
+    "name": "Kiryandongo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.745991,
+      1.637869,
+      32.365498,
+      2.367168
+    ],
+    "label": [
+      32.094401792051244,
+      2.0061545
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315089",
+    "name": "Kisoro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.54846,
+      -1.39056,
+      29.825023999999985,
+      -0.990305
+    ],
+    "label": [
+      29.67432042324427,
+      -1.1905465
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317341",
+    "name": "Kitgum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.757832,
+      3.017656,
+      33.74339800000001,
+      3.771431
+    ],
+    "label": [
+      33.27021643007507,
+      3.3947725
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313663",
+    "name": "Koboko",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.839543,
+      3.312976,
+      31.06867699999998,
+      3.731737
+    ],
+    "label": [
+      30.94599853865239,
+      3.5263735
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317345",
+    "name": "Kole",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.549731,
+      2.106745,
+      32.82769200000001,
+      2.474862
+    ],
+    "label": [
+      32.69648780883027,
+      2.283416
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313749",
+    "name": "Kotido",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.550025,
+      2.616895,
+      34.38625300000001,
+      3.353129
+    ],
+    "label": [
+      34.04489711678741,
+      2.9636605
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311301",
+    "name": "Kumi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.782215,
+      1.246177,
+      34.234531000000004,
+      1.642329
+    ],
+    "label": [
+      33.9457435,
+      1.4631135
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317411",
+    "name": "Kween",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.377675,
+      1.200392,
+      34.74219999999997,
+      1.591841
+    ],
+    "label": [
+      34.64058426353493,
+      1.3849665
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317385",
+    "name": "Kyankwanzi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.290525,
+      0.845168,
+      31.952989000000002,
+      1.361313
+    ],
+    "label": [
+      31.68965353424348,
+      1.0995005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317361",
+    "name": "Kyegegwa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.852787,
+      0.185778,
+      31.253524000000027,
+      0.697839
+    ],
+    "label": [
+      31.00186011220587,
+      0.434935
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313721",
+    "name": "Kyenjojo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.396936,
+      0.297457,
+      30.952440000000024,
+      0.929504
+    ],
+    "label": [
+      30.67915775,
+      0.6071985
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313695",
+    "name": "Lamwo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.174863,
+      3.135804,
+      33.28652599999998,
+      3.885526
+    ],
+    "label": [
+      32.659647046297835,
+      3.512343
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313703",
+    "name": "Lira",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.760756,
+      2.025226,
+      33.08586700000001,
+      2.638056
+    ],
+    "label": [
+      32.87373218924061,
+      2.3262774999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317395",
+    "name": "Luuka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.218986,
+      0.525498,
+      33.51705500000003,
+      1.079263
+    ],
+    "label": [
+      33.356645137249664,
+      0.8070845
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313687",
+    "name": "Luwero",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.330358,
+      0.54312,
+      32.792655000000025,
+      1.144568
+    ],
+    "label": [
+      32.62713275852393,
+      0.7987885
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317373",
+    "name": "Lwengo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.222977,
+      -0.603741,
+      31.721089000000006,
+      -0.260862
+    ],
+    "label": [
+      31.42588458544155,
+      -0.42869
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317375",
+    "name": "Lyantonde",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.064388,
+      -0.532582,
+      31.31098800000001,
+      -0.02744
+    ],
+    "label": [
+      31.164336658946866,
+      -0.29527899999999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313735",
+    "name": "Manafwa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.163734,
+      0.746746,
+      34.463346,
+      1.007839
+    ],
+    "label": [
+      34.30770096176498,
+      0.8750895000000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313675",
+    "name": "Maracha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.763416,
+      3.117226,
+      31.053742999999997,
+      3.386035
+    ],
+    "label": [
+      30.917929829070378,
+      3.2560275
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315063",
+    "name": "Masaka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.612928,
+      -0.773906,
+      32.06784099999999,
+      -0.230425
+    ],
+    "label": [
+      31.83056925,
+      -0.4986515
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313709",
+    "name": "Masindi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.361425,
+      1.323589,
+      32.10422199999999,
+      2.298284
+    ],
+    "label": [
+      31.7219935,
+      1.834645
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313743",
+    "name": "Mayuge",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.387037,
+      -1.002573,
+      33.74069100000003,
+      0.45067
+    ],
+    "label": [
+      33.52905774689937,
+      -0.5529675
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313731",
+    "name": "Mbale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.069166,
+      0.828063,
+      34.357106999999985,
+      1.177861
+    ],
+    "label": [
+      34.19338680607883,
+      1.011308
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315085",
+    "name": "Mbarara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.258546,
+      -0.828993,
+      30.80972700000001,
+      -0.227221
+    ],
+    "label": [
+      30.626756668971844,
+      -0.5206395
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315077",
+    "name": "Mbarara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.585226,
+      -0.695099,
+      31.147897999999998,
+      0.202314
+    ],
+    "label": [
+      30.839963705855872,
+      -0.2517415
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317365",
+    "name": "Mitooma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.897431,
+      -0.760005,
+      30.196680000000015,
+      -0.505033
+    ],
+    "label": [
+      30.035371574590137,
+      -0.6274314999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313691",
+    "name": "Mityana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.821448,
+      0.220969,
+      32.268448999999976,
+      0.702438
+    ],
+    "label": [
+      32.096699290787015,
+      0.46785299999999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313759",
+    "name": "Moroto",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.251687,
+      2.113011,
+      34.923584000000005,
+      3.097501
+    ],
+    "label": [
+      34.72576431478841,
+      2.622901
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313671",
+    "name": "Moyo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.455974,
+      3.144666,
+      32.02223600000002,
+      3.816435
+    ],
+    "label": [
+      31.584943269301064,
+      3.4816615
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311331",
+    "name": "Mpigi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.855785,
+      -0.158388,
+      32.439576999999986,
+      0.434573
+    ],
+    "label": [
+      32.24038281607538,
+      0.1386685
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313689",
+    "name": "Mubende",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.008785,
+      0.169137,
+      31.969036000000017,
+      0.866061
+    ],
+    "label": [
+      31.58126287919352,
+      0.5200205
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311325",
+    "name": "Mukono",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.493138,
+      -0.163091,
+      33.03164099999998,
+      0.845272
+    ],
+    "label": [
+      32.845425566033306,
+      0.34728899999999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313761",
+    "name": "Nakapiripirit",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.21169,
+      1.540857,
+      34.86081200000001,
+      2.484144
+    ],
+    "label": [
+      34.615241715277904,
+      2.0218220000000002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313693",
+    "name": "Nakaseke",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.822275,
+      0.539244,
+      32.48983099999998,
+      1.475931
+    ],
+    "label": [
+      32.20053824843174,
+      1.014124
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313683",
+    "name": "Nakasongola",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.959528,
+      0.96805,
+      32.793379000000016,
+      1.677521
+    ],
+    "label": [
+      32.47341176099113,
+      1.324183
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317393",
+    "name": "Namayingo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.631777,
+      -1.002573,
+      33.96026599999999,
+      0.473925
+    ],
+    "label": [
+      33.78804625,
+      -0.233731
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311319",
+    "name": "Namutumba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.531835,
+      0.678822,
+      33.83744899999999,
+      1.087634
+    ],
+    "label": [
+      33.654299449628866,
+      0.8965860000000001
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317355",
+    "name": "Napak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.637771,
+      1.95463,
+      34.75463300000001,
+      2.832773
+    ],
+    "label": [
+      34.20744191632051,
+      2.382103
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313669",
+    "name": "Nebbi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.968011,
+      2.151441,
+      31.52885600000002,
+      2.785515
+    ],
+    "label": [
+      31.26438768429068,
+      2.468859
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317401",
+    "name": "Ngora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.559327,
+      1.308086,
+      33.89584400000001,
+      1.668271
+    ],
+    "label": [
+      33.763188186086566,
+      1.4631135
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317359",
+    "name": "Ntoroko",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.170386,
+      0.714685,
+      30.553703999999982,
+      1.335632
+    ],
+    "label": [
+      30.378481592147864,
+      1.0331679999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315079",
+    "name": "Ntungamo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.037888,
+      -1.193519,
+      30.589998999999978,
+      -0.716338
+    ],
+    "label": [
+      30.292147940951182,
+      -0.9547735
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313667",
+    "name": "Nwoya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.331964,
+      2.179558,
+      32.36239699999999,
+      2.800338
+    ],
+    "label": [
+      31.926223670863287,
+      2.4936075
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317349",
+    "name": "Otuke",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.965392,
+      2.332106,
+      33.656788000000006,
+      2.629349
+    ],
+    "label": [
+      33.317209796483425,
+      2.4797855
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313711",
+    "name": "Oyam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.236617,
+      2.04102,
+      32.822937000000024,
+      2.621959
+    ],
+    "label": [
+      32.422253888059615,
+      2.296824
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313707",
+    "name": "Pader",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.474018,
+      2.524161,
+      33.24896000000001,
+      3.179935
+    ],
+    "label": [
+      32.93251565958083,
+      2.8656405
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311327",
+    "name": "Pallisa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.405021,
+      1.086852,
+      34.12983400000002,
+      1.340513
+    ],
+    "label": [
+      33.74988346562387,
+      1.217316
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315061",
+    "name": "Rakai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.07493,
+      -1.002573,
+      31.986193000000014,
+      -0.464106
+    ],
+    "label": [
+      31.46970705537012,
+      -0.7371384999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317363",
+    "name": "Rubirizi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.643858,
+      -0.41744,
+      30.323373000000004,
+      -0.075499
+    ],
+    "label": [
+      29.955741586240823,
+      -0.2526025
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315081",
+    "name": "Rukungiri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      29.629385,
+      -1.086703,
+      30.077782000000013,
+      -0.357993
+    ],
+    "label": [
+      29.926814876658675,
+      -0.7378465
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311329",
+    "name": "Sembabule",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.000723,
+      -0.314916,
+      31.607235000000003,
+      0.231149
+    ],
+    "label": [
+      31.36236727870145,
+      -0.0405395
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317399",
+    "name": "Serere",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.207203,
+      1.315527,
+      33.715394,
+      1.716753
+    ],
+    "label": [
+      33.45272950820487,
+      1.5152459999999999
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317367",
+    "name": "Sheema",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.165282,
+      -0.755819,
+      30.470006000000012,
+      -0.445967
+    ],
+    "label": [
+      30.376150062746184,
+      -0.605035
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313729",
+    "name": "Sironko",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      34.156913,
+      1.086446,
+      34.52422899999999,
+      1.24163
+    ],
+    "label": [
+      34.33320931393964,
+      1.1655389999999999
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311323",
+    "name": "Soroti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.354202,
+      1.567661,
+      33.81057700000002,
+      2.021427
+    ],
+    "label": [
+      33.59871058164146,
+      1.8003555
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313745",
+    "name": "Tororo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      33.865148,
+      0.561413,
+      34.29625199999998,
+      0.902322
+    ],
+    "label": [
+      34.0906500686257,
+      0.7352380000000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313685",
+    "name": "Wakiso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      32.219202,
+      -0.163091,
+      32.67069900000001,
+      0.574125
+    ],
+    "label": [
+      32.507242695899635,
+      0.20226149999999998
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313673",
+    "name": "Yumbe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      31.037108,
+      3.118595,
+      31.613945,
+      3.792405
+    ],
+    "label": [
+      31.254757494311416,
+      3.4412715
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317337",
+    "name": "Zombo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321343",
+    "countryId": "ne:adm0:1159321343",
+    "bounds": [
+      30.707665,
+      2.332055,
+      31.06927300000001,
+      2.737264
+    ],
+    "label": [
+      30.90237187178173,
+      2.5311060000000003
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

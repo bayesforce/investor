@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ne:adm1:1159311253",
+    "name": "Bengo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      13.094135,
+      -10.439001,
+      14.718254000000002,
+      -7.619845
+    ],
+    "label": [
+      13.81551087058961,
+      -9.041851000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311269",
+    "name": "Benguela",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      12.512706,
+      -13.874088,
+      15.110839999999996,
+      -11.74874
+    ],
+    "label": [
+      13.886674113921583,
+      -12.800629
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311265",
+    "name": "Bié",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      15.748166,
+      -14.311633,
+      19.235963000000027,
+      -10.574186
+    ],
+    "label": [
+      17.41259791894202,
+      -12.447793
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311283",
+    "name": "Cabinda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      12.009608,
+      -5.763442,
+      13.073703000000023,
+      -4.391204
+    ],
+    "label": [
+      12.27187470070184,
+      -5.0777655
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311271",
+    "name": "Cuando Cubango",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      16.461766,
+      -18.031405,
+      23.382272999999998,
+      -13.57235
+    ],
+    "label": [
+      19.43403735679594,
+      -15.7846695
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311255",
+    "name": "Cuanza Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      14.074004,
+      -9.781728,
+      15.817566999999997,
+      -7.934089
+    ],
+    "label": [
+      14.965942410893334,
+      -8.84964
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311257",
+    "name": "Cuanza Sul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      13.489086,
+      -12.205973,
+      16.611576000000014,
+      -9.673311
+    ],
+    "label": [
+      15.0435027549779,
+      -10.9297015
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311273",
+    "name": "Cunene",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      13.1445,
+      -17.423587,
+      17.41746999999998,
+      -15.150651
+    ],
+    "label": [
+      15.596036222769506,
+      -16.2922355
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311275",
+    "name": "Huambo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      14.806569,
+      -13.764069,
+      16.582843000000025,
+      -11.443746
+    ],
+    "label": [
+      15.610724699956535,
+      -12.6108835
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311277",
+    "name": "Huíla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      13.220723,
+      -16.366546,
+      16.748000999999988,
+      -13.339599
+    ],
+    "label": [
+      15.012864916273347,
+      -14.84359
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311259",
+    "name": "Luanda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      12.992361,
+      -9.330255,
+      13.640748999999971,
+      -8.581556
+    ],
+    "label": [
+      13.316823879393574,
+      -8.9551735
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311281",
+    "name": "Lunda Norte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      17.333392,
+      -10.416366,
+      21.920552999999984,
+      -6.915959
+    ],
+    "label": [
+      19.259705046430774,
+      -8.676421
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311247",
+    "name": "Lunda Sul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      18.451257,
+      -11.474803,
+      22.31339700000001,
+      -8.332101
+    ],
+    "label": [
+      20.922791598163737,
+      -9.903528999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311251",
+    "name": "Malanje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      15.109393,
+      -11.726157,
+      18.836865999999986,
+      -7.32162
+    ],
+    "label": [
+      16.26629396355186,
+      -9.5212535
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311279",
+    "name": "Moxico",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      17.945241,
+      -16.165886,
+      24.061713999999995,
+      -10.588707
+    ],
+    "label": [
+      19.966798585787046,
+      -13.3834205
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311163",
+    "name": "Namibe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      11.669394,
+      -17.26587,
+      13.681107999999995,
+      -13.521655
+    ],
+    "label": [
+      12.732169833361493,
+      -15.3775315
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311261",
+    "name": "Uíge",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      13.797484,
+      -8.40822,
+      17.097894999999994,
+      -5.854629
+    ],
+    "label": [
+      15.400271466333956,
+      -7.1237770000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311263",
+    "name": "Zaire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320323",
+    "countryId": "ne:adm0:1159320323",
+    "bounds": [
+      12.27506,
+      -7.792777,
+      14.967645000000005,
+      -5.841606
+    ],
+    "label": [
+      13.454747909066942,
+      -6.835791
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

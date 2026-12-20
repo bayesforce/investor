@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159316011",
+    "name": "Balzers",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.475886,
+      47.05553,
+      9.609508000000005,
+      47.160825
+    ],
+    "label": [
+      9.501844109598427,
+      47.075843
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316029",
+    "name": "Eschen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.508251,
+      47.190609,
+      9.56290899999999,
+      47.22527
+    ],
+    "label": [
+      9.532871082147583,
+      47.2077525
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316017",
+    "name": "Gamprin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.486434,
+      47.191348,
+      9.53105099999999,
+      47.243732
+    ],
+    "label": [
+      9.501397900142354,
+      47.219708999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316025",
+    "name": "Mauren",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.519929,
+      47.210811,
+      9.55433099999999,
+      47.234817
+    ],
+    "label": [
+      9.532492254412581,
+      47.2227965
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316027",
+    "name": "Planken",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.529939,
+      47.147972,
+      9.567114000000004,
+      47.199689
+    ],
+    "label": [
+      9.545262787466955,
+      47.188198
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316021",
+    "name": "Ruggell",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.497044,
+      47.224714,
+      9.534181999999987,
+      47.262801
+    ],
+    "label": [
+      9.517091915317351,
+      47.244232499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316015",
+    "name": "Schaan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.484981,
+      47.062977,
+      9.614160000000027,
+      47.210014
+    ],
+    "label": [
+      9.510426534067957,
+      47.181616
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316023",
+    "name": "Schellenberg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.519373,
+      47.22527,
+      9.54709600000001,
+      47.251176
+    ],
+    "label": [
+      9.536592851775644,
+      47.2405475
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316009",
+    "name": "Triesen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.502861,
+      47.0524,
+      9.588253000000009,
+      47.130733
+    ],
+    "label": [
+      9.533041870845134,
+      47.091862
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315613",
+    "name": "Triesenberg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.527158,
+      47.077594,
+      9.615723000000003,
+      47.160762
+    ],
+    "label": [
+      9.55344713635774,
+      47.124337999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316013",
+    "name": "Vaduz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321021",
+    "countryId": "ne:adm0:1159321021",
+    "bounds": [
+      9.495534,
+      47.086801,
+      9.59833900000001,
+      47.169104
+    ],
+    "label": [
+      9.522376075693721,
+      47.1488065
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

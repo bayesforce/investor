@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ne:adm1:1159312549",
+    "name": "Bjelovar-Bilogora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      16.496699,
+      45.467664,
+      17.492916999999977,
+      46.081632
+    ],
+    "label": [
+      16.90026061895176,
+      45.774855
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312537",
+    "name": "Brod-Posavina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      17.081573,
+      45.055287,
+      18.541120999999976,
+      45.387256
+    ],
+    "label": [
+      17.399359176154803,
+      45.220987
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312431",
+    "name": "Dubrovnik-Neretva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      16.631684,
+      42.416327,
+      18.497816,
+      43.156849
+    ],
+    "label": [
+      16.912806250000006,
+      42.947028
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312535",
+    "name": "Istria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      13.501475,
+      44.772406,
+      14.234711000000004,
+      45.514226
+    ],
+    "label": [
+      13.95812508735428,
+      45.1427065
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312525",
+    "name": "Karlovac",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      14.968265,
+      44.878553,
+      15.842527000000018,
+      45.695299
+    ],
+    "label": [
+      15.319822200495192,
+      45.2882175
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312551",
+    "name": "Koprivnica-Križevci",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      16.345442,
+      45.870275,
+      17.316802999999993,
+      46.364758
+    ],
+    "label": [
+      16.776785462030173,
+      46.117108
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312523",
+    "name": "Krapina-Zagorje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      15.58988,
+      45.911048,
+      16.25588700000003,
+      46.259308
+    ],
+    "label": [
+      15.933202246050154,
+      46.0837005
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312507",
+    "name": "Lika-Senj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      14.733653,
+      44.29914,
+      15.653494000000023,
+      45.126858
+    ],
+    "label": [
+      15.183152047996778,
+      44.72662
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312553",
+    "name": "Međimurje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      16.233665,
+      46.280948,
+      16.859411000000023,
+      46.546979
+    ],
+    "label": [
+      16.4759427800885,
+      46.421392499999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312539",
+    "name": "Osijek-Baranja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      17.906234,
+      45.190524,
+      19.106254999999976,
+      45.931203
+    ],
+    "label": [
+      18.558125339625228,
+      45.560682
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312541",
+    "name": "Požega-Slavonia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      16.925923,
+      45.185563,
+      18.44396999999998,
+      45.63029
+    ],
+    "label": [
+      17.609710706586952,
+      45.409709
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312505",
+    "name": "Primorje-Gorski",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      14.116224,
+      44.482245,
+      15.234398999999996,
+      45.667808
+    ],
+    "label": [
+      14.764803554772499,
+      45.352519
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312529",
+    "name": "Sisak-Moslavina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      15.63055,
+      45.001234,
+      17.200583999999992,
+      45.823095
+    ],
+    "label": [
+      16.443177951146616,
+      45.413559
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312433",
+    "name": "Split-Dalmatia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      16.012796,
+      43.011461,
+      17.450913000000014,
+      43.970236
+    ],
+    "label": [
+      16.75559839305972,
+      43.525568
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312555",
+    "name": "Varaždin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      15.879323,
+      46.012592,
+      16.774305000000027,
+      46.394714
+    ],
+    "label": [
+      16.404103368130066,
+      46.203485
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312547",
+    "name": "Virovitica-Podravina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      17.132319,
+      45.470196,
+      18.08321699999999,
+      45.984636
+    ],
+    "label": [
+      17.652847061259575,
+      45.729431500000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312543",
+    "name": "Vukovar-Syrmia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      18.502313,
+      44.86119,
+      19.407838000000027,
+      45.481307
+    ],
+    "label": [
+      18.823190807598287,
+      45.1704805
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312443",
+    "name": "Zadar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      14.595063,
+      43.863731,
+      16.527446999999995,
+      44.950125
+    ],
+    "label": [
+      15.896763956604325,
+      44.408891499999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312531",
+    "name": "Zagreb",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      15.248919,
+      45.472729,
+      16.695963000000006,
+      46.063752
+    ],
+    "label": [
+      15.607727615129997,
+      45.767026
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312533",
+    "name": "Zagreb",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      15.765839,
+      45.622384,
+      16.226845000000026,
+      45.970373
+    ],
+    "label": [
+      15.978199533905515,
+      45.7966365
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312439",
+    "name": "Šibenik-Knin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320833",
+    "countryId": "ne:adm0:1159320833",
+    "bounds": [
+      15.227794,
+      43.497138,
+      16.432000000000016,
+      44.034729
+    ],
+    "label": [
+      16.02439475475871,
+      43.7691375
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

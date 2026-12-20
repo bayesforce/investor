@@ -1,0 +1,622 @@
+[
+  {
+    "id": "ne:adm1:1159317125",
+    "name": "Alborz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      50.230247,
+      35.550544,
+      51.356897000000004,
+      36.339178
+    ],
+    "label": [
+      50.812820178571435,
+      35.947535
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314293",
+    "name": "Ardabil",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      46.565665,
+      37.154787,
+      48.882525999999984,
+      39.707345
+    ],
+    "label": [
+      47.93052263907747,
+      38.432047499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314055",
+    "name": "Bushehr",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      50.050584,
+      27.322374,
+      52.97085499999997,
+      30.249989
+    ],
+    "label": [
+      51.479147319177756,
+      28.785834
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314283",
+    "name": "Chaharmahal and Bakhtiari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      49.736117,
+      31.093839,
+      51.32351399999999,
+      32.655113
+    ],
+    "label": [
+      50.7072732750935,
+      31.8750445
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314307",
+    "name": "East Azerbaijan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      45.089372,
+      36.734761,
+      48.455265,
+      39.186956
+    ],
+    "label": [
+      46.523640794316634,
+      37.9415865
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314269",
+    "name": "Fars",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      50.601387,
+      27.139377,
+      55.557259999999985,
+      31.712535
+    ],
+    "label": [
+      53.137080171450506,
+      29.4205045
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314313",
+    "name": "Gilan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      48.456092,
+      36.561955,
+      50.576302999999996,
+      38.444812
+    ],
+    "label": [
+      49.045797304521486,
+      37.5049095
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314271",
+    "name": "Golestan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      53.705381,
+      36.477438,
+      56.30305499999997,
+      38.118656
+    ],
+    "label": [
+      54.85801596627451,
+      37.290873
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314299",
+    "name": "Hamadan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      47.580693,
+      33.989088,
+      49.56692800000002,
+      35.755699
+    ],
+    "label": [
+      48.461197019199076,
+      34.8571235
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314009",
+    "name": "Hormozgan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      52.678803,
+      25.394192,
+      59.276206,
+      28.95074
+    ],
+    "label": [
+      55.07472025149039,
+      27.172231
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314289",
+    "name": "Ilam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      45.72463,
+      32.103495,
+      47.89881300000002,
+      34.044434
+    ],
+    "label": [
+      46.82897935126374,
+      33.075863
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314267",
+    "name": "Isfahan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      49.452517,
+      30.772205,
+      55.38641799999999,
+      34.541975
+    ],
+    "label": [
+      51.47758846746615,
+      32.6641045
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314325",
+    "name": "Kerman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      54.398055,
+      26.010247,
+      59.515364999999974,
+      32.049181
+    ],
+    "label": [
+      57.208629433953234,
+      29.02133
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314311",
+    "name": "Kermanshah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      45.380361,
+      33.633036,
+      47.998549000000025,
+      35.284989
+    ],
+    "label": [
+      46.72067399782178,
+      34.462380499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314285",
+    "name": "Khuzestan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      47.580232,
+      29.957017,
+      50.429821000000004,
+      33.044702
+    ],
+    "label": [
+      49.000673224559584,
+      31.5172755
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314265",
+    "name": "Kohgiluyeh and Boyer-Ahmad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      49.918225,
+      30.144827,
+      51.67119300000002,
+      31.487897
+    ],
+    "label": [
+      50.887538914357165,
+      30.8153155
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314315",
+    "name": "Kurdistan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      45.501424,
+      34.739094,
+      48.22571799999997,
+      36.507694
+    ],
+    "label": [
+      46.90766901915278,
+      35.6184595
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314287",
+    "name": "Lorestan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      46.82663,
+      32.601473,
+      50.00152700000001,
+      34.357438
+    ],
+    "label": [
+      48.45224033458983,
+      33.48492
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314295",
+    "name": "Markazi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      48.895031,
+      33.498653,
+      51.032988999999986,
+      35.677047
+    ],
+    "label": [
+      49.48442024595707,
+      34.590976999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314275",
+    "name": "Mazandaran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      50.304558,
+      35.767171,
+      54.120138999999995,
+      36.989169
+    ],
+    "label": [
+      52.32273448828023,
+      36.393412
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314321",
+    "name": "North Khorasan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      55.867422,
+      36.621796,
+      58.227588000000026,
+      38.277561
+    ],
+    "label": [
+      57.078430114687976,
+      37.464496499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314303",
+    "name": "Qazvin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      48.598305,
+      35.437631,
+      50.80096200000003,
+      36.813076
+    ],
+    "label": [
+      50.007937206032935,
+      36.137019499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314297",
+    "name": "Qom",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      50.060025,
+      34.1058,
+      51.89588200000003,
+      35.218419
+    ],
+    "label": [
+      50.98325120527052,
+      34.647601
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314319",
+    "name": "Razavi Khorasan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      56.21045,
+      32.748596,
+      61.290035999999986,
+      37.901021
+    ],
+    "label": [
+      59.034131022141906,
+      35.343838500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314277",
+    "name": "Semnan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      51.788912,
+      34.324959,
+      57.08719300000001,
+      37.354361
+    ],
+    "label": [
+      55.00112331089876,
+      35.840887499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314323",
+    "name": "Sistan and Baluchestan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      58.774945,
+      25.059408,
+      63.31962800000002,
+      31.448887
+    ],
+    "label": [
+      60.78212147967618,
+      28.252384999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314317",
+    "name": "South Khorasan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      57.834744,
+      30.392357,
+      61.143276000000014,
+      34.27796
+    ],
+    "label": [
+      59.51471048555905,
+      32.325056000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314279",
+    "name": "Tehran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      50.784735,
+      34.875494,
+      53.07937499999997,
+      36.116271
+    ],
+    "label": [
+      51.3569718652052,
+      35.48432
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314305",
+    "name": "West Azerbaijan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      44.014863,
+      35.976875,
+      47.332336,
+      39.771527
+    ],
+    "label": [
+      44.77290550916692,
+      37.87464
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314281",
+    "name": "Yazd",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      52.824094,
+      29.793221,
+      58.224383999999986,
+      35.201314
+    ],
+    "label": [
+      55.514706228470956,
+      32.500045
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314301",
+    "name": "Zanjan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320881",
+    "countryId": "ne:adm0:1159320881",
+    "bounds": [
+      47.187642,
+      35.555815,
+      49.40425099999999,
+      37.231475
+    ],
+    "label": [
+      48.57070124388268,
+      36.3931275
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

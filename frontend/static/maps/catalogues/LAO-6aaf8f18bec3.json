@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ne:adm1:1159315201",
+    "name": "Attapeu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      106.173292,
+      14.307061,
+      107.55816799999997,
+      15.276303
+    ],
+    "label": [
+      107.09503628854867,
+      14.795558
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313987",
+    "name": "Bokeo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      100.097073,
+      19.778586,
+      101.246668,
+      20.839881
+    ],
+    "label": [
+      100.73954682040798,
+      20.309303999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315197",
+    "name": "Bolikhamsai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      102.821662,
+      17.861488,
+      105.25691999999998,
+      19.10413
+    ],
+    "label": [
+      103.96069102199544,
+      18.475062
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315175",
+    "name": "Champasak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      105.184256,
+      13.915457,
+      106.82224500000001,
+      15.459884
+    ],
+    "label": [
+      105.87389860927115,
+      14.678367999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315187",
+    "name": "Houaphanh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      103.114151,
+      19.599373,
+      104.964425,
+      20.961202
+    ],
+    "label": [
+      103.93621925583764,
+      20.282458
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315199",
+    "name": "Khammouane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      104.281982,
+      16.907211,
+      106.40402,
+      18.253409
+    ],
+    "label": [
+      105.2306441811447,
+      17.580219999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313989",
+    "name": "Luang Namtha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      100.515704,
+      20.299485,
+      101.78017499999999,
+      21.552691
+    ],
+    "label": [
+      101.07009083679038,
+      20.922548
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315189",
+    "name": "Luang Prabang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      101.707622,
+      19.049923,
+      103.39020600000003,
+      21.14064
+    ],
+    "label": [
+      102.659844539039,
+      20.095634
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315193",
+    "name": "Oudomxay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      100.741686,
+      19.821297,
+      102.35512699999998,
+      21.221071
+    ],
+    "label": [
+      101.87748593445181,
+      20.52637
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315195",
+    "name": "Phongsaly",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      101.515746,
+      20.869037,
+      102.97529500000002,
+      22.496044
+    ],
+    "label": [
+      102.19641199197436,
+      21.6822695
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313991",
+    "name": "Sainyabuli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      100.379175,
+      17.461158,
+      101.90626600000002,
+      19.930799
+    ],
+    "label": [
+      101.52501781879522,
+      18.696585499999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315177",
+    "name": "Salavan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      105.360628,
+      15.288421,
+      107.13598999999999,
+      16.530982
+    ],
+    "label": [
+      106.33368206287399,
+      15.904442499999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315179",
+    "name": "Savannakhet",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      104.74634,
+      15.880142,
+      106.79578700000002,
+      17.117198
+    ],
+    "label": [
+      105.70903607238883,
+      16.503722500000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315203",
+    "name": "Sekong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      106.300106,
+      15.044037,
+      107.66436299999998,
+      16.184784
+    ],
+    "label": [
+      106.98316290695553,
+      15.612742
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315183",
+    "name": "Vientiane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      101.399113,
+      17.813672,
+      103.893845,
+      19.409255
+    ],
+    "label": [
+      102.6389282043621,
+      18.6163575
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315181",
+    "name": "Vientiane Prefecture",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      102.038764,
+      17.810077,
+      103.08770300000003,
+      18.434586
+    ],
+    "label": [
+      102.62238558693662,
+      18.1222535
+    ],
+    "classification": "Municipality|Prefecture",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315185",
+    "name": "Xiangkhouang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321011",
+    "countryId": "ne:adm0:1159321011",
+    "bounds": [
+      102.660638,
+      18.811617,
+      104.25960300000003,
+      20.028597
+    ],
+    "label": [
+      103.35934462025361,
+      19.419306
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

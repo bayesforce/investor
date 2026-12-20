@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159309839",
+    "name": "Cabo Delgado",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      37.974096,
+      -14.150816,
+      40.65495900000002,
+      -10.469008
+    ],
+    "label": [
+      39.348612183736016,
+      -12.313165000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309847",
+    "name": "Gaza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      31.279103,
+      -25.379165,
+      34.48015400000003,
+      -21.290327
+    ],
+    "label": [
+      32.70832139904558,
+      -23.333692
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311161",
+    "name": "Inhambane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      33.14607,
+      -24.852227,
+      35.60613000000001,
+      -20.952623
+    ],
+    "label": [
+      34.573363461329734,
+      -22.9017015
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309837",
+    "name": "Manica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      32.339814,
+      -21.596356,
+      34.59616299999999,
+      -16.402358
+    ],
+    "label": [
+      33.35284021377902,
+      -18.994602
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311155",
+    "name": "Maputo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      31.905835,
+      -26.860272,
+      33.139714000000026,
+      -24.211235
+    ],
+    "label": [
+      32.43235116027208,
+      -25.5377225
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317833",
+    "name": "Maputo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      32.516612,
+      -25.969822,
+      32.65876100000003,
+      -25.865818
+    ],
+    "label": [
+      32.59144235653374,
+      -25.914738
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309843",
+    "name": "Nampula",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      36.714741,
+      -16.876642,
+      40.84799199999998,
+      -13.448119
+    ],
+    "label": [
+      39.04430183561164,
+      -15.162977999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309841",
+    "name": "Niassa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      34.354006,
+      -15.494351,
+      38.492255,
+      -11.249545
+    ],
+    "label": [
+      36.32124134114745,
+      -13.3727755
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311171",
+    "name": "Sofala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      33.408483,
+      -21.321851,
+      36.19193100000001,
+      -16.830239
+    ],
+    "label": [
+      34.900025714956136,
+      -19.035455
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309835",
+    "name": "Tete",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      30.213845,
+      -17.723672,
+      35.336634000000004,
+      -14.013872
+    ],
+    "label": [
+      32.3162760884733,
+      -15.8720015
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311173",
+    "name": "Zambezia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321073",
+    "countryId": "ne:adm0:1159321073",
+    "bounds": [
+      35.131943,
+      -18.900486,
+      39.12907999999999,
+      -15.004097
+    ],
+    "label": [
+      37.19520934578816,
+      -16.9526535
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

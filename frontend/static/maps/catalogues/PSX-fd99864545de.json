@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ne:adm1:1159315661",
+    "name": "Gaza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320899",
+    "countryId": "ne:adm0:1159320899",
+    "bounds": [
+      34.200269,
+      31.211449,
+      34.556032000000016,
+      31.583141
+    ],
+    "label": [
+      34.33658398039422,
+      31.400257500000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315663",
+    "name": "West Bank",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320899",
+    "countryId": "ne:adm0:1159320899",
+    "bounds": [
+      34.867153,
+      31.34491,
+      35.572536000000014,
+      32.54264
+    ],
+    "label": [
+      35.27562923895718,
+      31.941887
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

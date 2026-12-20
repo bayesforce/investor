@@ -1,0 +1,802 @@
+[
+  {
+    "id": "ne:adm1:1159312591",
+    "name": "Anenii Noi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.908138,
+      46.763244,
+      29.47616499999998,
+      47.13578
+    ],
+    "label": [
+      29.12129701728741,
+      46.9482325
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312593",
+    "name": "Basarabeasca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.704636,
+      46.16664,
+      29.064614000000006,
+      46.557985
+    ],
+    "label": [
+      28.84008779825934,
+      46.3565385
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311151",
+    "name": "Bender",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      29.441025,
+      46.553129,
+      29.952621000000022,
+      46.961256
+    ],
+    "label": [
+      29.749020864362627,
+      46.757948
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312557",
+    "name": "Briceni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      26.617889,
+      48.121409,
+      27.31154300000003,
+      48.399683
+    ],
+    "label": [
+      27.019541683237616,
+      48.260543999999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312569",
+    "name": "Bălți",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.848409,
+      47.709336,
+      28.05485600000003,
+      47.816203
+    ],
+    "label": [
+      27.95352436724003,
+      47.7600695
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312583",
+    "name": "Cahul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.062142,
+      45.461774,
+      28.56764099999998,
+      46.106333
+    ],
+    "label": [
+      28.228498146659902,
+      45.787580500000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311153",
+    "name": "Camenca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.466614,
+      47.842145,
+      28.942140999999992,
+      48.155951
+    ],
+    "label": [
+      28.66540671867746,
+      47.998838
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312595",
+    "name": "Cantemir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.108961,
+      46.07618,
+      28.51291600000002,
+      46.435099
+    ],
+    "label": [
+      28.314866296274438,
+      46.253870500000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312589",
+    "name": "Chișinău",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.661848,
+      46.961113,
+      28.98208699999998,
+      47.139242
+    ],
+    "label": [
+      28.851678648639528,
+      47.048214
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312601",
+    "name": "Cimișlia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.573429,
+      46.4174,
+      29.183059000000014,
+      46.823292
+    ],
+    "label": [
+      28.86546235355261,
+      46.6164705
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312587",
+    "name": "Comrat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.270423,
+      45.501978,
+      28.916199000000006,
+      46.502588
+    ],
+    "label": [
+      28.668225684040316,
+      46.2315715
+    ],
+    "classification": "Autonomous Territory",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312603",
+    "name": "Criuleni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.77874,
+      46.976306,
+      29.292249000000027,
+      47.333132
+    ],
+    "label": [
+      28.950790291829588,
+      47.153000500000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312597",
+    "name": "Călărași",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.086689,
+      47.157174,
+      28.587949999999978,
+      47.44049
+    ],
+    "label": [
+      28.309087331144465,
+      47.2975785
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312627",
+    "name": "Căușeni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.971235,
+      46.35712,
+      29.57817399999999,
+      46.851973
+    ],
+    "label": [
+      29.29526868005661,
+      46.601988
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312559",
+    "name": "Dondușeni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.509928,
+      48.04885,
+      28.01640900000001,
+      48.378444
+    ],
+    "label": [
+      27.749421844257085,
+      48.218646
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312571",
+    "name": "Drochia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.672089,
+      47.848036,
+      28.11097699999999,
+      48.209099
+    ],
+    "label": [
+      27.867332063052896,
+      48.035039499999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312561",
+    "name": "Edineț",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.034298,
+      47.942096,
+      27.561811999999975,
+      48.302892
+    ],
+    "label": [
+      27.30469824649161,
+      48.12920750000001
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312605",
+    "name": "Florești",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.064778,
+      47.687942,
+      28.534104000000013,
+      48.015054
+    ],
+    "label": [
+      28.279779668278294,
+      47.8514205
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312573",
+    "name": "Fălești",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.429404,
+      47.367389,
+      28.01708100000002,
+      47.773622
+    ],
+    "label": [
+      27.693735419991473,
+      47.5654435
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312575",
+    "name": "Glodeni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.272009,
+      47.57813,
+      27.86014,
+      47.867363
+    ],
+    "label": [
+      27.52420779804278,
+      47.7219975
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311145",
+    "name": "Grigoriopol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      29.276591,
+      46.935172,
+      29.60302999999999,
+      47.339825
+    ],
+    "label": [
+      29.420429535490683,
+      47.136844999999994
+    ],
+    "classification": "Territorial Unit",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312607",
+    "name": "Hîncești",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.096869,
+      46.612607,
+      28.735590000000002,
+      47.049066
+    ],
+    "label": [
+      28.429382724147693,
+      46.828796
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312609",
+    "name": "Ialoveni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.48682,
+      46.789212,
+      29.08802300000002,
+      47.063691
+    ],
+    "label": [
+      28.7797119605059,
+      46.923273
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312611",
+    "name": "Leova",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.219032,
+      46.388642,
+      28.602471999999977,
+      46.723505
+    ],
+    "label": [
+      28.40642590706289,
+      46.5548335
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312613",
+    "name": "Nisporeni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.969177,
+      46.90538,
+      28.504595999999992,
+      47.250915
+    ],
+    "label": [
+      28.18586771487472,
+      47.0781085
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312565",
+    "name": "Ocnița",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.25193,
+      48.237289,
+      27.88537100000002,
+      48.486034
+    ],
+    "label": [
+      27.55157821170017,
+      48.3621645
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312615",
+    "name": "Orhei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.520719,
+      47.202545,
+      29.110502999999994,
+      47.599059
+    ],
+    "label": [
+      28.77190627031648,
+      47.398632
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311149",
+    "name": "Rezina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.929945,
+      47.46563,
+      29.238608,
+      47.980173
+    ],
+    "label": [
+      29.09424279387429,
+      47.7303695
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312619",
+    "name": "Rezina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.611205,
+      47.529476,
+      29.026734999999974,
+      47.883227
+    ],
+    "label": [
+      28.804246625384522,
+      47.7022305
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312567",
+    "name": "Rîșcani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.160698,
+      47.75068,
+      27.95279499999998,
+      48.120422
+    ],
+    "label": [
+      27.45038460871141,
+      47.933496
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312631",
+    "name": "Soroca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.95202,
+      47.985082,
+      28.543405000000007,
+      48.325883
+    ],
+    "label": [
+      28.18235772876838,
+      48.1532505
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312623",
+    "name": "Strășeni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.326933,
+      47.012273,
+      28.842509000000007,
+      47.332383
+    ],
+    "label": [
+      28.573141116939308,
+      47.171979
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312577",
+    "name": "Sîngerei",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.928818,
+      47.441394,
+      28.416695000000004,
+      47.901107
+    ],
+    "label": [
+      28.20567432693884,
+      47.665502000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312585",
+    "name": "Taraclia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.391683,
+      45.735494,
+      29.015364999999974,
+      46.221221
+    ],
+    "label": [
+      28.528019987576982,
+      45.973499000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312625",
+    "name": "Telenești",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.151336,
+      47.412145,
+      28.718484999999987,
+      47.755587
+    ],
+    "label": [
+      28.5373469849143,
+      47.586114
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311143",
+    "name": "Transnistria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.98188,
+      47.074181,
+      29.370881999999995,
+      47.484008
+    ],
+    "label": [
+      29.265672181660396,
+      47.2831345
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311147",
+    "name": "Transnistria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      29.125179,
+      47.230812,
+      29.18956700000001,
+      47.290292
+    ],
+    "label": [
+      29.16272613132851,
+      47.2536535
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312579",
+    "name": "Ungheni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      27.588724,
+      47.015483,
+      28.225801999999987,
+      47.467956
+    ],
+    "label": [
+      27.897469072944922,
+      47.2414065
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312621",
+    "name": "Șoldănești",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      28.427443,
+      47.717036,
+      28.963017999999977,
+      47.982808
+    ],
+    "label": [
+      28.80971602601975,
+      47.853733500000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312629",
+    "name": "Ștefan Vodă",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321045",
+    "countryId": "ne:adm0:1159321045",
+    "bounds": [
+      29.416737,
+      46.339395,
+      30.131575999999995,
+      46.723815
+    ],
+    "label": [
+      29.664019457390502,
+      46.535752
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

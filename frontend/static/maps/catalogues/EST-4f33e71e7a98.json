@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ne:adm1:1159313075",
+    "name": "Harju",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      23.718494,
+      58.984669,
+      25.945475999999985,
+      59.670885
+    ],
+    "label": [
+      24.999613116695492,
+      59.3301455
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313073",
+    "name": "Hiiu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      22.044688,
+      58.686998,
+      23.040538000000026,
+      59.089504
+    ],
+    "label": [
+      22.688585101775402,
+      58.889899
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313077",
+    "name": "Ida-Viru",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      26.703001,
+      58.818867,
+      28.186474999999973,
+      59.50255
+    ],
+    "label": [
+      27.38893191669631,
+      59.1599815
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313079",
+    "name": "Järva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      25.199837,
+      58.613684,
+      26.165978999999993,
+      59.292092
+    ],
+    "label": [
+      25.729762844421565,
+      58.952371
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313081",
+    "name": "Jõgeva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      25.749157,
+      58.484673,
+      27.446268999999972,
+      58.956763
+    ],
+    "label": [
+      26.61396869136903,
+      58.715416000000005
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313071",
+    "name": "Lääne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      23.114106,
+      58.544167,
+      24.186874999999986,
+      59.258287
+    ],
+    "label": [
+      23.79082630520286,
+      58.895839499999994
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313083",
+    "name": "Lääne-Viru",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      25.813236,
+      58.885527,
+      26.941332999999986,
+      59.634345
+    ],
+    "label": [
+      26.331973716116515,
+      59.259174
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313007",
+    "name": "Pärnu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      23.585805,
+      57.85864,
+      25.292647999999986,
+      58.751246
+    ],
+    "label": [
+      24.859232536107776,
+      58.306422999999995
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313089",
+    "name": "Põlva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      26.54022,
+      57.813087,
+      27.799315999999976,
+      58.263421
+    ],
+    "label": [
+      27.094230241221375,
+      58.047775
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313091",
+    "name": "Rapla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      24.07019,
+      58.670321,
+      25.320449999999994,
+      59.226566
+    ],
+    "label": [
+      24.6969293660235,
+      58.948004499999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313005",
+    "name": "Saare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      21.832367,
+      57.784369,
+      23.400238,
+      58.681098
+    ],
+    "label": [
+      22.33749236112644,
+      58.276516
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313087",
+    "name": "Tartu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      26.0387,
+      58.120561,
+      27.55488600000001,
+      58.709403
+    ],
+    "label": [
+      26.855881168425206,
+      58.416538
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313093",
+    "name": "Valga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      25.551816,
+      57.561764,
+      26.594996999999978,
+      58.175364
+    ],
+    "label": [
+      26.08632819806779,
+      57.8666495
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313095",
+    "name": "Viljandi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      24.954994,
+      57.94986,
+      26.165513999999973,
+      58.689777
+    ],
+    "label": [
+      25.59337912097369,
+      58.319929
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313097",
+    "name": "Võru",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320615",
+    "countryId": "ne:adm0:1159320615",
+    "bounds": [
+      26.364882,
+      57.515819,
+      27.556343000000027,
+      57.957393
+    ],
+    "label": [
+      26.967369854001277,
+      57.740352
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

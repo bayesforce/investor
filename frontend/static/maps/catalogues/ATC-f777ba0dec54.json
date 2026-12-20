@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315625",
+    "name": "Ashmore and Cartier Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320353",
+    "countryId": "ne:adm0:1159320353",
+    "bounds": [
+      123.575043,
+      -12.438572,
+      123.59774799999997,
+      -12.426609
+    ],
+    "label": [
+      123.58634699352129,
+      -12.432549999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ne:adm1:1159315787",
+    "name": "Barbuda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320345",
+    "countryId": "ne:adm0:1159320345",
+    "bounds": [
+      -61.873850000000004,
+      17.545559,
+      -61.72777300000007,
+      17.727688
+    ],
+    "label": [
+      -61.78176444984798,
+      17.6381695
+    ],
+    "classification": "Dependency",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316405",
+    "name": "Redonda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320345",
+    "countryId": "ne:adm0:1159320345",
+    "bounds": [
+      -62.34825999999998,
+      16.93197,
+      -62.342918,
+      16.940897
+    ],
+    "label": [
+      -62.34529589874495,
+      16.9362225
+    ],
+    "classification": "Dependency",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316407",
+    "name": "Saint George",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320345",
+    "countryId": "ne:adm0:1159320345",
+    "bounds": [
+      -61.80584299999998,
+      17.071428,
+      -61.755840999999975,
+      17.164944
+    ],
+    "label": [
+      -61.78242842014309,
+      17.119898499999998
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316419",
+    "name": "Saint John",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320345",
+    "countryId": "ne:adm0:1159320345",
+    "bounds": [
+      -61.894154000000015,
+      17.042856,
+      -61.77420899999993,
+      17.168769
+    ],
+    "label": [
+      -61.84187757207523,
+      17.1055155
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316417",
+    "name": "Saint Mary",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320345",
+    "countryId": "ne:adm0:1159320345",
+    "bounds": [
+      -61.89037000000002,
+      17.004828,
+      -61.804066999999975,
+      17.094898
+    ],
+    "label": [
+      -61.857649581637,
+      17.0541005
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316413",
+    "name": "Saint Paul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320345",
+    "countryId": "ne:adm0:1159320345",
+    "bounds": [
+      -61.815026999999986,
+      16.989244,
+      -61.726226,
+      17.064285
+    ],
+    "label": [
+      -61.77164145549529,
+      17.030238
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316409",
+    "name": "Saint Peter",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320345",
+    "countryId": "ne:adm0:1159320345",
+    "bounds": [
+      -61.774208999999985,
+      17.060203,
+      -61.70860800000008,
+      17.141506
+    ],
+    "label": [
+      -61.74292481651888,
+      17.104082
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316411",
+    "name": "Saint Philip",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320345",
+    "countryId": "ne:adm0:1159320345",
+    "bounds": [
+      -61.73339199999998,
+      17.027818,
+      -61.66759200000001,
+      17.100531
+    ],
+    "label": [
+      -61.70568272305492,
+      17.0636095
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

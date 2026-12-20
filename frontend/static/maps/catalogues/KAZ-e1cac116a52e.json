@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159314725",
+    "name": "Akmola",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      65.430146,
+      49.987078,
+      74.27363700000001,
+      53.687679
+    ],
+    "label": [
+      69.87397250549034,
+      51.8504785
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314713",
+    "name": "Aktobe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      53.670967,
+      45.161911,
+      64.203554,
+      51.295862
+    ],
+    "label": [
+      59.361201283044906,
+      48.260349
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314735",
+    "name": "Almaty",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      73.8132,
+      42.189519,
+      82.63638199999997,
+      47.304296
+    ],
+    "label": [
+      77.38942040652427,
+      44.7578635
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315881",
+    "name": "Almaty",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      76.808652,
+      43.192336,
+      77.03354100000001,
+      43.401158
+    ],
+    "label": [
+      76.94232974671115,
+      43.310761
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314719",
+    "name": "Atyrau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      47.044239,
+      45.738449,
+      56.47317300000003,
+      49.18444
+    ],
+    "label": [
+      51.711379745243505,
+      47.4693515
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314733",
+    "name": "East Kazakhstan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      76.630083,
+      45.548383,
+      87.32379600000002,
+      51.686378
+    ],
+    "label": [
+      82.00064331209055,
+      48.623596
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314739",
+    "name": "Jambyl",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      69.170796,
+      42.338575,
+      75.80705899999998,
+      45.955852
+    ],
+    "label": [
+      72.59639244125685,
+      44.123005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314727",
+    "name": "Karaganda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      62.652228,
+      45.936886,
+      77.73285800000002,
+      51.273021
+    ],
+    "label": [
+      70.91384381476242,
+      48.5924865
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314715",
+    "name": "Kostanay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      59.985723,
+      48.15117,
+      68.27286700000002,
+      54.702554
+    ],
+    "label": [
+      63.53441684723198,
+      51.4290195
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314717",
+    "name": "Kyzylorda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      59.027229,
+      42.352893,
+      68.20289700000001,
+      47.776464
+    ],
+    "label": [
+      63.612468722514116,
+      45.0504035
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314605",
+    "name": "Mangystau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      49.986095,
+      41.258878,
+      56.70760999999999,
+      46.480419
+    ],
+    "label": [
+      53.4836875048585,
+      43.8720155
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314729",
+    "name": "North Kazakhstan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      66.019774,
+      52.208441,
+      74.031585,
+      55.43455
+    ],
+    "label": [
+      69.75103947385858,
+      53.819584
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315883",
+    "name": "Nur-Sultan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      71.244094,
+      50.974697,
+      71.607216,
+      51.305896
+    ],
+    "label": [
+      71.43700280664108,
+      51.136306000000005
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314731",
+    "name": "Pavlodar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      73.446091,
+      50.002736,
+      79.30432300000001,
+      54.464687
+    ],
+    "label": [
+      76.43423065465319,
+      52.2345905
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314737",
+    "name": "Turkistan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      66.006493,
+      40.584656,
+      70.94779299999999,
+      45.95766
+    ],
+    "label": [
+      68.75859286103477,
+      43.2933525
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314721",
+    "name": "West Kazakhstan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320967",
+    "countryId": "ne:adm0:1159320967",
+    "bounds": [
+      46.478279,
+      47.938108,
+      54.55122399999999,
+      51.774541
+    ],
+    "label": [
+      51.48857661246107,
+      49.852255
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

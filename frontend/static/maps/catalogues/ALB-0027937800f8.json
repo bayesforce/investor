@@ -1,0 +1,242 @@
+[
+  {
+    "id": "ne:adm1:1159309445",
+    "name": "Berat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.730352,
+      40.355263,
+      20.442608000000007,
+      40.881691
+    ],
+    "label": [
+      20.089352564348644,
+      40.618115
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309453",
+    "name": "Dibër",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.803887,
+      41.321585,
+      20.550921000000017,
+      41.8992
+    ],
+    "label": [
+      20.175380716816882,
+      41.60950149999999
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312427",
+    "name": "Durrës",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.39324,
+      41.243994,
+      19.911115999999993,
+      41.589968
+    ],
+    "label": [
+      19.532816065970298,
+      41.418777000000006
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309447",
+    "name": "Elbasan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.669218,
+      40.71568,
+      20.60239100000001,
+      41.388688
+    ],
+    "label": [
+      20.135796398975728,
+      41.052559
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312429",
+    "name": "Fier",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.304373,
+      40.420892,
+      19.904915000000017,
+      41.070439
+    ],
+    "label": [
+      19.56255331900148,
+      40.750367999999995
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309451",
+    "name": "Gjirokastër",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.758619,
+      39.784291,
+      20.615361000000007,
+      40.527294
+    ],
+    "label": [
+      20.209547674083765,
+      40.154526000000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309443",
+    "name": "Korçë",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      20.29316,
+      40.081017,
+      21.036678999999992,
+      41.086273
+    ],
+    "label": [
+      20.725780748589777,
+      40.583389
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310595",
+    "name": "Kukës",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.787609,
+      41.820652,
+      20.599289999999996,
+      42.557765
+    ],
+    "label": [
+      20.37846041150768,
+      42.183937
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309455",
+    "name": "Lezhë",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.462358,
+      41.55705,
+      20.26752799999997,
+      42.02821
+    ],
+    "label": [
+      19.880422998253078,
+      41.794103
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310593",
+    "name": "Shkodër",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.272033,
+      41.835711,
+      20.24287800000002,
+      42.654814
+    ],
+    "label": [
+      19.57573224794664,
+      42.242073000000005
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309457",
+    "name": "Tirana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.440603,
+      41.00932,
+      20.235747000000003,
+      41.509818
+    ],
+    "label": [
+      19.8419451940916,
+      41.259589500000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310597",
+    "name": "Vlorë",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320325",
+    "countryId": "ne:adm0:1159320325",
+    "bounds": [
+      19.289561,
+      39.637013,
+      20.299577,
+      40.658733
+    ],
+    "label": [
+      19.758169230777586,
+      40.145599000000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

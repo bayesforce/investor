@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ne:adm1:1159316211",
+    "name": "Alo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320649",
+    "countryId": "ne:adm0:1159320649",
+    "bounds": [
+      -178.137086,
+      -14.319431,
+      -178.04674200000005,
+      -14.255547
+    ],
+    "label": [
+      -178.11780009812088,
+      -14.2871235
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315619",
+    "name": "Sigave",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320649",
+    "countryId": "ne:adm0:1159320649",
+    "bounds": [
+      -178.18574,
+      -14.313147,
+      -178.126551,
+      -14.232599
+    ],
+    "label": [
+      -178.15628248307763,
+      -14.2647795
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316209",
+    "name": "Uvea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320649",
+    "countryId": "ne:adm0:1159320649",
+    "bounds": [
+      -176.199574,
+      -13.350274,
+      -176.1256,
+      -13.208917
+    ],
+    "label": [
+      -176.16063896180643,
+      -13.281345
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

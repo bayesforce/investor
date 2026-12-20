@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159313275",
+    "name": "Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320625",
+    "countryId": "ne:adm0:1159320625",
+    "bounds": [
+      177.768199,
+      -18.41546,
+      178.711436,
+      -17.550258
+    ],
+    "label": [
+      178.28984934262542,
+      -17.910249999999998
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313273",
+    "name": "Eastern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320625",
+    "countryId": "ne:adm0:1159320625",
+    "bounds": [
+      177.951182,
+      -20.671808,
+      181.783865,
+      -17.149102
+    ],
+    "label": [
+      -178.2992580630571,
+      -17.9259175
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313293",
+    "name": "Northern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320625",
+    "countryId": "ne:adm0:1159320625",
+    "bounds": [
+      178.28004,
+      -17.007013,
+      180.18433700000003,
+      -16.12127
+    ],
+    "label": [
+      179.20293239454207,
+      -16.578016499999997
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313295",
+    "name": "Rotuma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320625",
+    "countryId": "ne:adm0:1159320625",
+    "bounds": [
+      177.00587,
+      -12.51686,
+      177.12908,
+      -12.475274
+    ],
+    "label": [
+      177.06793433350407,
+      -12.498183000000001
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313271",
+    "name": "Western",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320625",
+    "countryId": "ne:adm0:1159320625",
+    "bounds": [
+      174.588878,
+      -21.711114,
+      178.448622,
+      -16.676853
+    ],
+    "label": [
+      177.70205754272263,
+      -17.7612445
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,682 @@
+[
+  {
+    "id": "ne:adm1:1159308717",
+    "name": "Carlow",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.092610999999977,
+      52.465945,
+      -6.496005999999966,
+      52.915892
+    ],
+    "label": [
+      -6.817364321288011,
+      52.695285
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308719",
+    "name": "Cavan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.048676,
+      53.773359,
+      -6.748290999999995,
+      54.298873
+    ],
+    "label": [
+      -7.280437497824861,
+      54.034867
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308715",
+    "name": "Clare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -9.936350000000004,
+      52.556708,
+      -8.27791300000007,
+      53.166205
+    ],
+    "label": [
+      -8.924580629389629,
+      52.86115100000001
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308709",
+    "name": "Cork",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -10.162830999999983,
+      51.445705,
+      -7.8518040000000155,
+      52.379232
+    ],
+    "label": [
+      -8.901313660357566,
+      51.912238
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317299",
+    "name": "Cork",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.543600000000026,
+      51.852151,
+      -8.388499000000081,
+      51.92391
+    ],
+    "label": [
+      -8.477810180384228,
+      51.8881495
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310987",
+    "name": "Donegal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.797759999999982,
+      54.463477,
+      -6.939565000000073,
+      55.386379
+    ],
+    "label": [
+      -7.950517208642525,
+      54.9271085
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317307",
+    "name": "Dublin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -6.377372999999977,
+      53.309633,
+      -6.149769999999933,
+      53.423002
+    ],
+    "label": [
+      -6.271652181502343,
+      53.366316999999995
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317309",
+    "name": "Dún Laoghaire–Rathdown",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -6.285579999999982,
+      53.191947,
+      -6.088937999999985,
+      53.31725
+    ],
+    "label": [
+      -6.193695043404825,
+      53.2554395
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317305",
+    "name": "Fingal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -6.471458999999982,
+      53.359465,
+      -6.05085200000002,
+      53.634469
+    ],
+    "label": [
+      -6.218992762006266,
+      53.4974065
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310965",
+    "name": "Galway",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -10.203236000000004,
+      52.968343,
+      -7.969197999999949,
+      53.717342
+    ],
+    "label": [
+      -8.881645218710403,
+      53.344832
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317293",
+    "name": "Galway",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -9.119874999999979,
+      53.261625,
+      -8.909661000000028,
+      53.331943
+    ],
+    "label": [
+      -9.014253521235574,
+      53.292837
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310963",
+    "name": "Kerry",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -10.478179000000011,
+      51.686561,
+      -9.118172000000072,
+      52.577216
+    ],
+    "label": [
+      -9.501368718269838,
+      52.131842
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311005",
+    "name": "Kildare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.1436669999999935,
+      52.862665,
+      -6.456318999999951,
+      53.449296
+    ],
+    "label": [
+      -6.802513486632151,
+      53.1578155
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311007",
+    "name": "Kilkenny",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.668233999999984,
+      52.247354,
+      -6.919960000000003,
+      52.888193
+    ],
+    "label": [
+      -7.185942298711389,
+      52.5675665
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311009",
+    "name": "Laois",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.728489000000025,
+      52.779828,
+      -6.930759999999964,
+      53.208019
+    ],
+    "label": [
+      -7.3857031636257116,
+      52.995706
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311021",
+    "name": "Leitrim",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.413976999999988,
+      53.808085,
+      -7.575320000000033,
+      54.477973
+    ],
+    "label": [
+      -8.034177595012164,
+      54.133646999999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311013",
+    "name": "Limerick",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -9.362542000000019,
+      52.276809,
+      -8.155232999999953,
+      52.755075
+    ],
+    "label": [
+      -8.769377173202733,
+      52.516433
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317295",
+    "name": "Limerick",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.665796,
+      52.623561,
+      -8.563533000000007,
+      52.681022
+    ],
+    "label": [
+      -8.612528269651708,
+      52.64718
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311023",
+    "name": "Longford",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.032347000000016,
+      53.524278,
+      -7.372438999999929,
+      53.935209
+    ],
+    "label": [
+      -7.694937674772218,
+      53.7301315
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310989",
+    "name": "Louth",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -6.684367000000009,
+      53.715223,
+      -6.107288999999923,
+      54.110652
+    ],
+    "label": [
+      -6.52264934181364,
+      53.9110155
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309699",
+    "name": "Mayo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -10.26594,
+      53.475238,
+      -8.58321699999999,
+      54.33808
+    ],
+    "label": [
+      -9.290516701699836,
+      53.905353
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310991",
+    "name": "Meath",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.338539000000026,
+      53.375657,
+      -6.197986999999955,
+      53.916503
+    ],
+    "label": [
+      -6.585773612616342,
+      53.6472865
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315457",
+    "name": "Monaghan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.333165000000008,
+      53.905134,
+      -6.550524999999993,
+      54.413166
+    ],
+    "label": [
+      -6.950629718025539,
+      54.158272
+    ],
+    "classification": "Administrative County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310993",
+    "name": "Offaly",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.076529999999991,
+      52.853105,
+      -6.987758999999926,
+      53.427592
+    ],
+    "label": [
+      -7.8272012573597465,
+      53.140788
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311017",
+    "name": "Roscommon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.817105000000026,
+      53.276232,
+      -7.8846549999999525,
+      54.114682
+    ],
+    "label": [
+      -8.216967880436995,
+      53.696051
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311019",
+    "name": "Sligo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -9.134998999999993,
+      53.911645,
+      -8.156990000000008,
+      54.475002
+    ],
+    "label": [
+      -8.731140938797385,
+      54.193507
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311003",
+    "name": "South Dublin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -6.529182999999989,
+      53.176806,
+      -6.264004,
+      53.373169
+    ],
+    "label": [
+      -6.399147959496048,
+      53.2739435
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311011",
+    "name": "Tipperary",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.476970999999992,
+      52.522691,
+      -7.629631999999958,
+      53.170398
+    ],
+    "label": [
+      -8.073146281955523,
+      52.8467225
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317303",
+    "name": "Tipperary",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.392840999999976,
+      52.20715,
+      -7.364635000000021,
+      52.731459
+    ],
+    "label": [
+      -7.921261300036457,
+      52.469976
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312835",
+    "name": "Waterford",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -8.147739999999999,
+      51.944566,
+      -6.955149000000006,
+      52.359853
+    ],
+    "label": [
+      -7.649859293309439,
+      52.1525945
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317301",
+    "name": "Waterford",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.153020000000026,
+      52.20696,
+      -7.002774000000045,
+      52.271487
+    ],
+    "label": [
+      -7.079860002638453,
+      52.2393345
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310995",
+    "name": "Westmeath",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.962996999999973,
+      53.324652,
+      -6.947607000000005,
+      53.795373
+    ],
+    "label": [
+      -7.330304093825276,
+      53.560142
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310999",
+    "name": "Wexford",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -7.019333000000017,
+      52.124661,
+      -6.151031000000046,
+      52.79161
+    ],
+    "label": [
+      -6.607428032404169,
+      52.459813
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311001",
+    "name": "Wicklow",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320877",
+    "countryId": "ne:adm0:1159320877",
+    "bounds": [
+      -6.783636999999999,
+      52.681798,
+      -5.9935199999999895,
+      53.223987
+    ],
+    "label": [
+      -6.377812763304803,
+      52.951829000000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

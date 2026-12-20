@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159309855",
+    "name": "Beni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -67.56817000000001,
+      -16.468555,
+      -61.59305999999998,
+      -10.39207
+    ],
+    "label": [
+      -64.66022656717789,
+      -13.4171905
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309853",
+    "name": "Chuquisaca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -65.69440800000001,
+      -21.535378,
+      -62.210572999999954,
+      -18.345237
+    ],
+    "label": [
+      -64.34246865496505,
+      -19.915683
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309851",
+    "name": "Cochabamba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -67.01520600000003,
+      -18.668679,
+      -64.21214700000002,
+      -15.6993
+    ],
+    "label": [
+      -65.61604501850124,
+      -17.211249000000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311175",
+    "name": "La Paz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -69.666492,
+      -18.039078,
+      -66.75845199999998,
+      -11.904854
+    ],
+    "label": [
+      -68.39947066094851,
+      -14.975131999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311179",
+    "name": "Oruro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -69.155438,
+      -19.826025,
+      -66.04058900000001,
+      -17.400385
+    ],
+    "label": [
+      -67.8310413765131,
+      -18.613773000000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311181",
+    "name": "Pando",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -69.57763499999999,
+      -12.496601,
+      -65.28482200000002,
+      -9.679821
+    ],
+    "label": [
+      -67.36676084020422,
+      -11.08971
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311183",
+    "name": "Potosí",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -68.79259200000001,
+      -22.897258,
+      -64.74692099999999,
+      -17.854569
+    ],
+    "label": [
+      -67.05035953157366,
+      -20.3774115
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311185",
+    "name": "Santa Cruz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -64.80774400000001,
+      -20.475132,
+      -57.46566100000007,
+      -13.464552
+    ],
+    "label": [
+      -61.55113998927441,
+      -16.976326999999998
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311187",
+    "name": "Tarija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320439",
+    "countryId": "ne:adm0:1159320439",
+    "bounds": [
+      -65.32853899999998,
+      -22.871936,
+      -62.27187900000001,
+      -20.891438
+    ],
+    "label": [
+      -63.8935049486264,
+      -21.896751000000002
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

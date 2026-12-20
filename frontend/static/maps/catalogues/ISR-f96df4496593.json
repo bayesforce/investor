@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159314189",
+    "name": "Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320895",
+    "countryId": "ne:adm0:1159320895",
+    "bounds": [
+      34.665953,
+      31.765839,
+      35.03900600000003,
+      32.40903
+    ],
+    "label": [
+      34.91446844240545,
+      32.0877275
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314187",
+    "name": "Haifa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320895",
+    "countryId": "ne:adm0:1159320895",
+    "bounds": [
+      34.867796,
+      32.381176,
+      35.21035899999998,
+      32.893066
+    ],
+    "label": [
+      34.979096140878205,
+      32.637052
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314195",
+    "name": "Jerusalem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320895",
+    "countryId": "ne:adm0:1159320895",
+    "bounds": [
+      34.827776,
+      31.60832,
+      35.26493499999998,
+      31.881487
+    ],
+    "label": [
+      35.06591135323104,
+      31.743730999999997
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314191",
+    "name": "Northern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320895",
+    "countryId": "ne:adm0:1159320895",
+    "bounds": [
+      35.02487,
+      32.384717,
+      35.88807300000002,
+      33.406722
+    ],
+    "label": [
+      35.46258049832545,
+      32.894458
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314185",
+    "name": "Southern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320895",
+    "countryId": "ne:adm0:1159320895",
+    "bounds": [
+      34.248351,
+      29.489691,
+      35.458537999999976,
+      31.878029
+    ],
+    "label": [
+      34.85480925421798,
+      30.685492500000002
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314193",
+    "name": "Tel Aviv",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320895",
+    "countryId": "ne:adm0:1159320895",
+    "bounds": [
+      34.733887,
+      31.998047,
+      34.88431000000003,
+      32.192661
+    ],
+    "label": [
+      34.80742422498213,
+      32.0981185
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

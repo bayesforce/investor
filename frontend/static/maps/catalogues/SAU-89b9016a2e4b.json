@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ne:adm1:1159309309",
+    "name": "'Asir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      41.383707,
+      17.438511,
+      44.516952,
+      20.976239
+    ],
+    "label": [
+      42.96382453108618,
+      19.207407
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309295",
+    "name": "Al Madinah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      36.77913,
+      22.49116,
+      42.096428,
+      27.394375
+    ],
+    "label": [
+      39.94830956129796,
+      24.951811
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309307",
+    "name": "Al-Baha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      40.79904,
+      19.36471,
+      42.03390000000002,
+      20.762867
+    ],
+    "label": [
+      41.30803616426415,
+      20.059033999999997
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309303",
+    "name": "Al-Jowf",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      34.825369,
+      28.136784,
+      41.90476000000001,
+      31.753358
+    ],
+    "label": [
+      39.42515195444677,
+      29.93621
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309297",
+    "name": "Al-Qassim",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      41.409804,
+      24.611521,
+      44.845459000000005,
+      27.327893
+    ],
+    "label": [
+      43.41924537572558,
+      25.968105
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310437",
+    "name": "Eastern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      44.938684,
+      17.093104,
+      55.637564999999995,
+      29.095745
+    ],
+    "label": [
+      50.31690281258945,
+      23.111394
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309299",
+    "name": "Ha'il",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      39.000131,
+      25.31197,
+      44.798899000000006,
+      28.875964
+    ],
+    "label": [
+      41.74959502236195,
+      27.099548
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309137",
+    "name": "Jazan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      41.593516,
+      16.370958,
+      43.34198500000002,
+      18.322448
+    ],
+    "label": [
+      42.74533466745312,
+      17.342108500000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309311",
+    "name": "Makkah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      38.643837,
+      18.121127,
+      43.66754700000001,
+      23.967323
+    ],
+    "label": [
+      41.42896234828849,
+      21.0463115
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310499",
+    "name": "Najran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      43.638195,
+      16.94305,
+      47.745127000000025,
+      19.531263
+    ],
+    "label": [
+      45.61775582060663,
+      18.240178999999998
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309301",
+    "name": "Northern Borders",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      37.861596,
+      27.458195,
+      46.427322000000004,
+      32.121348
+    ],
+    "label": [
+      42.646007519730134,
+      29.790681499999998
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310501",
+    "name": "Riyadh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      41.976177,
+      19.256913,
+      48.304576,
+      27.532635
+    ],
+    "label": [
+      45.23452617567816,
+      23.3556805
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309247",
+    "name": "Tabuk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321225",
+    "countryId": "ne:adm0:1159321225",
+    "bounds": [
+      34.572765,
+      24.53957,
+      40.16993100000002,
+      28.984278
+    ],
+    "label": [
+      36.54209057263934,
+      26.7629145
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

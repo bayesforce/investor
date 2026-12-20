@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ne:adm1:1159317943",
+    "name": "Amsterdam and Saint-Paul Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320631",
+    "countryId": "ne:adm0:1159320631",
+    "bounds": [
+      77.487559,
+      -38.738458,
+      77.585216,
+      -37.820245
+    ],
+    "label": [
+      77.5375899930791,
+      -37.862929
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317941",
+    "name": "Crozet Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320631",
+    "countryId": "ne:adm0:1159320631",
+    "bounds": [
+      50.175548,
+      -46.451267,
+      51.86817500000001,
+      -46.043715
+    ],
+    "label": [
+      51.75471576767185,
+      -46.3866515
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315609",
+    "name": "Kerguelen Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320631",
+    "countryId": "ne:adm0:1159320631",
+    "bounds": [
+      68.610118,
+      -49.721612,
+      70.568533,
+      -48.566664
+    ],
+    "label": [
+      70.22451176471644,
+      -49.188165
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317947",
+    "name": "Scattered Islands in the Indian Ocean",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320631",
+    "countryId": "ne:adm0:1159320631",
+    "bounds": [
+      39.728282,
+      -22.365492,
+      54.52133199999997,
+      -11.550632
+    ],
+    "label": [
+      40.34386154498468,
+      -22.342218000000003
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

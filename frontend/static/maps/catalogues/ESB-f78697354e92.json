@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315583",
+    "name": "Dhekelia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320709",
+    "countryId": "ne:adm0:1159320709",
+    "bounds": [
+      33.674099,
+      34.937893,
+      33.92147399999999,
+      35.118994
+    ],
+    "label": [
+      33.7596889037066,
+      35.0261575
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

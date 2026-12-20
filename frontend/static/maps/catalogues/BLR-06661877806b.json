@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ne:adm1:1159312991",
+    "name": "Brest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320427",
+    "countryId": "ne:adm0:1159320427",
+    "bounds": [
+      23.165645,
+      51.51311,
+      27.599897,
+      53.396173
+    ],
+    "label": [
+      25.245491378018162,
+      52.456436499999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312993",
+    "name": "Gomel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320427",
+    "countryId": "ne:adm0:1159320427",
+    "bounds": [
+      27.27139,
+      51.235168,
+      31.76661899999999,
+      53.353643
+    ],
+    "label": [
+      29.479187261632628,
+      52.300593500000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313001",
+    "name": "Grodno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320427",
+    "countryId": "ne:adm0:1159320427",
+    "bounds": [
+      23.485625,
+      52.738487,
+      26.682537000000025,
+      54.99326
+    ],
+    "label": [
+      24.86357699101604,
+      53.8642585
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312997",
+    "name": "Mahilioŭ",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320427",
+    "countryId": "ne:adm0:1159320427",
+    "bounds": [
+      28.089015,
+      52.679188,
+      32.719532000000015,
+      54.454248
+    ],
+    "label": [
+      30.68692163161559,
+      53.5671185
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313003",
+    "name": "Minsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320427",
+    "countryId": "ne:adm0:1159320427",
+    "bounds": [
+      26.075649,
+      52.360732,
+      29.491925999999978,
+      55.002069
+    ],
+    "label": [
+      27.815864936064735,
+      53.681685
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315869",
+    "name": "Minsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320427",
+    "countryId": "ne:adm0:1159320427",
+    "bounds": [
+      27.370601,
+      53.78424,
+      27.838291000000027,
+      54.021837
+    ],
+    "label": [
+      27.574954312937063,
+      53.9005375
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312999",
+    "name": "Vitebsk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320427",
+    "countryId": "ne:adm0:1159320427",
+    "bounds": [
+      26.170325,
+      54.225063,
+      31.179016999999988,
+      56.156806
+    ],
+    "label": [
+      28.777740468702707,
+      55.181748999999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ne:adm1:1159311757",
+    "name": "Barisal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320407",
+    "countryId": "ne:adm0:1159320407",
+    "bounds": [
+      89.875336,
+      21.800971,
+      90.99781300000001,
+      23.071615
+    ],
+    "label": [
+      90.28450960882843,
+      22.438788
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311751",
+    "name": "Chattogram",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320407",
+    "countryId": "ne:adm0:1159320407",
+    "bounds": [
+      90.599132,
+      20.738715,
+      92.64285100000001,
+      24.256427
+    ],
+    "label": [
+      92.1054818355891,
+      22.503976
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311761",
+    "name": "Dhaka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320407",
+    "countryId": "ne:adm0:1159320407",
+    "bounds": [
+      89.308482,
+      22.870232,
+      91.24877700000002,
+      25.402893
+    ],
+    "label": [
+      90.41950498148228,
+      24.1366145
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311755",
+    "name": "Khulna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320407",
+    "countryId": "ne:adm0:1159320407",
+    "bounds": [
+      88.540104,
+      21.643948,
+      89.97950299999997,
+      24.189771
+    ],
+    "label": [
+      89.37531105924697,
+      22.907439
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314011",
+    "name": "Rajshahi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320407",
+    "countryId": "ne:adm0:1159320407",
+    "bounds": [
+      88.02179,
+      23.814877,
+      89.83253300000001,
+      25.302643
+    ],
+    "label": [
+      88.9259855,
+      24.555775500000003
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317129",
+    "name": "Rangpur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320407",
+    "countryId": "ne:adm0:1159320407",
+    "bounds": [
+      88.074396,
+      25.159524,
+      89.83439199999998,
+      26.623544
+    ],
+    "label": [
+      88.94723432132065,
+      25.8859145
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311793",
+    "name": "Sylhet",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320407",
+    "countryId": "ne:adm0:1159320407",
+    "bounds": [
+      90.912363,
+      23.987865,
+      92.49454000000003,
+      25.201925
+    ],
+    "label": [
+      91.68137548499898,
+      24.6001135
+    ],
+    "classification": "Division",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ne:adm1:1159314847",
+    "name": "Central Finland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      24.020271,
+      61.451133,
+      26.766459999999995,
+      63.600924
+    ],
+    "label": [
+      25.507547631619943,
+      62.529348999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314855",
+    "name": "Central Ostrobothnia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      22.990733,
+      63.119197,
+      25.028684999999996,
+      64.168077
+    ],
+    "label": [
+      24.126460002850358,
+      63.6479115
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314823",
+    "name": "Finland Proper",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      21.18629,
+      59.849514,
+      23.913921000000016,
+      61.091103
+    ],
+    "label": [
+      22.875848121290282,
+      60.59044
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314853",
+    "name": "Kainuu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      26.295997,
+      63.678646,
+      30.586432000000002,
+      65.524063
+    ],
+    "label": [
+      28.314646071675465,
+      64.5964965
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314829",
+    "name": "Kymenlaakso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      26.042783,
+      60.378079,
+      28.003782,
+      61.28706
+    ],
+    "label": [
+      26.748434497784316,
+      60.8552005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314845",
+    "name": "Lapland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      20.623165,
+      65.591918,
+      30.009412999999995,
+      70.07531
+    ],
+    "label": [
+      26.558982280504388,
+      67.83245
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314871",
+    "name": "North Karelia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      28.358404,
+      61.72414,
+      31.569525,
+      63.883362
+    ],
+    "label": [
+      30.228555151108043,
+      62.80512
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314839",
+    "name": "Northern Ostrobothnia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      23.706472,
+      63.430289,
+      30.116280000000017,
+      66.484366
+    ],
+    "label": [
+      26.41351882968496,
+      64.9565085
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314851",
+    "name": "Northern Savonia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      26.052188,
+      62.260128,
+      29.088281999999992,
+      64.033404
+    ],
+    "label": [
+      27.470584437151622,
+      63.138071499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314837",
+    "name": "Ostrobothnia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      21.065196,
+      61.9392,
+      23.733983000000023,
+      63.801703
+    ],
+    "label": [
+      21.88981197392404,
+      62.8720155
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314863",
+    "name": "Pirkanmaa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      22.549249,
+      60.946332,
+      24.99571500000002,
+      62.488021
+    ],
+    "label": [
+      23.805095016354727,
+      61.716892
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314859",
+    "name": "Päijänne Tavastia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      24.860013,
+      60.688441,
+      26.515105000000005,
+      61.798037
+    ],
+    "label": [
+      25.781035190901704,
+      61.246753
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314835",
+    "name": "Satakunta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      21.316712,
+      60.88569,
+      23.000901,
+      62.304053
+    ],
+    "label": [
+      22.142079398363425,
+      61.596689999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314865",
+    "name": "South Karelia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      26.968514,
+      60.664226,
+      30.14564899999999,
+      61.850799
+    ],
+    "label": [
+      28.270171492212533,
+      61.270795500000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314857",
+    "name": "Southern Ostrobothnia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      21.53236,
+      61.985312,
+      24.582510000000013,
+      63.489768
+    ],
+    "label": [
+      23.102922905280415,
+      62.747591
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314869",
+    "name": "Southern Savonia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      26.244838,
+      61.151539,
+      29.693826,
+      62.653334
+    ],
+    "label": [
+      27.992065507190475,
+      61.89524
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314861",
+    "name": "Tavastia Proper",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      23.138257,
+      60.552893,
+      25.287582999999984,
+      61.322304
+    ],
+    "label": [
+      24.23789109666371,
+      60.941306499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314827",
+    "name": "Uusimaa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320623",
+    "countryId": "ne:adm0:1159320623",
+    "bounds": [
+      22.888194,
+      59.811225,
+      26.553301999999974,
+      60.830137
+    ],
+    "label": [
+      24.62649426587604,
+      60.32038
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

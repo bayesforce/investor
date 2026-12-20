@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ne:adm1:1159309203",
+    "name": "Al Jazirah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      32.421257,
+      13.526539,
+      34.251221999999984,
+      15.431978
+    ],
+    "label": [
+      33.29634576823025,
+      14.470357
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309205",
+    "name": "Al Qadarif",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      33.544082,
+      12.665421,
+      36.52638000000002,
+      15.706613
+    ],
+    "label": [
+      35.21038209112534,
+      14.1884365
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308277",
+    "name": "Blue Nile",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      33.082921,
+      9.454592,
+      35.148555999999985,
+      12.733693
+    ],
+    "label": [
+      34.05022350058274,
+      11.05961
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317839",
+    "name": "Central Darfur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      22.537053,
+      10.686817,
+      24.616409999999973,
+      13.566588
+    ],
+    "label": [
+      23.31352828873665,
+      12.174197
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317841",
+    "name": "East Darfur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      25.181735,
+      9.476012,
+      27.895072000000027,
+      13.064319
+    ],
+    "label": [
+      26.359157858228656,
+      11.2876835
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309223",
+    "name": "Kassala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      34.19629,
+      14.602055,
+      36.999735999999984,
+      17.177376
+    ],
+    "label": [
+      35.50041609391664,
+      15.916432
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309201",
+    "name": "Khartoum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      31.602443,
+      15.178195,
+      34.36217199999999,
+      16.671127
+    ],
+    "label": [
+      32.79878999854365,
+      15.923344
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309217",
+    "name": "North Darfur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      23.489399,
+      11.827289,
+      27.52264100000002,
+      20.008391
+    ],
+    "label": [
+      25.495831648755455,
+      15.895800999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309221",
+    "name": "North Kordofan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      26.916528,
+      11.340674,
+      32.307826999999975,
+      16.67875
+    ],
+    "label": [
+      29.524153485920934,
+      14.016522
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309209",
+    "name": "Northern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      24.980521,
+      16.538758,
+      32.68553000000003,
+      22.226965
+    ],
+    "label": [
+      29.857187901986592,
+      19.4594325
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308281",
+    "name": "Red Sea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      33.15976,
+      16.989222,
+      38.60385200000002,
+      21.995714
+    ],
+    "label": [
+      35.46342497120236,
+      19.491601000000003
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309207",
+    "name": "River Nile",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      31.851937,
+      15.913241,
+      35.67273799999998,
+      21.995403
+    ],
+    "label": [
+      32.98268690200088,
+      19.192691500000002
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309213",
+    "name": "Sennar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      32.803145,
+      11.871229,
+      35.70137,
+      14.09852
+    ],
+    "label": [
+      34.035657489667614,
+      12.9560825
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309199",
+    "name": "South Darfur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      23.005551,
+      8.681642,
+      25.843576999999982,
+      13.099433
+    ],
+    "label": [
+      24.442346353691107,
+      10.956223999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309219",
+    "name": "South Kordofan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      27.224881,
+      9.324545,
+      32.435362999999995,
+      12.736148
+    ],
+    "label": [
+      29.84185279352879,
+      11.025438999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309195",
+    "name": "West Soudan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      21.809449,
+      12.03043,
+      24.15354400000001,
+      15.749014
+    ],
+    "label": [
+      22.889295459681684,
+      13.894247
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309211",
+    "name": "White Nile",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321229",
+    "countryId": "ne:adm0:1159321229",
+    "bounds": [
+      31.517694,
+      11.999811,
+      33.20921800000002,
+      15.209305
+    ],
+    "label": [
+      32.26338620346661,
+      13.6004235
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315475",
+    "name": "Isle of Man",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320721",
+    "countryId": "ne:adm0:1159320721",
+    "bounds": [
+      -4.79015099999998,
+      54.056952,
+      -4.311920000000043,
+      54.419013
+    ],
+    "label": [
+      -4.509970542031637,
+      54.238654
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

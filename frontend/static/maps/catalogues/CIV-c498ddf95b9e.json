@@ -1,0 +1,382 @@
+[
+  {
+    "id": "ne:adm1:1159315125",
+    "name": "Agnéby",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -4.659115999999983,
+      5.601157,
+      -3.384619999999927,
+      6.644685
+    ],
+    "label": [
+      -3.9516455794018777,
+      6.137506500000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315103",
+    "name": "Bafing",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -8.26597700000002,
+      7.842777,
+      -7.083825999999988,
+      9.075403
+    ],
+    "label": [
+      -7.42714364138385,
+      8.4581155
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315117",
+    "name": "Bas-Sassandra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -7.6060170000000085,
+      4.344062,
+      -5.743958999999961,
+      6.557869
+    ],
+    "label": [
+      -6.615657162539584,
+      5.4607399999999995
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315133",
+    "name": "Comoé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -3.8030959999999823,
+      5.780293,
+      -3.0965929999999844,
+      7.348777
+    ],
+    "label": [
+      -3.459255329420441,
+      6.563371999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315099",
+    "name": "Denguélé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -8.17471599999999,
+      8.523614,
+      -6.58049699999998,
+      10.458639
+    ],
+    "label": [
+      -7.443794946692841,
+      9.493969499999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315105",
+    "name": "Dix-Huit Montagnes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -8.485446000000024,
+      6.585955,
+      -6.982592000000011,
+      8.167073
+    ],
+    "label": [
+      -7.737179240541028,
+      7.375687
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315111",
+    "name": "Fromager",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -6.399940000000015,
+      5.678207,
+      -5.212673999999993,
+      6.640732
+    ],
+    "label": [
+      -6.067693855289411,
+      6.1587975
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315113",
+    "name": "Haut-Sassandra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -7.085324000000014,
+      6.246673,
+      -5.931854999999985,
+      7.785597
+    ],
+    "label": [
+      -6.609248680010305,
+      7.0317545
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315135",
+    "name": "Lacs",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -5.676159999999982,
+      6.23564,
+      -4.632089000000008,
+      7.549255
+    ],
+    "label": [
+      -5.168520976425425,
+      6.8930419999999994
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315129",
+    "name": "Lagunes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -5.495676000000003,
+      5.095282,
+      -3.402292999999986,
+      6.380748
+    ],
+    "label": [
+      -3.67021319820683,
+      5.7550755
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315109",
+    "name": "Marahoué",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -6.445777000000021,
+      6.488648,
+      -5.409922999999992,
+      7.74392
+    ],
+    "label": [
+      -5.768675526267301,
+      7.115005
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315131",
+    "name": "Moyen-Cavally",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -8.618719999999996,
+      5.627757,
+      -6.969931000000031,
+      6.968361
+    ],
+    "label": [
+      -7.565958466584339,
+      6.2994615
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315127",
+    "name": "N'zi-Comoé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -4.971603000000016,
+      6.185385,
+      -3.5027520000000436,
+      8.028322
+    ],
+    "label": [
+      -4.183551329768816,
+      7.106918
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315097",
+    "name": "Savanes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -6.947502999999983,
+      8.529247,
+      -3.788833000000011,
+      10.726478
+    ],
+    "label": [
+      -5.5898830278544,
+      9.627759
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315115",
+    "name": "Sud-Bandama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -6.051641000000018,
+      5.027693,
+      -4.937702999999999,
+      6.233935
+    ],
+    "label": [
+      -5.505622225545771,
+      5.6311420000000005
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315093",
+    "name": "Sud-Comoé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -3.5387509999999907,
+      5.091335,
+      -2.7301389999999515,
+      6.249585
+    ],
+    "label": [
+      -3.203534182090063,
+      5.675765500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315123",
+    "name": "Vallée du Bandama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -5.795739000000026,
+      7.227595,
+      -3.921020999999996,
+      9.386663
+    ],
+    "label": [
+      -4.686795000613532,
+      8.307386999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315107",
+    "name": "Worodougou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -7.233584000000008,
+      7.618398,
+      -5.34553399999993,
+      9.210911
+    ],
+    "label": [
+      -6.3776136247047335,
+      8.41844
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315121",
+    "name": "Zanzan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320507",
+    "countryId": "ne:adm0:1159320507",
+    "bounds": [
+      -4.322476999999992,
+      7.054477,
+      -2.506328000000053,
+      9.948929
+    ],
+    "label": [
+      -3.2572246173736787,
+      8.499585
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

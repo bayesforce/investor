@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ne:adm1:1159313531",
+    "name": "Busan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      128.95036,
+      35.043649,
+      129.199274,
+      35.271568
+    ],
+    "label": [
+      129.09002686002816,
+      35.1587165
+    ],
+    "classification": "Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313523",
+    "name": "Daegu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      128.47529,
+      35.768282,
+      128.76230099999998,
+      36.009327
+    ],
+    "label": [
+      128.6359550240955,
+      35.8910395
+    ],
+    "classification": "Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313527",
+    "name": "Daejeon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      127.21899,
+      36.23321,
+      127.48227600000001,
+      36.480616
+    ],
+    "label": [
+      127.38468685367037,
+      36.355556
+    ],
+    "classification": "Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312111",
+    "name": "Gangwon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      126.966065,
+      36.611745,
+      129.473888,
+      38.624335
+    ],
+    "label": [
+      128.30662958336472,
+      37.616901
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313255",
+    "name": "Gwangju",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      126.822885,
+      35.150077,
+      127.00581900000003,
+      35.254593
+    ],
+    "label": [
+      126.91551913773728,
+      35.2135615
+    ],
+    "classification": "Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312027",
+    "name": "Gyeonggi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      124.613617,
+      36.878938,
+      127.83109200000001,
+      38.213038
+    ],
+    "label": [
+      127.46677005191792,
+      37.545215
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312029",
+    "name": "Incheon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      126.355511,
+      37.36439,
+      126.79580599999997,
+      37.552023
+    ],
+    "label": [
+      126.6867324849014,
+      37.460883
+    ],
+    "classification": "Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313515",
+    "name": "Jeju",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      126.161143,
+      33.197577,
+      126.95362399999999,
+      33.563797
+    ],
+    "label": [
+      126.55689307948984,
+      33.384162
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312109",
+    "name": "North Chungcheong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      127.211698,
+      35.97522,
+      128.65026700000004,
+      37.218271
+    ],
+    "label": [
+      127.53832858536728,
+      36.6021845
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313537",
+    "name": "North Gyeongsang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      127.788717,
+      35.530183,
+      130.92066499999999,
+      37.545844
+    ],
+    "label": [
+      128.62199755482112,
+      36.315177
+    ],
+    "classification": "Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313521",
+    "name": "North Jeolla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      126.250499,
+      35.276633,
+      127.91852799999998,
+      36.132627
+    ],
+    "label": [
+      127.13386942818303,
+      35.703007
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316481",
+    "name": "Sejong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      127.059769,
+      36.441239,
+      127.36135300000001,
+      36.691572
+    ],
+    "label": [
+      127.15237609548484,
+      36.580726
+    ],
+    "classification": "Special self-governing city",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312115",
+    "name": "Seoul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      126.793739,
+      37.42831,
+      127.194748,
+      37.683127
+    ],
+    "label": [
+      126.95633290078149,
+      37.5546075
+    ],
+    "classification": "Capital Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313525",
+    "name": "South Chungcheong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      126.128184,
+      35.980931,
+      127.619012,
+      37.055406
+    ],
+    "label": [
+      126.79619119326136,
+      36.5226695
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313519",
+    "name": "South Gyeongsang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      127.612087,
+      34.61046,
+      129.26883599999996,
+      35.88706
+    ],
+    "label": [
+      128.43558722018102,
+      35.358875499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313529",
+    "name": "South Jeolla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      125.089692,
+      34.005764,
+      127.818126,
+      35.462022
+    ],
+    "label": [
+      127.04829647449988,
+      34.8770815
+    ],
+    "classification": "Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313533",
+    "name": "Ulsan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320985",
+    "countryId": "ne:adm0:1159320985",
+    "bounds": [
+      128.987714,
+      35.315724,
+      129.46727499999997,
+      35.682189
+    ],
+    "label": [
+      129.1882187023836,
+      35.5004625
+    ],
+    "classification": "Metropolitan City",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ne:adm1:1159317119",
+    "name": "Al Daayen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321197",
+    "countryId": "ne:adm0:1159321197",
+    "bounds": [
+      51.400631,
+      25.359693,
+      51.53589899999997,
+      25.657651
+    ],
+    "label": [
+      51.44219671890822,
+      25.504197499999997
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310431",
+    "name": "Al Khor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321197",
+    "countryId": "ne:adm0:1159321197",
+    "bounds": [
+      50.949555,
+      25.550885,
+      51.59473700000001,
+      25.954047
+    ],
+    "label": [
+      51.32821571054636,
+      25.7535465
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310427",
+    "name": "Al Rayyan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321197",
+    "countryId": "ne:adm0:1159321197",
+    "bounds": [
+      50.750987,
+      24.559872,
+      51.543293000000006,
+      25.810614
+    ],
+    "label": [
+      51.09977776119068,
+      25.1830905
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310429",
+    "name": "Al Wakrah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321197",
+    "countryId": "ne:adm0:1159321197",
+    "bounds": [
+      51.220958,
+      24.569892,
+      51.61654699999997,
+      25.243214
+    ],
+    "label": [
+      51.38887495112086,
+      24.9166325
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310425",
+    "name": "Doha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321197",
+    "countryId": "ne:adm0:1159321197",
+    "bounds": [
+      51.429253,
+      25.157133,
+      51.61109499999998,
+      25.382839
+    ],
+    "label": [
+      51.45993269556375,
+      25.188464
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310433",
+    "name": "Madinat ash Shamal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321197",
+    "countryId": "ne:adm0:1159321197",
+    "bounds": [
+      50.949392,
+      25.823676,
+      51.41684099999998,
+      26.160102
+    ],
+    "label": [
+      51.199306795700046,
+      25.9958765
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310435",
+    "name": "Umm Salal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321197",
+    "countryId": "ne:adm0:1159321197",
+    "bounds": [
+      51.287133,
+      25.359693,
+      51.44505700000002,
+      25.565778
+    ],
+    "label": [
+      51.3497684210821,
+      25.456297
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

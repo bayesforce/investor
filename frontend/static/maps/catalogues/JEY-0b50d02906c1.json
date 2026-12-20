@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315593",
+    "name": "Jersey",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320725",
+    "countryId": "ne:adm0:1159320725",
+    "bounds": [
+      -2.2420139999999833,
+      49.171332,
+      -2.008290000000045,
+      49.267035
+    ],
+    "label": [
+      -2.1223842814416476,
+      49.218329
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

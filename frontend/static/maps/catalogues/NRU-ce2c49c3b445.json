@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159316159",
+    "name": "Aiwo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.906993,
+      -0.536965,
+      166.917918,
+      -0.524198
+    ],
+    "label": [
+      166.91351376154165,
+      -0.5320985
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316175",
+    "name": "Anabar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.938813,
+      -0.504183,
+      166.955577,
+      -0.490411
+    ],
+    "label": [
+      166.94302790415338,
+      -0.494195
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316173",
+    "name": "Anetan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.931197,
+      -0.504183,
+      166.938987,
+      -0.490411
+    ],
+    "label": [
+      166.93700525148853,
+      -0.4987615
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316179",
+    "name": "Anibare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.935475,
+      -0.533383,
+      166.958263,
+      -0.504183
+    ],
+    "label": [
+      166.94740296878086,
+      -0.5189360000000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316169",
+    "name": "Baiti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.918067,
+      -0.516516,
+      166.93804799999998,
+      -0.495675
+    ],
+    "label": [
+      166.9286254899657,
+      -0.504455
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316157",
+    "name": "Boe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.911993,
+      -0.54754,
+      166.920094,
+      -0.535083
+    ],
+    "label": [
+      166.91609057304964,
+      -0.543945
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315507",
+    "name": "Buada",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.916163,
+      -0.538799,
+      166.93613500000004,
+      -0.520686
+    ],
+    "label": [
+      166.92589566635485,
+      -0.529465
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316161",
+    "name": "Denigomodu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.906993,
+      -0.524835,
+      166.92037600000003,
+      -0.512107
+    ],
+    "label": [
+      166.91226872711738,
+      -0.5163964999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316171",
+    "name": "Ewa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.925126,
+      -0.51052,
+      166.938987,
+      -0.49334
+    ],
+    "label": [
+      166.93237985840355,
+      -0.499929
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316177",
+    "name": "Ijuw",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.938987,
+      -0.517673,
+      166.958263,
+      -0.497979
+    ],
+    "label": [
+      166.9497919729359,
+      -0.5064655
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316183",
+    "name": "Meneng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.925292,
+      -0.551853,
+      166.95320500000003,
+      -0.529816
+    ],
+    "label": [
+      166.93785374092155,
+      -0.544913
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316165",
+    "name": "Nibok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.910312,
+      -0.525195,
+      166.936798,
+      -0.500177
+    ],
+    "label": [
+      166.92356629110114,
+      -0.516153
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316167",
+    "name": "Uaboe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.913422,
+      -0.520199,
+      166.93723999999997,
+      -0.49839
+    ],
+    "label": [
+      166.9257793152102,
+      -0.5083465
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316185",
+    "name": "Yaren",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321123",
+    "countryId": "ne:adm0:1159321123",
+    "bounds": [
+      166.916352,
+      -0.550668,
+      166.93264,
+      -0.534381
+    ],
+    "label": [
+      166.92345893451832,
+      -0.543945
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

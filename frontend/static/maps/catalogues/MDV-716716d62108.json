@@ -1,0 +1,422 @@
+[
+  {
+    "id": "ne:adm1:1159316701",
+    "name": "Addu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.091156,
+      -0.688572,
+      73.24838299999999,
+      -0.577895
+    ],
+    "label": [
+      73.10318494444444,
+      -0.6118304999999999
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316675",
+    "name": "Alif Alif Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.699067,
+      3.996405,
+      72.97575899999998,
+      4.4383
+    ],
+    "label": [
+      72.95081097562519,
+      4.427334
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316677",
+    "name": "Alif Dhaal Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.689708,
+      3.503567,
+      72.95582100000001,
+      3.836859
+    ],
+    "label": [
+      72.6931310970302,
+      3.7209335
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316669",
+    "name": "Baa Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.856619,
+      4.88052,
+      73.131847,
+      5.352769
+    ],
+    "label": [
+      73.04807006123792,
+      5.1295839999999995
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316689",
+    "name": "Dhaalu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.864919,
+      2.675727,
+      73.03223700000001,
+      2.969184
+    ],
+    "label": [
+      72.87020789421794,
+      2.6878115
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316679",
+    "name": "Faafu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.831228,
+      3.07685,
+      73.04688599999997,
+      3.312486
+    ],
+    "label": [
+      72.97857980947009,
+      3.106167
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316695",
+    "name": "Gaafu Alif Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.349783,
+      0.380561,
+      73.51343800000001,
+      0.847724
+    ],
+    "label": [
+      73.38558040125861,
+      0.637844
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316697",
+    "name": "Gaafu Dhaalu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.937022,
+      0.213446,
+      73.37916100000001,
+      0.496283
+    ],
+    "label": [
+      73.21325583763672,
+      0.23668050000000002
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316699",
+    "name": "Gnaviyani Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.434581,
+      -0.304295,
+      73.44507900000002,
+      -0.283624
+    ],
+    "label": [
+      73.44028590508053,
+      -0.29558700000000004
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159307979",
+    "name": "Haa Alif Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.882498,
+      6.821112,
+      73.21404100000001,
+      7.107245
+    ],
+    "label": [
+      73.18746356155215,
+      6.8257715
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316659",
+    "name": "Haa Dhaalu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.684825,
+      6.40648,
+      73.166515,
+      6.787055
+    ],
+    "label": [
+      73.15186184270274,
+      6.7587139999999994
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316673",
+    "name": "Kaafu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.341482,
+      3.841742,
+      73.70281,
+      4.974921
+    ],
+    "label": [
+      73.44165540379274,
+      4.9721945
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316693",
+    "name": "Laamu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.243663,
+      1.782538,
+      73.58546000000001,
+      2.109931
+    ],
+    "label": [
+      73.56725607382445,
+      2.1005719999999997
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316671",
+    "name": "Lhaviyani Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.317719,
+      5.245022,
+      73.646658,
+      5.543606
+    ],
+    "label": [
+      73.57999900421288,
+      5.278347
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316681",
+    "name": "Malé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.431201,
+      4.162087,
+      73.55288300000001,
+      4.243039
+    ],
+    "label": [
+      73.53386349777371,
+      4.199475
+    ],
+    "classification": "Capital",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316687",
+    "name": "Meemu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.348481,
+      2.770697,
+      73.61304799999999,
+      3.106757
+    ],
+    "label": [
+      73.35951155167598,
+      2.9004985000000003
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316665",
+    "name": "Noonu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.376801,
+      5.714586,
+      73.44988000000001,
+      5.970282
+    ],
+    "label": [
+      73.38925347704327,
+      5.963365
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316663",
+    "name": "Raa Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.877696,
+      5.456244,
+      73.01905399999998,
+      5.982733
+    ],
+    "label": [
+      72.97345102201713,
+      5.8094345
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316661",
+    "name": "Shaviyani Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.89088,
+      6.079535,
+      73.27084400000001,
+      6.452094
+    ],
+    "label": [
+      73.1981105,
+      6.3229435
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316691",
+    "name": "Thaa Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      72.922374,
+      2.164537,
+      73.36703499999999,
+      2.55329
+    ],
+    "label": [
+      73.36263384099617,
+      2.4047715
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316683",
+    "name": "Vaavu Atoll",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321053",
+    "countryId": "ne:adm0:1159321053",
+    "bounds": [
+      73.50587,
+      3.356391,
+      73.75318399999998,
+      3.501207
+    ],
+    "label": [
+      73.74855939233095,
+      3.449815
+    ],
+    "classification": "Atoll",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

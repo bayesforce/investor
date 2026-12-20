@@ -1,0 +1,682 @@
+[
+  {
+    "id": "ne:adm1:1159310177",
+    "name": "Amazonas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -74.414717,
+      -4.236484,
+      -69.418316,
+      0.133222
+    ],
+    "label": [
+      -71.34200045162852,
+      -2.050313
+    ],
+    "classification": "Commissiary",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310179",
+    "name": "Antioquia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -77.126372,
+      5.433648,
+      -73.88781000000006,
+      8.869866
+    ],
+    "label": [
+      -75.44850871799025,
+      7.1486465
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310159",
+    "name": "Arauca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -72.35090100000002,
+      6.026273,
+      -69.43201899999997,
+      7.09993
+    ],
+    "label": [
+      -70.96660148866339,
+      6.588565
+    ],
+    "classification": "Intendancy",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310191",
+    "name": "Archipelago of Saint Andréws",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -81.723704,
+      12.502427,
+      -80.08934499999998,
+      13.578355
+    ],
+    "label": [
+      -81.36631959779635,
+      13.3450785
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310149",
+    "name": "Atlántico",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -75.26638200000002,
+      10.26741,
+      -74.72181599999999,
+      11.087668
+    ],
+    "label": [
+      -74.99582018564664,
+      10.676842
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310131",
+    "name": "Bogotá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -74.493561,
+      3.675383,
+      -73.99503900000002,
+      4.835519
+    ],
+    "label": [
+      -74.18413568360839,
+      4.252428
+    ],
+    "classification": "Federal District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308025",
+    "name": "Bolívar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -75.703577,
+      6.996059,
+      -73.75469199999998,
+      10.810867
+    ],
+    "label": [
+      -74.22511231108732,
+      8.877248999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310181",
+    "name": "Boyacá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -74.66249099999999,
+      4.660801,
+      -71.96402099999995,
+      7.040139
+    ],
+    "label": [
+      -72.89831943570732,
+      5.8504439999999995
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310127",
+    "name": "Caldas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -75.926807,
+      4.800069,
+      -74.63184699999994,
+      5.779131
+    ],
+    "label": [
+      -75.33713120412047,
+      5.289587
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310141",
+    "name": "Caquetá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -76.29704300000003,
+      -0.684971,
+      -71.32233400000001,
+      2.950725
+    ],
+    "label": [
+      -74.75945849339027,
+      1.1339359999999998
+    ],
+    "classification": "Intendancy",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310163",
+    "name": "Casanare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -73.06860899999998,
+      4.298239,
+      -69.85575600000004,
+      6.351344
+    ],
+    "label": [
+      -71.66236509638861,
+      5.325488999999999
+    ],
+    "classification": "Intendancy",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309011",
+    "name": "Cauca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -78.22028999999998,
+      0.972137,
+      -75.78102799999999,
+      3.317937
+    ],
+    "label": [
+      -76.86122938419572,
+      2.1453474999999997
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310153",
+    "name": "Cesar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -74.13709699999998,
+      7.678214,
+      -72.91523199999995,
+      10.866314
+    ],
+    "label": [
+      -73.63544964153216,
+      9.26782
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310035",
+    "name": "Chocó",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -77.89583900000002,
+      3.99464,
+      -76.042485,
+      8.678412
+    ],
+    "label": [
+      -77.08779668068418,
+      6.336531
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310129",
+    "name": "Cundinamarca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -74.89116000000001,
+      3.704012,
+      -73.052977,
+      5.826389
+    ],
+    "label": [
+      -73.6690954795082,
+      4.7670604999999995
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310183",
+    "name": "Córdoba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -76.50511799999998,
+      7.36415,
+      -74.79925299999996,
+      9.446194
+    ],
+    "label": [
+      -75.70418796058013,
+      8.4060505
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310167",
+    "name": "Guainía",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -70.90938699999998,
+      1.172694,
+      -66.87506100000007,
+      4.039878
+    ],
+    "label": [
+      -69.17358741089109,
+      2.6067929999999997
+    ],
+    "classification": "Commissiary",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310165",
+    "name": "Guaviare",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -73.67505800000004,
+      0.664042,
+      -69.99445600000001,
+      2.90543
+    ],
+    "label": [
+      -72.38951756197098,
+      1.7779795
+    ],
+    "classification": "Commissiary",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310143",
+    "name": "Huila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -76.60071900000003,
+      1.560112,
+      -74.493561,
+      3.772121
+    ],
+    "label": [
+      -75.390305389265,
+      2.6624475
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310189",
+    "name": "La Guajira",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -73.651003,
+      10.400244,
+      -71.10749300000003,
+      12.468329
+    ],
+    "label": [
+      -72.62040397755486,
+      11.4329695
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310155",
+    "name": "Magdalena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -74.947745,
+      8.887675,
+      -73.56183500000003,
+      11.357896
+    ],
+    "label": [
+      -74.492054664472,
+      10.1240725
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310171",
+    "name": "Meta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -74.897516,
+      1.624501,
+      -71.06033400000001,
+      4.91939
+    ],
+    "label": [
+      -72.85524824003345,
+      3.276118
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310019",
+    "name": "Nariño",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -79.02151200000003,
+      0.334193,
+      -76.84365000000003,
+      2.687339
+    ],
+    "label": [
+      -77.8904179335538,
+      1.496569
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310161",
+    "name": "Norte de Santander",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -73.640332,
+      6.87542,
+      -71.99381800000009,
+      9.295377
+    ],
+    "label": [
+      -72.8596871571811,
+      8.094287000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310145",
+    "name": "Putumayo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -77.238562,
+      -0.563757,
+      -73.86414200000002,
+      1.437742
+    ],
+    "label": [
+      -75.62946421500722,
+      0.439225
+    ],
+    "classification": "Intendancy",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310135",
+    "name": "Quindío",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -75.890375,
+      4.078511,
+      -75.38960500000007,
+      4.720229
+    ],
+    "label": [
+      -75.70782019581114,
+      4.406411
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310137",
+    "name": "Risaralda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -76.18291499999998,
+      4.671369,
+      -75.37802899999997,
+      5.577334
+    ],
+    "label": [
+      -75.98894055560939,
+      5.123305
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310185",
+    "name": "Santander",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -74.51942500000001,
+      5.711409,
+      -72.47686300000004,
+      8.161466
+    ],
+    "label": [
+      -73.2739448003604,
+      6.938039
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310157",
+    "name": "Sucre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -75.70513699999998,
+      8.279883,
+      -74.54213700000008,
+      10.143128
+    ],
+    "label": [
+      -75.184021578425,
+      9.206738000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310139",
+    "name": "Tolima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -76.11299700000001,
+      2.889204,
+      -74.48020300000007,
+      5.314405
+    ],
+    "label": [
+      -75.11484189290624,
+      4.103161
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315631",
+    "name": "Unnamed administrative area",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -81.61632199999997,
+      3.95897,
+      -81.57872500000002,
+      3.992377
+    ],
+    "label": [
+      -81.59515389398038,
+      3.9754705
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310147",
+    "name": "Valle del Cauca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -77.47765800000002,
+      3.092861,
+      -75.70808699999998,
+      5.035714
+    ],
+    "label": [
+      -76.16358891018608,
+      4.0652935
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310173",
+    "name": "Vaupés",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -72.035753,
+      -1.23931,
+      -69.13745499999999,
+      2.101164
+    ],
+    "label": [
+      -70.95859752210109,
+      0.4311375
+    ],
+    "classification": "Commissiary",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310175",
+    "name": "Vichada",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320517",
+    "countryId": "ne:adm0:1159320517",
+    "bounds": [
+      -71.063693,
+      2.782518,
+      -67.41859299999993,
+      6.31375
+    ],
+    "label": [
+      -69.46581749046999,
+      4.5498395
+    ],
+    "classification": "Commissiary",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

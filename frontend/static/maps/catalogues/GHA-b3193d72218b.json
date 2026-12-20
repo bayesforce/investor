@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ne:adm1:1159311457",
+    "name": "Ashanti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -2.445426999999995,
+      5.8537,
+      -0.21377999999998565,
+      7.623437
+    ],
+    "label": [
+      -1.619304225897989,
+      6.737509
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311459",
+    "name": "Brong-Ahafo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -3.097274000000027,
+      6.386716,
+      0.2413090000000011,
+      8.788301
+    ],
+    "label": [
+      -2.179424424508288,
+      7.583814
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311461",
+    "name": "Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -2.171800000000019,
+      5.019269,
+      -0.3593069999999443,
+      6.297652
+    ],
+    "label": [
+      -1.1470915941822022,
+      5.656399
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311463",
+    "name": "Eastern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -1.2435100000000148,
+      5.725904,
+      0.32264700000001767,
+      7.192843
+    ],
+    "label": [
+      -0.4206295118143239,
+      6.4623574999999995
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311469",
+    "name": "Greater Accra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -0.5100410000000011,
+      5.498672,
+      0.7206590000000119,
+      6.000254
+    ],
+    "label": [
+      -0.03413778742892351,
+      5.749068
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311451",
+    "name": "Northern",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -2.774838999999986,
+      7.964501,
+      0.5375690000000191,
+      10.700254
+    ],
+    "label": [
+      -1.0890832641187493,
+      9.336589
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311453",
+    "name": "Upper East",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -1.578503000000012,
+      10.298597,
+      0.019408999999996013,
+      11.162937
+    ],
+    "label": [
+      -0.8241657908314597,
+      10.7300945
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311455",
+    "name": "Upper West",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -2.9325039999999944,
+      9.653325,
+      -1.3560620000000085,
+      11.026589
+    ],
+    "label": [
+      -2.204642087078461,
+      10.3327815
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311471",
+    "name": "Volta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -0.39490599999999176,
+      5.755439,
+      1.1879680000000121,
+      8.778302
+    ],
+    "label": [
+      0.434156707342844,
+      7.267205499999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311467",
+    "name": "Western",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320793",
+    "countryId": "ne:adm0:1159320793",
+    "bounds": [
+      -3.2625090000000228,
+      4.737128,
+      -1.4211480000000165,
+      7.054053
+    ],
+    "label": [
+      -2.438759345110812,
+      5.893762499999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

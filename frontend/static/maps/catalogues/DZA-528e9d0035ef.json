@@ -1,0 +1,962 @@
+[
+  {
+    "id": "ne:adm1:1159311997",
+    "name": "Adrar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -5.661524999999983,
+      18.975561,
+      3.7902910000000247,
+      31.658585
+    ],
+    "label": [
+      -2.0611673845155236,
+      25.369719
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311925",
+    "name": "Algiers",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      2.96631,
+      36.649934,
+      3.2298079999999914,
+      36.814968
+    ],
+    "label": [
+      3.109814492072836,
+      36.7216995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312015",
+    "name": "Annaba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      7.262677,
+      36.612443,
+      7.7985949999999775,
+      37.082994
+    ],
+    "label": [
+      7.554437130694803,
+      36.84186
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311935",
+    "name": "Aïn Defla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      1.553167,
+      35.860499,
+      2.6611090000000104,
+      36.443151
+    ],
+    "label": [
+      2.0939866781081085,
+      36.149073
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311999",
+    "name": "Aïn Témouchent",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -1.361976000000027,
+      35.087393,
+      -0.6294909999999732,
+      35.623236
+    ],
+    "label": [
+      -0.979576338399704,
+      35.3581525
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311979",
+    "name": "Batna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      4.777001,
+      34.764493,
+      6.787265999999988,
+      35.915793
+    ],
+    "label": [
+      5.74169305002142,
+      35.3384375
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311967",
+    "name": "Biskra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      4.184427,
+      33.57268,
+      6.7495420000000195,
+      35.288441
+    ],
+    "label": [
+      4.741484386180213,
+      34.430017500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311963",
+    "name": "Blida",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      2.476263,
+      36.353285,
+      3.5103599999999915,
+      36.71347
+    ],
+    "label": [
+      2.979870297842356,
+      36.5273575
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311959",
+    "name": "Bordj Bou Arréridj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      4.08433,
+      35.777326,
+      5.254181000000017,
+      36.42478
+    ],
+    "label": [
+      4.669977827616035,
+      36.0951095
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311927",
+    "name": "Boumerdès",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      3.173269,
+      36.597327,
+      4.039463000000012,
+      36.917222
+    ],
+    "label": [
+      3.5696502569954376,
+      36.7556365
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311965",
+    "name": "Bouïra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      3.283035,
+      35.861119,
+      4.404465000000016,
+      36.695797
+    ],
+    "label": [
+      3.9227586656481845,
+      36.2604355
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312009",
+    "name": "Béchar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -6.000765000000001,
+      28.207245,
+      0.3991280000000188,
+      32.327304
+    ],
+    "label": [
+      -2.2893305994744497,
+      30.2570435
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311961",
+    "name": "Béjaïa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      4.356355,
+      36.222906,
+      5.475459000000001,
+      36.898017
+    ],
+    "label": [
+      4.7891758746003354,
+      36.557265
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311937",
+    "name": "Chlef",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      0.702366,
+      35.841559,
+      1.7192029999999932,
+      36.547919
+    ],
+    "label": [
+      1.2637524999999998,
+      36.1935275
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311981",
+    "name": "Constantine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      6.317734,
+      36.106892,
+      7.048283000000026,
+      36.607895
+    ],
+    "label": [
+      6.659102099889142,
+      36.3567735
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311971",
+    "name": "Djelfa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      2.285732,
+      32.840761,
+      5.121785999999986,
+      35.80474
+    ],
+    "label": [
+      3.2449122562722525,
+      34.307919
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311947",
+    "name": "El Bayadh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -0.4011330000000157,
+      30.708694,
+      2.3448490000000106,
+      34.438182
+    ],
+    "label": [
+      1.1018773370484467,
+      32.5788905
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311917",
+    "name": "El Oued",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      5.008046,
+      32.000192,
+      9.063304000000016,
+      34.499807
+    ],
+    "label": [
+      7.064880603893384,
+      33.25478
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312017",
+    "name": "El Tarf",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      7.649745,
+      36.404135,
+      8.642552000000023,
+      36.958075
+    ],
+    "label": [
+      8.047557280467789,
+      36.674454
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311919",
+    "name": "Ghardaïa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      1.943427,
+      29.036367,
+      4.978279999999984,
+      33.029638
+    ],
+    "label": [
+      3.0366289290608233,
+      31.206609999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311983",
+    "name": "Guelma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      6.937954,
+      36.042503,
+      7.987864000000002,
+      36.726131
+    ],
+    "label": [
+      7.3899915552884625,
+      36.380157
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311943",
+    "name": "Illizi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      5.815749,
+      24.000137,
+      11.710140000000024,
+      30.022794
+    ],
+    "label": [
+      7.865198907147299,
+      26.972851
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312019",
+    "name": "Jijel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      5.427349,
+      36.523972,
+      6.478498999999999,
+      36.935315
+    ],
+    "label": [
+      5.969619074138827,
+      36.7257715
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311985",
+    "name": "Khenchela",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      6.5109,
+      34.160577,
+      7.544842000000017,
+      35.68392
+    ],
+    "label": [
+      6.906413552031515,
+      34.921357
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311921",
+    "name": "Laghouat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      1.336229,
+      32.695989,
+      4.176211000000023,
+      34.69287
+    ],
+    "label": [
+      2.653745046159133,
+      33.73343199999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311975",
+    "name": "M'Sila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      3.379515,
+      34.2322,
+      5.379703000000006,
+      36.029093
+    ],
+    "label": [
+      4.222946902721507,
+      35.127546
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311939",
+    "name": "Mascara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -0.5453620000000114,
+      35.02148,
+      0.8804939999999988,
+      35.783759
+    ],
+    "label": [
+      0.19970686128196383,
+      35.399660999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311989",
+    "name": "Mila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      5.737201,
+      35.892797,
+      6.525008000000014,
+      36.624251
+    ],
+    "label": [
+      6.171462412662525,
+      36.264608499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311941",
+    "name": "Mostaganem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -0.11437999999998283,
+      35.68206,
+      0.7412780000000225,
+      36.337755
+    ],
+    "label": [
+      0.3267781453802995,
+      36.0087555
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311973",
+    "name": "Médéa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      2.158194,
+      35.439077,
+      3.633866000000012,
+      36.490176
+    ],
+    "label": [
+      3.011251343915724,
+      35.970957
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312011",
+    "name": "Naama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -1.746787999999981,
+      32.10463,
+      0.08602100000001656,
+      34.31372
+    ],
+    "label": [
+      -0.8064524093549619,
+      33.217288499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312001",
+    "name": "Oran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -1.1063530000000128,
+      35.294538,
+      -0.11367799999999306,
+      35.90705
+    ],
+    "label": [
+      -0.7346362923638847,
+      35.592000999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311923",
+    "name": "Ouargla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      2.985999,
+      28.461855,
+      9.51970799999998,
+      33.441887
+    ],
+    "label": [
+      6.644695032562171,
+      30.9442105
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311991",
+    "name": "Oum El Bouaghi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      6.148442,
+      35.447811,
+      7.865856000000008,
+      36.192442
+    ],
+    "label": [
+      7.172587849129425,
+      35.8198685
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311949",
+    "name": "Relizane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      0.229371,
+      35.43608,
+      1.411625000000015,
+      36.201357
+    ],
+    "label": [
+      0.916752262691219,
+      35.8222195
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311953",
+    "name": "Saïda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -0.4996800000000121,
+      33.915036,
+      0.8568779999999947,
+      35.160593
+    ],
+    "label": [
+      0.38178757545538466,
+      34.542414
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312003",
+    "name": "Sidi Bel Abbès",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -1.120416999999975,
+      34.215121,
+      -0.05257499999999027,
+      35.429388
+    ],
+    "label": [
+      -0.5938410761387726,
+      34.823727500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312021",
+    "name": "Skikda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      6.247831,
+      36.432867,
+      7.384231999999997,
+      37.09394
+    ],
+    "label": [
+      6.868998479168624,
+      36.7543975
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311993",
+    "name": "Souk Ahras",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      7.324959,
+      35.830992,
+      8.359674999999982,
+      36.491995
+    ],
+    "label": [
+      7.849036219508763,
+      36.1549
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311977",
+    "name": "Sétif",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      4.785217,
+      35.632399,
+      5.983335000000011,
+      36.590635
+    ],
+    "label": [
+      5.559399945989794,
+      36.112835000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311945",
+    "name": "Tamanghasset",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      0.825407,
+      19.06077,
+      11.968861000000004,
+      29.123546
+    ],
+    "label": [
+      4.959305606164175,
+      24.086565999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311955",
+    "name": "Tiaret",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      0.492249,
+      34.068929,
+      2.620285000000024,
+      35.689812
+    ],
+    "label": [
+      1.6026136497211707,
+      34.9026505
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312013",
+    "name": "Tindouf",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -8.68238500000001,
+      25.508881,
+      -2.974256999999966,
+      29.579127
+    ],
+    "label": [
+      -5.918611633572819,
+      27.52044
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311931",
+    "name": "Tipasa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      1.647786,
+      36.366669,
+      3.035039999999981,
+      36.815863
+    ],
+    "label": [
+      2.2956176692998147,
+      36.592922
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311957",
+    "name": "Tissemsilt",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      1.245588,
+      35.544032,
+      2.3117770000000064,
+      36.005658
+    ],
+    "label": [
+      1.8059684800190456,
+      35.7726615
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311929",
+    "name": "Tizi Ouzou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      3.733654,
+      36.46625,
+      4.648068000000023,
+      36.911607
+    ],
+    "label": [
+      4.270065475357159,
+      36.689156499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312007",
+    "name": "Tlemcen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      -2.222563999999977,
+      34.092021,
+      -0.7584750000000327,
+      35.319898
+    ],
+    "label": [
+      -1.2780199767472777,
+      34.7071455
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311995",
+    "name": "Tébessa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320565",
+    "countryId": "ne:adm0:1159320565",
+    "bounds": [
+      7.135772,
+      34.108306,
+      8.431299000000024,
+      36.004211
+    ],
+    "label": [
+      7.802432332751669,
+      35.043068000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

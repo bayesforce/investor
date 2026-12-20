@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315669",
+    "name": "Kashmir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320963",
+    "countryId": "ne:adm0:1159320963",
+    "bounds": [
+      76.777351,
+      35.110442,
+      77.80034599999999,
+      35.647799
+    ],
+    "label": [
+      77.27127612829702,
+      35.418186
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

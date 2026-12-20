@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315607",
+    "name": "Heard Island and McDonald Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320361",
+    "countryId": "ne:adm0:1159320361",
+    "bounds": [
+      73.236013,
+      -53.19256,
+      73.812185,
+      -52.961602
+    ],
+    "label": [
+      73.52286891388559,
+      -53.0825335
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

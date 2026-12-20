@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ne:adm1:1159308439",
+    "name": "Al-Hasakah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      39.441708,
+      35.552248,
+      42.377185999999995,
+      37.324906
+    ],
+    "label": [
+      40.574459383046516,
+      36.444029
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308429",
+    "name": "Al-Raqqah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      38.020811,
+      35.24927,
+      39.80452700000001,
+      36.744039
+    ],
+    "label": [
+      38.91475622699507,
+      35.986486
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308431",
+    "name": "Aleppo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      36.531237,
+      35.434943,
+      38.67100399999998,
+      36.908394
+    ],
+    "label": [
+      37.43268385762295,
+      36.172883
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308445",
+    "name": "As-Suwayda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      36.336263,
+      32.313042,
+      37.494605999999976,
+      33.224691
+    ],
+    "label": [
+      36.87418641334622,
+      32.777069499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315915",
+    "name": "Damascus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      36.18316,
+      33.460691,
+      36.35209200000003,
+      33.564078
+    ],
+    "label": [
+      36.28523395415273,
+      33.509224
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308451",
+    "name": "Daraa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      35.769734,
+      32.357014,
+      36.570874,
+      33.294816
+    ],
+    "label": [
+      36.1038472025802,
+      32.825722999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308443",
+    "name": "Deir ez-Zor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      39.242029,
+      34.072283,
+      41.30845799999997,
+      36.463666
+    ],
+    "label": [
+      40.25713445381699,
+      35.3078975
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308433",
+    "name": "Hama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      36.136844,
+      34.849811,
+      38.303067999999996,
+      35.755932
+    ],
+    "label": [
+      37.27223474465052,
+      35.2896165
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308435",
+    "name": "Homs",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      36.11214,
+      33.13118,
+      40.173111000000006,
+      35.390915
+    ],
+    "label": [
+      38.29297343512435,
+      34.2535435
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308437",
+    "name": "Idlib",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      36.149453,
+      35.316837,
+      37.21641599999998,
+      36.332666
+    ],
+    "label": [
+      36.577864295910274,
+      35.826845000000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308425",
+    "name": "Latakia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      35.723399,
+      35.219504,
+      36.28846199999998,
+      35.926852
+    ],
+    "label": [
+      35.981186358227625,
+      35.571254999999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308449",
+    "name": "Quneitra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      35.819343,
+      32.835777,
+      35.987292000000025,
+      33.3228
+    ],
+    "label": [
+      35.91028032752841,
+      33.056846
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308447",
+    "name": "Rif Dimashq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      35.830195,
+      32.690056,
+      38.315742,
+      34.228144
+    ],
+    "label": [
+      36.84139521576916,
+      33.459841499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308427",
+    "name": "Tartus",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      35.866873,
+      34.627913,
+      36.31316399999997,
+      35.261491
+    ],
+    "label": [
+      36.07507366950652,
+      34.942454
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315665",
+    "name": "Western al-Samadania",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321295",
+    "countryId": "ne:adm0:1159321295",
+    "bounds": [
+      35.75759,
+      32.744347,
+      35.923833,
+      33.431242
+    ],
+    "label": [
+      35.85676174470565,
+      33.0920505
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

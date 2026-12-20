@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159310243",
+    "name": "Belize",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320431",
+    "countryId": "ne:adm0:1159320431",
+    "bounds": [
+      -88.641302,
+      17.104486,
+      -87.78307000000001,
+      18.209174
+    ],
+    "label": [
+      -88.43419831205867,
+      17.543158499999997
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310257",
+    "name": "Cayo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320431",
+    "countryId": "ne:adm0:1159320431",
+    "bounds": [
+      -89.19313999999997,
+      16.392626,
+      -88.54828500000002,
+      17.48994
+    ],
+    "label": [
+      -88.90216532405636,
+      16.927817500000003
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310261",
+    "name": "Corozal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320431",
+    "countryId": "ne:adm0:1159320431",
+    "bounds": [
+      -88.614059,
+      17.959946,
+      -88.08356700000002,
+      18.490759
+    ],
+    "label": [
+      -88.32855222859952,
+      18.231562
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310263",
+    "name": "Orange Walk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320431",
+    "countryId": "ne:adm0:1159320431",
+    "bounds": [
+      -89.16137500000002,
+      17.321032,
+      -88.28434700000003,
+      18.247028
+    ],
+    "label": [
+      -88.8650745809942,
+      17.7843025
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309139",
+    "name": "Stann Creek",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320431",
+    "countryId": "ne:adm0:1159320431",
+    "bounds": [
+      -88.777625,
+      16.497658,
+      -88.21507700000006,
+      17.135769
+    ],
+    "label": [
+      -88.46093201505298,
+      16.81773
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309141",
+    "name": "Toledo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320431",
+    "countryId": "ne:adm0:1159320431",
+    "bounds": [
+      -89.236512,
+      15.879652,
+      -88.38638300000008,
+      16.69185
+    ],
+    "label": [
+      -88.92475065787383,
+      16.286078
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

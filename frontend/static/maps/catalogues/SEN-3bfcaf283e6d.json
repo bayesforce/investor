@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159310227",
+    "name": "Dakar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -17.53604100000001,
+      14.613188,
+      -17.129465999999923,
+      14.897088
+    ],
+    "label": [
+      -17.33102888581751,
+      14.753853
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310229",
+    "name": "Diourbel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -16.679054000000008,
+      14.526245,
+      -15.37962200000004,
+      15.01159
+    ],
+    "label": [
+      -16.033688766623726,
+      14.7683495
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310231",
+    "name": "Fatick",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -16.81128000000001,
+      13.585168,
+      -15.431259000000011,
+      14.741736
+    ],
+    "label": [
+      -16.52617660965902,
+      14.289696500000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317185",
+    "name": "Kaffrine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -15.854870000000005,
+      13.741798,
+      -14.577425000000005,
+      14.698302
+    ],
+    "label": [
+      -15.214364657241537,
+      14.205859
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310233",
+    "name": "Kaolack",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -16.38021500000002,
+      13.5831,
+      -15.394069000000002,
+      14.384859
+    ],
+    "label": [
+      -16.000691055925586,
+      13.9790955
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309131",
+    "name": "Kolda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -15.365613999999994,
+      12.649737,
+      -13.356620999999961,
+      13.589973
+    ],
+    "label": [
+      -14.427625440996081,
+      13.1229205
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317181",
+    "name": "Kédougou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -13.62324000000001,
+      12.305607,
+      -11.377775999999983,
+      13.447942
+    ],
+    "label": [
+      -12.44671291097854,
+      12.8813335
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310235",
+    "name": "Louga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -16.735333000000026,
+      14.599936,
+      -14.534175999999945,
+      16.181803
+    ],
+    "label": [
+      -15.687124728289156,
+      15.3850825
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310237",
+    "name": "Matam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -14.862730999999997,
+      14.394264,
+      -12.570467000000065,
+      16.156276
+    ],
+    "label": [
+      -13.693276901929611,
+      15.27735
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317179",
+    "name": "Saint-Louis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -16.542348000000004,
+      15.63784,
+      -13.71058000000005,
+      16.691385
+    ],
+    "label": [
+      -14.843210305713074,
+      16.165094
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317183",
+    "name": "Sédhiou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -16.02369299999998,
+      12.432214,
+      -15.130825000000016,
+      13.3866
+    ],
+    "label": [
+      -15.566424867010685,
+      12.9093725
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309135",
+    "name": "Tambacounda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -14.860314000000017,
+      12.984233,
+      -11.883482000000015,
+      15.105436
+    ],
+    "label": [
+      -13.30061925437716,
+      14.0457585
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310239",
+    "name": "Thiès",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -17.18198000000001,
+      14.124885,
+      -16.132420999999965,
+      15.477331
+    ],
+    "label": [
+      -16.89835927401481,
+      14.7988905
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309133",
+    "name": "Ziguinchor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321243",
+    "countryId": "ne:adm0:1159321243",
+    "bounds": [
+      -16.80296800000002,
+      12.332531,
+      -15.883964000000049,
+      13.164314
+    ],
+    "label": [
+      -16.355008068641858,
+      12.474862
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

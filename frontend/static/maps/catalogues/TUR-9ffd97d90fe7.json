@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "ne:adm1:1159314361",
+    "name": "Adana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      34.789846,
+      36.541083,
+      36.505502999999976,
+      38.474706
+    ],
+    "label": [
+      35.42648414919287,
+      37.504832
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312393",
+    "name": "Adıyaman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      37.421727,
+      37.411877,
+      39.256343000000015,
+      38.228442
+    ],
+    "label": [
+      38.23737966529901,
+      37.818622
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312377",
+    "name": "Afyonkarahisar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      29.664061,
+      37.759349,
+      31.723572999999988,
+      39.281944
+    ],
+    "label": [
+      30.617546781973196,
+      38.528437
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314369",
+    "name": "Aksaray",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      33.264668,
+      37.931794,
+      34.48981200000003,
+      39.001082
+    ],
+    "label": [
+      33.86221811126464,
+      38.466619
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312413",
+    "name": "Amasya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      35.031485,
+      40.188633,
+      36.49382400000002,
+      41.086924
+    ],
+    "label": [
+      35.88298726403365,
+      40.6441215
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314343",
+    "name": "Ankara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      30.863574,
+      38.643585,
+      33.93739099999999,
+      40.707593
+    ],
+    "label": [
+      32.576343535681765,
+      39.684346
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312375",
+    "name": "Antalya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      29.261217,
+      36.09398,
+      32.651681999999994,
+      37.427845
+    ],
+    "label": [
+      31.942505901036164,
+      36.756985
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315905",
+    "name": "Ardahan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      42.279208,
+      40.599176,
+      43.451797,
+      41.588264
+    ],
+    "label": [
+      42.93011080540271,
+      41.0992495
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312345",
+    "name": "Artvin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      41.127443,
+      40.555561,
+      42.538726999999994,
+      41.514228
+    ],
+    "label": [
+      41.876473804337735,
+      41.0519515
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312357",
+    "name": "Aydın",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      27.011485,
+      37.336168,
+      28.903073000000006,
+      38.106201
+    ],
+    "label": [
+      28.06835613536658,
+      37.729315
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312415",
+    "name": "Ağrı",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      42.27156,
+      39.002426,
+      44.45825000000002,
+      39.989342
+    ],
+    "label": [
+      43.424846994570764,
+      39.499630999999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312153",
+    "name": "Balıkesir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      26.609223,
+      39.050175,
+      28.967152,
+      40.663479
+    ],
+    "label": [
+      27.896113827047483,
+      39.797131500000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317191",
+    "name": "Bartın",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      32.134125,
+      41.326723,
+      32.87297000000001,
+      41.859687
+    ],
+    "label": [
+      32.48289921395572,
+      41.587892
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314383",
+    "name": "Batman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      41.035459,
+      37.518511,
+      41.81691000000001,
+      38.554391
+    ],
+    "label": [
+      41.29771987301312,
+      38.0330275
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314375",
+    "name": "Bayburt",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      39.811451,
+      40.014819,
+      40.799815000000024,
+      40.611811
+    ],
+    "label": [
+      40.21231346874489,
+      40.314775
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312325",
+    "name": "Bilecik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      29.661683,
+      39.607609,
+      30.738620000000026,
+      40.533547
+    ],
+    "label": [
+      30.115544189251104,
+      40.074583000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312417",
+    "name": "Bingöl",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      40.015057,
+      38.477988,
+      41.276891999999975,
+      39.580995
+    ],
+    "label": [
+      40.76470605364115,
+      39.012553999999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312425",
+    "name": "Bitlis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      41.531243,
+      37.944196,
+      43.16122100000001,
+      39.104073
+    ],
+    "label": [
+      42.224058661271506,
+      38.518864
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312369",
+    "name": "Bolu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      30.59496,
+      40.142796,
+      32.52951899999999,
+      41.041798
+    ],
+    "label": [
+      31.625523910706036,
+      40.585081
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312379",
+    "name": "Burdur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      29.390382,
+      36.91431,
+      30.934991000000025,
+      37.84614
+    ],
+    "label": [
+      30.22933491677213,
+      37.359968
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312327",
+    "name": "Bursa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      28.098885,
+      39.551565,
+      29.940838999999983,
+      40.614679
+    ],
+    "label": [
+      28.924578287333453,
+      40.068175
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312381",
+    "name": "Denizli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      28.562836,
+      36.911597,
+      30.040885000000003,
+      38.45016
+    ],
+    "label": [
+      29.26245006427878,
+      37.681266
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312421",
+    "name": "Diyarbakır",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      39.114853,
+      37.375703,
+      41.42633999999998,
+      38.739186
+    ],
+    "label": [
+      40.19034121594986,
+      38.053388
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317195",
+    "name": "Düzce",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      30.869362,
+      40.672094,
+      31.799108999999987,
+      41.150734
+    ],
+    "label": [
+      31.305290184194018,
+      40.9163825
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312317",
+    "name": "Edirne",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      26.033214,
+      40.598578,
+      26.906192999999973,
+      41.983433
+    ],
+    "label": [
+      26.637594728869523,
+      41.2903745
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312395",
+    "name": "Elazığ",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      38.348905,
+      38.326033,
+      40.391571,
+      39.22944
+    ],
+    "label": [
+      39.93657258005014,
+      38.77731
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312351",
+    "name": "Erzincan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      38.344151,
+      39.022967,
+      40.68002899999999,
+      40.072696
+    ],
+    "label": [
+      39.076834357675736,
+      39.548374499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312349",
+    "name": "Erzurum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      40.242226,
+      39.168798,
+      42.563738,
+      40.924918
+    ],
+    "label": [
+      41.494196273045176,
+      40.041883999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312371",
+    "name": "Eskişehir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      30.136073,
+      39.086348,
+      32.04272700000001,
+      40.167807
+    ],
+    "label": [
+      31.01796092831382,
+      39.629712999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314357",
+    "name": "Gaziantep",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      36.451863,
+      36.6736,
+      38.040602999999976,
+      37.536701
+    ],
+    "label": [
+      37.22976588666275,
+      37.101702
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312333",
+    "name": "Giresun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      38.062721,
+      40.052543,
+      39.14832200000001,
+      41.072455
+    ],
+    "label": [
+      38.479082693367005,
+      40.564643000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314373",
+    "name": "Gümüşhane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      38.839728,
+      39.888005,
+      39.869122000000004,
+      40.78981
+    ],
+    "label": [
+      39.45424119792406,
+      40.34246
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314391",
+    "name": "Hakkâri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      43.359659,
+      36.969166,
+      44.80158499999999,
+      37.912983
+    ],
+    "label": [
+      43.98792528141455,
+      37.438981999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312411",
+    "name": "Hatay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      35.787364,
+      35.819779,
+      36.67003999999997,
+      37.020015
+    ],
+    "label": [
+      36.229270478006704,
+      36.4226745
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312385",
+    "name": "Isparta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      30.015254,
+      37.35139,
+      31.62073700000002,
+      38.515195
+    ],
+    "label": [
+      30.819789773864052,
+      37.8983975
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312323",
+    "name": "Istanbul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      28.149321,
+      40.875474,
+      29.884613,
+      41.540167
+    ],
+    "label": [
+      28.57685839987063,
+      41.2516955
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315907",
+    "name": "Iğdır",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      43.318421,
+      39.627969,
+      44.80699299999998,
+      40.110163
+    ],
+    "label": [
+      43.95395338364952,
+      39.8696865
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312397",
+    "name": "Kahramanmaraş",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      36.220249,
+      37.233283,
+      37.782325000000014,
+      38.625033
+    ],
+    "label": [
+      36.980900515531985,
+      37.944816
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317193",
+    "name": "Karabük",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      32.14936,
+      40.788746,
+      33.115425000000016,
+      41.576351
+    ],
+    "label": [
+      32.5506017946932,
+      41.171317
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314353",
+    "name": "Karaman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      32.456241,
+      36.431627,
+      34.148955,
+      37.647031
+    ],
+    "label": [
+      33.200485057569,
+      37.042197
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314377",
+    "name": "Kars",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      42.15043,
+      39.922137,
+      43.72935100000001,
+      41.106588
+    ],
+    "label": [
+      43.06122222103333,
+      40.514711500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312373",
+    "name": "Kastamonu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      32.798513,
+      40.860762,
+      34.587894000000006,
+      42.020657
+    ],
+    "label": [
+      33.79017695772254,
+      41.418512
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312407",
+    "name": "Kayseri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      34.915006,
+      37.750496,
+      36.936278000000016,
+      39.334447
+    ],
+    "label": [
+      35.86365559945703,
+      38.526137
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315913",
+    "name": "Kilis",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      36.659563,
+      36.619936,
+      37.52214399999997,
+      37.023959
+    ],
+    "label": [
+      36.955573879895525,
+      36.8171485
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312363",
+    "name": "Kocaeli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      29.253673,
+      40.549773,
+      30.487990000000025,
+      41.215522
+    ],
+    "label": [
+      29.787526476186386,
+      40.8911915
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314351",
+    "name": "Konya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      31.254351,
+      36.673395,
+      34.51224000000002,
+      39.222102
+    ],
+    "label": [
+      32.43450057779737,
+      37.9440925
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312387",
+    "name": "Kütahya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      28.657817,
+      38.706862,
+      30.441791000000023,
+      39.923481
+    ],
+    "label": [
+      29.604432163853758,
+      39.3121745
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312319",
+    "name": "Kırklareli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      26.780206,
+      41.264562,
+      28.203024000000028,
+      42.097922
+    ],
+    "label": [
+      27.49455179984784,
+      41.68065
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314365",
+    "name": "Kırıkkale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      33.273092,
+      39.266777,
+      34.101309000000015,
+      40.339554
+    ],
+    "label": [
+      33.64293267783915,
+      39.7698465
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312405",
+    "name": "Kırşehir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      33.524497,
+      38.853133,
+      34.73713600000002,
+      39.825735
+    ],
+    "label": [
+      34.09176008401348,
+      39.353903
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312399",
+    "name": "Malatya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      37.225873,
+      37.820482,
+      39.14854600000001,
+      39.150272
+    ],
+    "label": [
+      37.841395385478286,
+      38.4896405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312389",
+    "name": "Manisa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      27.228447,
+      38.103824,
+      29.036294999999996,
+      39.411341
+    ],
+    "label": [
+      28.141027255093075,
+      38.7738995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314379",
+    "name": "Mardin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      39.999967,
+      36.922785,
+      41.904967,
+      37.765731
+    ],
+    "label": [
+      40.852888117716866,
+      37.347010499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312403",
+    "name": "Mersin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      32.571788,
+      36.027167,
+      35.08171399999998,
+      37.401387
+    ],
+    "label": [
+      33.75226537755013,
+      36.709438000000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312391",
+    "name": "Muğla",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      27.22877,
+      36.293584,
+      29.68886500000002,
+      37.577448
+    ],
+    "label": [
+      28.691375244007627,
+      36.934800499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312423",
+    "name": "Muş",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      41.16434,
+      38.534599,
+      42.642493,
+      39.491388
+    ],
+    "label": [
+      41.937881361808195,
+      39.0173085
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312409",
+    "name": "Nevşehir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      34.206212,
+      38.348409,
+      35.07540999999998,
+      39.404443
+    ],
+    "label": [
+      34.675444744070646,
+      38.873093
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314367",
+    "name": "Niğde",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      34.159807,
+      37.351984,
+      35.258861000000024,
+      38.404219
+    ],
+    "label": [
+      34.75143334682856,
+      37.877223
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312335",
+    "name": "Ordu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      36.687508,
+      40.33188,
+      38.158322,
+      41.147854
+    ],
+    "label": [
+      37.50175401884996,
+      40.7324625
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315909",
+    "name": "Osmaniye",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      35.939583,
+      36.955574,
+      36.72120100000001,
+      37.66951
+    ],
+    "label": [
+      36.31513850617091,
+      37.307493
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312353",
+    "name": "Rize",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      40.352287,
+      40.542125,
+      41.38582600000001,
+      41.301259
+    ],
+    "label": [
+      40.797193687681194,
+      40.8985895
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312367",
+    "name": "Sakarya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      29.926163,
+      40.331492,
+      30.961656000000005,
+      41.170565
+    ],
+    "label": [
+      30.567397403464625,
+      40.7421775
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312341",
+    "name": "Samsun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      34.888031,
+      40.847378,
+      37.15174200000001,
+      41.736274
+    ],
+    "label": [
+      35.92349216126901,
+      41.291317
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314385",
+    "name": "Siirt",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      41.413111,
+      37.625972,
+      43.02934299999998,
+      38.22715
+    ],
+    "label": [
+      42.228092399588334,
+      37.930424
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312337",
+    "name": "Sinop",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      34.140376,
+      41.20162,
+      35.504841,
+      42.098782
+    ],
+    "label": [
+      35.02788198238141,
+      41.651285
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312339",
+    "name": "Sivas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      35.81986,
+      38.588084,
+      38.761593000000005,
+      40.523547
+    ],
+    "label": [
+      37.19883428240099,
+      39.549925
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312321",
+    "name": "Tekirdağ",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      26.716333,
+      40.56102,
+      28.193039,
+      41.492196
+    ],
+    "label": [
+      27.368794977922732,
+      41.027859
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312343",
+    "name": "Tokat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      35.509802,
+      39.923713,
+      37.63494300000002,
+      40.910061
+    ],
+    "label": [
+      36.69706574857696,
+      40.424768
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312355",
+    "name": "Trabzon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      39.117437,
+      40.510422,
+      40.48944599999999,
+      41.112494
+    ],
+    "label": [
+      39.77040159900112,
+      40.837430499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314389",
+    "name": "Tunceli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      38.716738,
+      38.763267,
+      40.55476500000003,
+      39.584354
+    ],
+    "label": [
+      39.39584409022157,
+      39.2011215
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314355",
+    "name": "Uşak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      28.838478,
+      38.212164,
+      29.888750000000016,
+      38.885095
+    ],
+    "label": [
+      29.342135595319746,
+      38.5493915
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314393",
+    "name": "Van",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      42.678047,
+      37.727258,
+      44.45917700000001,
+      39.409869
+    ],
+    "label": [
+      43.5926764825893,
+      38.56691
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317187",
+    "name": "Yalova",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      28.774181,
+      40.461371,
+      29.42934600000001,
+      40.707831
+    ],
+    "label": [
+      29.145849470164016,
+      40.582487
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314371",
+    "name": "Yozgat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      34.052526,
+      39.013304,
+      36.213014999999984,
+      40.23403
+    ],
+    "label": [
+      35.302184030806075,
+      39.6114195
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314349",
+    "name": "Zonguldak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      31.346419,
+      41.019229,
+      32.307240999999976,
+      41.599433
+    ],
+    "label": [
+      31.83300976306718,
+      41.310064999999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312361",
+    "name": "Çanakkale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      25.663259,
+      39.459174,
+      27.57664299999999,
+      40.725835
+    ],
+    "label": [
+      26.82272099633481,
+      39.9640115
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314347",
+    "name": "Çankırı",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      32.507091,
+      40.265501,
+      34.150195,
+      41.103719
+    ],
+    "label": [
+      33.37223199727636,
+      40.6871165
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312331",
+    "name": "Çorum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      33.96416,
+      39.907616,
+      35.457919000000004,
+      41.310812
+    ],
+    "label": [
+      34.75227650263881,
+      40.6103125
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159312359",
+    "name": "İzmir",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      26.233084,
+      37.888075,
+      28.562319000000002,
+      39.464491
+    ],
+    "label": [
+      27.022064059818582,
+      38.6749945
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314359",
+    "name": "Şanlıurfa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      37.840616,
+      36.659521,
+      40.261409000000015,
+      38.043053
+    ],
+    "label": [
+      38.94654165127048,
+      37.3572035
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314387",
+    "name": "Şırnak",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321331",
+    "countryId": "ne:adm0:1159321331",
+    "bounds": [
+      41.681828,
+      37.109984,
+      43.409268,
+      37.766093
+    ],
+    "label": [
+      42.651584301604274,
+      37.450324499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

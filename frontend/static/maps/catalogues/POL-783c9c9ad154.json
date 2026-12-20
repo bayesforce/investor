@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159314685",
+    "name": "Greater Poland Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      15.825732,
+      51.065824,
+      19.07855699999999,
+      53.595204
+    ],
+    "label": [
+      17.310701768535882,
+      52.338718
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314689",
+    "name": "Kuyavian-Pomeranian Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      17.297477,
+      52.278411,
+      19.747869999999978,
+      53.696025
+    ],
+    "label": [
+      18.51183393988188,
+      53.001933
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314709",
+    "name": "Lesser Poland Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      19.112353,
+      49.173227,
+      21.514422000000025,
+      50.484464
+    ],
+    "label": [
+      20.241310767881938,
+      49.8332765
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314679",
+    "name": "Lower Silesian Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      14.810393,
+      50.093016,
+      17.718433000000005,
+      51.769889
+    ],
+    "label": [
+      16.346366626260107,
+      50.9315685
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314701",
+    "name": "Lublin Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      21.645945,
+      50.312459,
+      24.143155999999976,
+      52.295981
+    ],
+    "label": [
+      22.740751875855903,
+      51.302154
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314683",
+    "name": "Lubusz Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      14.539815,
+      51.396539,
+      16.371125000000006,
+      53.109937
+    ],
+    "label": [
+      15.291276064963435,
+      52.244693
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314695",
+    "name": "Masovian Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      19.295908,
+      51.013166,
+      23.086994000000004,
+      53.443508
+    ],
+    "label": [
+      21.49409980261111,
+      52.233169000000004
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314707",
+    "name": "Opole Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      16.944005,
+      49.968682,
+      18.655637000000013,
+      51.1514
+    ],
+    "label": [
+      17.80215992145088,
+      50.5578575
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314703",
+    "name": "Podkarpackie Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      21.210106,
+      48.994013,
+      23.65867700000001,
+      50.829766
+    ],
+    "label": [
+      22.15621214291349,
+      49.9148475
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314699",
+    "name": "Podlaskie Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      21.522955,
+      52.281564,
+      23.92249800000002,
+      54.400918
+    ],
+    "label": [
+      22.65922673121164,
+      53.3512405
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314677",
+    "name": "Pomeranian Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      16.78521,
+      53.433793,
+      19.758256000000017,
+      54.838324
+    ],
+    "label": [
+      18.065120601542027,
+      54.1373675
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314691",
+    "name": "Silesian Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      18.019074,
+      49.386806,
+      19.965634000000023,
+      51.037118
+    ],
+    "label": [
+      18.86272119840242,
+      50.2137055
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314675",
+    "name": "Warmian-Masurian Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      19.128269,
+      53.093142,
+      22.813936000000012,
+      54.434256
+    ],
+    "label": [
+      20.997354560145826,
+      53.763540500000005
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314681",
+    "name": "West Pomeranian Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      14.123923,
+      52.596463,
+      17.057698000000016,
+      54.576697
+    ],
+    "label": [
+      15.57021645109884,
+      53.586549000000005
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314693",
+    "name": "Łódź Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      18.054847,
+      50.804289,
+      20.673602000000017,
+      52.334687
+    ],
+    "label": [
+      19.392850535820763,
+      51.5739195
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314697",
+    "name": "Świętokrzyskie Voivodeship",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321179",
+    "countryId": "ne:adm0:1159321179",
+    "bounds": [
+      19.741669,
+      50.174405,
+      21.848619999999983,
+      51.289945
+    ],
+    "label": [
+      20.800210531929363,
+      50.7319685
+    ],
+    "classification": "Voivodeship|Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

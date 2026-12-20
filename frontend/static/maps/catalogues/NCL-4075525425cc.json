@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ne:adm1:1159308851",
+    "name": "Loyalty Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320641",
+    "countryId": "ne:adm0:1159320641",
+    "bounds": [
+      166.39088,
+      -21.658461,
+      168.14421600000003,
+      -20.383477
+    ],
+    "label": [
+      167.17588960443345,
+      -20.9245745
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309799",
+    "name": "North",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320641",
+    "countryId": "ne:adm0:1159320641",
+    "bounds": [
+      163.615733,
+      -21.60695,
+      166.08228099999997,
+      -19.623712
+    ],
+    "label": [
+      164.85724847505165,
+      -20.8385555
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309729",
+    "name": "South",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320641",
+    "countryId": "ne:adm0:1159320641",
+    "bounds": [
+      165.111664,
+      -22.670668,
+      167.555186,
+      -21.315339
+    ],
+    "label": [
+      166.18249858670674,
+      -21.8549945
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315535",
+    "name": "Guam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321359",
+    "countryId": "ne:adm0:1159321359",
+    "bounds": [
+      144.624197,
+      13.241034,
+      144.952159,
+      13.65412
+    ],
+    "label": [
+      144.7605515654181,
+      13.4596215
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

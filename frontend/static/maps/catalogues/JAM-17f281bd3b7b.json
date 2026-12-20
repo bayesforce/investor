@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159310265",
+    "name": "Clarendon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -77.49115599999999,
+      17.703192,
+      -77.13060499999995,
+      18.204057
+    ],
+    "label": [
+      -77.26605560701336,
+      17.9528065
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310267",
+    "name": "Hanover",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -78.34604200000001,
+      18.289788,
+      -77.92141400000003,
+      18.455471
+    ],
+    "label": [
+      -78.14428570827315,
+      18.372493499999997
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310281",
+    "name": "Kingston",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -76.812456,
+      17.953791,
+      -76.72143599999998,
+      17.996602
+    ],
+    "label": [
+      -76.76801989307245,
+      17.976197499999998
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310269",
+    "name": "Manchester",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -77.64029399999998,
+      17.841946,
+      -77.35896799999995,
+      18.237233
+    ],
+    "label": [
+      -77.51811650851992,
+      18.0499835
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310283",
+    "name": "Portland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -76.75143400000002,
+      17.986732,
+      -76.25679000000002,
+      18.266783
+    ],
+    "label": [
+      -76.54240717569084,
+      18.126762499999998
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310291",
+    "name": "Saint Andrew",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -76.889771,
+      17.929691,
+      -76.61624799999998,
+      18.166928
+    ],
+    "label": [
+      -76.76358270919656,
+      18.046483000000002
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310285",
+    "name": "Saint Ann",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -77.49115599999999,
+      18.184549,
+      -76.99640599999992,
+      18.476054
+    ],
+    "label": [
+      -77.25425676750689,
+      18.332938
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310287",
+    "name": "Saint Catherine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -77.21086300000002,
+      17.833441,
+      -76.84996699999999,
+      18.247078
+    ],
+    "label": [
+      -77.03022580890901,
+      18.038189000000003
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310271",
+    "name": "Saint Elizabeth",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -77.96462099999997,
+      17.853583,
+      -77.56456600000001,
+      18.234443
+    ],
+    "label": [
+      -77.78648640781151,
+      18.0413705
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310273",
+    "name": "Saint James",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -78.007455,
+      18.195556,
+      -77.73554400000006,
+      18.525092
+    ],
+    "label": [
+      -77.86601566132347,
+      18.360416999999998
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310289",
+    "name": "Saint Mary",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -77.07034699999997,
+      18.138609,
+      -76.701459,
+      18.416327
+    ],
+    "label": [
+      -76.90314131743415,
+      18.2773825
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310293",
+    "name": "Saint Thomas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -76.65716099999997,
+      17.860256,
+      -76.18797799999999,
+      18.073626
+    ],
+    "label": [
+      -76.44223889918916,
+      17.965415
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310275",
+    "name": "Trelawny",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -77.78139699999997,
+      18.196099,
+      -77.45115800000002,
+      18.5067
+    ],
+    "label": [
+      -77.61801231920764,
+      18.306673500000002
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310279",
+    "name": "Westmoreland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320931",
+    "countryId": "ne:adm0:1159320931",
+    "bounds": [
+      -78.374664,
+      18.05057,
+      -77.88591200000008,
+      18.338597
+    ],
+    "label": [
+      -77.98298678588557,
+      18.1943695
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

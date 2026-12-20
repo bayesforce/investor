@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ne:adm1:1159314949",
+    "name": "Erongo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      13.628103,
+      -23.813637,
+      16.536592999999982,
+      -20.487225
+    ],
+    "label": [
+      15.372850970588235,
+      -22.151826
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314943",
+    "name": "Hardap",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      14.451915,
+      -25.861315,
+      19.98206700000003,
+      -23.18091
+    ],
+    "label": [
+      17.293984778924873,
+      -24.5190975
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314941",
+    "name": "Karas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      14.80128,
+      -28.959368,
+      19.983204,
+      -25.000076
+    ],
+    "label": [
+      17.608210749999998,
+      -26.986179
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314963",
+    "name": "Kavango",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      18.000173,
+      -19.188906,
+      20.993435999999974,
+      -17.389116
+    ],
+    "label": [
+      19.49722737313669,
+      -18.174885
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314945",
+    "name": "Khomas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      15.734678,
+      -24.024993,
+      18.506189000000006,
+      -21.705341
+    ],
+    "label": [
+      17.11193976492149,
+      -22.8705935
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314947",
+    "name": "Kunene",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      11.717621,
+      -21.187595,
+      16.71280999999999,
+      -16.951057
+    ],
+    "label": [
+      13.449262442442269,
+      -19.054498000000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314959",
+    "name": "Ohangwena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      15.559114,
+      -17.914513,
+      18.000482999999974,
+      -17.388545
+    ],
+    "label": [
+      16.821589424437864,
+      -17.638458
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314961",
+    "name": "Omaheke",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      17.963379,
+      -23.864489,
+      20.984796000000017,
+      -20.242743
+    ],
+    "label": [
+      19.02215726595658,
+      -22.0533565
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314953",
+    "name": "Omusati",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      14.136636,
+      -19.417626,
+      15.646931999999993,
+      -17.388136
+    ],
+    "label": [
+      14.914607444784743,
+      -18.3517735
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314955",
+    "name": "Oshana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      15.286023,
+      -19.330654,
+      16.037914999999998,
+      -17.679231
+    ],
+    "label": [
+      15.756075379529843,
+      -18.5125645
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314965",
+    "name": "Oshikoto",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      15.841235,
+      -19.522219,
+      18.194579999999974,
+      -17.69556
+    ],
+    "label": [
+      17.008334618828908,
+      -18.6010865
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314951",
+    "name": "Otjozondjupa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      15.596392,
+      -22.373879,
+      20.979359999999986,
+      -18.759992
+    ],
+    "label": [
+      17.264925864862036,
+      -20.5728525
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314967",
+    "name": "Zambezi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321085",
+    "countryId": "ne:adm0:1159321085",
+    "bounds": [
+      20.986455,
+      -18.478199,
+      25.259780999999975,
+      -17.471336
+    ],
+    "label": [
+      22.96279136960854,
+      -17.974767
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

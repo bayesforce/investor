@@ -1,0 +1,522 @@
+[
+  {
+    "id": "ne:adm1:1159308107",
+    "name": "Amazonas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -67.87505099999998,
+      0.649315,
+      -63.361114999999984,
+      6.193224
+    ],
+    "label": [
+      -65.77507877852388,
+      3.4223245
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308111",
+    "name": "Anzoátegui",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -65.704046,
+      7.659817,
+      -62.68583199999995,
+      10.261705
+    ],
+    "label": [
+      -64.12295526676681,
+      8.955086999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308083",
+    "name": "Apure",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -72.39581199999998,
+      6.080664,
+      -66.32460200000003,
+      8.075761
+    ],
+    "label": [
+      -68.82653736241122,
+      7.0767264999999995
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308113",
+    "name": "Aragua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -67.875877,
+      9.391623,
+      -66.54306500000007,
+      10.543077
+    ],
+    "label": [
+      -67.02212474891617,
+      9.969831
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308085",
+    "name": "Barinas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -71.84772800000002,
+      7.287411,
+      -67.51672600000006,
+      9.023403
+    ],
+    "label": [
+      -69.96843404970033,
+      8.1547095
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308109",
+    "name": "Bolívar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -67.456299,
+      3.560817,
+      -60.267998000000034,
+      8.447986
+    ],
+    "label": [
+      -63.460652544320894,
+      6.0050989999999995
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308119",
+    "name": "Capital",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -67.15318200000002,
+      10.393035,
+      -66.85363999999998,
+      10.575195
+    ],
+    "label": [
+      -66.96571050712816,
+      10.4852775
+    ],
+    "classification": "Capital District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308097",
+    "name": "Carabobo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -68.423182,
+      9.819117,
+      -67.52576899999997,
+      10.59512
+    ],
+    "label": [
+      -68.03439066920794,
+      10.2111215
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308095",
+    "name": "Cojedes",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -68.99239799999998,
+      8.532813,
+      -67.75521300000003,
+      10.128684
+    ],
+    "label": [
+      -68.33333857657033,
+      9.341588
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308013",
+    "name": "Delta Amacuro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -62.597646,
+      7.751775,
+      -59.81559500000009,
+      10.052069
+    ],
+    "label": [
+      -61.56229991565495,
+      8.882869
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308079",
+    "name": "Falcón",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -71.28201200000001,
+      10.304772,
+      -68.23883999999998,
+      12.19892
+    ],
+    "label": [
+      -69.5252490216512,
+      11.2512475
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308071",
+    "name": "Federal Dependencies",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -67.68883199999999,
+      10.884955,
+      -64.55215399999992,
+      12.068996
+    ],
+    "label": [
+      -65.31014465091992,
+      10.932176
+    ],
+    "classification": "Federal Dependency",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308121",
+    "name": "Guárico State",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -68.03648800000002,
+      7.636123,
+      -64.78994200000005,
+      10.01944
+    ],
+    "label": [
+      -66.42140335942904,
+      8.824785
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308101",
+    "name": "Lara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -70.85815000000002,
+      9.395654,
+      -68.88462700000002,
+      10.764821
+    ],
+    "label": [
+      -70.03050197951563,
+      10.078532500000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308087",
+    "name": "Merida",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -71.944931,
+      7.684492,
+      -70.53468099999998,
+      9.355011
+    ],
+    "label": [
+      -71.38170757880553,
+      8.516212
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308123",
+    "name": "Miranda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -67.22015499999998,
+      9.928903,
+      -65.425771,
+      10.652167
+    ],
+    "label": [
+      -66.5434182141714,
+      10.292131000000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308021",
+    "name": "Monagas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -64.061666,
+      8.385716,
+      -62.005072999999925,
+      10.314668
+    ],
+    "label": [
+      -63.144818566434736,
+      9.351897000000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308037",
+    "name": "Nueva Esparta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -64.40855899999997,
+      10.73371,
+      -63.787668,
+      11.179145
+    ],
+    "label": [
+      -64.26153317576438,
+      11.017564499999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308103",
+    "name": "Portuguesa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -70.182455,
+      8.111986,
+      -68.572811,
+      9.844257
+    ],
+    "label": [
+      -69.4012321796202,
+      8.981428999999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308031",
+    "name": "Sucre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -64.53608199999996,
+      10.04206,
+      -61.845774000000006,
+      10.76203
+    ],
+    "label": [
+      -63.65642489749203,
+      10.4003155
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308089",
+    "name": "Tachira",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -72.49120399999998,
+      7.363375,
+      -71.31757900000008,
+      8.611413
+    ],
+    "label": [
+      -71.96567594343992,
+      7.98689
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308091",
+    "name": "Trujillo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -71.09081000000003,
+      8.955345,
+      -70.013059,
+      10.036519
+    ],
+    "label": [
+      -70.57173066636724,
+      9.494666500000001
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315543",
+    "name": "Unnamed administrative area",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -63.643624999999986,
+      15.694037,
+      -63.63394100000005,
+      15.702948
+    ],
+    "label": [
+      -63.638043470978715,
+      15.698391
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308115",
+    "name": "Vargas state",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -67.40513099999998,
+      10.395903,
+      -66.30798800000002,
+      10.632717
+    ],
+    "label": [
+      -67.23032476551177,
+      10.5143715
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308105",
+    "name": "Yaracuy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -69.237706,
+      9.851079,
+      -68.25173899999999,
+      10.736503
+    ],
+    "label": [
+      -68.69028102428044,
+      10.277732499999999
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308093",
+    "name": "Zulia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321411",
+    "countryId": "ne:adm0:1159321411",
+    "bounds": [
+      -73.39114899999998,
+      8.382691,
+      -70.63632899999993,
+      11.850802
+    ],
+    "label": [
+      -72.45773983843165,
+      10.111721
+    ],
+    "classification": "State",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

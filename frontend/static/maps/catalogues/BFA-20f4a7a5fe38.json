@@ -1,0 +1,902 @@
+[
+  {
+    "id": "ne:adm1:1159313881",
+    "name": "Balé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.6126939999999763,
+      11.233449,
+      -2.5248790000000554,
+      12.099701
+    ],
+    "label": [
+      -3.059955408266353,
+      11.664224
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313893",
+    "name": "Bam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -1.8786910000000034,
+      12.994039,
+      -1.2768669999999815,
+      13.902666
+    ],
+    "label": [
+      -1.592717842912904,
+      13.439244500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313875",
+    "name": "Banwa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -4.652737000000002,
+      11.716856,
+      -3.563705000000027,
+      12.738991
+    ],
+    "label": [
+      -4.191268672753193,
+      12.2172135
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313901",
+    "name": "Bazèga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.041808000000003,
+      11.584099,
+      -0.8879510000000437,
+      12.194501
+    ],
+    "label": [
+      -1.4550972706927359,
+      11.890308000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313941",
+    "name": "Bougouriba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.7942070000000285,
+      10.592584,
+      -3.0527799999999843,
+      11.195854
+    ],
+    "label": [
+      -3.4100702120790825,
+      10.8976685
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313927",
+    "name": "Boulgou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -0.9239170000000172,
+      10.907966,
+      0.05059699999998202,
+      11.989759
+    ],
+    "label": [
+      -0.338156608374508,
+      11.463228
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313897",
+    "name": "Boulkiemdé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.4815229999999815,
+      11.901884,
+      -1.7899110000000746,
+      12.70801
+    ],
+    "label": [
+      -2.235974706578836,
+      12.305050000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313951",
+    "name": "Comoé",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -5.146036999999978,
+      9.582956,
+      -3.689097000000004,
+      10.89024
+    ],
+    "label": [
+      -4.431399617533059,
+      10.232309
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313933",
+    "name": "Ganzourgou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -1.1161539999999945,
+      11.83765,
+      -0.4210539999999696,
+      12.679381
+    ],
+    "label": [
+      -0.7942742694866445,
+      12.258451
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313955",
+    "name": "Gnagna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -0.3659670000000119,
+      12.230675,
+      0.5964809999999829,
+      13.578241
+    ],
+    "label": [
+      -0.025000817725071983,
+      12.905232999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311603",
+    "name": "Gourma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -0.11034899999998515,
+      11.659702,
+      1.3311130000000162,
+      12.773717
+    ],
+    "label": [
+      0.5634955594911437,
+      12.2222
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313871",
+    "name": "Houet",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -4.793835999999999,
+      10.686893,
+      -3.5861319999999637,
+      12.082338
+    ],
+    "label": [
+      -4.317744104721296,
+      11.3833625
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313943",
+    "name": "Ioba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.3026869999999917,
+      10.698004,
+      -2.636655000000019,
+      11.349954
+    ],
+    "label": [
+      -2.9315549782723997,
+      11.017015
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313903",
+    "name": "Kadiogo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -1.8703199999999924,
+      12.057094,
+      -1.0620739999999955,
+      12.673103
+    ],
+    "label": [
+      -1.5297525927702496,
+      12.3595045
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313957",
+    "name": "Komondjari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      0.247303,
+      12.316303,
+      1.304805999999985,
+      13.085782
+    ],
+    "label": [
+      0.721333480903806,
+      12.7068995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311601",
+    "name": "Kompienga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      0.374779,
+      10.933236,
+      1.4232150000000274,
+      11.918084
+    ],
+    "label": [
+      0.9766224562026198,
+      11.424200500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313879",
+    "name": "Kossi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -4.351072999999985,
+      12.376273,
+      -3.4262449999999376,
+      13.499926
+    ],
+    "label": [
+      -3.847958073601029,
+      12.935103
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313929",
+    "name": "Koulpélogo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -0.16770999999999958,
+      11.025808,
+      0.5762240000000247,
+      11.785172
+    ],
+    "label": [
+      0.20644684823922282,
+      11.410233999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313935",
+    "name": "Kouritenga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -0.6136520000000019,
+      11.793363,
+      0.030597999999997683,
+      12.560474
+    ],
+    "label": [
+      -0.23736876522481506,
+      12.177965
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313899",
+    "name": "Kourwéogo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.0776970000000006,
+      12.267985,
+      -1.5957110000000512,
+      12.900712
+    ],
+    "label": [
+      -1.732171577810625,
+      12.584297
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313873",
+    "name": "Kénédougou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -5.507334000000014,
+      10.810064,
+      -4.54664200000002,
+      12.037263
+    ],
+    "label": [
+      -4.952954000202861,
+      11.4282955
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313919",
+    "name": "Loroum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.676265000000001,
+      13.516979,
+      -1.7307929999999487,
+      14.280912
+    ],
+    "label": [
+      -2.064903261706621,
+      13.9071875
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313947",
+    "name": "Léraba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -5.52257800000001,
+      10.291337,
+      -4.947185999999931,
+      11.048473
+    ],
+    "label": [
+      -5.213810727636209,
+      10.664788999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313883",
+    "name": "Mouhoun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.9809920000000147,
+      11.718562,
+      -2.7925109999999904,
+      12.749713
+    ],
+    "label": [
+      -3.335925083389712,
+      12.23353
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313937",
+    "name": "Nahouri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -1.6450100000000134,
+      10.966231,
+      -0.6906240000000707,
+      11.5348
+    ],
+    "label": [
+      -1.26532292133526,
+      11.2448435
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313923",
+    "name": "Namentenga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -0.8114439999999945,
+      12.466681,
+      -0.19659700000005387,
+      13.922639
+    ],
+    "label": [
+      -0.4807957579962024,
+      13.196275
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313889",
+    "name": "Nayala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.429294000000027,
+      12.347851,
+      -2.6370689999999968,
+      12.999439
+    ],
+    "label": [
+      -2.970475905483621,
+      12.673051000000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159318101",
+    "name": "Noumbiel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.2076359999999795,
+      9.391883,
+      -2.6892110000000002,
+      10.110224
+    ],
+    "label": [
+      -2.944242647142276,
+      9.749031500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313905",
+    "name": "Oubritenga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -1.7315169999999966,
+      12.254059,
+      -0.8397880000000555,
+      12.927661
+    ],
+    "label": [
+      -1.253790398696792,
+      12.5933785
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313885",
+    "name": "Oudalan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -1.043137999999999,
+      14.142625,
+      0.2208439999999996,
+      15.079908
+    ],
+    "label": [
+      -0.3348746186392678,
+      14.6287715
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313907",
+    "name": "Passoré",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.710784999999987,
+      12.615664,
+      -1.5024609999999825,
+      13.141472
+    ],
+    "label": [
+      -2.2493610903565164,
+      12.884924
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313953",
+    "name": "Poni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.990396999999973,
+      9.841132,
+      -2.754374999999925,
+      10.74459
+    ],
+    "label": [
+      -3.283310443337373,
+      10.295665
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313911",
+    "name": "Sanguié",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.9237439999999992,
+      11.609938,
+      -2.222210000000075,
+      12.814205
+    ],
+    "label": [
+      -2.620895461972583,
+      12.204616999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313925",
+    "name": "Sanmatenga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -1.5525610000000256,
+      12.524197,
+      -0.6083290000000829,
+      13.97093
+    ],
+    "label": [
+      -0.9715817418119026,
+      13.2418795
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313915",
+    "name": "Sissili",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.8041900000000055,
+      10.986057,
+      -1.4135529999999221,
+      11.909532
+    ],
+    "label": [
+      -2.360364995053798,
+      11.443759
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313887",
+    "name": "Soum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.085008000000016,
+      13.729266,
+      -0.5507880000000114,
+      14.818062
+    ],
+    "label": [
+      -1.3242593022113824,
+      14.272178
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313891",
+    "name": "Sourou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.4767850000000067,
+      12.786455,
+      -2.442583999999954,
+      13.717045
+    ],
+    "label": [
+      -2.9482856966413955,
+      13.245303499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313959",
+    "name": "Séno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -0.6420219999999972,
+      13.496567,
+      0.4999260000000163,
+      14.435545
+    ],
+    "label": [
+      -0.10292593950492229,
+      13.964832999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313963",
+    "name": "Tapoa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      1.199751,
+      11.388686,
+      2.3901690000000144,
+      12.838508
+    ],
+    "label": [
+      1.7674477153362433,
+      12.123833999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313945",
+    "name": "Tuy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -3.990680999999995,
+      10.968788,
+      -2.828425999999979,
+      11.851086
+    ],
+    "label": [
+      -3.3614553952915056,
+      11.406888
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313961",
+    "name": "Yagha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      0.0615,
+      12.949701,
+      1.268687,
+      13.851015
+    ],
+    "label": [
+      0.6192425409838024,
+      13.4172955
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313921",
+    "name": "Yatenga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.9304730000000063,
+      13.02936,
+      -1.7198890000000233,
+      14.141729
+    ],
+    "label": [
+      -2.5043561508269976,
+      13.5784995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313917",
+    "name": "Ziro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.3499800000000164,
+      11.28665,
+      -1.3137640000000488,
+      11.98175
+    ],
+    "label": [
+      -1.8940704518337634,
+      11.641731499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313909",
+    "name": "Zondoma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -2.6961350000000266,
+      12.958227,
+      -2.066405999999972,
+      13.388356
+    ],
+    "label": [
+      -2.293701278488255,
+      13.178678999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313939",
+    "name": "Zoundwéogo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320405",
+    "countryId": "ne:adm0:1159320405",
+    "bounds": [
+      -1.3477159999999913,
+      11.166864,
+      -0.5327530000000138,
+      11.926327
+    ],
+    "label": [
+      -1.0705990455181662,
+      11.555186500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

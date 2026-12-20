@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315589",
+    "name": "Monaco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321043",
+    "countryId": "ne:adm0:1159321043",
+    "bounds": [
+      7.36575,
+      43.717969,
+      7.4374540000000025,
+      43.763506
+    ],
+    "label": [
+      7.402929276565306,
+      43.741607
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

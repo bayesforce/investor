@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159311349",
+    "name": "Bandundu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      15.888019,
+      -8.111235,
+      21.007120999999984,
+      -0.743107
+    ],
+    "label": [
+      18.30407387700635,
+      -4.4254145000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311351",
+    "name": "Kasaï-Occidental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      19.689837,
+      -7.90143,
+      23.739047000000028,
+      -2.338978
+    ],
+    "label": [
+      21.659434504742762,
+      -5.129299
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311343",
+    "name": "Kasaï-Oriental",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      21.899056,
+      -7.93812,
+      26.269435999999985,
+      -1.746198
+    ],
+    "label": [
+      23.98270025267523,
+      -4.83911
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311345",
+    "name": "Katanga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      21.751054,
+      -13.458351,
+      30.752107000000024,
+      -4.999953
+    ],
+    "label": [
+      25.12322103041112,
+      -9.220417999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311335",
+    "name": "Kinshasa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      15.150678,
+      -5.031992,
+      16.54806500000001,
+      -3.940523
+    ],
+    "label": [
+      15.846088986891923,
+      -4.481431499999999
+    ],
+    "classification": "Neutral City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311245",
+    "name": "Kongo Central",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      12.210541,
+      -6.051928,
+      16.27867600000002,
+      -4.277102
+    ],
+    "label": [
+      14.392970837946812,
+      -5.191801
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311341",
+    "name": "Maniema",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      24.450684,
+      -4.999953,
+      28.824524999999994,
+      -0.090123
+    ],
+    "label": [
+      25.965273336100108,
+      -2.5512655
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311347",
+    "name": "North Kivu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      27.205916,
+      -2.061889,
+      29.982193999999993,
+      0.960614
+    ],
+    "label": [
+      28.705424088637464,
+      -0.550818
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310057",
+    "name": "Orientale",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      22.289937,
+      -2.110879,
+      31.28044699999998,
+      5.37528
+    ],
+    "label": [
+      26.63533881348735,
+      1.6362830000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311337",
+    "name": "South Kivu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      26.821237,
+      -4.999953,
+      29.410896999999977,
+      -1.666668
+    ],
+    "label": [
+      28.148386157653484,
+      -3.333672
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310055",
+    "name": "Équateur",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320513",
+    "countryId": "ne:adm0:1159320513",
+    "bounds": [
+      16.524971,
+      -2.522895,
+      24.421537999999998,
+      5.15519
+    ],
+    "label": [
+      20.314753166274762,
+      1.3158245000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

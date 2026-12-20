@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315557",
+    "name": "British Virgin Islands",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320739",
+    "countryId": "ne:adm0:1159320739",
+    "bounds": [
+      -64.77399700000001,
+      18.334662,
+      -64.27074099999999,
+      18.746243
+    ],
+    "label": [
+      -64.64193288210944,
+      18.4184635
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

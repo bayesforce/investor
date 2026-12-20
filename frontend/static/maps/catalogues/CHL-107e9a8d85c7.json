@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159313649",
+    "name": "Antofagasta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -70.73998499999999,
+      -26.028631,
+      -67.01396700000004,
+      -20.927688
+    ],
+    "label": [
+      -68.82047755739498,
+      -23.477505
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313623",
+    "name": "Araucanía",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -73.95482300000003,
+      -39.747289,
+      -70.83430199999998,
+      -37.633206
+    ],
+    "label": [
+      -72.15309918470233,
+      -38.689189999999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313647",
+    "name": "Arica y Parinacota",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -70.39470299999999,
+      -19.171482,
+      -68.95144500000009,
+      -17.506588
+    ],
+    "label": [
+      -69.73671804520168,
+      -18.338652500000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313627",
+    "name": "Atacama",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -71.52196200000003,
+      -29.7479,
+      -68.30210499999998,
+      -25.291192
+    ],
+    "label": [
+      -69.95963146912422,
+      -27.5134255
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313253",
+    "name": "Aysén",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -75.71141499999999,
+      -49.25087,
+      -71.12239799999998,
+      -43.530177
+    ],
+    "label": [
+      -72.7400261397255,
+      -46.442478
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313637",
+    "name": "Biobío",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -73.68785600000001,
+      -38.484731,
+      -71.006643,
+      -36.438084
+    ],
+    "label": [
+      -72.35941544304806,
+      -37.457173
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313629",
+    "name": "Coquimbo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -71.71344999999997,
+      -32.220359,
+      -69.835758,
+      -29.069078
+    ],
+    "label": [
+      -70.98534545220494,
+      -30.641901
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313621",
+    "name": "Los Lagos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -74.407216,
+      -44.044998,
+      -71.65926499999995,
+      -40.273045
+    ],
+    "label": [
+      -72.25130440801942,
+      -42.1605155
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313635",
+    "name": "Los Ríos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -73.748647,
+      -40.675605,
+      -71.61663199999998,
+      -39.364264
+    ],
+    "label": [
+      -72.68081522219798,
+      -40.023602499999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313251",
+    "name": "Magellan and the Chilean Antarctic",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -75.66104100000001,
+      -55.918504,
+      -66.42080599999991,
+      -48.637302
+    ],
+    "label": [
+      -73.01870069009058,
+      -51.30462
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313641",
+    "name": "Maule",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -72.80431099999998,
+      -36.485472,
+      -70.357329,
+      -34.760875
+    ],
+    "label": [
+      -71.52802874837137,
+      -35.625628
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313639",
+    "name": "O'Higgins",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -72.10301700000002,
+      -35.027389,
+      -70.04817600000001,
+      -33.898809
+    ],
+    "label": [
+      -71.08599828850754,
+      -34.459433000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313631",
+    "name": "Santiago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -71.717942,
+      -34.284573,
+      -69.786743,
+      -32.95804
+    ],
+    "label": [
+      -70.62156216277523,
+      -33.6077415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313645",
+    "name": "Tarapacá",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -70.28840100000002,
+      -21.453626,
+      -68.44762600000001,
+      -18.946491
+    ],
+    "label": [
+      -69.4461408843043,
+      -20.202650499999997
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313633",
+    "name": "Valparaíso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -109.45372500000002,
+      -33.971156,
+      -70.00016699999998,
+      -26.266046
+    ],
+    "label": [
+      -71.1926932456008,
+      -32.968967000000006
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1730006243",
+    "name": "Ñuble",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320493",
+    "countryId": "ne:adm0:1159320493",
+    "bounds": [
+      -72.89586300000002,
+      -37.198294,
+      -71.02781900000008,
+      -36.012685
+    ],
+    "label": [
+      -71.91896003493514,
+      -36.6053605
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

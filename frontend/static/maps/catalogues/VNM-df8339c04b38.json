@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "ne:adm1:1159308377",
+    "name": "An Giang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      104.724425,
+      10.19961,
+      105.58299199999999,
+      10.946904
+    ],
+    "label": [
+      105.16191368220214,
+      10.5714615
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308029",
+    "name": "Bà Rịa-Vũng Tàu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.991466,
+      10.323188,
+      107.58651800000001,
+      10.801512
+    ],
+    "label": [
+      107.30794535341948,
+      10.590501
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308299",
+    "name": "Bình Dương",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.341447,
+      10.874608,
+      106.97582699999998,
+      11.553326
+    ],
+    "label": [
+      106.65521194891907,
+      11.2136955
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308301",
+    "name": "Bình Phước",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.394002,
+      11.283627,
+      107.400349,
+      12.310592
+    ],
+    "label": [
+      106.90682208315698,
+      11.7933375
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308035",
+    "name": "Bình Thuận",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.430942,
+      10.502875,
+      108.96615600000001,
+      11.564023
+    ],
+    "label": [
+      107.96628972607579,
+      11.071071
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308303",
+    "name": "Bình Định",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      108.634744,
+      13.537779,
+      109.30738400000001,
+      14.683006
+    ],
+    "label": [
+      108.93054461306147,
+      14.114511499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308391",
+    "name": "Bạc Liêu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.27836,
+      9.008002,
+      105.86825599999997,
+      9.610421
+    ],
+    "label": [
+      105.58065532536122,
+      9.308799
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308363",
+    "name": "Bắc Giang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.920801,
+      21.134059,
+      107.06533100000001,
+      21.632943
+    ],
+    "label": [
+      106.48732787147077,
+      21.38031
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308349",
+    "name": "Bắc Ninh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.917701,
+      20.985515,
+      106.31581599999998,
+      21.247489
+    ],
+    "label": [
+      106.1181041951924,
+      21.118182
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308023",
+    "name": "Bến Tre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.954908,
+      9.817043,
+      106.799083,
+      10.338975
+    ],
+    "label": [
+      106.57366646610555,
+      10.079454
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308399",
+    "name": "Cao Bằng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.29593,
+      22.375508,
+      106.79873099999998,
+      23.099013
+    ],
+    "label": [
+      106.11417017254482,
+      22.7373335
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308393",
+    "name": "Cà Mau",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      104.720225,
+      8.565579,
+      105.42603600000001,
+      9.534434
+    ],
+    "label": [
+      105.10620506779887,
+      9.051902
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308379",
+    "name": "Cần Thơ",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.241463,
+      10.043628,
+      105.91584,
+      10.44652
+    ],
+    "label": [
+      105.63886664254838,
+      10.2449435
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308317",
+    "name": "Da Nang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.856239,
+      15.975356,
+      108.34839900000003,
+      16.223144
+    ],
+    "label": [
+      108.02003145445273,
+      16.0957705
+    ],
+    "classification": "City|Municipality|Thanh Pho",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309227",
+    "name": "Gia Lai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.435385,
+      12.996235,
+      108.87669299999999,
+      14.640605
+    ],
+    "label": [
+      108.1085794867481,
+      13.8147135
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315573",
+    "name": "Haiphong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.417205,
+      20.600655,
+      106.80591900000002,
+      21.025435
+    ],
+    "label": [
+      106.63787609241075,
+      20.811273
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308347",
+    "name": "Hanoi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.282081,
+      20.568306,
+      106.01361200000002,
+      21.373088
+    ],
+    "label": [
+      105.71756272364064,
+      20.9684105
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308033",
+    "name": "Ho Chi Minh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.363668,
+      10.370998,
+      107.025645,
+      11.136762
+    ],
+    "label": [
+      106.7027263975444,
+      10.799729
+    ],
+    "classification": "City|Municipality|Thanh Pho",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308401",
+    "name": "Hà Giang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      104.36162,
+      22.167743,
+      105.56764399999997,
+      23.366275
+    ],
+    "label": [
+      104.96594990003726,
+      22.7698385
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308357",
+    "name": "Hà Nam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.785822,
+      20.336769,
+      106.18445400000002,
+      20.713232
+    ],
+    "label": [
+      105.9881276029474,
+      20.518244000000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308367",
+    "name": "Hà Tĩnh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.079973,
+      17.908416,
+      106.51856499999997,
+      18.758979
+    ],
+    "label": [
+      105.59922785915252,
+      18.33645
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308341",
+    "name": "Hòa Bình",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      104.838283,
+      20.320982,
+      105.84132299999999,
+      21.1014
+    ],
+    "label": [
+      105.24423643938928,
+      20.707044
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308343",
+    "name": "Hải Dương",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.122029,
+      20.695895,
+      106.605256,
+      21.232709
+    ],
+    "label": [
+      106.372547581189,
+      20.9686425
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308389",
+    "name": "Hậu Giang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.361559,
+      9.586831,
+      105.902105,
+      10.123181
+    ],
+    "label": [
+      105.69161785688541,
+      9.8459755
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308127",
+    "name": "Khánh Hòa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      108.664561,
+      11.786387,
+      109.47242299999999,
+      12.853324
+    ],
+    "label": [
+      108.95184054617059,
+      12.318101500000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308383",
+    "name": "Kiên Giang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      103.846039,
+      9.405809,
+      105.528525,
+      10.533363
+    ],
+    "label": [
+      105.3052852157326,
+      9.9634055
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308305",
+    "name": "Kon Tum",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.31994,
+      13.921636,
+      108.618156,
+      15.410119
+    ],
+    "label": [
+      108.06902596193672,
+      14.665385
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315897",
+    "name": "Lai Châu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      102.324649,
+      21.886907,
+      103.80175700000001,
+      22.790393
+    ],
+    "label": [
+      103.2961291434685,
+      22.338162500000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308385",
+    "name": "Long An",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.523603,
+      10.413809,
+      106.74406999999997,
+      11.024573
+    ],
+    "label": [
+      106.13158737316846,
+      10.716517
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308327",
+    "name": "Lào Cai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      103.544563,
+      21.709166,
+      104.64821699999999,
+      22.825016
+    ],
+    "label": [
+      104.17933991870794,
+      22.2774775
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308291",
+    "name": "Lâm Đồng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.280563,
+      11.203399,
+      108.71918299999999,
+      12.302996
+    ],
+    "label": [
+      108.07690538700598,
+      11.7533785
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308329",
+    "name": "Lạng Sơn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.113968,
+      21.360531,
+      107.333576,
+      22.446175
+    ],
+    "label": [
+      106.56884363251413,
+      21.905524
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308359",
+    "name": "Nam Định",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.951187,
+      19.964993,
+      106.57232499999998,
+      20.490868
+    ],
+    "label": [
+      106.35314170843996,
+      20.227842
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308371",
+    "name": "Nghệ An",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      103.84842,
+      18.57021,
+      105.806242,
+      19.992373
+    ],
+    "label": [
+      104.84150672717934,
+      19.284088
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308355",
+    "name": "Ninh Bình",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.542633,
+      19.964993,
+      106.16233699999998,
+      20.441517
+    ],
+    "label": [
+      105.95502691489571,
+      20.200589
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308293",
+    "name": "Ninh Thuận",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      108.606994,
+      11.310126,
+      109.242931,
+      12.181143
+    ],
+    "label": [
+      108.95815723789613,
+      11.747255
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308323",
+    "name": "Northeast Vietnam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.488631,
+      21.779265,
+      106.26000500000004,
+      22.724376
+    ],
+    "label": [
+      105.8764667786568,
+      22.256032
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308361",
+    "name": "Phú Thọ",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      104.828516,
+      20.914486,
+      105.45778000000001,
+      21.703947
+    ],
+    "label": [
+      105.111032273989,
+      21.3103275
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308295",
+    "name": "Phú Yên",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      108.660841,
+      12.752659,
+      109.46729600000003,
+      13.698594
+    ],
+    "label": [
+      109.09181244643057,
+      13.227068
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308373",
+    "name": "Quảng Bình",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.594154,
+      16.950638,
+      107.007498,
+      18.070784
+    ],
+    "label": [
+      106.2703822484718,
+      17.506270999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308307",
+    "name": "Quảng Nam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.148787,
+      14.956478,
+      108.76156700000001,
+      16.093437
+    ],
+    "label": [
+      107.99131224499926,
+      15.523505
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308309",
+    "name": "Quảng Ngãi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      108.276161,
+      14.595957,
+      109.09506299999998,
+      15.429023
+    ],
+    "label": [
+      108.62165042011834,
+      15.030258499999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308275",
+    "name": "Quảng Ninh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.439374,
+      20.70425,
+      107.99830200000002,
+      21.658214
+    ],
+    "label": [
+      107.17916066410183,
+      21.269985499999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308311",
+    "name": "Quảng Trị",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.53355,
+      16.290809,
+      107.411632,
+      17.162218
+    ],
+    "label": [
+      106.9605772890306,
+      16.712211
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308345",
+    "name": "Red River Delta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.895325,
+      20.615124,
+      106.25736999999998,
+      21.001845
+    ],
+    "label": [
+      106.02484150190665,
+      20.805475
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308017",
+    "name": "Sóc Trăng",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.569298,
+      8.651068,
+      106.66871200000003,
+      9.916698
+    ],
+    "label": [
+      105.87223823071969,
+      9.5757925
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308331",
+    "name": "Sơn La",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      103.224222,
+      20.574145,
+      105.09309999999999,
+      22.041962
+    ],
+    "label": [
+      104.12998205071548,
+      21.315469
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308335",
+    "name": "Thanh Hóa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      104.35981,
+      19.274315,
+      106.07056,
+      20.642616
+    ],
+    "label": [
+      105.51324070076245,
+      19.955617
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308365",
+    "name": "Thái Bình",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.112366,
+      20.264177,
+      106.62842899999998,
+      20.719278
+    ],
+    "label": [
+      106.38346120290993,
+      20.4934535
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308325",
+    "name": "Thái Nguyên",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.517983,
+      21.328052,
+      106.25669799999997,
+      22.033126
+    ],
+    "label": [
+      105.88731455666354,
+      21.681054000000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308313",
+    "name": "Thừa Thiên Huế",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.062644,
+      16.014062,
+      108.20435600000002,
+      16.750027
+    ],
+    "label": [
+      107.44357979772629,
+      16.383307
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315891",
+    "name": "Tiền Giang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.839307,
+      10.226508,
+      106.79542099999998,
+      10.592274
+    ],
+    "label": [
+      106.17639656678784,
+      10.434699
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308395",
+    "name": "Trà Vinh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.996568,
+      9.541164,
+      106.580577,
+      10.07746
+    ],
+    "label": [
+      106.28088960439491,
+      9.8191595
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308337",
+    "name": "Tuyên Quang",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      104.848257,
+      21.495536,
+      105.61074300000001,
+      22.647765
+    ],
+    "label": [
+      105.2058205181731,
+      22.0666895
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308319",
+    "name": "Tây Ninh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.790421,
+      10.960727,
+      106.48996499999998,
+      11.770497
+    ],
+    "label": [
+      106.10391827017003,
+      11.371542000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308397",
+    "name": "Vĩnh Long",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.692236,
+      9.888559,
+      106.24643000000003,
+      10.301439
+    ],
+    "label": [
+      105.98560973190106,
+      10.0888735
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308353",
+    "name": "Vĩnh Phúc",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.317427,
+      21.104965,
+      105.77987999999999,
+      21.543827
+    ],
+    "label": [
+      105.61193722888028,
+      21.3259855
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308339",
+    "name": "Yên Bái",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      103.911467,
+      21.325882,
+      105.11175500000002,
+      22.268641
+    ],
+    "label": [
+      104.52353614565101,
+      21.80022
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308321",
+    "name": "Điện Biên",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      102.118655,
+      20.824363,
+      103.56931700000001,
+      22.615572
+    ],
+    "label": [
+      103.25976134266551,
+      21.7201995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308375",
+    "name": "Đông Nam Bộ",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      106.747417,
+      10.566881,
+      107.609535,
+      11.566219
+    ],
+    "label": [
+      107.20383466975949,
+      11.071056
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309225",
+    "name": "Đắk Lắk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.460396,
+      12.151868,
+      109.037304,
+      13.388537
+    ],
+    "label": [
+      108.27493143209477,
+      12.763046
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315895",
+    "name": "Đắk Nông",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      107.227824,
+      11.743444,
+      108.12989299999998,
+      12.720738
+    ],
+    "label": [
+      107.6631360995069,
+      12.2366195
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308381",
+    "name": "Đồng Tháp",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321417",
+    "countryId": "ne:adm0:1159321417",
+    "bounds": [
+      105.209145,
+      10.301439,
+      105.96296899999999,
+      10.963001
+    ],
+    "label": [
+      105.60276606990072,
+      10.6427485
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

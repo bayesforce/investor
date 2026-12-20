@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ne:adm1:1159315595",
+    "name": "Sark",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320715",
+    "countryId": "ne:adm0:1159320715",
+    "bounds": [
+      -2.673451,
+      49.411566,
+      -2.170318000000009,
+      49.731391
+    ],
+    "label": [
+      -2.568465215235041,
+      49.472846000000004
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

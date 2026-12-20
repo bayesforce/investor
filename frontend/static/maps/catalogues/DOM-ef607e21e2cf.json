@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ne:adm1:1159311719",
+    "name": "Azua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.16131000000001,
+      18.258734,
+      -70.47246300000006,
+      18.988454
+    ],
+    "label": [
+      -70.89895181944635,
+      18.625052
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311709",
+    "name": "Baoruco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.62066199999998,
+      18.335987,
+      -70.99328399999996,
+      18.650774
+    ],
+    "label": [
+      -71.32542814493752,
+      18.4889365
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311711",
+    "name": "Barahona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.42374899999999,
+      17.846584,
+      -70.95070199999992,
+      18.525872
+    ],
+    "label": [
+      -71.21730823451128,
+      18.199661499999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311703",
+    "name": "Dajabón",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.77651900000001,
+      19.217924,
+      -71.413052,
+      19.649017
+    ],
+    "label": [
+      -71.57693034574896,
+      19.432716
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311729",
+    "name": "Duarte",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.363632,
+      19.038347,
+      -69.67674899999992,
+      19.499327
+    ],
+    "label": [
+      -70.19006340120937,
+      19.281795000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311747",
+    "name": "El Seibo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -69.328553,
+      18.527345,
+      -68.78514599999994,
+      19.051215
+    ],
+    "label": [
+      -69.03051955478014,
+      18.780676
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311705",
+    "name": "Espaillat",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.613901,
+      19.313602,
+      -70.09341600000005,
+      19.714184
+    ],
+    "label": [
+      -70.49320845540711,
+      19.5071045
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311731",
+    "name": "Hato Mayor",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -69.63783699999999,
+      18.521971,
+      -69.18954400000001,
+      19.111151
+    ],
+    "label": [
+      -69.35099536728373,
+      18.814227000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311707",
+    "name": "Hermanas Mirabal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.46732099999997,
+      19.224925,
+      -70.23658599999999,
+      19.558574
+    ],
+    "label": [
+      -70.38557424811843,
+      19.3883905
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311713",
+    "name": "Independencia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -72.009838,
+      18.135948,
+      -71.20076500000005,
+      18.68473
+    ],
+    "label": [
+      -71.64186246930129,
+      18.410285000000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311683",
+    "name": "La Altagracia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -68.94286599999998,
+      18.107856,
+      -68.32860299999999,
+      18.979885
+    ],
+    "label": [
+      -68.61047327406429,
+      18.5868665
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311715",
+    "name": "La Estrelleta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.86540200000002,
+      18.650774,
+      -71.32737199999997,
+      19.298848
+    ],
+    "label": [
+      -71.73283014875098,
+      18.9699545
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311745",
+    "name": "La Romana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -69.12176999999997,
+      18.395901,
+      -68.85201899999998,
+      18.665683
+    ],
+    "label": [
+      -68.96319244508919,
+      18.5385845
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311721",
+    "name": "La Vega",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.91917999999998,
+      18.676845,
+      -70.27764300000001,
+      19.368844
+    ],
+    "label": [
+      -70.71541544111189,
+      19.017922
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311737",
+    "name": "María Trinidad Sánchez",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.21514000000002,
+      19.198053,
+      -69.771478,
+      19.680121
+    ],
+    "label": [
+      -70.00437373383686,
+      19.4332135
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311723",
+    "name": "Monseñor Nouel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.592378,
+      18.71953,
+      -70.22384799999992,
+      19.111728
+    ],
+    "label": [
+      -70.42661343511087,
+      18.910035
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311697",
+    "name": "Monte Cristi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.77106700000002,
+      19.532219,
+      -71.13397299999997,
+      19.910346
+    ],
+    "label": [
+      -71.43555791023927,
+      19.719828
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311733",
+    "name": "Monte Plata",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.25118399999997,
+      18.571838,
+      -69.380876,
+      19.089998
+    ],
+    "label": [
+      -69.84145030334011,
+      18.8294455
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311743",
+    "name": "Nacional",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -69.99740099999997,
+      18.426465,
+      -69.87782199999998,
+      18.53675
+    ],
+    "label": [
+      -69.93406764100592,
+      18.482551
+    ],
+    "classification": "National District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311633",
+    "name": "Pedernales",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.77682900000002,
+      17.545559,
+      -71.28101700000002,
+      18.292996
+    ],
+    "label": [
+      -71.51769641088296,
+      17.942104999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311725",
+    "name": "Peravia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.57938100000001,
+      18.204088,
+      -70.180388,
+      18.503574
+    ],
+    "label": [
+      -70.37449518545768,
+      18.359189999999998
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311701",
+    "name": "Puerto Plata",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.22177399999998,
+      19.517827,
+      -70.37271599999997,
+      19.93769
+    ],
+    "label": [
+      -70.73746076400951,
+      19.732749
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311739",
+    "name": "Samaná",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -69.79281500000002,
+      19.008892,
+      -69.15835500000003,
+      19.363349
+    ],
+    "label": [
+      -69.65065819306733,
+      19.1861025
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311741",
+    "name": "San Cristóbal",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.37879900000001,
+      18.231431,
+      -70.00401799999992,
+      18.801721
+    ],
+    "label": [
+      -70.2387508720805,
+      18.5225515
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311727",
+    "name": "San José de Ocoa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.699994,
+      18.413217,
+      -70.35001599999993,
+      18.787949
+    ],
+    "label": [
+      -70.51429245635173,
+      18.586695
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310307",
+    "name": "San Juan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.63324499999999,
+      18.599614,
+      -70.89119700000003,
+      19.191077
+    ],
+    "label": [
+      -71.30023945133743,
+      18.896276
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310315",
+    "name": "San Pedro de Macorís",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -69.61657200000002,
+      18.395901,
+      -69.080171,
+      18.802574
+    ],
+    "label": [
+      -69.48798816956383,
+      18.6070815
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310301",
+    "name": "Santiago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.24704099999997,
+      19.025609,
+      -70.54770400000001,
+      19.651101
+    ],
+    "label": [
+      -70.9648052588784,
+      19.338071
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310303",
+    "name": "Santiago Rodríguez",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.515061,
+      19.170174,
+      -71.06870599999996,
+      19.560538
+    ],
+    "label": [
+      -71.33339829708788,
+      19.3682885
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310309",
+    "name": "Santo Domingo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.16718400000002,
+      18.410312,
+      -69.518258,
+      18.731673
+    ],
+    "label": [
+      -69.86334654391618,
+      18.567342500000002
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310311",
+    "name": "Sánchez Ramírez",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -70.392313,
+      18.854767,
+      -69.90776899999997,
+      19.155627
+    ],
+    "label": [
+      -70.14808235359953,
+      19.0119405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310305",
+    "name": "Valverde",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320563",
+    "countryId": "ne:adm0:1159320563",
+    "bounds": [
+      -71.18420200000003,
+      19.438659,
+      -70.86411900000002,
+      19.751766
+    ],
+    "label": [
+      -71.02627254092991,
+      19.599256500000003
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

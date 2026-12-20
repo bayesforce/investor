@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159310195",
+    "name": "Ali Sabieh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320541",
+    "countryId": "ne:adm0:1159320541",
+    "bounds": [
+      42.608145,
+      10.978246,
+      43.18881499999998,
+      11.478576
+    ],
+    "label": [
+      42.87398241529169,
+      11.2425955
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310199",
+    "name": "Arta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320541",
+    "countryId": "ne:adm0:1159320541",
+    "bounds": [
+      42.365352,
+      11.265488,
+      43.24073299999998,
+      11.654224
+    ],
+    "label": [
+      42.679644939737024,
+      11.4579445
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310201",
+    "name": "Dikhil",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320541",
+    "countryId": "ne:adm0:1159320541",
+    "bounds": [
+      41.74911,
+      10.929825,
+      42.706571999999994,
+      11.88091
+    ],
+    "label": [
+      42.102520622719354,
+      11.394499
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310197",
+    "name": "Djibouti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320541",
+    "countryId": "ne:adm0:1159320541",
+    "bounds": [
+      42.900706,
+      11.518806,
+      43.17310600000002,
+      11.611762
+    ],
+    "label": [
+      43.04536611141836,
+      11.559922499999999
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310203",
+    "name": "Obock",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320541",
+    "countryId": "ne:adm0:1159320541",
+    "bounds": [
+      42.673964,
+      11.838842,
+      43.41871199999997,
+      12.707913
+    ],
+    "label": [
+      43.03941876893499,
+      12.2724345
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310207",
+    "name": "Tadjourah",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320541",
+    "countryId": "ne:adm0:1159320541",
+    "bounds": [
+      41.97468,
+      11.547471,
+      43.08600200000001,
+      12.523371
+    ],
+    "label": [
+      42.50876664685282,
+      12.03322
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

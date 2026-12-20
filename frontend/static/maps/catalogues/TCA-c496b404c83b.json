@@ -1,0 +1,122 @@
+[
+  {
+    "id": "ne:adm1:1159316229",
+    "name": "Grand Turk",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320737",
+    "countryId": "ne:adm0:1159320737",
+    "bounds": [
+      -71.151682,
+      21.431627,
+      -71.12889600000005,
+      21.513617
+    ],
+    "label": [
+      -71.139956390204,
+      21.4725405
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315567",
+    "name": "Middle Caicos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320737",
+    "countryId": "ne:adm0:1159320737",
+    "bounds": [
+      -71.85065700000001,
+      21.743883,
+      -71.63093000000009,
+      21.856269
+    ],
+    "label": [
+      -71.75743671974138,
+      21.8037785
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316223",
+    "name": "North Caicos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320737",
+    "countryId": "ne:adm0:1159320737",
+    "bounds": [
+      -72.03624400000001,
+      21.828315,
+      -71.85741100000001,
+      21.959215
+    ],
+    "label": [
+      -71.93201717720444,
+      21.893785
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316225",
+    "name": "Providenciales and West Caicos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320737",
+    "countryId": "ne:adm0:1159320737",
+    "bounds": [
+      -72.481313,
+      21.630316,
+      -72.08702599999998,
+      21.885443
+    ],
+    "label": [
+      -72.28441844991872,
+      21.8037785
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316231",
+    "name": "Salt Cay",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320737",
+    "countryId": "ne:adm0:1159320737",
+    "bounds": [
+      -71.21922799999999,
+      21.310614,
+      -71.19249400000007,
+      21.341376
+    ],
+    "label": [
+      -71.2066236410707,
+      21.327948
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316227",
+    "name": "South Caicos and East Caicos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320737",
+    "countryId": "ne:adm0:1159320737",
+    "bounds": [
+      -71.69908599999997,
+      21.290107,
+      -71.45189399999998,
+      21.766832
+    ],
+    "label": [
+      -71.49463923960383,
+      21.714138
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

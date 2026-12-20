@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159316443",
+    "name": "Christ Church Nichola Town",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.787509,
+      17.331033,
+      -62.730508999999984,
+      17.386997
+    ],
+    "label": [
+      -62.760766673869604,
+      17.3576315
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316437",
+    "name": "Saint Anne Sandy Point",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.861072999999976,
+      17.330146,
+      -62.80761899999993,
+      17.382283
+    ],
+    "label": [
+      -62.834601039320944,
+      17.3576905
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316429",
+    "name": "Saint George Basseterre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.734312999999986,
+      17.21719,
+      -62.624745000000075,
+      17.320654
+    ],
+    "label": [
+      -62.669934504576275,
+      17.269558
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316421",
+    "name": "Saint George Gingerland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.578619,
+      17.100531,
+      -62.53677299999998,
+      17.150039
+    ],
+    "label": [
+      -62.555229361770856,
+      17.125352
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315547",
+    "name": "Saint James Windward",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.61255,
+      17.138393,
+      -62.536955999999975,
+      17.202948
+    ],
+    "label": [
+      -62.566342535958924,
+      17.1696095
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316441",
+    "name": "Saint John Capisterre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.82233600000001,
+      17.349846,
+      -62.769423000000074,
+      17.415839
+    ],
+    "label": [
+      -62.794743464625185,
+      17.383667000000003
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316423",
+    "name": "Saint John Figtree",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.62156700000003,
+      17.100531,
+      -62.56574499999999,
+      17.145498
+    ],
+    "label": [
+      -62.59355605582427,
+      17.1162405
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316445",
+    "name": "Saint Mary Cayon",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.745990000000006,
+      17.330385,
+      -62.70356199999998,
+      17.364614
+    ],
+    "label": [
+      -62.72731561312931,
+      17.349198
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316439",
+    "name": "Saint Paul Capisterre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.85663599999998,
+      17.366713,
+      -62.80761899999999,
+      17.410102
+    ],
+    "label": [
+      -62.83668416698337,
+      17.387148500000002
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316425",
+    "name": "Saint Paul Charlestown",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.626373,
+      17.128328,
+      -62.57861899999995,
+      17.145498
+    ],
+    "label": [
+      -62.60675482407282,
+      17.135443000000002
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316447",
+    "name": "Saint Peter Basseterre",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.73820599999999,
+      17.298597,
+      -62.68116500000002,
+      17.341604
+    ],
+    "label": [
+      -62.708471308928964,
+      17.319681000000003
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316427",
+    "name": "Saint Thomas Lowland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.626373,
+      17.138362,
+      -62.57861899999995,
+      17.189129
+    ],
+    "label": [
+      -62.604812812922944,
+      17.161392
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316435",
+    "name": "Saint Thomas Middle Island",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.831614,
+      17.298017,
+      -62.75442400000003,
+      17.366713
+    ],
+    "label": [
+      -62.79818280511671,
+      17.333304
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316431",
+    "name": "Trinity Palmetto Point",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320983",
+    "countryId": "ne:adm0:1159320983",
+    "bounds": [
+      -62.77162499999997,
+      17.290595,
+      -62.72380499999997,
+      17.331033
+    ],
+    "label": [
+      -62.74865400294147,
+      17.3112475
+    ],
+    "classification": "Parish",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

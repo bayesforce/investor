@@ -1,0 +1,282 @@
+[
+  {
+    "id": "ne:adm1:1159310217",
+    "name": "Ahuachapán",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -90.114779,
+      13.665073,
+      -89.69586300000003,
+      14.060073
+    ],
+    "label": [
+      -89.93374805473667,
+      13.8652135
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309039",
+    "name": "Cabañas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -88.97652700000003,
+      13.748696,
+      -88.48800499999999,
+      14.016122
+    ],
+    "label": [
+      -88.73122040693067,
+      13.8830165
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310219",
+    "name": "Chalatenango",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -89.42717199999998,
+      13.946358,
+      -88.69044700000006,
+      14.413076
+    ],
+    "label": [
+      -89.10277860907847,
+      14.1804015
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309041",
+    "name": "Cuscatlán",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -89.16083100000003,
+      13.642294,
+      -88.850256,
+      14.075963
+    ],
+    "label": [
+      -89.04171372953611,
+      13.8598265
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309043",
+    "name": "La Libertad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -89.60942499999999,
+      13.414458,
+      -89.11186800000002,
+      14.071622
+    ],
+    "label": [
+      -89.35621028610632,
+      13.744174000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309045",
+    "name": "La Paz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -89.14437199999998,
+      13.26608,
+      -88.78132,
+      13.672938
+    ],
+    "label": [
+      -88.98137638726601,
+      13.470948
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309051",
+    "name": "La Unión",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -88.09147100000001,
+      13.158637,
+      -87.69319400000006,
+      13.91587
+    ],
+    "label": [
+      -87.90239102049858,
+      13.537844
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309055",
+    "name": "Morazán",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -88.27417100000002,
+      13.541784,
+      -87.93635799999998,
+      13.992868
+    ],
+    "label": [
+      -88.0795865695224,
+      13.7683715
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309057",
+    "name": "San Miguel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -88.53239400000001,
+      13.171196,
+      -88.00854999999996,
+      13.91912
+    ],
+    "label": [
+      -88.23010781866265,
+      13.5448065
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309049",
+    "name": "San Salvador",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -89.27410600000002,
+      13.488118,
+      -89.02357899999993,
+      14.068211
+    ],
+    "label": [
+      -89.1501284969049,
+      13.7800635
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309059",
+    "name": "San Vicente",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -88.89606700000002,
+      13.259304,
+      -88.48733199999998,
+      13.812284
+    ],
+    "label": [
+      -88.73752248015533,
+      13.533115
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310221",
+    "name": "Santa Ana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -89.755447,
+      13.775077,
+      -89.246511,
+      14.445373
+    ],
+    "label": [
+      -89.57627629387005,
+      14.104928000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309047",
+    "name": "Sonsonate",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -89.953483,
+      13.513063,
+      -89.43616299999996,
+      13.90897
+    ],
+    "label": [
+      -89.65095453591653,
+      13.71052
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309061",
+    "name": "Usulután",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321253",
+    "countryId": "ne:adm0:1159321253",
+    "bounds": [
+      -88.81715700000001,
+      13.160427,
+      -88.11250700000005,
+      13.692834
+    ],
+    "label": [
+      -88.5444962550342,
+      13.4336375
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

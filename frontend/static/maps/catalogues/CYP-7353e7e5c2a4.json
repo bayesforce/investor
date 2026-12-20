@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159315243",
+    "name": "Famagusta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320533",
+    "countryId": "ne:adm0:1159320533",
+    "bounds": [
+      33.799001,
+      34.961988,
+      34.099132,
+      35.073054
+    ],
+    "label": [
+      33.94426702202189,
+      35.014357000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308419",
+    "name": "Larnaca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320533",
+    "countryId": "ne:adm0:1159320533",
+    "bounds": [
+      33.13005,
+      34.707343,
+      33.89991299999997,
+      35.044115
+    ],
+    "label": [
+      33.3821741023817,
+      34.87043
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315251",
+    "name": "Limassol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320533",
+    "countryId": "ne:adm0:1159320533",
+    "bounds": [
+      32.637419,
+      34.625019,
+      33.272553000000016,
+      34.960786
+    ],
+    "label": [
+      32.98431391242157,
+      34.795254
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315247",
+    "name": "Nicosia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320533",
+    "countryId": "ne:adm0:1159320533",
+    "bounds": [
+      32.565382,
+      34.879732,
+      33.520621000000006,
+      35.187082
+    ],
+    "label": [
+      33.04051584095337,
+      35.0362855
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315249",
+    "name": "Paphos",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320533",
+    "countryId": "ne:adm0:1159320533",
+    "bounds": [
+      32.271739,
+      34.660886,
+      32.783405000000016,
+      35.178046
+    ],
+    "label": [
+      32.49331193505988,
+      34.917959499999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

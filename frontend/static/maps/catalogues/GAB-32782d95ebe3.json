@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ne:adm1:1159311297",
+    "name": "Estuaire",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      9.298839,
+      -0.578001,
+      10.973987000000022,
+      1.061265
+    ],
+    "label": [
+      10.232777880091781,
+      0.242386
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313343",
+    "name": "Haut-Ogooué",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      12.741014,
+      -2.501603,
+      14.49899099999999,
+      0.04067
+    ],
+    "label": [
+      13.818355861198324,
+      -1.231888
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313335",
+    "name": "Moyen-Ogooué",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      9.561877,
+      -1.255479,
+      11.582838999999979,
+      0.235283
+    ],
+    "label": [
+      10.515870938175265,
+      -0.524645
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313339",
+    "name": "Ngounié",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      9.8724,
+      -2.804996,
+      12.499783999999977,
+      -0.575365
+    ],
+    "label": [
+      10.986135906912565,
+      -1.690413
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313341",
+    "name": "Nyanga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      9.961721,
+      -3.936856,
+      11.954907999999989,
+      -2.253764
+    ],
+    "label": [
+      11.058091972137564,
+      -3.1127719999999997
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311293",
+    "name": "Ogooué-Ivindo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      11.280118,
+      -0.753494,
+      14.468088000000023,
+      1.434436
+    ],
+    "label": [
+      12.710063585853947,
+      0.341762
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313345",
+    "name": "Ogooué-Lolo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      11.497831,
+      -1.924894,
+      13.558996999999977,
+      0.28143
+    ],
+    "label": [
+      12.517957704288019,
+      -0.820596
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313333",
+    "name": "Ogooué-Maritime",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      8.695567,
+      -2.745406,
+      10.607136000000025,
+      -0.271648
+    ],
+    "label": [
+      9.730322021551814,
+      -1.5088435
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159311295",
+    "name": "Woleu-Ntem",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320693",
+    "countryId": "ne:adm0:1159320693",
+    "bounds": [
+      10.364463,
+      0.230115,
+      13.298391999999978,
+      2.322495
+    ],
+    "label": [
+      12.256597369908846,
+      1.2778559999999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

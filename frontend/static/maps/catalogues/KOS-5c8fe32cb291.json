@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ne:adm1:1159317925",
+    "name": "Dečani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.064956,
+      42.437644,
+      20.43927400000001,
+      42.653108
+    ],
+    "label": [
+      20.20769627617087,
+      42.5460485
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317915",
+    "name": "Dragaš",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.552161,
+      41.84401,
+      20.78491200000002,
+      42.13507
+    ],
+    "label": [
+      20.667267995630525,
+      41.983601
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317929",
+    "name": "Gjakova",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.152702,
+      42.237123,
+      20.598050999999998,
+      42.540211
+    ],
+    "label": [
+      20.35229212376254,
+      42.3905665
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317897",
+    "name": "Glogovac",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.759178,
+      42.497096,
+      20.975188000000003,
+      42.71083
+    ],
+    "label": [
+      20.869395468163688,
+      42.601142499999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309479",
+    "name": "Gnjilane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      21.249555,
+      42.238663,
+      21.62186300000002,
+      42.568417
+    ],
+    "label": [
+      21.49095012826686,
+      42.4058025
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317921",
+    "name": "Istok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.319166,
+      42.66842,
+      20.645178999999985,
+      42.887467
+    ],
+    "label": [
+      20.487832100075966,
+      42.782127
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317939",
+    "name": "Kačanik",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      21.09314,
+      42.089706,
+      21.36060200000003,
+      42.32318
+    ],
+    "label": [
+      21.220467327383872,
+      42.205965000000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317923",
+    "name": "Klina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.457223,
+      42.502057,
+      20.75917800000002,
+      42.697187
+    ],
+    "label": [
+      20.612346946047225,
+      42.604301
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309487",
+    "name": "Kosovo Polje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.944418,
+      42.563289,
+      21.113653999999997,
+      42.653035
+    ],
+    "label": [
+      21.036316351088175,
+      42.608162
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317903",
+    "name": "Kosovo and Metohija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      21.082883,
+      42.553032,
+      21.479513999999995,
+      42.804322
+    ],
+    "label": [
+      21.252582699456234,
+      42.685655
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317913",
+    "name": "Kosovo-Pomoravlje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      21.399142,
+      42.449245,
+      21.77275800000001,
+      42.73225
+    ],
+    "label": [
+      21.59569235231317,
+      42.5888485
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317887",
+    "name": "Kosovska Mitrovica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.723898,
+      42.806886,
+      21.068512999999996,
+      43.054375
+    ],
+    "label": [
+      20.917144138427993,
+      42.929967
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317885",
+    "name": "Leposavić",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.597533,
+      42.970994,
+      20.99575199999998,
+      43.263071
+    ],
+    "label": [
+      20.799049899929347,
+      43.116788
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317905",
+    "name": "Lipljan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.852107,
+      42.445336,
+      21.326482,
+      42.609444
+    ],
+    "label": [
+      21.103615139106175,
+      42.526107999999994
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317919",
+    "name": "Mališevo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.541,
+      42.381232,
+      20.870055999999977,
+      42.609415
+    ],
+    "label": [
+      20.708582217625313,
+      42.487883499999995
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317911",
+    "name": "Novo Brdo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      21.293409,
+      42.52739,
+      21.480331999999976,
+      42.617137
+    ],
+    "label": [
+      21.394640315753687,
+      42.57381
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317899",
+    "name": "Obiliq",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.941853,
+      42.624829,
+      21.11108999999999,
+      42.794741
+    ],
+    "label": [
+      21.061508051271773,
+      42.706385499999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317931",
+    "name": "Orahovac",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.506273,
+      42.286357,
+      20.716205000000002,
+      42.502057
+    ],
+    "label": [
+      20.596828686132383,
+      42.3978985
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309477",
+    "name": "Peja",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.024751,
+      42.524826,
+      20.503377999999998,
+      42.824145
+    ],
+    "label": [
+      20.266843413366765,
+      42.6722665
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309481",
+    "name": "Plužine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.473665,
+      42.07379,
+      20.975144999999998,
+      42.327384
+    ],
+    "label": [
+      20.681113119176203,
+      42.19596
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317901",
+    "name": "Podujevo/Podujeva",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.987277,
+      42.754962,
+      21.408439999999985,
+      43.104148
+    ],
+    "label": [
+      21.145491004908934,
+      42.9306615
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317893",
+    "name": "Skenderaj/Srbica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.621822,
+      42.609415,
+      20.92588599999999,
+      42.845349
+    ],
+    "label": [
+      20.766261945671275,
+      42.7285405
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317917",
+    "name": "Suva Reka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.705949,
+      42.230859,
+      20.965656000000024,
+      42.473542
+    ],
+    "label": [
+      20.831133315818683,
+      42.346457
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317935",
+    "name": "Uroševac/ferizaj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.946982,
+      42.270972,
+      21.287031000000013,
+      42.450465
+    ],
+    "label": [
+      21.12254133470542,
+      42.3584405
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317907",
+    "name": "Viti/Vitina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      21.231068,
+      42.215021,
+      21.488023999999996,
+      42.427387
+    ],
+    "label": [
+      21.362172478370475,
+      42.3214355
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317889",
+    "name": "Vučitrn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.834158,
+      42.684372,
+      21.097406999999976,
+      42.932531
+    ],
+    "label": [
+      20.970921800905295,
+      42.8132215
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317895",
+    "name": "Zubin Potok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.450979,
+      42.794065,
+      20.79056700000001,
+      43.02213
+    ],
+    "label": [
+      20.629040250454953,
+      42.904346000000004
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309483",
+    "name": "Zvečan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.617273,
+      42.88894,
+      20.870055999999977,
+      43.052257
+    ],
+    "label": [
+      20.770854578119412,
+      42.967147499999996
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317933",
+    "name": "Štimlje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.893134,
+      42.35559,
+      21.095704000000012,
+      42.468414
+    ],
+    "label": [
+      21.008675773425917,
+      42.411538
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317937",
+    "name": "Štrpce",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321007",
+    "countryId": "ne:adm0:1159321007",
+    "bounds": [
+      20.846924,
+      42.134658,
+      21.123910000000024,
+      42.317127
+    ],
+    "label": [
+      20.972705480003228,
+      42.225485000000006
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

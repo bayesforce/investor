@@ -1,0 +1,322 @@
+[
+  {
+    "id": "ne:adm1:1159308043",
+    "name": "Arima",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.29555499999998,
+      10.607363,
+      -61.265221000000054,
+      10.653975
+    ],
+    "label": [
+      -61.27814131840495,
+      10.6298165
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308067",
+    "name": "Chaguanas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.46229499999998,
+      10.503132,
+      -61.36449199999993,
+      10.56628
+    ],
+    "label": [
+      -61.41542986829516,
+      10.5303655
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308055",
+    "name": "Couva-Tabaquite-Talparo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.487945000000025,
+      10.307123,
+      -61.19713799999994,
+      10.591447
+    ],
+    "label": [
+      -61.34521906538271,
+      10.4409665
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308039",
+    "name": "Diego Martin Regional Corporation",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.66759200000001,
+      10.667065,
+      -61.487998000000005,
+      10.75495
+    ],
+    "label": [
+      -61.57081091994131,
+      10.7182015
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308049",
+    "name": "Mayaro-Rio Claro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.24356899999998,
+      10.07518,
+      -60.96129300000001,
+      10.469542
+    ],
+    "label": [
+      -61.11197723942804,
+      10.2760135
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308057",
+    "name": "Penal-Debe Regional Corporation",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.52078,
+      10.069322,
+      -61.37283699999995,
+      10.259064
+    ],
+    "label": [
+      -61.423308005232215,
+      10.159379999999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308059",
+    "name": "Point Fortin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.70738699999998,
+      10.142379,
+      -61.62956600000007,
+      10.210069
+    ],
+    "label": [
+      -61.663388795324295,
+      10.176459
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308069",
+    "name": "Port of Spain",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.549072000000024,
+      10.635641,
+      -61.49161600000002,
+      10.678005
+    ],
+    "label": [
+      -61.50984774523903,
+      10.6572575
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308053",
+    "name": "Princes Town",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.44148999999999,
+      10.069322,
+      -61.17764200000005,
+      10.333065
+    ],
+    "label": [
+      -61.280174675564034,
+      10.150529
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308065",
+    "name": "San Fernando",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.489913,
+      10.248005,
+      -61.427846999999986,
+      10.310017
+    ],
+    "label": [
+      -61.451508544168156,
+      10.275743
+    ],
+    "classification": "City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308051",
+    "name": "San Juan–Laventille",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.51140800000002,
+      10.538117,
+      -61.33374399999997,
+      10.804104
+    ],
+    "label": [
+      -61.463224573870235,
+      10.6721135
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308047",
+    "name": "Sangre Grande Regional Corporation",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.23953799999998,
+      10.456365,
+      -60.907296999999915,
+      10.845282
+    ],
+    "label": [
+      -61.125203370578525,
+      10.650755
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308041",
+    "name": "Siparia Regional Corporation",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.92869999999999,
+      10.04206,
+      -61.46880100000004,
+      10.247504
+    ],
+    "label": [
+      -61.576285229587086,
+      10.145117500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308073",
+    "name": "Tobago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -60.70424200000002,
+      11.204169,
+      -60.52208400000001,
+      11.35106
+    ],
+    "label": [
+      -60.593412004400435,
+      11.2786315
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316403",
+    "name": "Tobago",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -60.84752400000002,
+      11.143256,
+      -60.646998999999994,
+      11.307976
+    ],
+    "label": [
+      -60.726733728532764,
+      11.224801
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308061",
+    "name": "Tunapuna-Piarco Regional Corporation",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321321",
+    "countryId": "ne:adm0:1159321321",
+    "bounds": [
+      -61.428544999999986,
+      10.565505,
+      -61.15695900000003,
+      10.804389
+    ],
+    "label": [
+      -61.319559882714856,
+      10.679064499999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

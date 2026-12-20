@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "ne:adm1:1159317087",
+    "name": "Agrigento",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.526134,
+      35.489244,
+      14.039304000000016,
+      37.7427
+    ],
+    "label": [
+      13.55959541539367,
+      37.416653499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316911",
+    "name": "Alessandria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.110422,
+      44.480648,
+      9.20593500000001,
+      45.204516
+    ],
+    "label": [
+      8.740485341062193,
+      44.840950500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309567",
+    "name": "Ancona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.746499,
+      43.20609,
+      13.64696600000002,
+      43.751519
+    ],
+    "label": [
+      13.22595726494336,
+      43.503299
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310915",
+    "name": "Aosta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      6.781994,
+      45.466286,
+      7.919546000000025,
+      45.984119
+    ],
+    "label": [
+      7.355271355647915,
+      45.7239015
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317005",
+    "name": "Arezzo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.39751,
+      43.160257,
+      12.35762699999998,
+      43.879143
+    ],
+    "label": [
+      11.771499246773368,
+      43.520498
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317029",
+    "name": "Ascoli Piceno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.194478,
+      42.687658,
+      13.905526000000009,
+      43.076464
+    ],
+    "label": [
+      13.51257491331715,
+      42.8778965
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316913",
+    "name": "Asti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      7.886719,
+      44.521737,
+      8.498854999999992,
+      45.132654
+    ],
+    "label": [
+      8.20670795891997,
+      44.8281845
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317043",
+    "name": "Avellino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.571965,
+      40.711382,
+      15.577940000000012,
+      41.289054
+    ],
+    "label": [
+      15.140493200296735,
+      41.001487
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309583",
+    "name": "Bari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      16.196624,
+      40.6932,
+      17.39888000000002,
+      41.235194
+    ],
+    "label": [
+      16.771479373232292,
+      40.963521
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317051",
+    "name": "Barletta-Andria-Trani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      15.858333,
+      40.903632,
+      16.544164000000023,
+      41.459459
+    ],
+    "label": [
+      16.16369455423591,
+      41.180081
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316963",
+    "name": "Belluno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.680759,
+      45.88057,
+      12.76172600000001,
+      46.675799
+    ],
+    "label": [
+      12.095709879924545,
+      46.279539
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317041",
+    "name": "Benevento",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.356589,
+      40.972747,
+      15.143452000000025,
+      41.482073
+    ],
+    "label": [
+      14.702176130150967,
+      41.245581
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310917",
+    "name": "Bergamo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.447766,
+      45.424264,
+      10.26137,
+      46.090926
+    ],
+    "label": [
+      9.758711487028396,
+      45.7553535
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316903",
+    "name": "Biella",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      7.880171,
+      45.378231,
+      8.290729999999996,
+      45.756974
+    ],
+    "label": [
+      8.08905836193447,
+      45.5670535
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316979",
+    "name": "Bologna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.808181,
+      44.067804,
+      11.824547999999993,
+      44.804152
+    ],
+    "label": [
+      11.399875949673246,
+      44.433319499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316927",
+    "name": "Brescia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.856699,
+      45.203065,
+      10.844897000000003,
+      46.35463
+    ],
+    "label": [
+      10.427765318257997,
+      45.7742445
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317053",
+    "name": "Brindisi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      17.315581,
+      40.379584,
+      18.098928,
+      40.893686
+    ],
+    "label": [
+      17.719176711226645,
+      40.6389895
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317103",
+    "name": "Cagliari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.599864,
+      38.864325,
+      9.646299999999997,
+      39.917323
+    ],
+    "label": [
+      9.167272629316258,
+      39.386089999999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317085",
+    "name": "Caltanissetta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.641577,
+      37.000579,
+      14.472341000000029,
+      37.733549
+    ],
+    "label": [
+      13.98122233040188,
+      37.363710499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309581",
+    "name": "Campobasso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.379353,
+      41.370133,
+      15.158789000000013,
+      42.077948
+    ],
+    "label": [
+      14.812861866725651,
+      41.723980499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315799",
+    "name": "Carbonia-Iglesias",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.22462,
+      38.954893,
+      8.84903300000002,
+      39.482605
+    ],
+    "label": [
+      8.565117333606773,
+      39.21483
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309403",
+    "name": "Caserta",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.743664,
+      40.936831,
+      14.531316000000004,
+      41.495663
+    ],
+    "label": [
+      14.10609502446517,
+      41.2151765
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317077",
+    "name": "Catania",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.352546,
+      37.051704,
+      15.259931999999992,
+      37.963229
+    ],
+    "label": [
+      14.94170161975078,
+      37.506099000000006
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317065",
+    "name": "Catanzaro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      16.096888,
+      38.465095,
+      16.90234099999998,
+      39.194269
+    ],
+    "label": [
+      16.43491161944104,
+      38.833051
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317035",
+    "name": "Chieti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.07356,
+      41.765718,
+      14.763413000000014,
+      42.446075
+    ],
+    "label": [
+      14.419742909426727,
+      42.1076235
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316943",
+    "name": "Como",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.900032,
+      45.648034,
+      9.440845000000024,
+      46.235681
+    ],
+    "label": [
+      9.133428967425735,
+      45.941098499999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309579",
+    "name": "Cosenza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      15.745808,
+      39.046909,
+      17.01920100000001,
+      40.136852
+    ],
+    "label": [
+      16.331862908117685,
+      39.597256
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316931",
+    "name": "Cremona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.462905,
+      44.919431,
+      10.566041999999982,
+      45.512034
+    ],
+    "label": [
+      10.044309020062244,
+      45.210459
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317061",
+    "name": "Crotone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      16.613181,
+      38.899075,
+      17.206390999999996,
+      39.479223
+    ],
+    "label": [
+      16.879799459938116,
+      39.184535499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316915",
+    "name": "Cuneo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      6.835737,
+      44.090799,
+      8.265856999999983,
+      44.855183
+    ],
+    "label": [
+      7.530024393577841,
+      44.4720405
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317075",
+    "name": "Enna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.069363,
+      37.293425,
+      14.835615000000018,
+      37.875964
+    ],
+    "label": [
+      14.488952488426369,
+      37.585574
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317025",
+    "name": "Fermo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.216231,
+      42.889356,
+      13.853484999999978,
+      43.292246
+    ],
+    "label": [
+      13.642949919370636,
+      43.091019
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316981",
+    "name": "Ferrara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.23489,
+      44.550708,
+      12.393395999999996,
+      44.98558
+    ],
+    "label": [
+      11.829452192158737,
+      44.768583500000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317003",
+    "name": "Florence",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.711106,
+      43.452229,
+      11.747380000000021,
+      44.234928
+    ],
+    "label": [
+      11.375672994541524,
+      43.8420735
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317049",
+    "name": "Foggia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.931943,
+      41.055122,
+      16.193043999999986,
+      41.944078
+    ],
+    "label": [
+      15.450810192091541,
+      41.492474
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316985",
+    "name": "Forlì-Cesena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.650063,
+      43.754177,
+      12.458017999999981,
+      44.330279
+    ],
+    "label": [
+      12.035949188161728,
+      44.040437499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317017",
+    "name": "Frosinone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.997053,
+      41.308577,
+      14.010081000000014,
+      41.947046
+    ],
+    "label": [
+      13.575536780185757,
+      41.626647500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316967",
+    "name": "Gorizia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.37672,
+      45.675442,
+      13.622816999999998,
+      46.006311
+    ],
+    "label": [
+      13.491092296794912,
+      45.847435
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309441",
+    "name": "Grosseto",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.705054,
+      42.318728,
+      11.807892999999979,
+      43.192633
+    ],
+    "label": [
+      11.304109831118765,
+      42.7787345
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316921",
+    "name": "Imperia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      7.477869,
+      43.784491,
+      8.130225999999993,
+      44.143917
+    ],
+    "label": [
+      7.846873353642675,
+      43.95536
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317037",
+    "name": "Isernia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.945701,
+      41.388744,
+      14.519032999999979,
+      41.906233
+    ],
+    "label": [
+      14.200841611017335,
+      41.648516
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317033",
+    "name": "L'Aquila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.011995,
+      41.686913,
+      14.229411000000027,
+      42.603766
+    ],
+    "label": [
+      13.555244100019381,
+      42.14429
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316923",
+    "name": "La Spezia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.473782,
+      44.041164,
+      10.056892000000005,
+      44.429177
+    ],
+    "label": [
+      9.689774741958795,
+      44.2348845
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317019",
+    "name": "Latina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.560017,
+      40.785875,
+      13.872575999999981,
+      41.71272
+    ],
+    "label": [
+      13.017834888546666,
+      41.4591335
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317055",
+    "name": "Lecce",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      17.764022,
+      39.796617,
+      18.517426,
+      40.517934
+    ],
+    "label": [
+      18.223072446757943,
+      40.157762
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316945",
+    "name": "Lecco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.245398,
+      45.651165,
+      9.54011700000001,
+      46.162051
+    ],
+    "label": [
+      9.400497065554642,
+      45.906448499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309573",
+    "name": "Liguria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.564158,
+      44.215237,
+      9.571515999999974,
+      44.684763
+    ],
+    "label": [
+      9.054354049231254,
+      44.450936
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316989",
+    "name": "Livorno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.784595,
+      42.32392,
+      10.790954999999997,
+      43.636305
+    ],
+    "label": [
+      10.270166586127434,
+      42.79442
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316933",
+    "name": "Lodi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.311997,
+      45.068252,
+      9.89958999999999,
+      45.470297
+    ],
+    "label": [
+      9.50598640251265,
+      45.2695545
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316997",
+    "name": "Lucca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.143297,
+      43.755551,
+      10.735890999999981,
+      44.282389
+    ],
+    "label": [
+      10.456331511465528,
+      44.017547
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317023",
+    "name": "Macerata",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.833884,
+      42.823613,
+      13.744997000000012,
+      43.475281
+    ],
+    "label": [
+      13.142481669733499,
+      43.1506105
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316929",
+    "name": "Mantua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.317817,
+      44.913488,
+      11.421504000000027,
+      45.423847
+    ],
+    "label": [
+      10.680989781236606,
+      45.16842
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316995",
+    "name": "Massa-Carrara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.686982,
+      43.975092,
+      10.25394399999999,
+      44.482967
+    ],
+    "label": [
+      10.043372224456974,
+      44.230797499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309577",
+    "name": "Matera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      15.939801,
+      40.05553,
+      16.863276999999982,
+      40.837547
+    ],
+    "label": [
+      16.46846102731484,
+      40.454318
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317089",
+    "name": "Medio Campidano",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.385997,
+      39.374851,
+      9.073109999999986,
+      39.785806
+    ],
+    "label": [
+      8.733849492446275,
+      39.5806135
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317073",
+    "name": "Messina",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.179582,
+      37.799489,
+      15.651621999999975,
+      38.811957
+    ],
+    "label": [
+      15.031236292352252,
+      38.065436000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316939",
+    "name": "Milan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.705178,
+      45.264962,
+      9.533943000000022,
+      45.645254
+    ],
+    "label": [
+      9.11014216037601,
+      45.4567395
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309571",
+    "name": "Modena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.47123,
+      44.113513,
+      11.368637999999976,
+      44.961905
+    ],
+    "label": [
+      10.946205004924321,
+      44.5473025
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316947",
+    "name": "Monza and Brianza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.053005,
+      45.539005,
+      9.49643500000002,
+      45.742758
+    ],
+    "label": [
+      9.274502361617955,
+      45.640261
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317039",
+    "name": "Naples",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.849132,
+      40.570624,
+      14.669084999999995,
+      41.017637
+    ],
+    "label": [
+      14.463947866435891,
+      40.793241
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316909",
+    "name": "Novara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.310527,
+      45.304085,
+      8.832003999999984,
+      45.868936
+    ],
+    "label": [
+      8.545155768346154,
+      45.5893115
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317097",
+    "name": "Nuoro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.610784,
+      39.826213,
+      9.826670999999976,
+      40.69866
+    ],
+    "label": [
+      9.138438584633672,
+      40.259016
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317101",
+    "name": "Ogliastra",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.272974,
+      39.549088,
+      9.732269999999971,
+      40.224523
+    ],
+    "label": [
+      9.481848119165942,
+      39.888496
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317095",
+    "name": "Olbia-Tempio",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.81125,
+      40.536754,
+      9.74884400000002,
+      41.262641
+    ],
+    "label": [
+      9.298222138165698,
+      40.900153
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317091",
+    "name": "Oristano",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.377208,
+      39.632338,
+      9.159265000000005,
+      40.424617
+    ],
+    "label": [
+      8.680286738920634,
+      40.025678
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316953",
+    "name": "Padua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.40074,
+      45.098695,
+      12.201863000000003,
+      45.687101
+    ],
+    "label": [
+      11.801387568748908,
+      45.3923655
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317071",
+    "name": "Palermo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.93509,
+      37.539255,
+      14.292516999999975,
+      38.717515
+    ],
+    "label": [
+      13.607231754972844,
+      37.877442
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316975",
+    "name": "Parma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.436055,
+      44.341814,
+      10.501513999999986,
+      45.046554
+    ],
+    "label": [
+      10.098542788802554,
+      44.69731
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316935",
+    "name": "Pavia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.498371,
+      44.67882,
+      9.546071999999981,
+      45.40818
+    ],
+    "label": [
+      9.131162095059079,
+      45.0431265
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309569",
+    "name": "Perugia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.917756,
+      42.59757,
+      13.256374999999991,
+      43.63147
+    ],
+    "label": [
+      12.401250414132441,
+      43.1094505
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317021",
+    "name": "Pesaro and Urbino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.193491,
+      43.428872,
+      13.177206000000012,
+      43.972398
+    ],
+    "label": [
+      12.70498827894135,
+      43.7043215
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309563",
+    "name": "Pescara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.765415,
+      42.075115,
+      14.257159000000001,
+      42.545681
+    ],
+    "label": [
+      13.954144346276554,
+      42.3041745
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316977",
+    "name": "Piacenza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.201431,
+      44.551048,
+      10.071877000000029,
+      45.138488
+    ],
+    "label": [
+      9.656386928793907,
+      44.8428895
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316993",
+    "name": "Pisa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.261771,
+      43.108478,
+      11.006858000000022,
+      43.824732
+    ],
+    "label": [
+      10.682251167465886,
+      43.4671765
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316999",
+    "name": "Pistoia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.610537,
+      43.796024,
+      11.062711999999976,
+      44.162012
+    ],
+    "label": [
+      10.865167441423415,
+      43.978925000000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316965",
+    "name": "Pordenone",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.335918,
+      45.800568,
+      12.977958999999998,
+      46.404181
+    ],
+    "label": [
+      12.714901901583811,
+      46.103027
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317059",
+    "name": "Potenza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      15.34426,
+      39.9008,
+      16.398820999999998,
+      41.136817
+    ],
+    "label": [
+      15.821368447454862,
+      40.51768199999999
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317001",
+    "name": "Prato",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.964099,
+      43.759055,
+      11.207226999999989,
+      44.105037
+    ],
+    "label": [
+      11.094312231954888,
+      43.936622
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317083",
+    "name": "Ragusa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.334588,
+      36.68887,
+      15.000310000000013,
+      37.135013
+    ],
+    "label": [
+      14.646108364112823,
+      36.9068325
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316983",
+    "name": "Ravenna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.526269,
+      44.117462,
+      12.389985000000024,
+      44.629755
+    ],
+    "label": [
+      12.059286655946327,
+      44.374172
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317069",
+    "name": "Reggio Calabria",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      15.624034,
+      37.919013,
+      16.573491999999987,
+      38.568026
+    ],
+    "label": [
+      15.971525516136804,
+      38.2470765
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316971",
+    "name": "Reggio Emilia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.135708,
+      44.22459,
+      10.887785000000008,
+      44.990381
+    ],
+    "label": [
+      10.591937764059088,
+      44.5982075
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317015",
+    "name": "Rieti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.453362,
+      42.098296,
+      13.386759999999981,
+      42.744622
+    ],
+    "label": [
+      12.871443714353669,
+      42.42136
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316987",
+    "name": "Rimini",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.102239,
+      43.742862,
+      12.753834999999981,
+      44.166409
+    ],
+    "label": [
+      12.619376529905082,
+      43.954246499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309565",
+    "name": "Rome",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.739819,
+      41.42094,
+      13.297857000000022,
+      42.295772
+    ],
+    "label": [
+      12.68897411275624,
+      41.862826
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316951",
+    "name": "Rovigo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.190923,
+      44.793452,
+      12.533864999999992,
+      45.172349
+    ],
+    "label": [
+      11.610367768443478,
+      44.9822555
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317047",
+    "name": "Salerno",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.471365,
+      39.99397,
+      15.790547000000004,
+      40.848931
+    ],
+    "label": [
+      15.304253666162808,
+      40.4210955
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317093",
+    "name": "Sassari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.1338,
+      40.305327,
+      9.280553999999995,
+      41.126125
+    ],
+    "label": [
+      8.676106384973401,
+      40.636928999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316917",
+    "name": "Savona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      7.981772,
+      43.940343,
+      8.668264000000022,
+      44.534591
+    ],
+    "label": [
+      8.251791284012226,
+      44.237508500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317007",
+    "name": "Siena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.91165,
+      42.795466,
+      11.977807999999982,
+      43.548239
+    ],
+    "label": [
+      11.463928407102745,
+      43.170534
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316925",
+    "name": "Sondrio",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      9.224845,
+      46.011429,
+      10.639276999999993,
+      46.626974
+    ],
+    "label": [
+      10.249599646630845,
+      46.3156885
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317079",
+    "name": "Syracuse",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      14.77697,
+      36.654934,
+      15.332366999999977,
+      37.411836
+    ],
+    "label": [
+      15.084302978013696,
+      37.033983
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317057",
+    "name": "Taranto",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      16.69659,
+      40.293433,
+      17.798496,
+      40.76494
+    ],
+    "label": [
+      17.089515426291904,
+      40.5285255
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317031",
+    "name": "Teramo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.335234,
+      42.420086,
+      14.151262999999972,
+      42.901561
+    ],
+    "label": [
+      13.68911004925009,
+      42.661571
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317011",
+    "name": "Terni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.889016,
+      42.368472,
+      12.901977999999986,
+      42.938487
+    ],
+    "label": [
+      12.443201115779111,
+      42.653358499999996
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309345",
+    "name": "Trapani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.922211,
+      36.74136,
+      13.09063500000002,
+      38.192776
+    ],
+    "label": [
+      12.711319094318933,
+      37.8778535
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316949",
+    "name": "Trentino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.459145,
+      45.681652,
+      11.971281999999974,
+      46.530313
+    ],
+    "label": [
+      11.177781982278853,
+      46.106163499999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310921",
+    "name": "Trentino-South Tyrol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.369165,
+      46.223893,
+      12.46963199999999,
+      47.085215
+    ],
+    "label": [
+      11.229276750171199,
+      46.6540765
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316961",
+    "name": "Treviso",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.741536,
+      45.533029,
+      12.672802999999988,
+      46.082213
+    ],
+    "label": [
+      12.212202732338135,
+      45.8076265
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316969",
+    "name": "Trieste",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      13.583327,
+      45.58125,
+      13.894685999999979,
+      45.806482
+    ],
+    "label": [
+      13.775073583081703,
+      45.697678999999994
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310913",
+    "name": "Turin",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      6.602728,
+      44.71212,
+      8.151906999999994,
+      45.602693
+    ],
+    "label": [
+      7.505131944839998,
+      45.1573995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310919",
+    "name": "Udine",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      12.500092,
+      45.652321,
+      13.701054999999997,
+      46.640996
+    ],
+    "label": [
+      13.285504774466963,
+      46.14159050000001
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316941",
+    "name": "Varese",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      8.56541,
+      45.556781,
+      9.063662000000022,
+      46.108235
+    ],
+    "label": [
+      8.751111966523801,
+      45.830791500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308507",
+    "name": "Venice",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.961943,
+      45.058244,
+      13.095627999999977,
+      45.85617
+    ],
+    "label": [
+      12.61948332527917,
+      45.573927999999995
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316907",
+    "name": "Verbano-Cusio-Ossola",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      7.84962,
+      45.769323,
+      8.734225999999978,
+      46.452179
+    ],
+    "label": [
+      8.361617104789287,
+      46.112122
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316905",
+    "name": "Vercelli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      7.847717,
+      45.159516,
+      8.559037999999987,
+      45.947664
+    ],
+    "label": [
+      8.34231393957143,
+      45.549267
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316957",
+    "name": "Verona",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      10.64053,
+      45.053036,
+      11.487158000000022,
+      45.834054
+    ],
+    "label": [
+      10.985926266308436,
+      45.444842
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317067",
+    "name": "Vibo Valentia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      15.833669,
+      38.431664,
+      16.43500499999999,
+      38.825458
+    ],
+    "label": [
+      16.096543372919463,
+      38.631008
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316959",
+    "name": "Vicenza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.130718,
+      45.24388,
+      11.830788999999982,
+      46.015977
+    ],
+    "label": [
+      11.405877663216476,
+      45.628758000000005
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317013",
+    "name": "Viterbo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320919",
+    "countryId": "ne:adm0:1159320919",
+    "bounds": [
+      11.451496,
+      42.147075,
+      12.520398999999998,
+      42.850387
+    ],
+    "label": [
+      11.937703966893329,
+      42.502120500000004
+    ],
+    "classification": "Province",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

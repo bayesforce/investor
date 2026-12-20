@@ -1,0 +1,62 @@
+[
+  {
+    "id": "ne:adm1:1159315959",
+    "name": "Ascension",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320733",
+    "countryId": "ne:adm0:1159320733",
+    "bounds": [
+      -14.41771399999999,
+      -7.979669,
+      -14.294789000000037,
+      -7.877862
+    ],
+    "label": [
+      -14.359368751745205,
+      -7.9333635000000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315957",
+    "name": "Saint Helena",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320733",
+    "countryId": "ne:adm0:1159320733",
+    "bounds": [
+      -5.789539999999988,
+      -16.01572,
+      -5.650379999999984,
+      -15.902114
+    ],
+    "label": [
+      -5.712853537482152,
+      -15.9545225
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315481",
+    "name": "Tristan da Cunha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320733",
+    "countryId": "ne:adm0:1159320733",
+    "bounds": [
+      -12.335316999999975,
+      -40.397882,
+      -9.895374999999945,
+      -37.055759
+    ],
+    "label": [
+      -12.265178888107883,
+      -37.101332
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

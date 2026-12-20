@@ -1,0 +1,342 @@
+[
+  {
+    "id": "ne:adm1:1159309087",
+    "name": "Boaco",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -85.978364,
+      12.041333,
+      -84.96852899999993,
+      12.793664
+    ],
+    "label": [
+      -85.54915009691169,
+      12.4200045
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309063",
+    "name": "Carazo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.502341,
+      11.519466,
+      -86.07246700000002,
+      11.956997
+    ],
+    "label": [
+      -86.28075189921192,
+      11.736545
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309077",
+    "name": "Chinandega",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -87.68582100000003,
+      12.458384,
+      -86.65460200000001,
+      13.29335
+    ],
+    "label": [
+      -87.15838125419688,
+      12.882940999999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309091",
+    "name": "Chontales",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -85.65665200000001,
+      11.631461,
+      -84.57462499999997,
+      12.649512
+    ],
+    "label": [
+      -85.19977004475449,
+      12.0967295
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309079",
+    "name": "Estelí",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.73221999999998,
+      12.848518,
+      -86.09951899999999,
+      13.438121
+    ],
+    "label": [
+      -86.46711948289841,
+      13.135594000000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309065",
+    "name": "Granada",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.12321300000002,
+      11.604718,
+      -85.52291399999996,
+      12.20618
+    ],
+    "label": [
+      -85.8273297952799,
+      11.908059
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309067",
+    "name": "Jinotega",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.24785700000001,
+      12.993936,
+      -84.83546199999995,
+      14.602541
+    ],
+    "label": [
+      -85.39226727526824,
+      13.803925
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309069",
+    "name": "León",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -87.17357300000003,
+      12.000523,
+      -86.26390200000003,
+      13.121525
+    ],
+    "label": [
+      -86.65220270044114,
+      12.5617015
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309081",
+    "name": "Madriz",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.76413000000002,
+      13.200357,
+      -86.05967699999997,
+      13.660148
+    ],
+    "label": [
+      -86.62457671266277,
+      13.429607
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309073",
+    "name": "Managua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.67072100000001,
+      11.766775,
+      -85.82806300000004,
+      12.636464
+    ],
+    "label": [
+      -86.2071255872309,
+      12.200961
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309075",
+    "name": "Masaya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.28142000000003,
+      11.856176,
+      -85.96404999999999,
+      12.152282
+    ],
+    "label": [
+      -86.08181981416217,
+      12.011205499999999
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309083",
+    "name": "Matagalpa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.28881000000001,
+      12.522078,
+      -84.69645300000002,
+      13.381535
+    ],
+    "label": [
+      -85.45640494398226,
+      12.952401
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309037",
+    "name": "North Caribbean Coast",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -85.50637699999999,
+      13.030264,
+      -82.72569700000003,
+      15.03097
+    ],
+    "label": [
+      -84.12553405699653,
+      14.0282915
+    ],
+    "classification": "Autonomous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309085",
+    "name": "Nueva Segovia",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.77405299999998,
+      13.485172,
+      -85.74311499999999,
+      14.055164
+    ],
+    "label": [
+      -86.05127134689681,
+      13.7704785
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308137",
+    "name": "Rivas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -86.17520100000002,
+      10.939359,
+      -84.88496900000001,
+      11.682052
+    ],
+    "label": [
+      -85.58370438710347,
+      11.260336500000001
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315817",
+    "name": "Río San Juan",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -85.34097500000001,
+      10.713482,
+      -83.66013399999991,
+      11.870542
+    ],
+    "label": [
+      -84.80630345786372,
+      11.288097
+    ],
+    "classification": "Department",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308989",
+    "name": "South Caribbean Coast",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321091",
+    "countryId": "ne:adm0:1159321091",
+    "bounds": [
+      -85.227893,
+      10.943996,
+      -83.02114799999998,
+      13.282342
+    ],
+    "label": [
+      -84.23692509898964,
+      12.113511500000001
+    ],
+    "classification": "Autonomous Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

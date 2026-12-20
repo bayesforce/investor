@@ -1,0 +1,862 @@
+[
+  {
+    "id": "ne:adm1:1159314623",
+    "name": "Baranya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      17.617044,
+      45.741343,
+      18.852420999999993,
+      46.411612
+    ],
+    "label": [
+      17.89625183205132,
+      46.078841499999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314649",
+    "name": "Borsod-Abaúj-Zemplén",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.038303,
+      47.672336,
+      22.158262999999977,
+      48.569233
+    ],
+    "label": [
+      21.151393614398085,
+      48.120605
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314635",
+    "name": "Budapest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.929625,
+      47.360159,
+      19.326707,
+      47.60681
+    ],
+    "label": [
+      19.139487307433868,
+      47.4668445
+    ],
+    "classification": "Capital City",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314637",
+    "name": "Bács-Kiskun",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.785758,
+      45.905582,
+      20.15404699999999,
+      47.151644
+    ],
+    "label": [
+      19.365791205710728,
+      46.522923
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314655",
+    "name": "Békés",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.407881,
+      46.231339,
+      21.671369000000027,
+      47.23598
+    ],
+    "label": [
+      20.787609807996603,
+      46.7295905
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316067",
+    "name": "Békéscsaba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.975302,
+      46.665672,
+      21.206981999999982,
+      46.852188
+    ],
+    "label": [
+      21.087298552185253,
+      46.753299999999996
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314657",
+    "name": "Csongrád-Csanád",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      19.653095,
+      46.108091,
+      20.787369000000012,
+      46.803345
+    ],
+    "label": [
+      20.036134314311035,
+      46.4655785
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316079",
+    "name": "Debrecen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      21.416112,
+      47.390581,
+      21.86276399999997,
+      47.732283
+    ],
+    "label": [
+      21.641075775783406,
+      47.560967
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316081",
+    "name": "Dunaújváros",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.828425,
+      46.848407,
+      18.966935999999976,
+      47.015858
+    ],
+    "label": [
+      18.898490387678144,
+      46.9287305
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316069",
+    "name": "Eger",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.296598,
+      47.811386,
+      20.465035,
+      48.045516
+    ],
+    "label": [
+      20.384488619600198,
+      47.925224
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314639",
+    "name": "Fejér",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.094844,
+      46.702059,
+      18.967968999999982,
+      47.561852
+    ],
+    "label": [
+      18.7242381578905,
+      47.125550000000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316035",
+    "name": "Győr",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      17.504827,
+      47.586852,
+      17.804085999999984,
+      47.737058
+    ],
+    "label": [
+      17.673003403886938,
+      47.656313
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314625",
+    "name": "Győr-Moson-Sopron",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      16.557753,
+      47.398399,
+      17.929065999999978,
+      48.020274
+    ],
+    "label": [
+      17.325301698640693,
+      47.7107065
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314659",
+    "name": "Hajdú-Bihar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.819226,
+      46.940753,
+      22.154177000000004,
+      47.960535
+    ],
+    "label": [
+      21.261725682062327,
+      47.448531
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314661",
+    "name": "Heves",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      19.580748,
+      47.425219,
+      20.77406000000002,
+      48.151402
+    ],
+    "label": [
+      20.08886567155857,
+      47.773621500000004
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316063",
+    "name": "Hódmezővásárhely",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.188243,
+      46.245915,
+      20.616963999999996,
+      46.532561
+    ],
+    "label": [
+      20.400134674907715,
+      46.3975975
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314663",
+    "name": "Jász-Nagykun-Szolnok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      19.664567,
+      46.764355,
+      21.027895,
+      47.679364
+    ],
+    "label": [
+      20.626533989862338,
+      47.2241545
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316051",
+    "name": "Kaposvár",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      17.706964,
+      46.247567,
+      17.880533000000014,
+      46.454059
+    ],
+    "label": [
+      17.796491768518177,
+      46.344826
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316059",
+    "name": "Kecskemét",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      19.556275,
+      46.785052,
+      19.819079999999985,
+      47.014762
+    ],
+    "label": [
+      19.67190101190274,
+      46.8871455
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314641",
+    "name": "Komárom-Esztergom",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      17.879043,
+      47.342434,
+      18.93468999999999,
+      47.832194
+    ],
+    "label": [
+      18.14643357654242,
+      47.589913
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316075",
+    "name": "Miskolc",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.472814,
+      48.002737,
+      20.903322000000003,
+      48.222788
+    ],
+    "label": [
+      20.678464749999996,
+      48.107375000000005
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316049",
+    "name": "Nagykanizsa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      16.91812,
+      46.376506,
+      17.068558999999993,
+      46.561584
+    ],
+    "label": [
+      16.97808689333602,
+      46.475059
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316077",
+    "name": "Nyíregyháza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      21.61986,
+      47.833501,
+      21.898085999999978,
+      48.036794
+    ],
+    "label": [
+      21.763135901804773,
+      47.943526500000004
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314647",
+    "name": "Nógrád",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.933595,
+      47.706029,
+      20.09585900000002,
+      48.227006
+    ],
+    "label": [
+      19.45323220515678,
+      47.962008499999996
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314643",
+    "name": "Pest",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.684989,
+      46.945507,
+      20.202106000000015,
+      48.054349
+    ],
+    "label": [
+      19.53056807339703,
+      47.4996465
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316053",
+    "name": "Pécs",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.125097,
+      45.984786,
+      18.37048900000002,
+      46.170326
+    ],
+    "label": [
+      18.24956067959824,
+      46.0760595
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316071",
+    "name": "Salgótarján",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      19.710559,
+      48.040089,
+      19.905069000000026,
+      48.159
+    ],
+    "label": [
+      19.80715998575488,
+      48.1100165
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314627",
+    "name": "Somogy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      16.879312,
+      45.850587,
+      18.219178,
+      46.971965
+    ],
+    "label": [
+      17.391750488645496,
+      46.4142
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316033",
+    "name": "Sopron",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      16.407815,
+      47.62984,
+      16.71678300000002,
+      47.754192
+    ],
+    "label": [
+      16.597129795071474,
+      47.694393500000004
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314653",
+    "name": "Szabolcs-Szatmár-Bereg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      21.113678,
+      47.582213,
+      22.87760099999997,
+      48.418157
+    ],
+    "label": [
+      22.36420617230983,
+      48.0009615
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316061",
+    "name": "Szeged",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.009804,
+      46.145298,
+      20.270926999999972,
+      46.355083
+    ],
+    "label": [
+      20.170734991486,
+      46.245913
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316057",
+    "name": "Szekszárd",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.614605,
+      46.298719,
+      18.887481999999977,
+      46.41649
+    ],
+    "label": [
+      18.712025945864156,
+      46.3576315
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316065",
+    "name": "Szolnok",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      20.022375,
+      47.098445,
+      20.304378999999983,
+      47.341434
+    ],
+    "label": [
+      20.16798736812509,
+      47.228094999999996
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316031",
+    "name": "Szombathely",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      16.527327,
+      47.147646,
+      16.696501000000012,
+      47.2909
+    ],
+    "label": [
+      16.61890558838119,
+      47.226222
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316043",
+    "name": "Székesfehérvár",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.328945,
+      47.065668,
+      18.57643200000001,
+      47.307158
+    ],
+    "label": [
+      18.45955420130604,
+      47.18445
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316039",
+    "name": "Tatabánya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.372872,
+      47.505369,
+      18.524047999999993,
+      47.620762
+    ],
+    "label": [
+      18.44995308223813,
+      47.5657885
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314645",
+    "name": "Tolna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.037897,
+      46.099667,
+      19.001765999999975,
+      46.848407
+    ],
+    "label": [
+      18.48875995688866,
+      46.471621
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314621",
+    "name": "Vas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      16.094035,
+      46.696467,
+      17.302333999999973,
+      47.45421
+    ],
+    "label": [
+      16.83842462261989,
+      47.0750995
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314629",
+    "name": "Veszprém",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      17.098006,
+      46.649246,
+      18.22961600000002,
+      47.493174
+    ],
+    "label": [
+      17.52589866545715,
+      47.0821665
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316045",
+    "name": "Veszprém",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      17.824591,
+      47.010218,
+      18.00654000000003,
+      47.228078
+    ],
+    "label": [
+      17.918281839494725,
+      47.108374999999995
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314631",
+    "name": "Zala",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      16.366216,
+      46.301774,
+      17.22657700000002,
+      47.046844
+    ],
+    "label": [
+      16.775316774344418,
+      46.674697
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316047",
+    "name": "Zalaegerszeg",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      16.77078,
+      46.781304,
+      16.912660000000017,
+      46.908672
+    ],
+    "label": [
+      16.83689968064936,
+      46.857516000000004
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316041",
+    "name": "Érd",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320841",
+    "countryId": "ne:adm0:1159320841",
+    "bounds": [
+      18.819388,
+      47.303754,
+      18.95546300000001,
+      47.461832
+    ],
+    "label": [
+      18.900066283349048,
+      47.3782395
+    ],
+    "classification": "Urban county",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

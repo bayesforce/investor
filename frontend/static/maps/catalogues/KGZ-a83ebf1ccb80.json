@@ -1,0 +1,162 @@
+[
+  {
+    "id": "ne:adm1:1159309469",
+    "name": "Batken",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320977",
+    "countryId": "ne:adm0:1159320977",
+    "bounds": [
+      69.226296,
+      39.382093,
+      72.550228,
+      40.324413
+    ],
+    "label": [
+      71.59240043674325,
+      39.8529945
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309459",
+    "name": "Bishkek",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320977",
+    "countryId": "ne:adm0:1159320977",
+    "bounds": [
+      74.503701,
+      42.778733,
+      74.67175299999997,
+      42.937793
+    ],
+    "label": [
+      74.58808012281268,
+      42.8544
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309461",
+    "name": "Chuy",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320977",
+    "countryId": "ne:adm0:1159320977",
+    "bounds": [
+      73.068956,
+      41.86437,
+      77.22229499999997,
+      43.261702
+    ],
+    "label": [
+      74.61161094724818,
+      42.5627255
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309463",
+    "name": "Issyk-Kul",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320977",
+    "countryId": "ne:adm0:1159320977",
+    "bounds": [
+      75.637068,
+      41.172856,
+      80.25756100000001,
+      42.922239
+    ],
+    "label": [
+      78.1388586767277,
+      42.044876
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309471",
+    "name": "Jalal-Abad",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320977",
+    "countryId": "ne:adm0:1159320977",
+    "bounds": [
+      70.148255,
+      40.818181,
+      74.75304,
+      42.206468
+    ],
+    "label": [
+      73.20720246180727,
+      41.510129000000006
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309465",
+    "name": "Naryn",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320977",
+    "countryId": "ne:adm0:1159320977",
+    "bounds": [
+      73.722095,
+      40.291702,
+      78.231335,
+      42.459786
+    ],
+    "label": [
+      76.02212839922078,
+      41.374516
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309475",
+    "name": "Osh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320977",
+    "countryId": "ne:adm0:1159320977",
+    "bounds": [
+      71.492101,
+      39.189237,
+      74.86212799999998,
+      41.139711
+    ],
+    "label": [
+      73.35173702639253,
+      40.167367999999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159309473",
+    "name": "Talas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320977",
+    "countryId": "ne:adm0:1159320977",
+    "bounds": [
+      70.852657,
+      42.05981,
+      73.69289800000001,
+      42.834053
+    ],
+    "label": [
+      72.12891907279956,
+      42.444374
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

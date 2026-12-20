@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ne:adm1:1159310047",
+    "name": "Belait",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320451",
+    "countryId": "ne:adm0:1159320451",
+    "bounds": [
+      113.99879,
+      4.016681,
+      114.817208,
+      4.681248
+    ],
+    "label": [
+      114.51430350910161,
+      4.3536885000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310049",
+    "name": "Brunei-Muara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320451",
+    "countryId": "ne:adm0:1159320451",
+    "bounds": [
+      114.73618,
+      4.730585,
+      115.10320100000001,
+      5.057196
+    ],
+    "label": [
+      114.87262670195904,
+      4.8939070000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310045",
+    "name": "Temburong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320451",
+    "countryId": "ne:adm0:1159320451",
+    "bounds": [
+      115.022777,
+      4.313769,
+      115.36074100000002,
+      4.90884
+    ],
+    "label": [
+      115.15940253318053,
+      4.6043970000000005
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310051",
+    "name": "Tutong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159320451",
+    "countryId": "ne:adm0:1159320451",
+    "bounds": [
+      114.494444,
+      4.30024,
+      114.84790400000003,
+      4.898749
+    ],
+    "label": [
+      114.66407315774477,
+      4.6006105
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "id": "ne:adm1:1159314031",
+    "name": "Adrar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -14.295597999999984,
+      18.557007,
+      -6.371634000000029,
+      24.275967
+    ],
+    "label": [
+      -9.439711093594136,
+      21.4234735
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314025",
+    "name": "Assaba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -12.836472000000015,
+      15.102904,
+      -10.584746000000052,
+      18.310924
+    ],
+    "label": [
+      -11.856539506392618,
+      16.7150395
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314015",
+    "name": "Brakna",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -14.948934000000008,
+      16.1185,
+      -12.310225000000003,
+      18.557007
+    ],
+    "label": [
+      -13.260290972730818,
+      17.315494
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159313977",
+    "name": "Dakhlet Nouadhibou",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -17.08117500000003,
+      19.408271,
+      -14.173185999999987,
+      21.333226
+    ],
+    "label": [
+      -16.04967051781133,
+      20.3634705
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314029",
+    "name": "Gorgol",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -13.722775000000013,
+      15.131136,
+      -12.004895000000033,
+      16.858299
+    ],
+    "label": [
+      -12.696645208730748,
+      16.0023315
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314027",
+    "name": "Guidimaka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -12.746639000000016,
+      14.734399,
+      -11.50032600000003,
+      16.055429
+    ],
+    "label": [
+      -12.204610734363404,
+      15.4015415
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314033",
+    "name": "Hodh Ech Chargui",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -9.149745999999993,
+      15.493422,
+      -5.353285999999969,
+      23.123981
+    ],
+    "label": [
+      -7.053590978968931,
+      19.328744
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314035",
+    "name": "Hodh El Gharbi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -11.093633000000011,
+      15.364748,
+      -8.289230000000032,
+      17.72282
+    ],
+    "label": [
+      -9.73333413034874,
+      16.5538605
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314017",
+    "name": "Inchiri",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -16.53547100000003,
+      18.995876,
+      -14.15447899999998,
+      21.150802
+    ],
+    "label": [
+      -15.047073088019781,
+      20.164493
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314019",
+    "name": "Nouakchott",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -16.06011799999999,
+      17.886402,
+      -15.780012999999997,
+      18.393064
+    ],
+    "label": [
+      -15.905149474258046,
+      18.0507875
+    ],
+    "classification": "District",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314037",
+    "name": "Tagant",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -12.669065999999987,
+      17.086167,
+      -7.987724000000071,
+      19.725411
+    ],
+    "label": [
+      -10.594103170838583,
+      18.4339655
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314013",
+    "name": "Tiris Zemmour",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -13.165497000000016,
+      21.351617,
+      -4.82161300000007,
+      27.285416
+    ],
+    "label": [
+      -9.262463259377311,
+      24.303933999999998
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314023",
+    "name": "Trarza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321075",
+    "countryId": "ne:adm0:1159321075",
+    "bounds": [
+      -16.542348000000004,
+      15.808824,
+      -12.669066000000043,
+      19.00052
+    ],
+    "label": [
+      -15.11234803723723,
+      17.4035915
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

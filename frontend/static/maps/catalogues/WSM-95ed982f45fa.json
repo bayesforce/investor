@@ -1,0 +1,222 @@
+[
+  {
+    "id": "ne:adm1:1159316187",
+    "name": "A'ana",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -172.055613,
+      -14.007013,
+      -171.84407099999999,
+      -13.805352
+    ],
+    "label": [
+      -171.92433661474973,
+      -13.890126
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316189",
+    "name": "Aiga-i-le-Tai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -172.063669,
+      -13.915216,
+      -171.972239,
+      -13.82821
+    ],
+    "label": [
+      -172.01591266628512,
+      -13.871816500000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316191",
+    "name": "Atua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -171.665552,
+      -14.05283,
+      -171.43769300000002,
+      -13.87127
+    ],
+    "label": [
+      -171.62620022061665,
+      -13.949633
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316195",
+    "name": "Fa'asaleleaga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -172.310967,
+      -13.800958,
+      -172.17564900000002,
+      -13.558364
+    ],
+    "label": [
+      -172.23629847294046,
+      -13.673964
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316197",
+    "name": "Gaga'emauga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -172.414185,
+      -14.004691,
+      -171.79143100000002,
+      -13.462823
+    ],
+    "label": [
+      -172.31761168527316,
+      -13.5259745
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316201",
+    "name": "Gaga'ifomauga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -172.638987,
+      -13.636866,
+      -172.36615999999998,
+      -13.462823
+    ],
+    "label": [
+      -172.51432022163775,
+      -13.560970000000001
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316207",
+    "name": "Palauli",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -172.608957,
+      -13.805352,
+      -172.21296099999998,
+      -13.632646
+    ],
+    "label": [
+      -172.4808967420189,
+      -13.718723
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316205",
+    "name": "Satupa'itea",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -172.703481,
+      -13.783994,
+      -172.31843000000003,
+      -13.584584
+    ],
+    "label": [
+      -172.62209573573722,
+      -13.641534
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315495",
+    "name": "Tuamasaga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -171.857894,
+      -14.051853,
+      -171.650217,
+      -13.806346
+    ],
+    "label": [
+      -171.7539270673526,
+      -13.918735000000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316193",
+    "name": "Va'a-o-Fonoti",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -171.599179,
+      -13.991974,
+      -171.4693499999999,
+      -13.883884
+    ],
+    "label": [
+      -171.5403529499189,
+      -13.959241
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316203",
+    "name": "Vaisigano",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321423",
+    "countryId": "ne:adm0:1159321423",
+    "bounds": [
+      -172.782582,
+      -13.616632,
+      -172.63180899999992,
+      -13.510512
+    ],
+    "label": [
+      -172.70245522165956,
+      -13.553562
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

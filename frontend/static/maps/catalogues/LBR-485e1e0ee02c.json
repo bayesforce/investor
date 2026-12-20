@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ne:adm1:1159308917",
+    "name": "Bomi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -11.081772999999998,
+      6.402364,
+      -10.46878700000002,
+      6.996214
+    ],
+    "label": [
+      -10.807397373978382,
+      6.7003535
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308919",
+    "name": "Bong",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -10.506148999999994,
+      6.438083,
+      -9.10608499999995,
+      7.421564
+    ],
+    "label": [
+      -9.803367964428313,
+      6.928957
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310089",
+    "name": "Gbarpolu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -10.94650999999999,
+      6.81576,
+      -9.684781999999984,
+      8.022509
+    ],
+    "label": [
+      -10.171881309063924,
+      7.436691
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308921",
+    "name": "Grand Bassa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -10.367039999999974,
+      5.581187,
+      -9.090756999999996,
+      6.652049
+    ],
+    "label": [
+      -9.931974328175723,
+      6.119187500000001
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308923",
+    "name": "Grand Cape Mount",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -11.476185999999984,
+      6.592529,
+      -10.51446900000002,
+      7.543684
+    ],
+    "label": [
+      -11.130741668868188,
+      7.0680060000000005
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308937",
+    "name": "Grand Gedeh",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -8.943737999999996,
+      5.456696,
+      -7.384118000000058,
+      6.492861
+    ],
+    "label": [
+      -8.359590518278178,
+      5.974946
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308911",
+    "name": "Grand Kru",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -8.703574000000003,
+      4.455607,
+      -7.808974999999975,
+      5.170072
+    ],
+    "label": [
+      -8.310330331128053,
+      4.8013224999999995
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308925",
+    "name": "Lofa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -10.616220999999996,
+      7.189561,
+      -9.35350699999998,
+      8.565396
+    ],
+    "label": [
+      -9.802900609824004,
+      7.8814725
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308931",
+    "name": "Margibi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -10.659412999999972,
+      6.129218,
+      -9.719839999999976,
+      6.792402
+    ],
+    "label": [
+      -10.3058835,
+      6.4572415
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308913",
+    "name": "Maryland",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -8.100378999999975,
+      4.347235,
+      -7.540665999999987,
+      5.112815
+    ],
+    "label": [
+      -7.731182672118985,
+      4.736959499999999
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308929",
+    "name": "Montserrado",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -10.807851000000028,
+      6.22191,
+      -10.353471000000013,
+      6.836095
+    ],
+    "label": [
+      -10.58083676240662,
+      6.529317499999999
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308933",
+    "name": "Nimba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -9.187987000000021,
+      5.831892,
+      -8.284114999999986,
+      7.694364
+    ],
+    "label": [
+      -8.739004431507006,
+      6.7626495
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308935",
+    "name": "River Cess",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -9.733149000000026,
+      5.271228,
+      -9.061328000000003,
+      6.355065
+    ],
+    "label": [
+      -9.403045274601656,
+      5.814994
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159310087",
+    "name": "River Gee",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -8.439504999999997,
+      4.817363,
+      -7.38882099999995,
+      5.513417
+    ],
+    "label": [
+      -7.884765726160753,
+      5.167204
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159308915",
+    "name": "Sinoe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321015",
+    "countryId": "ne:adm0:1159321015",
+    "bounds": [
+      -9.429677000000027,
+      4.821887,
+      -8.306696999999929,
+      5.875197
+    ],
+    "label": [
+      -8.892683741498228,
+      5.348188
+    ],
+    "classification": "County",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

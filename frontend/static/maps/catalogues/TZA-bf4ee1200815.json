@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ne:adm1:1159315037",
+    "name": "Arusha",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      34.749435,
+      -4.129454,
+      37.42421200000001,
+      -1.706823
+    ],
+    "label": [
+      36.09266446123161,
+      -2.9156354999999996
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315019",
+    "name": "Dar es Salaam",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      39.017805,
+      -7.181736,
+      39.55372199999999,
+      -6.561944
+    ],
+    "label": [
+      39.28322319821572,
+      -6.8741175000000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315023",
+    "name": "Dodoma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      35.06001,
+      -7.370403,
+      36.86165699999998,
+      -4.184809
+    ],
+    "label": [
+      35.937077765315564,
+      -5.7726965
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317331",
+    "name": "Geita",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      30.874922,
+      -4.356323,
+      32.596734000000026,
+      -2.148034
+    ],
+    "label": [
+      31.660558650540743,
+      -3.252256
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315025",
+    "name": "Iringa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      33.84179,
+      -9.032678,
+      36.96831700000001,
+      -6.889657
+    ],
+    "label": [
+      35.688316307662845,
+      -7.960831499999999
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315015",
+    "name": "Kagera",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      30.412128,
+      -2.99346,
+      32.722267999999985,
+      -0.98583
+    ],
+    "label": [
+      31.448094111853273,
+      -1.9876295000000002
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317325",
+    "name": "Katavi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      29.969113,
+      -7.789085,
+      32.73705100000001,
+      -5.188417
+    ],
+    "label": [
+      31.49835078713717,
+      -6.497045
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315017",
+    "name": "Kigoma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      29.321032,
+      -6.80304,
+      31.490926,
+      -2.838689
+    ],
+    "label": [
+      30.362483947551095,
+      -4.7918775
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315041",
+    "name": "Kilimanjaro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      36.886152,
+      -4.63858,
+      38.41617500000001,
+      -2.855174
+    ],
+    "label": [
+      37.658154397132215,
+      -3.7382204999999997
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315027",
+    "name": "Lindi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      36.870442,
+      -10.817014,
+      39.976404,
+      -7.943391
+    ],
+    "label": [
+      38.419233090648945,
+      -9.3770485
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315039",
+    "name": "Manyara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      34.869221,
+      -6.002114,
+      38.04907800000001,
+      -3.450693
+    ],
+    "label": [
+      37.16581909052788,
+      -4.7373075
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315043",
+    "name": "Mara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      32.703875,
+      -2.49132,
+      35.34143999999998,
+      -1.002057
+    ],
+    "label": [
+      34.28197463823972,
+      -1.7864285
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315003",
+    "name": "Mbeya",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      31.992601,
+      -9.717959,
+      35.06352399999997,
+      -6.866919
+    ],
+    "label": [
+      33.74519194250669,
+      -8.2877625
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314985",
+    "name": "Mjini Magharibi",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      39.177013,
+      -6.312188,
+      39.308115999999984,
+      -6.030691
+    ],
+    "label": [
+      39.2285210864443,
+      -6.1668845
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315021",
+    "name": "Morogoro",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      35.328418,
+      -9.960994,
+      38.51561299999997,
+      -5.789362
+    ],
+    "label": [
+      37.30725720709901,
+      -7.883446
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315031",
+    "name": "Mtwara",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      37.992958,
+      -11.413462,
+      40.44939199999999,
+      -10.130141
+    ],
+    "label": [
+      39.15773697295923,
+      -10.7479735
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315007",
+    "name": "Mwanza",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      31.877155,
+      -3.447903,
+      33.787323000000015,
+      -1.468799
+    ],
+    "label": [
+      32.812139238517204,
+      -2.4720535000000003
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317327",
+    "name": "Njombe",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      33.795901,
+      -10.537289,
+      35.69697400000001,
+      -8.605159
+    ],
+    "label": [
+      34.76776455760601,
+      -9.5727475
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314879",
+    "name": "North Pemba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      39.675792,
+      -5.201646,
+      39.878183999999976,
+      -4.890313
+    ],
+    "label": [
+      39.76649912629718,
+      -5.0505510000000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314979",
+    "name": "Pwani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      37.801238,
+      -8.496794,
+      39.91098099999999,
+      -5.852407
+    ],
+    "label": [
+      38.93254063317411,
+      -7.175324
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315005",
+    "name": "Rukwa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      30.29446,
+      -9.0719,
+      32.750073999999984,
+      -6.902119
+    ],
+    "label": [
+      31.526294880124933,
+      -7.9902615
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315033",
+    "name": "Ruvuma",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      34.580088,
+      -11.731272,
+      38.093357000000026,
+      -9.188741
+    ],
+    "label": [
+      36.26817149113519,
+      -10.4436
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315009",
+    "name": "Shinyanga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      31.67691,
+      -4.430169,
+      34.41291799999999,
+      -3.197789
+    ],
+    "label": [
+      33.022756935938176,
+      -3.7789985
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317329",
+    "name": "Simiyu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      33.358099,
+      -3.960895,
+      35.21617600000002,
+      -2.085971
+    ],
+    "label": [
+      34.20283207900891,
+      -3.056583
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315035",
+    "name": "Singida",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      33.484913,
+      -7.499025,
+      35.34495400000003,
+      -3.801835
+    ],
+    "label": [
+      34.71178155142934,
+      -5.656528
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314881",
+    "name": "South Pemba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      39.569029,
+      -5.477752,
+      39.85596800000002,
+      -5.156998
+    ],
+    "label": [
+      39.753734566755114,
+      -5.3154435
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315013",
+    "name": "Tabora",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      31.030282,
+      -7.105302,
+      34.288791,
+      -3.879608
+    ],
+    "label": [
+      32.62341122153754,
+      -5.488321
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315045",
+    "name": "Tanga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      37.060715,
+      -6.110945,
+      39.22152799999998,
+      -4.119981
+    ],
+    "label": [
+      38.289974527484866,
+      -5.1198055
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315505",
+    "name": "Unguja North",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      39.186209,
+      -6.033947,
+      39.39067499999999,
+      -5.718438
+    ],
+    "label": [
+      39.30396064513036,
+      -5.871067
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314983",
+    "name": "Unguja South",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321337",
+    "countryId": "ne:adm0:1159321337",
+    "bounds": [
+      39.27412,
+      -6.462823,
+      39.574067000000014,
+      -6.000413
+    ],
+    "label": [
+      39.418701605884685,
+      -6.2294125000000005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ne:adm1:1159316121",
+    "name": "Haʻapai",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321319",
+    "countryId": "ne:adm0:1159321319",
+    "bounds": [
+      -175.100331,
+      -19.821873,
+      -174.24400800000004,
+      -19.592706
+    ],
+    "label": [
+      -175.070008764347,
+      -19.766005
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316119",
+    "name": "Niuas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321319",
+    "countryId": "ne:adm0:1159321319",
+    "bounds": [
+      -175.686269,
+      -15.624282,
+      -175.61261999999996,
+      -15.559503
+    ],
+    "label": [
+      -175.65037744789578,
+      -15.591811
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315487",
+    "name": "Tongatapu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321319",
+    "countryId": "ne:adm0:1159321319",
+    "bounds": [
+      -176.219309,
+      -22.3388,
+      -175.05089299999992,
+      -21.062595
+    ],
+    "label": [
+      -175.28329151496837,
+      -21.1660705
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316117",
+    "name": "Vavaʻu",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321319",
+    "countryId": "ne:adm0:1159321319",
+    "bounds": [
+      -174.664133,
+      -18.817478,
+      -173.91425500000003,
+      -18.566176
+    ],
+    "label": [
+      -174.04511074701426,
+      -18.635675
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159316123",
+    "name": "ʻEua",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321319",
+    "countryId": "ne:adm0:1159321319",
+    "bounds": [
+      -174.983632,
+      -21.454197,
+      -174.90851800000002,
+      -21.284438
+    ],
+    "label": [
+      -174.94438214485615,
+      -21.366347
+    ],
+    "classification": "Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]

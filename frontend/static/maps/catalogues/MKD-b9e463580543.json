@@ -1,0 +1,1682 @@
+[
+  {
+    "id": "ne:adm1:1159314491",
+    "name": "Aerodrom",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.432212,
+      41.918682,
+      21.55427100000003,
+      41.983743
+    ],
+    "label": [
+      21.49690513165556,
+      41.9497265
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314449",
+    "name": "Aračinovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.538768,
+      41.985706,
+      21.633542999999975,
+      42.070249
+    ],
+    "label": [
+      21.584893260620724,
+      42.0285075
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314569",
+    "name": "Berovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.620459,
+      41.517053,
+      22.985434999999995,
+      41.807164
+    ],
+    "label": [
+      22.80373294673398,
+      41.664227499999996
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314401",
+    "name": "Bitola",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.073784,
+      40.860815,
+      21.511172999999985,
+      41.219862
+    ],
+    "label": [
+      21.25711201923077,
+      41.039511
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314555",
+    "name": "Bogdanci",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.504601,
+      41.124085,
+      22.663558000000023,
+      41.253012
+    ],
+    "label": [
+      22.59386216559399,
+      41.188274
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314539",
+    "name": "Bogovinje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.751052,
+      41.873284,
+      20.987588000000017,
+      41.98829
+    ],
+    "label": [
+      20.85805999457036,
+      41.9298445
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314557",
+    "name": "Bosilovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.673583,
+      41.391582,
+      22.859411000000023,
+      41.569427
+    ],
+    "label": [
+      22.764318448493963,
+      41.480453
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314541",
+    "name": "Brvenica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.948313,
+      41.777295,
+      21.18375100000003,
+      41.966896
+    ],
+    "label": [
+      21.009844157540396,
+      41.871281499999995
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314455",
+    "name": "Butel",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.381672,
+      41.997075,
+      21.510965999999996,
+      42.143268
+    ],
+    "label": [
+      21.455960878465596,
+      42.073387999999994
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159317879",
+    "name": "Centar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.409785,
+      41.955062,
+      21.438309000000004,
+      41.987334
+    ],
+    "label": [
+      21.421356183043518,
+      41.9700885
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314519",
+    "name": "Centar Župa",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.481597,
+      41.402615,
+      20.678356000000008,
+      41.524753
+    ],
+    "label": [
+      20.57092025,
+      41.4616305
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314521",
+    "name": "Debar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.444157,
+      41.424914,
+      20.728895000000023,
+      41.587324
+    ],
+    "label": [
+      20.49520534578373,
+      41.5038625
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314407",
+    "name": "Debarca",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.65386,
+      41.059149,
+      21.03151200000002,
+      41.428686
+    ],
+    "label": [
+      20.979292367949306,
+      41.242560499999996
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314571",
+    "name": "Delčevo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.60382,
+      41.787734,
+      22.88208800000001,
+      42.079127
+    ],
+    "label": [
+      22.73634478920247,
+      41.931743
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314403",
+    "name": "Demir Hisar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.954308,
+      41.125836,
+      21.293304999999975,
+      41.386647
+    ],
+    "label": [
+      21.15480889187937,
+      41.254562500000006
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314467",
+    "name": "Demir Kapija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.083128,
+      41.276835,
+      22.34905500000002,
+      41.489302
+    ],
+    "label": [
+      22.233295135366674,
+      41.3851485
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314565",
+    "name": "Dojran",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.566406,
+      41.139661,
+      22.74200300000001,
+      41.294146
+    ],
+    "label": [
+      22.689814378121895,
+      41.21557249999999
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314469",
+    "name": "Dolneni",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.258682,
+      41.350784,
+      21.602640000000008,
+      41.592914
+    ],
+    "label": [
+      21.4015599905648,
+      41.4710735
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314523",
+    "name": "Drugovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.684764,
+      41.324222,
+      21.139102999999977,
+      41.61467
+    ],
+    "label": [
+      20.838651934958307,
+      41.4713835
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314473",
+    "name": "Gazi Baba",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.444304,
+      41.91013,
+      21.582899999999995,
+      42.101668
+    ],
+    "label": [
+      21.503535970230377,
+      42.006971500000006
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314559",
+    "name": "Gevgelija",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.208185,
+      41.113667,
+      22.586634000000004,
+      41.378017
+    ],
+    "label": [
+      22.380770363075072,
+      41.245532
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314515",
+    "name": "Gjorče Petrov",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.241215,
+      41.984828,
+      21.35924399999999,
+      42.098425
+    ],
+    "label": [
+      21.327071346432405,
+      42.0393595
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314545",
+    "name": "Gostivar",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.540482,
+      41.624488,
+      21.079054999999983,
+      41.873647
+    ],
+    "label": [
+      20.930494335057798,
+      41.7459275
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314475",
+    "name": "Gradsko",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.771829,
+      41.487856,
+      22.031968000000006,
+      41.720296
+    ],
+    "label": [
+      21.87614580704769,
+      41.6033005
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314481",
+    "name": "Ilinden",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.530293,
+      41.919664,
+      21.68821700000001,
+      42.040018
+    ],
+    "label": [
+      21.607488090624997,
+      41.978885
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314547",
+    "name": "Jegunovce",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.028722,
+      41.981314,
+      21.22929799999997,
+      42.195953
+    ],
+    "label": [
+      21.16952822229079,
+      42.089279000000005
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314483",
+    "name": "Karbinci",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.122815,
+      41.708617,
+      22.446619999999996,
+      41.865714
+    ],
+    "label": [
+      22.29206697843137,
+      41.784620000000004
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314485",
+    "name": "Karpoš",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.358004,
+      41.945399,
+      21.428491000000008,
+      42.029063
+    ],
+    "label": [
+      21.392945246897103,
+      41.988949
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314487",
+    "name": "Kavadarci",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.772036,
+      41.106754,
+      22.302648999999974,
+      41.504676
+    ],
+    "label": [
+      21.985518961195766,
+      41.3054635
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314493",
+    "name": "Kisela Voda",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.427251,
+      41.890389,
+      21.536081000000024,
+      41.971805
+    ],
+    "label": [
+      21.48065929794322,
+      41.9336295
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314527",
+    "name": "Kičevo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.896947,
+      41.469278,
+      21.00526100000002,
+      41.551056
+    ],
+    "label": [
+      20.95211380546192,
+      41.5116005
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314479",
+    "name": "Konče",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.259138,
+      41.42295,
+      22.50894199999999,
+      41.598753
+    ],
+    "label": [
+      22.389378895429,
+      41.511575
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314495",
+    "name": "Kočani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.256141,
+      41.846748,
+      22.51772699999998,
+      42.101823
+    ],
+    "label": [
+      22.400871421407064,
+      41.9729035
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314497",
+    "name": "Kratovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.921794,
+      41.990099,
+      22.354221999999993,
+      42.164584
+    ],
+    "label": [
+      22.143690619369366,
+      42.074073
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314421",
+    "name": "Kriva Palanka",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.138113,
+      42.094485,
+      22.50693899999999,
+      42.370335
+    ],
+    "label": [
+      22.303409641475277,
+      42.2423045
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314499",
+    "name": "Krivogaštani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.308602,
+      41.246165,
+      21.427767000000017,
+      41.387474
+    ],
+    "label": [
+      21.377248716196846,
+      41.3164575
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314501",
+    "name": "Kruševo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.131041,
+      41.21025,
+      21.33464600000002,
+      41.472559
+    ],
+    "label": [
+      21.263488000000002,
+      41.3429935
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314503",
+    "name": "Kumanovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.598506,
+      41.941936,
+      21.986182999999983,
+      42.260957
+    ],
+    "label": [
+      21.78942554082964,
+      42.0995755
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314451",
+    "name": "Lipkovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.471973,
+      42.035987,
+      21.686149999999998,
+      42.247784
+    ],
+    "label": [
+      21.57766199677429,
+      42.1431515
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314477",
+    "name": "Lozovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.815961,
+      41.645934,
+      22.01398499999999,
+      41.83494
+    ],
+    "label": [
+      21.909230092621065,
+      41.7428785
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314573",
+    "name": "Makedonska Kamenica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.416958,
+      41.94005,
+      22.627177000000017,
+      42.148927
+    ],
+    "label": [
+      22.54501010445101,
+      42.0434415
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314505",
+    "name": "Makedonski Brod",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.029962,
+      41.429099,
+      21.396658000000002,
+      41.839875
+    ],
+    "label": [
+      21.220976248296658,
+      41.634281
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314529",
+    "name": "Mavrovo and Rostuša",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.500381,
+      41.473489,
+      20.897359999999992,
+      41.80006
+    ],
+    "label": [
+      20.667852019901247,
+      41.636955
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314509",
+    "name": "Mogila",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.303124,
+      41.077338,
+      21.599333,
+      41.263115
+    ],
+    "label": [
+      21.431488442592595,
+      41.170226
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314511",
+    "name": "Negotino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.978638,
+      41.34851,
+      22.300066000000015,
+      41.653479
+    ],
+    "label": [
+      22.16917490302937,
+      41.500322
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314513",
+    "name": "Novaci",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.421359,
+      40.866292,
+      21.89633299999997,
+      41.161054
+    ],
+    "label": [
+      21.644807644533856,
+      41.0155975
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314563",
+    "name": "Novo Selo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.786237,
+      41.335773,
+      22.954597999999976,
+      41.523201
+    ],
+    "label": [
+      22.87746833244737,
+      41.429358
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314405",
+    "name": "Ohrid",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.664092,
+      40.893732,
+      21.03936699999997,
+      41.250867
+    ],
+    "label": [
+      20.787011115976505,
+      41.078178
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314531",
+    "name": "Oslomej",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.966504,
+      41.504237,
+      21.102825999999993,
+      41.648001
+    ],
+    "label": [
+      21.040972710374064,
+      41.576105999999996
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314575",
+    "name": "Pehčevo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.757609,
+      41.677198,
+      23.009582000000023,
+      41.871618
+    ],
+    "label": [
+      22.853182352643202,
+      41.77302
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314411",
+    "name": "Plasnica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.039367,
+      41.405018,
+      21.195223,
+      41.480569
+    ],
+    "label": [
+      21.115656950701357,
+      41.4428065
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314413",
+    "name": "Prilep",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.363379,
+      41.064705,
+      21.925545,
+      41.47398
+    ],
+    "label": [
+      21.621332830697245,
+      41.2685535
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314415",
+    "name": "Probištip",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.011298,
+      41.844216,
+      22.33675599999998,
+      42.051904
+    ],
+    "label": [
+      22.142247609897346,
+      41.9471945
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314419",
+    "name": "Radoviš",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.291281,
+      41.507338,
+      22.644541000000004,
+      41.770371
+    ],
+    "label": [
+      22.464953875749785,
+      41.638712
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315921",
+    "name": "Rankovce",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.02153,
+      42.089292,
+      22.207795999999973,
+      42.31912
+    ],
+    "label": [
+      22.11095253432105,
+      42.2072505
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314395",
+    "name": "Resen",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.833385,
+      40.849394,
+      21.26105899999999,
+      41.213635
+    ],
+    "label": [
+      20.991489,
+      41.029562999999996
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314423",
+    "name": "Rosoman",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.80976,
+      41.43034,
+      21.984735999999998,
+      41.555939
+    ],
+    "label": [
+      21.899616432101226,
+      41.492881
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314425",
+    "name": "Saraj",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.138276,
+      41.877677,
+      21.359865000000013,
+      42.103822
+    ],
+    "label": [
+      21.233163324315516,
+      41.991907499999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314409",
+    "name": "Skopje",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.566777,
+      41.802203,
+      21.81286,
+      41.983768
+    ],
+    "label": [
+      21.687933646663677,
+      41.893373499999996
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314427",
+    "name": "Sopište",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.216617,
+      41.724275,
+      21.447404000000006,
+      41.948422
+    ],
+    "label": [
+      21.29851250890148,
+      41.8401985
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314429",
+    "name": "Staro Nagoričane",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.719521,
+      42.097379,
+      22.051502000000028,
+      42.335117
+    ],
+    "label": [
+      21.899257975755138,
+      42.2158735
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159315919",
+    "name": "Struga",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.477747,
+      41.075272,
+      20.760211000000027,
+      41.428014
+    ],
+    "label": [
+      20.673522164013892,
+      41.251506500000005
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314549",
+    "name": "Strumica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.445483,
+      41.311251,
+      22.796817999999973,
+      41.490904
+    ],
+    "label": [
+      22.63232536033275,
+      41.4018015
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314433",
+    "name": "Studeničani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.332063,
+      41.660532,
+      21.58641399999999,
+      41.92832
+    ],
+    "label": [
+      21.4002755,
+      41.7965705
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314439",
+    "name": "Sveti Nikole",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.803145,
+      41.718487,
+      22.09863100000001,
+      42.001726
+    ],
+    "label": [
+      21.95869778508913,
+      41.8616825
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314533",
+    "name": "Tearce",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.90417,
+      42.013818,
+      21.131248000000028,
+      42.15997
+    ],
+    "label": [
+      21.045689585095698,
+      42.088606999999996
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314535",
+    "name": "Tetovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.741814,
+      41.940338,
+      21.048048999999992,
+      42.116668
+    ],
+    "label": [
+      20.879731057687625,
+      42.027395999999996
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314551",
+    "name": "Valandovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.324457,
+      41.212989,
+      22.762293,
+      41.448607
+    ],
+    "label": [
+      22.484750344343492,
+      41.330732999999995
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314553",
+    "name": "Vasilevo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.49964,
+      41.456695,
+      22.732080999999994,
+      41.6341
+    ],
+    "label": [
+      22.6693455,
+      41.545578000000006
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314441",
+    "name": "Veles",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.569981,
+      41.601905,
+      21.861436000000026,
+      41.911602
+    ],
+    "label": [
+      21.722909843043894,
+      41.7563275
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314397",
+    "name": "Vevčani",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.495441,
+      41.210147,
+      20.626631999999972,
+      41.253539
+    ],
+    "label": [
+      20.561974001461287,
+      41.232763500000004
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314567",
+    "name": "Vinica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.435251,
+      41.727117,
+      22.713167,
+      41.987102
+    ],
+    "label": [
+      22.568996568415812,
+      41.855804500000005
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314443",
+    "name": "Vraneštica",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.964436,
+      41.411323,
+      21.148301000000004,
+      41.58046
+    ],
+    "label": [
+      21.04881449720786,
+      41.4972215
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314537",
+    "name": "Vrapčište",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.714398,
+      41.804425,
+      20.955857999999978,
+      41.918759
+    ],
+    "label": [
+      20.834288567574106,
+      41.862891000000005
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314517",
+    "name": "Zajas",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      20.783259,
+      41.52129,
+      20.986554000000012,
+      41.665364
+    ],
+    "label": [
+      20.90849675,
+      41.596841
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314445",
+    "name": "Zelenikovo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.466525,
+      41.740269,
+      21.637159999999994,
+      41.894885
+    ],
+    "label": [
+      21.566165133053225,
+      41.818042000000005
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314461",
+    "name": "Zrnovci",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.356496,
+      41.78931,
+      22.44899700000002,
+      41.869486
+    ],
+    "label": [
+      22.40311081116389,
+      41.831168000000005
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314437",
+    "name": "Čair",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.426941,
+      41.982761,
+      21.445853999999997,
+      42.005705
+    ],
+    "label": [
+      21.436635291883118,
+      41.9936905
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314457",
+    "name": "Čaška",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.371647,
+      41.425818,
+      21.816063999999983,
+      41.744558
+    ],
+    "label": [
+      21.593180033312894,
+      41.584749
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314463",
+    "name": "Češinovo-Obleševo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      22.188134,
+      41.788612,
+      22.39101599999998,
+      41.95036
+    ],
+    "label": [
+      22.26818244233877,
+      41.868052000000006
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314465",
+    "name": "Čučer-Sandevo",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.293718,
+      42.021828,
+      21.515720999999985,
+      42.24688
+    ],
+    "label": [
+      21.37942570235137,
+      42.1321065
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314431",
+    "name": "Štip",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.93678,
+      41.541961,
+      22.40104100000002,
+      41.868763
+    ],
+    "label": [
+      22.169366677720937,
+      41.706588999999994
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314459",
+    "name": "Šuto Orizari",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.388597,
+      42.007255,
+      21.425906999999995,
+      42.052498
+    ],
+    "label": [
+      21.405354382705347,
+      42.03016100000001
+    ],
+    "classification": "Municipality",
+    "geometryMethod": "bottom-up-leaf-union"
+  },
+  {
+    "id": "ne:adm1:1159314447",
+    "name": "Želino",
+    "level": "region",
+    "sourceId": "regions",
+    "parentId": "ne:adm0:1159321061",
+    "countryId": "ne:adm0:1159321061",
+    "bounds": [
+      21.014666,
+      41.817189,
+      21.240801999999974,
+      42.007436
+    ],
+    "label": [
+      21.118504907509607,
+      41.9147025
+    ],
+    "classification": "Statistical Region",
+    "geometryMethod": "bottom-up-leaf-union"
+  }
+]
