@@ -18,7 +18,7 @@
 
   const workspaceTabs = useWorkspaceTabs();
   let activeSection = $derived(getWorkspaceSection(page.url.pathname));
-  let activeHref = $derived(workspaceTabs.activeId);
+  let activeHref = $derived(workspaceTabs.activeTab?.viewId === 'index-detail' ? '/markets/indices' : workspaceTabs.activeId);
   let compactViewport = $state(false);
   let transitioning = $state(false);
   let collapseChoice = $state<boolean | null>(null);

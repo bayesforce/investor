@@ -2,15 +2,18 @@
   import { onMount, tick, untrack } from 'svelte';
   import { page } from '$app/state';
   import TickerTape from '#lib/workspace/market-tape/TickerTape.svelte';
+  import { tickerQuoteSnapshot } from '#lib/data/markets/tickerQuotes.ts';
   import WorkspaceHeader from '#lib/workspace/WorkspaceHeader.svelte';
   import WorkspaceSidebar from '#lib/workspace/WorkspaceSidebar.svelte';
   import WorkspaceContent from '#lib/workspace/tabs/WorkspaceContent.svelte';
   import { createWorkspaceTabs } from '#lib/workspace/tabs/workspaceTabs.svelte.ts';
   import { Alfred } from '#lib/assistant/alfred.svelte.ts';
   import AlfredPanel from '#lib/assistant/AlfredPanel.svelte';
+  import { createIndicesResearch } from '#lib/markets/indices/indicesResearch.svelte.ts';
 
   let { children } = $props();
   const tabs = createWorkspaceTabs(page.url.pathname);
+  createIndicesResearch();
   const alfred = new Alfred();
   let compactAssistant = $state(false);
   onMount(() => {
@@ -42,7 +45,7 @@
 </script>
 
 <div class="workspace">
-  <div class="workspace-chrome"><WorkspaceHeader assistantOpen={alfred.isOpen} onAssistantToggle={toggleAssistant} /><TickerTape /></div>
+  <div class="workspace-chrome"><WorkspaceHeader assistantOpen={alfred.isOpen} onAssistantToggle={toggleAssistant} /><TickerTape quotes={tickerQuoteSnapshot.quotes} /></div>
   <div class="workspace-body">
     <div class="research-area" inert={alfred.isOpen && compactAssistant} aria-hidden={alfred.isOpen && compactAssistant}>
       <WorkspaceSidebar />

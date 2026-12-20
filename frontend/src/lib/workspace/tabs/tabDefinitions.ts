@@ -3,11 +3,13 @@ import { economicAtlasNavigation } from '../economic-atlas/atlasNavigation';
 import { portfolioNavigation } from '../portfolios/portfolioNavigation';
 import { quantStudioNavigation } from '../quant-studio/quantNavigation';
 import { getWorkspaceSection, workspaceNavigation, type WorkspaceSection } from '../navigation';
+import { findIndex } from '#lib/data/markets/indices/indexDefinitions.ts';
 
 export type WorkspaceTab = {
   id: string;
   section: WorkspaceSection;
   viewId: string;
+  entityId?: string;
   title: string;
   href: string;
   customTitle?: string;
@@ -19,6 +21,11 @@ export type WorkspaceTab = {
 export function resolveWorkspaceTab(pathname: string): WorkspaceTab | undefined {
   const section = getWorkspaceSection(pathname);
   if (!section) return;
+  if (section === 'markets' && pathname.startsWith('/markets/indices/')) {
+    const index = findIndex(pathname.slice('/markets/indices/'.length));
+    if (index) return { id: pathname, section, viewId: 'index-detail', entityId: index.id, title: index.name, href: pathname, preview: true, pinned: false, dirty: false };
+    return;
+  }
   const sectionView = section === 'markets'
     ? marketNavigation.find((item) => item.href === pathname)
     : section === 'economic-atlas' ? economicAtlasNavigation.find((item) => item.href === pathname)

@@ -10,6 +10,7 @@ The repository [AGENTS.md](../AGENTS.md) applies throughout this subtree. The ru
 - Keep route/page entry points focused on composition and routing.
 - Prefer Svelte's component-scoped styles for local styling.
 - Keep network logic out of presentational components.
+- Keep temporary screen datasets in `src/lib/data/`, organized by Markets, Economic Atlas, Portfolios, and Quant Studio. Follow `src/lib/data/README.md`: use stable entity IDs, raw numeric values, units/currencies, fixed as-of dates, and explicit fixture provenance. Pass typed data into presentation components from their composition boundary so later API integration does not require embedding fetch logic in views. Keep control configuration and user-entered state with their capabilities.
 - Handle the loading, empty, error, success, disabled, and permission states relevant to implemented interactive features. Do not fabricate runtime states or client-side behavior for static content.
 
 ## Design Quality

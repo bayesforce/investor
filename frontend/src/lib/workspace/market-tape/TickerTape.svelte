@@ -2,7 +2,11 @@
   import { onMount, tick } from 'svelte';
   import { Dropdown, Icon } from '@bayesforce/ui';
   import { Chart02Icon, GoldIngotsIcon, OilBarrelIcon, MoneyExchange01Icon, SlidersHorizontalIcon } from '@hugeicons/core-free-icons';
-  import { tickerCategories, tickerQuotes, type TickerCategory, type TickerQuote } from './tickerData';
+  import type { TickerCategory, TickerQuote, TickerQuotes } from '#lib/data/markets/tickerTypes.ts';
+  import { tickerCategories } from './tickerCategories';
+  import { formatTickerPrice } from './formatTickerQuote';
+
+  let { quotes }: { quotes: TickerQuotes } = $props();
 
   let selected = $state<TickerCategory>('equities');
   let paused = $state(false);
@@ -47,9 +51,9 @@
 {#snippet customIcon()}<Icon icon={categoryGlyphs.custom} size={16} strokeWidth={1.75} />{/snippet}
 
 {#snippet quoteItem(quote: TickerQuote, hidden = false)}
-  <li class="quote" aria-hidden={hidden ? 'true' : undefined} aria-label={`${quote.name}, ${quote.price}, ${quote.changePercent > 0 ? 'up' : quote.changePercent < 0 ? 'down' : 'unchanged'} ${Math.abs(quote.changePercent).toFixed(2)} percent today`}>
+  <li class="quote" aria-hidden={hidden ? 'true' : undefined} aria-label={`${quote.name}, ${formatTickerPrice(quote)}, ${quote.changePercent > 0 ? 'up' : quote.changePercent < 0 ? 'down' : 'unchanged'} ${Math.abs(quote.changePercent).toFixed(2)} percent today`}>
     <span class="symbol">{quote.symbol}</span>
-    <span class="price">{quote.price}</span>
+    <span class="price">{formatTickerPrice(quote)}</span>
     <span class="change" class:positive={quote.changePercent > 0} class:negative={quote.changePercent < 0}>
       {#if quote.changePercent !== 0}<Icon name={quote.changePercent > 0 ? 'ArrowUp' : 'ArrowDown'} size={12} strokeWidth={2} />{/if}
       <span>{formatChange(quote.changePercent)}</span>
@@ -78,14 +82,14 @@
   <!-- svelte-ignore a11y_no_noninteractive_tabindex (This scrollable region needs keyboard focus for horizontal navigation.) -->
   <div class="ticker-window" bind:clientWidth={viewportWidth} tabindex="0" role="region" aria-label={`${category.label} quotes`} onpointerenter={() => (hovering = true)} onpointerleave={() => (hovering = false)}>
     <ul class="quote-measure" aria-hidden="true" bind:clientWidth={baseWidth}>
-      {#each tickerQuotes[selected] as quote}{@render quoteItem(quote)}{/each}
+      {#each quotes[selected] as quote}{@render quoteItem(quote)}{/each}
     </ul>
     {#key selected}
       <div class="ticker-track" class:stopped style:--ticker-duration={`${Math.max(groupWidth / 34, 30)}s`}>
         {#each [false, true] as duplicate}
           <ul class="quote-group" aria-hidden={duplicate ? 'true' : undefined} bind:clientWidth={groupWidth}>
             {#each Array.from({ length: repetitions }, (_, index) => index) as repetition}
-              {#each tickerQuotes[selected] as quote}{@render quoteItem(quote, repetition > 0)}{/each}
+              {#each quotes[selected] as quote}{@render quoteItem(quote, repetition > 0)}{/each}
             {/each}
           </ul>
         {/each}

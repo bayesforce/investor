@@ -24,7 +24,7 @@ export function tabLabel(tab: WorkspaceTab, tabs: WorkspaceTab[]) {
 }
 
 export function tabIcon(tab: WorkspaceTab): IconGlyph {
-  if (tab.section === 'markets') return marketIcons[tab.viewId as MarketNavigationItem['id']];
+  if (tab.section === 'markets') return tab.viewId === 'index-detail' ? marketIcons.indices : marketIcons[tab.viewId as MarketNavigationItem['id']];
   if (tab.section === 'economic-atlas') return economicAtlasIcons[tab.viewId as EconomicAtlasNavigationItem['id']];
   if (tab.section === 'portfolios') return portfolioIcons[tab.viewId as PortfolioNavigationItem['id']];
   return quantStudioIcons[tab.viewId as QuantStudioNavigationItem['id']];

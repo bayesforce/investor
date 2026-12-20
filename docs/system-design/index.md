@@ -1,6 +1,31 @@
 # System Design
 
+## Frontend data
+
+`frontend/src/lib/data/` holds temporary, typed design datasets, organized into `markets/`, `economic-atlas/`, `portfolios/`, and `quant-studio/`. Add datasets as each screen is developed, following the conventions in that directory's README. Fixtures carry explicit internal provenance and fixed as-of dates; numeric values, currencies, units, and stable entity IDs remain separate from display formatting. No real provider provenance is invented.
+
+The workspace layout supplies `markets/tickerQuotes.ts` to the ticker through its typed `quotes` prop. The ticker owns formatting and interaction, while its category labels remain capability configuration. Custom ticker selections reference the same instrument records as their primary categories. Future route loaders or service adapters can replace fixture inputs with authenticated backend responses without making presentation components access the data lake directly. Do not fall back to fixtures when a real API fails.
+
 ## Research workspaces
+
+### Equity indices
+
+`markets/indices/` owns the indices browser and initial index detail workspace. `data/markets/indices/` separates canonical definitions, typed snapshots, and deterministic fixture histories. The browser receives an `IndexDataset` at the workspace composition boundary. Return columns, sparklines, and detail charts share the same closing observations; weekly volatility and observed-close drawdowns are derived from those histories. Breadth reconciles to constituent counts. Price dates and valuation dates remain distinct, with explicit null coverage and a previous-session example.
+
+The browser defaults to all indices. A searchable multiselect combines countries, markets and individual indices into one scope; a populated session watchlist is available through the collection selector. Price, Performance, Technical and Ratings share that selection, with a per-column return heatmap in Performance. Numeric sorting retains missing values last in either direction; exports retain currency, full observation dates, data basis and the active column order. Watchlist state belongs to the layout's `IndicesResearch` context and is neither account-synced nor persisted across reloads.
+
+Canonical `/markets/indices/[index]` routes resolve entity-specific workspace tabs. Opening an index keeps the directory tab before using the Markets detail preview. The keyed browser panel retains filters, sorting, columns, and scroll position while another tab is active. Known identities are prerendered; unknown identities do not resolve to supported tabs.
+
+#### Column layouts
+
+The indices workspace owns one typed column order per Quotes metric tab, including canonical index identity and market columns. `quoteColumnOrder.ts` validates and reconciles browser preferences under `investor.indices.column-order.v1`, preserving valid saved order and appending newly introduced columns. Unavailable browser storage retains session ordering and exposes that scope in the status bar. Saved values contain column IDs only.
+
+`IndicesTable.svelte` renders keyed headers, column widths and row cells from that shared order. Index identity and metric-cell components retain watchlist, provenance and rating interactions independently of position. Index is sticky only in the first column. The pointer controller previews insertion boundaries without changing row order, commits on release, supports edge scrolling and touch, and cancels cleanly on Escape, pointer cancellation, focus loss or disposal. Header clicks retain sorting; a completed or cancelled drag cannot also sort. Keyboard moves use the same pure order functions. A reset icon restores the active tab’s default order. Index and Market have fixed widths; metric columns alone share surplus table width, preventing identity-column stretching between tabs.
+
+CSV, JSON and Excel exports accept the active column order. Table columns and raw values lead each exported row in that order, with identity metadata and rating rationales retained alongside them. Market observations and fixtures remain read-only; reordering changes presentation only.
+
+
+### Shared workspace state
 
 The workspace layout owns one shared tab collection and one active tab across Markets, Economic Atlas, Portfolios, and Quant Studio. Selecting any tab navigates to its route and updates the header and sidebar to its section. Header navigation remembers the last open view in each section without hiding tabs from the other sections. State belongs to the layout instance through Svelte context, never an SSR singleton.
 

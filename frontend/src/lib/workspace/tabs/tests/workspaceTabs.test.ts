@@ -188,3 +188,19 @@ test('recovering storage access merges unread saved pins instead of overwriting 
   assert.equal(tabs.tabs[1].customTitle, 'Daily book');
   assert.equal(decodePinnedTabs(storage.getItem(pinnedTabsStorageKey)).length, 2);
 });
+
+test('an indices directory can remain kept while detail previews are reused and restored as pins', () => {
+  const storage = memoryStorage();
+  const tabs = new WorkspaceTabs('/markets/indices');
+  tabs.restorePins(() => storage);
+  tabs.keepOpen('/markets/indices');
+  tabs.openRoute('/markets/indices/nifty-50');
+  tabs.openRoute('/markets/indices/sp-500');
+  assert.deepEqual(tabs.tabs.map(tab => tab.id), ['/markets/indices', '/markets/indices/sp-500']);
+  assert.equal(tabs.tabs[0].preview, false);
+  tabs.togglePin('/markets/indices/sp-500');
+  const restored = new WorkspaceTabs('/markets/indices');
+  restored.restorePins(() => storage);
+  assert.equal(restored.tabs[0].entityId, 'sp-500');
+  assert.equal(restored.tabs[0].pinned, true);
+});
